@@ -68,7 +68,7 @@ When a PR merges, GitHub Actions on `main` rebuilds the PDFs with Typst 0.15.0 a
 | Build player quick reference sheets | `pdf/qr-sheet-core-resolution.pdf` and `pdf/qr-sheet-conflicts.pdf` |
 | Build core rulebook web edition | HTML of the core rulebook, sent as a PR to `rules/core/` in [SkroxiousDM/SkroxiousDM](https://github.com/SkroxiousDM/SkroxiousDM) |
 
-Each PDF workflow commits its PDF straight to `main` as `docs: update … PDF [skip ci]`. Those bot commits are expected; don't revert them or copy them into your branch. If a build fails, its log and the PDF are kept as a workflow artifact for a short time. Fix the source in a new PR.
+Each PDF workflow commits its PDF straight to `main` as `docs: update … PDF [skip ci]`. It uses `scripts/commit_signed.py`, so GitHub signs the commit. Those bot commits are expected; don't revert them or copy them into your branch. If a build fails, its log and the PDF are kept as a workflow artifact for a short time. Fix the source in a new PR.
 
 The web edition only runs when `docs/2d12System/` or `web/` changes. It runs the tests in `web/` first, so keep them passing if you change `web/build_html.py`.
 
