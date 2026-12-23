@@ -18,6 +18,8 @@ build/core-html/
 
 The workflow `.github/workflows/build-core-html.yml` runs this on every change to the core source or this folder on `main`. It copies the output into `rules/core/` in `SkroxiousDM/SkroxiousDM` and opens a pull request there, or updates the open one on the `rulebook-html/update` branch. Merge it to publish.
 
+The site's `main` branch only accepts signed commits, so `push_signed.py` sends the update through GitHub's API and GitHub signs it. The commits show the token's owner as their author. If a commit comes back unsigned, or the files don't match, the run fails and the open pull request stays as it was.
+
 ## One-time setup: the site token
 
 The workflow needs permission to push a branch and open a pull request in the site repository.
