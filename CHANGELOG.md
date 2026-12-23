@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — SRD licence and source credits (2026-12-22)
+
+- The rules text, character sheet, quick reference sheets and blank adversary cards are now released as the **Synthesis System SRD** under CC BY 4.0. Art, design notes, playtest material and code are not covered. The full text is in `LICENSE`.
+- Credited *Entanglements* by Ewen Cluney as the source of Module C.7, and named Levi Kornelsen as the author of *Situations for Tabletop Roleplaying*.
+
 ### Changed — The game is now the Synthesis System (2026-12-22)
 
 - The game, formerly *The 2d12 System*, is now **The Synthesis System**: rulebook cover, credits, introduction, running heads, character sheet, quick reference sheets, blank adversary cards, web edition, README, CONTRIBUTING and STYLE-GUIDE.
