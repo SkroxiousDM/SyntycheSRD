@@ -84,7 +84,7 @@ All of an action's Power is one budget. Before mitigating a complication, fund a
 )
 Buy Impede, Gain Position and Disarm at most once each per Maneuver. Impede and Gain Position apply to the next scripted action, even in the next exchange, and expire unused if it makes no roll. Only one Gain Position can be pending per side (Playtest Value); its die counts toward the +2 cap.
 
-#table(columns: (24%, 36%, 40%),
+#table(columns: (31%, 33%, 36%),
   table.header([Supplementary], [Permitted on], [Power]),
   [Enhance], [Defend or Maneuver], [Normal tier price.],
   [Restore], [Defend], [Normal tier price.],
