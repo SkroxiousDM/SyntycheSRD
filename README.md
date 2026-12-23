@@ -91,6 +91,23 @@ Contributions go through pull requests into `main`, using conventional commit me
 
 ## License
 
-Copyright © 2026 SkroxiousDM. **All rights reserved.**
+Copyright © 2026 SkroxiousDM.
 
-The Synthesis System and all text and art in this repository aren't licensed for reuse or redistribution yet. You may read them and use them in your own games at home. For anything else, including publishing, adapting or commercial use, ask first.
+The **Synthesis System SRD** is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0). You may share and adapt it, including commercially, as long as you give credit, link to the licence and say what you changed. The full legal text is in [`LICENSE`](LICENSE).
+
+**The SRD is** the rules text of the core rulebook, the character sheet, the quick reference sheets and the blank adversary cards: their Typst source in `docs/2d12System/`, and the same text in `pdf/` and the web edition.
+
+**The licence doesn't cover:**
+
+- the art, including `docs/2d12System/art/` and the art inside the PDFs and web edition
+- the design notes and playtest material in `docs/design/` and `docs/playtest/`
+- the build scripts and playtest engine code
+- other creators' work, names and trademarks, including the sources credited in the rulebook
+
+Those parts stay all rights reserved, or belong to their own creators.
+
+To give credit, use this line:
+
+> This work includes material from the Synthesis System SRD by SkroxiousDM, available at https://github.com/SkroxiousDM/SynthesisSystemSRD and licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+If you changed the material, say so.
