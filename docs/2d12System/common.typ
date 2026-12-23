@@ -45,7 +45,6 @@
 #let book-title    = "Syntyche"
 #let book-say      = "SIN-tih-kee"
 #let book-descriptor = "A 2d12 roleplaying system"
-#let book-subtitle = ""
 #let book-kind     = "Core Rulebook"
 #let book-tagline  = "A setting-neutral game of driven characters,\ntactical commitments and consequential success."
 #let book-motto    = "One roll, many outputs. Roll 2d12 + Skill + Modifiers vs. Difficulty."
