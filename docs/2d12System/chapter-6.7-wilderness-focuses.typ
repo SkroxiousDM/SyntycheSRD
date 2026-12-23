@@ -6,7 +6,7 @@
 Beast handler, rider, falconer, or dog-musher.
 ]
 
-- #strong[PC link:] \"\[PC\] is the only person my animals like.\"
+- #strong[PC link:] "\[PC\] is the only person my animals like."
 - #strong[Tags:]
 
 #h(20pt)#emph[I Understand the Pack]
@@ -68,7 +68,7 @@ Compel: You refuse to leave an animal behind or accept its mistreatment.]
 Explorer, navigator, or surveyor drawn to the blank parts of the map.
 ]
 
-- #strong[PC link:] \"\[PC\] backed my first expedition.\"
+- #strong[PC link:] "\[PC\] backed my first expedition."
 - #strong[Tags:]
   
 #h(20pt)#emph[The Blank Map Calls to Me]
@@ -128,10 +128,10 @@ Compel: You linger to complete a survey when the group needs to move.]
 Requires Module B. This Focus uses the Grind, hardships, and Supplies throughout and is unavailable when that module is not used.
 
 #quote(block: true)[
-Survivalist, forager, or homesteader: you need nothing the world doesn\'t give.
+Survivalist, forager, or homesteader: you need nothing the world doesn't give.
 ]
 
-- #strong[PC link:] \"I taught \[PC\] how to survive their first winter.\"
+- #strong[PC link:] "I taught \[PC\] how to survive their first winter."
 - #strong[Tags:]
   
 #h(20pt)#emph[Nothing Goes to Waste]
@@ -150,7 +150,7 @@ Compel: You reject outside supplies or assistance that would make the journey sa
     align: (auto,auto,auto,),
     table.header([Tier], [Ability], [Effect],),
     table.hline(),
-    [1], [#strong[Forager\'s Eye];], [#ability(
+    [1], [#strong[Forager's Eye];], [#ability(
       trigger: [The party travels (Module B), or you clear #emph[Hungry & Thirsty].],
       cost: [No additional cost.],
       benefit: [The party loses Supplies only #strong[every other leg]. You clear #emph[Hungry & Thirsty] with an Easy Survival roll.],
@@ -193,7 +193,7 @@ Compel: You reject outside supplies or assistance that would make the journey sa
 Driver, pilot, sailor, or rider: you and your vehicle are one.
 ]
 
-- #strong[PC link:] \"\[PC\] has ridden shotgun since day one.\"
+- #strong[PC link:] "\[PC\] has ridden shotgun since day one."
 - #strong[Tags:]
   
 #h(20pt)#emph[My Rig Is Part of Me]
