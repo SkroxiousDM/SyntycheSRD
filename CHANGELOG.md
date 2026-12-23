@@ -6,6 +6,14 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Cyphers renamed Boons (2026-12-23)
+
+- Module A is now Boons & Artifacts. "Cypher" is now "Boon" and "Cypher Limit" is now "Boon Limit" throughout the core rulebook and the character sheet, always capitalized: Introduction, Recovery, Design Notes, Optional Modules, Modules A and D, Savant, Knowledge Focuses, Glossary and character sheet.
+- The Glossary entries Boon and Boon Limit move to B.
+- `chapter-3-module-a-cyphers-and-artifacts.typ` is now `chapter-3-module-a-boons-and-artifacts.typ`, and the label `<mod-cyphers>` is now `<mod-boons>`. In the web edition, links to the old Module A headings change.
+- Credits to the Cypher System are unchanged. Older entries, design notes and playtest files keep the old term.
+- No rule changed. Setting books that mention cyphers need the same rename. Notes: `docs/design/Rules Audit/simplicity-flow/boons-rename-notes.md`.
+
 ### Fixed — Web edition: bold Glossary terms (2026-12-22)
 
 - Core rulebook web edition only. `web/build_html.py` now wraps each Glossary (Appendix B) defined term in bold, as in the PDF. The Typst source and the PDF are unchanged.
