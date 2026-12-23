@@ -70,7 +70,7 @@ A skill doesn't supply the tools, knowledge or fictional permission on its own.
 - Ordinary treatment reduces a given lasting injury by #strong[at most 1 tier]. Mark it #emph[treated].
 - Further ordinary treatment can't reduce it again until a healing interval (below) actually removes a tier from it. Interrupting rest, changing healers, renaming the injury or starting a new scene doesn't clear the mark, and new harm to the same injury doesn't refresh it. A separate injury has its own mark.
 - Spare Power buys other fitting Effects or becomes Weal as normal.
-- Abilities, cyphers and items that explicitly heal a stated number of tiers (such as #emph[healing gel]) follow their own text. Abilities that only change the cost of Restore don't lift the 1-tier limit.
+- Abilities, Boons and items that explicitly heal a stated number of tiers (such as #emph[healing gel]) follow their own text. Abilities that only change the cost of Restore don't lift the 1-tier limit.
 
 #strong[Care in a conflict.] Treating someone under opposition uses your action. Emergency care can be a Defend only where the conflict type or an ability allows its skill (such as #emph[Battlefield Surgeon]). Restoring Disposition keeps your side in the contest; it doesn't heal an injury unless the action's rules also provide a healing effect. Healing an injury does not return a Taken Out ally unless the return requirements in @core-being-taken-out are met.
 
