@@ -52,22 +52,31 @@ def slug(text):
 PDF_ONLY = {'chapter-9-appendix-c-printable-game-aids.typ', 'authors-note.typ'}
 
 
-def chapter_plan(root_text):
-    """Return [(include_file, [art-fill lines that follow it])] in book order.
-
-    Parts in PDF_ONLY are left out; Pandoc can't read their page layout."""
+def root_parts(root_text):
+    """Return [(include_file, [art-fill lines that follow it])] in book order."""
     plan = []
     for line in root_text.splitlines():
         stripped = line.strip()
         include = re.match(r'#include\s+"([^"]+)"', stripped)
         if include:
             plan.append((include.group(1), []))
-        elif stripped.startswith('#art-fill[') and plan:
+        elif re.match(r'#art-fill[\[(]', stripped) and plan:
             plan[-1][1].append(stripped)
     if not plan:
         raise SystemExit('No #include lines found in ' + ROOT_FILE)
-    plan = [entry for entry in plan if entry[0] not in PDF_ONLY]
     return plan
+
+
+def chapter_plan(root_text):
+    """Return the parts that become web pages.
+
+    Parts in PDF_ONLY are left out; Pandoc can't read their page layout."""
+    return [entry for entry in root_parts(root_text) if entry[0] not in PDF_ONLY]
+
+
+def closing_art(root_text):
+    """Return the art-fill lines that follow PDF_ONLY parts, for the contents page."""
+    return [line for include, art_lines in root_parts(root_text) if include in PDF_ONLY for line in art_lines]
 
 
 def fix_enum_starts(text):
@@ -263,6 +272,10 @@ def build(out, commit):
                 label = 'Appendix'
             chapters.append({'source': include, 'title': title, 'label': label, 'slug': slug(title), 'body': body,
                              'sections': headings(body)})
+        closing, closing_lines = '', closing_art(root_text)
+        if closing_lines:
+            (work / '_web_closing.typ').write_text('#import "common.typ": *\n%s\n' % '\n'.join(closing_lines), encoding='utf-8')
+            closing = pandoc(work, '_web_closing.typ')
         slugs = [chapter['slug'] for chapter in chapters]
         if len(set(slugs)) != len(slugs):
             raise SystemExit('Two chapters share a page slug: ' + ', '.join(slugs))
@@ -279,7 +292,7 @@ def build(out, commit):
         by_source = {chapter['source']: chapter['slug'] for chapter in chapters}
         chapter_homes = {label: by_source[source] for label, (_, source) in chapter_refs.items()}
 
-        art = set()
+        art = set(re.findall(r'<img src="(art/[^"]+)"', closing))
         for index, chapter in enumerate(chapters):
             body = resolve_refs(chapter['body'], homes, chapter['slug'], chapter_homes)
             for src in re.findall(r'<img src="(art/[^"]+)"', body):
@@ -335,6 +348,8 @@ def build(out, commit):
                                               for anchor, text in chapter['sections']) + '</ul>\n'
             contents += '</li>\n'
         contents += '</ol>\n'
+        if closing:
+            contents += raw(closing.replace('<img src="art/', '<img loading="lazy" src="art/'))
         source_link = REPO_URL if not commit else '%s/tree/%s' % (REPO_URL, commit)
         contents += ('<p class="rb-source">Generated %s from <a href="%s">SkroxiousDM/SyntycheSRD%s</a>. '
                      'Edit the Typst source there; changes to these pages are overwritten.</p>\n'

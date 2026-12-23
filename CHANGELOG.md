@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Fixed — Closing art in the web edition (2026-12-22)
+
+- The web edition now shows the six closing illustrations it was missing: one each at the end of Optional Modules, Adversaries, Generic Descriptors, Generic Playbooks and Generic Focuses, and the closing vignette at the bottom of the contents page.
+
 ### Changed — "Version 2" label removed (2026-12-22)
 
 - Removed "Version 2" from the rulebook cover, credits and PDF title, the character sheet, quick reference sheets, blank adversary cards, web edition and README.
