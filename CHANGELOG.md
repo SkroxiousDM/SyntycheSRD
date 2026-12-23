@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Web edition uses the book fonts (2026-12-23)
+
+- The website now loads Cinzel and EB Garamond itself, so the web edition matches the PDF fonts on every device. Titles, headings and table headings use Cinzel. Body text, menus and contents lists use EB Garamond.
+- The change is in the website repository. No rulebook source or rule changed.
+
 ### Changed — Print layout is now the default (2026-12-23)
 
 - `print-mode` in `docs/2d12System/common.typ` is now on by default. Pass `--input print=false` for the colour layout.
@@ -35,7 +40,7 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 - Headings and display type in the core rulebook, character sheet and quick reference sheets are set in Cinzel instead of Source Sans 3. Body text stays in EB Garamond.
 - The PDF workflows now download Cinzel. Until this fix, they fell back to Libertinus Serif for headings.
 - The credits page, README, CONTRIBUTING and source file notes name the new font.
-- The web edition keeps the website's own fonts. No rule changed.
+- No rule changed.
 
 ### Changed — Cyphers renamed Boons (2026-12-23)
 
