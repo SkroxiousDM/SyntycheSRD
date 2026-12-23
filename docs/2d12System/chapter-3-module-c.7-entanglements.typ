@@ -43,17 +43,17 @@ Objects and Places tied to a Group become faction assets (E.2) only if the facti
 If Module E is in use, use E.1A instead. Otherwise, build the starting factions for C.5 like this:
 
 1. #strong[Place.] Name the location. Record it as the first Region Truth (C.1).
-2. #strong[Gather.] List the groups the PCs' lines point to: Groups from the map, plus fragments of them. Note what each wants in the area and who would oppose it.
-3. #strong[Cluster.] Pick about #strong[four] factions that would find one another aggravating. Law or a local lord often belongs even if no PC touches them.
+2. #strong[Gather.] List every Group on the map that has a line to a PC. A local branch or splinter of one counts too. Beside each, write its local aim and its likeliest opponent.
+3. #strong[Cluster.] Keep about #strong[four] factions whose aims collide. You can add one with no line to a PC, such as the town watch or a landowner.
 4. #strong[Sheet.] For each faction write:
-- #strong[Has]: one obvious asset and one less obvious one, each written as an #strong[asset tag] (#emph[toll-barge fleet], #emph[the magistrate's ear]). Together they set its #strong[rating]: +1 limited, +2 established, +3 strong, +4 exceptional. On a World Turn each relevant asset tag supplies +1 Power (C.5).
+- #strong[Has]: its best-known asset and a quieter one, each written as an #strong[asset tag] (#emph[toll-barge fleet], #emph[the magistrate's ear]). Together they set its #strong[rating]: +1 limited, +2 established, +3 strong, +4 exceptional. On a World Turn each relevant asset tag supplies +1 Power (C.5).
 #colbreak()
 - #strong[Wants]: its current project, with a clock sized by the change it makes (12 for a Site Truth, 16 for a Region Truth; C.6) and the #strong[result Truth] it creates or changes when the clock fills.
 - #strong[Link]: how it connects to the PCs.
 - #strong[Relations]: allied or hostile toward each other faction. Where it matters, write the relation as a Truth (Core Rules @core-truths).
-5. #strong[Incident.] One faction does something underhanded or aggressive that affects the others. Treat it as a project that has already filled: record its result Truth. The PCs may see it but can't prevent it.
+5. #strong[Incident.] One faction has already made a hostile or dishonest move, and the others feel the effects. Treat it as a project that has already filled: record its result Truth. The PCs may see it but can't prevent it.
 6. #strong[Reaction.] Give each other faction a response as a linked clock (Core Rules @core-progress-clocks), opened by the incident.
 7. #strong[Future.] Write the result Truth each clock creates if the PCs do nothing. Make at least one visible to the players, and bad enough that they want to act.
-8. #strong[Involvement.] Note how each PC is pulled in. Appeals from factions should be biased and based on limited information.
+8. #strong[Involvement.] Give each PC a reason to step in. When a faction asks for help, it tells its own side and leaves out what it doesn't know.
 
 #strong[The incident is history.] It happened before play starts; it can't later cancel a PC's action, skip a conflict or complete a project. Once play begins, use C.5 or Module E. Campaign Truths still need a major arc.
