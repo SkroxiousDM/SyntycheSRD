@@ -6,6 +6,25 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Module C.7 labels (2026-12-22)
+
+- C.7 is now **Session Zero: Shared Ties**. The map, entry types, steps and advice have new names, and letters replace the shapes. Object and Place share a letter, so the rule against repeating a type works as before. No procedure changed.
+- Updated the matching references in C.8, E.1A and the Glossary (*Ties map*, formerly *Entanglements*).
+- Reworded the steps in C.8 and E.1A that closely followed *Situations for Tabletop Roleplaying*. No procedure changed.
+
+### Fixed — Module count in the Introduction (2026-12-22)
+
+- Chapter I now says nine optional modules and lists Modules G, H and I.
+
+### Fixed — Overprinted cypher table (2026-12-22)
+
+- Module A now starts on a new page, so the last rows of the sample cypher table no longer print over each other.
+
+### Changed — SRD licence and source credits (2026-12-22)
+
+- The core rulebook's text and art, character sheet, quick reference sheets and blank adversary cards are now released as the **Syntyche SRD** under CC BY 4.0. Design notes, playtest material and code are not covered. The full text is in `LICENSE`.
+- Credited *Entanglements* by Ewen Cluney as the source of Module C.7, and named Levi Kornelsen as the author of *Situations for Tabletop Roleplaying*, with the permission note and link its 2022a edition asks for.
+
 ### Changed — The game is now Syntyche (2026-12-22)
 
 - The game, formerly *The 2d12 System*, is now **Syntyche** (SIN-tih-kee), a 2d12 roleplaying system: rulebook cover, credits, introduction, running heads, character sheet, quick reference sheets, blank adversary cards, web edition, README, CONTRIBUTING and STYLE-GUIDE.
