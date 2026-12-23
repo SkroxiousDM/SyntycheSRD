@@ -315,7 +315,7 @@ def build(out, commit):
         today = datetime.date.today().isoformat()
         contents = front_matter(
             title=BOOK_TITLE + ' core rulebook',
-            subtitle='Version 2 web edition · playtest draft',
+            subtitle='Web edition · playtest draft',
             description='The setting-neutral Syntyche core rulebook, one page per chapter.',
             permalink=SITE_PATH,
         )
