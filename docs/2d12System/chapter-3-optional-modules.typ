@@ -11,9 +11,7 @@ Choose the modules the campaign needs. Use an explicit replacement instead of ru
 
 - #strong[Downtime (D)] replaces Module B.4's Players' Turn procedure. Core field rests and Module B's Grind-condition recovery remain separate (D.1).
 - #strong[Factions (E)] replaces Module C.5's basic faction action procedure. Its starting-cluster procedure E.1A replaces C.8; retain the rest of Module C.
-- #strong[Downtime with Factions] uses one World Turn per stay, after endeavours resolve (D.8, E.10). A
-#colbreak()
-longer stay does not create extra World Turns or faster Strain recovery.
+- #strong[Downtime with Factions] uses one World Turn per stay, after endeavours resolve (D.8, E.10). A #colbreak()longer stay does not create extra World Turns or faster Strain recovery.
 - #strong[Inquiry (F)] adds clue and Insight procedures to Inquiry scenes. It doesn't replace conflicts, and relabelling a scene doesn't reset one.
 - #strong[Spellcraft (G)] replaces the Arcana Adept's Domain (G.1). Tech Adepts and other casters keep their own rules.
 - #strong[True Names (H)] needs Spellcraft (G). Guessing and commanding are Name spells, and Exposure is defined only in H.4. With Inquiry (F), a Word is an Insight choice (H.2).

@@ -15,6 +15,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 - The website now loads Cinzel and EB Garamond itself, so the web edition matches the PDF fonts on every device. Titles, headings and table headings use Cinzel. Body text, menus and contents lists use EB Garamond.
 - The change is in the website repository. No rulebook source or rule changed.
 
+### Fixed — Combining Modules: split bullet (2026-12-23)
+
+- In Optional Modules, Combining Modules, the "Downtime with Factions" bullet broke in two at a column break. The web edition now shows it as one bullet, and the PDF indents the second half to match. The words are unchanged.
+
 ### Changed — Print layout is now the default (2026-12-23)
 
 - `print-mode` in `docs/2d12System/common.typ` is now on by default. Pass `--input print=false` for the colour layout.
