@@ -37,10 +37,10 @@ jobs:
           set -euo pipefail
           {
             git clone --depth 1 --filter=blob:none --sparse https://github.com/google/fonts.git .build-fonts
-            git -C .build-fonts sparse-checkout set ofl/ebgaramond ofl/sourcesans3
+            git -C .build-fonts sparse-checkout set ofl/ebgaramond ofl/cinzel
             git -C .build-fonts rev-parse HEAD
             test -n "$(find .build-fonts/ofl/ebgaramond -name '*.ttf' -print -quit)"
-            test -n "$(find .build-fonts/ofl/sourcesans3 -name '*.ttf' -print -quit)"
+            test -n "$(find .build-fonts/ofl/cinzel -name '*.ttf' -print -quit)"
           } 2>&1 | tee build/core-beliefs/font-setup.log
       - name: Record compiler and available fonts
         run: |
@@ -49,7 +49,7 @@ jobs:
           typst --version | tee build/core-beliefs/build-info.txt
           typst fonts --font-path .build-fonts/ofl > build/core-beliefs/fonts.txt
           grep -Fx 'EB Garamond' build/core-beliefs/fonts.txt
-          grep -Fx 'Source Sans 3' build/core-beliefs/fonts.txt
+          grep -Fx 'Cinzel' build/core-beliefs/fonts.txt
       - name: Compile the print edition
         run: |
           set -euo pipefail
