@@ -1,17 +1,17 @@
 #import "common.typ": *
 
-== Module A --- Cyphers & Artifacts
+== Module A --- Boons & Artifacts
 #columns(2, gutter: 6mm)[
-Cyphers are frequent, disposable power-ups that encourage players to use them rather than hoard them. Artifacts are rare, reusable items that may run out.
+Boons are frequent, disposable power-ups that encourage players to use them rather than hoard them. Artifacts are rare, reusable items that may run out.
 
-=== A.1 Cyphers <mod-cyphers>
-  #strong[Sample cypher table (d12):]
+=== A.1 Boons <mod-boons>
+  #strong[Sample Boon table (d12):]
 
 #figure(
   [#table(
     columns: (6.06%, 28.28%, 8.08%, 57.58%),
     align: (auto,auto,auto,auto,),
-    table.header([d12], [Cypher], [Tier], [Effects],),
+    table.header([d12], [Boon], [Tier], [Effects],),
     table.hline(),
     [1], [Healing salve / med-gel], [2], [Restore],
     [2], [Smoke charge], [2], [Create (#emph[smoke cover];)],
@@ -29,26 +29,26 @@ Cyphers are frequent, disposable power-ups that encourage players to use them ra
   , kind: table
   )
 - #strong[What they are:] one-use items or effects --- potions, grenades, scrolls, nanite injectors, blessed relics, strange tech. Each has a #strong[tier (1--6)];.
-- #strong[Using one:] an action, usually with #strong[no roll];. The cypher generates #strong[Power equal to its tier];, spent only on its listed Effects. Some create a Truth or Situational Condition instead. Fixed benefits, such as #emph[restore 3 Sōma], happen as written and aren't Power.
-- #strong[Cypher Limit:] each PC can carry #strong[2] cyphers. A setting ability may raise this.
-- #strong[Over the limit:] at the end of each scene, the GM gains 1 Woe per extra cypher and may trigger a #strong[Volatile] result (roll d12: 1--4 one cypher fires randomly; 5--8 one cypher is ruined; 9--12 nothing happens yet).
-- #strong[Subtle cyphers] (setting option): instead of physical objects, cyphers are luck, insights, or favours (\"a contact owes you\", \"a flash of insight\"). They work the same way and fit low-magic or modern games.
-- #strong[GM pacing:] give out 1--2 cyphers per PC per session. They should feel like loot that gets spent.
+- #strong[Using one:] an action, usually with #strong[no roll];. The Boon generates #strong[Power equal to its tier];, spent only on its listed Effects. Some create a Truth or Situational Condition instead. Fixed benefits, such as #emph[restore 3 Sōma], happen as written and aren't Power.
+- #strong[Boon Limit:] each PC can carry #strong[2] Boons. A setting ability may raise this.
+- #strong[Over the limit:] at the end of each scene, the GM gains 1 Woe per extra Boon and may trigger a #strong[Volatile] result (roll d12: 1--4 one Boon fires randomly; 5--8 one Boon is ruined; 9--12 nothing happens yet).
+- #strong[Subtle Boons] (setting option): instead of physical objects, Boons are luck, insights, or favours (\"a contact owes you\", \"a flash of insight\"). They work the same way and fit low-magic or modern games.
+- #strong[GM pacing:] give out 1--2 Boons per PC per session. They should feel like loot that gets spent.
 
 #strong[One Power budget.] Split the Power among the listed Effects; each Effect doesn't get the full budget. Create costs 2 Power for a Truth and 2 per Situational Condition rating (Core Rules @core-effects): a tier-2 Smoke charge buys #emph[smoke cover 1], and a tier-4 Firebomb that buys #emph[burning 2] has nothing left for its Attack.
 
-#strong[In a scripted conflict,] using a cypher still takes a scripted action, or a trigger the item states. \"No roll\" means automatic success on an action that's otherwise allowed: it doesn't rescue a trumped action, change the script or bypass rotation, and it can't be used while Taken Out (Core Rules @core-scripting-volleys). With no dice, there's no critical or complication.
+#strong[In a scripted conflict,] using a Boon still takes a scripted action, or a trigger the item states. \"No roll\" means automatic success on an action that's otherwise allowed: it doesn't rescue a trumped action, change the script or bypass rotation, and it can't be used while Taken Out (Core Rules @core-scripting-volleys). With no dice, there's no critical or complication.
 
-#strong[Which action.] A cypher with Attack among its Effects is used on a scripted Attack or Feint; any other cypher is used on a Maneuver. The Ward token is the exception: use it when a status would be inflicted on you, with no action, once per scene.
-// PLAYTEST: default cypher action mapping and Ward token reaction timing (optional modules pass 1, flag A1).
+#strong[Which action.] A Boon with Attack among its Effects is used on a scripted Attack or Feint; any other Boon is used on a Maneuver. The Ward token is the exception: use it when a status would be inflicted on you, with no action, once per scene.
+// PLAYTEST: default Boon action mapping and Ward token reaction timing (optional modules pass 1, flag A1).
 
-#strong[Harm and protection.] An ordinary Attack removes Disposition, not a status. A status-inflicting cypher inflicts its listed status and removes no Disposition unless it says so. The Ward token can't negate Disposition loss, running-dry statuses or other protected payments (Core Rules @core-costs-failures-complications).
+#strong[Harm and protection.] An ordinary Attack removes Disposition, not a status. A status-inflicting Boon inflicts its listed status and removes no Disposition unless it says so. The Ward token can't negate Disposition loss, running-dry statuses or other protected payments (Core Rules @core-costs-failures-complications).
 
-#strong[Healing.] Restore on a cypher follows the normal limit for lasting injuries: treatment removes at most 1 tier, unless the item says otherwise (Core Rules @core-treatment-healing). Restoring Sōma or Pneuma doesn't clear statuses, refund injury trades, erase Scars or return a Taken Out ally to the conflict (Core Rules @core-being-taken-out).
+#strong[Healing.] Restore on a Boon follows the normal limit for lasting injuries: treatment removes at most 1 tier, unless the item says otherwise (Core Rules @core-treatment-healing). Restoring Sōma or Pneuma doesn't clear statuses, refund injury trades, erase Scars or return a Taken Out ally to the conflict (Core Rules @core-being-taken-out).
 
 #strong[Area.] Words like grenade or blast don't create an area effect by themselves. An item with an explicit area effect uses Core Rules @core-area-effects.
 
-#strong[Cypher format:]
+#strong[Boon format:]
 
 #quote(block: true)[
 #strong[Flashbang] (Tier 3) --- #emph[Effects:] Attack (#emph[dazed]), Weaken. #emph[Form:] palm-sized canister. #strong[Draught of Iron Skin] (Tier 2) --- #emph[Effects:] Enhance (#emph[armoured]), Restore. Lasts one scene.
@@ -63,7 +63,7 @@ A complete entry also states its action or trigger, targets, duration, removal c
 - #strong[Attunement:] powerful artifacts (marked ★) must be attuned and #strong[cost 1 Refresh] while attuned (Core Rules @core-refresh). A PC can attune to a maximum of 2 artifacts.
 - #strong[Artifact quirks:] each artifact has a quirk tag that is usually compelled for Tychē Points (#emph[thirsts for blood];, #emph[talks too much];, #emph[draws the Hunters];).
 
-Artifact abilities follow the same conflict limits as cyphers. Switching equipment doesn't refresh a once-per-conflict benefit or restore a depleted item, and Defend restores Disposition only.
+Artifact abilities follow the same conflict limits as Boons. Switching equipment doesn't refresh a once-per-conflict benefit or restore a depleted item, and Defend restores Disposition only.
 
 #strong[Artifact format:]
 

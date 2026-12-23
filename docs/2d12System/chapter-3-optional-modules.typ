@@ -3,7 +3,7 @@
 // =====================================================================
 //  CHAPTER — OPTIONAL MODULES
 // =====================================================================
-#chapter("Optional Modules", [Nine drop-in modules for longer campaigns: one-use cyphers and dangerous artifacts, the grinding cost of travel and hardship, a sandbox where the world itself is written in Truths, downtime, factions, investigation, spellcraft, true names and an oracle for unsettled facts.], epigraph: [Use any, all, or none. A setting book may recommend some.])
+#chapter("Optional Modules", [Nine drop-in modules for longer campaigns: one-use Boons and dangerous artifacts, the grinding cost of travel and hardship, a sandbox where the world itself is written in Truths, downtime, factions, investigation, spellcraft, true names and an oracle for unsettled facts.], epigraph: [Use any, all, or none. A setting book may recommend some.])
 
 #columns(2, gutter: 6mm)[
 == Combining Modules
@@ -19,7 +19,7 @@ longer stay does not create extra World Turns or faster Strain recovery.
 - #strong[True Names (H)] needs Spellcraft (G). Guessing and commanding are Name spells, and Exposure is defined only in H.4. With Inquiry (F), a Word is an Insight choice (H.2).
 - #strong[Oracle (I)] stands alone and replaces nothing. It settles unsettled yes/no facts only; Inquiry's clues, Discover and divination spells keep returning true answers, and Factions keep their own Standing and clocks (I.1).
 
-Module rules override core rules only where they say so: the Grind's 2-Woe tick isn't the danger-clock rate, and a cypher's no-roll use isn't an extra scripted turn. Pools, statuses, Disposition, project clocks and faction Qualities stay separate unless a rule links them.
+Module rules override core rules only where they say so: the Grind's 2-Woe tick isn't the danger-clock rate, and a Boon's no-roll use isn't an extra scripted turn. Pools, statuses, Disposition, project clocks and faction Qualities stay separate unless a rule links them.
 
 Anything a module doesn't cover is an open ruling, not permission to add effects, costs or resets. Each module lists its own.
 
@@ -27,7 +27,7 @@ Anything a module doesn't cover is an open ruling, not permission to add effects
 ]
 
 #pagebreak(weak: true)
-#include "chapter-3-module-a-cyphers-and-artifacts.typ"
+#include "chapter-3-module-a-boons-and-artifacts.typ"
 
 #include "chapter-3-module-b-the-grind-and-travel.typ"
 
