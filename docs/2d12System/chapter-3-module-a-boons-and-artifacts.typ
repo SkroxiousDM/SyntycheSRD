@@ -9,7 +9,7 @@ Boons are frequent, disposable power-ups that encourage players to use them rath
 
 #figure(
   [#table(
-    columns: (6.06%, 28.28%, 8.08%, 57.58%),
+    columns: (11%, 27%, 12%, 50%),
     align: (auto,auto,auto,auto,),
     table.header([d12], [Boon], [Tier], [Effects],),
     table.hline(),
