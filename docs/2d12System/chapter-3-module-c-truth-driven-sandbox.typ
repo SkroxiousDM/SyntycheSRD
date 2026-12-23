@@ -37,7 +37,7 @@ Roll once per column or pick.
 
 #figure(
   [#table(
-    columns: (7%, 20%, 23%, 20%, 30%),
+    columns: (10%, 20%, 26%, 19%, 25%),
     align: (auto,auto,auto,auto,auto,),
     table.header([d12], [Terrain / Feature], [Atmosphere], [Hazard], [Secret],),
     table.hline(),
