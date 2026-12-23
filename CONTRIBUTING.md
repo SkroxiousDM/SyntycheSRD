@@ -110,7 +110,7 @@ Use these scopes so the history stays readable:
 
 | Scope     | For                                       |
 | --------- | ----------------------------------------- |
-| `core`    | The Synthesis System core rulebook             |
+| `core`    | The Synthesis System core rulebook        |
 | `sheet`   | Character sheet                           |
 | `playtest`| Playtest reports, cards, tools and engine |
 | `web`     | The core rulebook web edition (`web/`)    |
