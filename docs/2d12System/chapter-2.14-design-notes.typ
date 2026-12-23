@@ -8,7 +8,7 @@
     table.header([Source], [Kept], [Changed], [Cut],),
     table.hline(),
     [#strong[Fate];], [Skill pyramid, Tychē Points, invoke/compel, Refresh as cost of power], [Aspects are replaced by tags and Truths], [Fudge dice, stress boxes],
-    [#strong[Cypher];], [Pools, Edge, the sentence, Effort on rolls and on Power, cyphers and artifacts (Module A)], [Four pools instead of three; Effort buys bonus dice instead of lowering difficulty], [d20 task levels, GM intrusions (replaced by compels and Woe)],
+    [#strong[Cypher];], [Pools, Edge, the sentence, Effort on rolls and on Power, Boons and artifacts (Module A)], [Four pools instead of three; Effort buys bonus dice instead of lowering difficulty], [d20 task levels, GM intrusions (replaced by compels and Woe)],
     [#strong[:Otherscape];], [Tags as Power, compellable tags, statuses with tiers, effects, burning tags], [Single contextual tags instead of power/weakness; Power is Tag Power plus roll margin; tag cap +2], [Themebooks, Improve/Abandon tracks],
     [#strong[Mouse Guard];], [Full conflict scripting, shared Disposition, outcome-first compromise, BIG, weapons as action bonuses, the Grind (Module B)], [Rolled Disposition divides the setup total by 3 before backers and flat modifiers; actions spend Power], [Nature, Persona],
     [#strong[Blades];], [Playbooks, resistance, stress-as-currency, clocks, load-out], [Stress tracks are the four pools], [Action dice pools, Position/Effect grid, crew sheets],

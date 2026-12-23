@@ -88,7 +88,7 @@ class BuildHtmlTests(unittest.TestCase):
         self.assertEqual(chapter_plan(root), [('a.typ', [])])
 
     def test_slug(self):
-        self.assertEqual(slug('Cyphers & Artifacts'), 'cyphers-artifacts')
+        self.assertEqual(slug('Boons & Artifacts'), 'boons-artifacts')
 
 
 if __name__ == '__main__':

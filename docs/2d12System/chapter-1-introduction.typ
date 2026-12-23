@@ -16,7 +16,7 @@ This core rulebook holds the complete, setting-neutral rules of Syntyche: the en
   table.header([Ch.], [Chapter], [Contents]),
   [I], [Introduction], [Terminology, renamed stats, notation, settings],
   [II], [Core Rules], [The 2d12 roll, character creation, Tychē Points, Effects, Resistance and recovery, clocks, Truths, Weal and Woe, the conflict system, playbooks, advancement],
-  [III], [Optional Modules], [Module A Cyphers & Artifacts · Module B The Grind & Travel · Module C Truth-Driven Sandbox · Module D Downtime · Module E Factions · Module F Inquiry & Revelation · Module G Spellcraft · Module H True Names · Module I The Oracle],
+  [III], [Optional Modules], [Module A Boons & Artifacts · Module B The Grind & Travel · Module C Truth-Driven Sandbox · Module D Downtime · Module E Factions · Module F Inquiry & Revelation · Module G Spellcraft · Module H True Names · Module I The Oracle],
   [IV], [Adversaries], [GM rules for adversaries and opposition],
   [V], [Generic Descriptors], [Descriptor rules and 24 setting-neutral Descriptors, six per pool],
   [VI], [Generic Playbooks], [Playbook and equipment rules; Bellator, Furcifer, Savant, Interlocutor, Explorator, Adept],
