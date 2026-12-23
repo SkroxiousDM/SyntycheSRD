@@ -225,9 +225,9 @@ Compel: You risk people or resources rather than abandon a discovery.]
       limit: [Once per scene. Create one scene Truth or one helpful rating-1 Situational Condition. It supplies present-day leverage from old knowledge; it cannot rewrite established history.],
     )],
     [2b], [#strong[Relic Hunter];], [#ability(
-      trigger: [You examine an old, unusual, or valuable object, or treasure is randomly generated for your party. With Module A, the generation trigger also includes cyphers.],
+      trigger: [You examine an old, unusual, or valuable object, or treasure is randomly generated for your party. With Module A, the generation trigger also includes Boons.],
       cost: [No additional cost.],
-      benefit: [Ask one free Discover question about its origin, purpose, authenticity, or safe handling. When treasure is randomly generated, roll or draw twice and choose one result. With Module A: The selection benefit also applies to cyphers. You identify an artifact's function, activation requirements, depletion, and quirk without a roll; identification does not attune it or remove its risks.],
+      benefit: [Ask one free Discover question about its origin, purpose, authenticity, or safe handling. When treasure is randomly generated, roll or draw twice and choose one result. With Module A: The selection benefit also applies to Boons. You identify an artifact's function, activation requirements, depletion, and quirk without a roll; identification does not attune it or remove its risks.],
       limit: [One free question per object. Examining the same object again does not renew it. Make the additional treasure roll or draw before the result is resolved; this cannot reroll treasure already found or examined. The selection benefit changes which treasure is found, not its quantity.],
     )],
     // PLAYTEST: B2, was two steps; Master of the Field capstone gives one.
