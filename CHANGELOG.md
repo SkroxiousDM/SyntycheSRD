@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Fixed — Web edition: "&" in contents lists (2026-12-23)
+
+- Core rulebook web edition only. Headings with "&" showed as `&amp;` in the contents page and the "In this chapter" lists, such as Module B, The Grind & Travel. `web/build_html.py` now escapes them once. Links, the Typst source and the PDF are unchanged.
+
 ### Changed — Cyphers renamed Boons (2026-12-23)
 
 - Module A is now Boons & Artifacts. "Cypher" is now "Boon" and "Cypher Limit" is now "Boon Limit" throughout the core rulebook and the character sheet, always capitalized: Introduction, Recovery, Design Notes, Optional Modules, Modules A and D, Savant, Knowledge Focuses, Glossary and character sheet.

@@ -1,5 +1,5 @@
 import unittest
-from build_html import bold_glossary_terms, chapter_plan, closing_art, fix_enum_starts, fix_glossary_entries, chapter_labels, heading_numbers, link_refs, resolve_refs, slug, split_title
+from build_html import bold_glossary_terms, chapter_plan, chapter_toc, closing_art, fix_enum_starts, fix_glossary_entries, chapter_labels, heading_numbers, headings, link_refs, resolve_refs, slug, split_title
 
 
 class BuildHtmlTests(unittest.TestCase):
@@ -86,6 +86,11 @@ class BuildHtmlTests(unittest.TestCase):
     def test_chapter_plan_skips_pdf_only_parts(self):
         root = '#include "a.typ"\n#include "authors-note.typ"\n#include "chapter-9-appendix-c-printable-game-aids.typ"\n'
         self.assertEqual(chapter_plan(root), [('a.typ', [])])
+
+    def test_contents_list_escapes_ampersand_once(self):
+        sections = headings('<h2 id="grind">The <em>Grind</em> &amp;\nTravel</h2>')
+        self.assertEqual(sections, [('grind', 'The Grind & Travel')])
+        self.assertIn('<a href="#grind">The Grind &amp; Travel</a>', chapter_toc(sections))
 
     def test_slug(self):
         self.assertEqual(slug('Boons & Artifacts'), 'boons-artifacts')
