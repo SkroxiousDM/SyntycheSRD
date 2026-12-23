@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Fixed — Web edition: bold Glossary terms (2026-12-22)
+
+- Core rulebook web edition only. `web/build_html.py` now wraps each Glossary (Appendix B) defined term in bold, as in the PDF. The Typst source and the PDF are unchanged.
+
 ### Changed — Picture 38, Savant and Interlocutor art redrawn (2026-12-22)
 
 - Redrew the scholar and carved tablet at the end of the Focus *Remembers What Was Forgotten*. The old picture looked too photographic beside the rest of the art. The scholar is still the Savant, and matches his new portrait.
