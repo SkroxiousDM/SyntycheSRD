@@ -16,7 +16,7 @@
 #let generic-character-sheet(
   embedded: false,
   paper-size: "a4",
-  doc-title: "Syntyche · Version 2 — Generic Character Sheet",
+  doc-title: "Syntyche — Generic Character Sheet",
   doc-keywords: ("2d12", "character sheet", "generic", "tabletop RPG"),
   footer-label: [Generic Character Sheet · 2026-11-18],
   insert: none,
@@ -60,7 +60,7 @@
   footer: context {
     set text(font: display-font, size: 6.5pt, fill: dust, tracking: 0.12em)
     grid(columns: (1fr, auto, 1fr), align: (left, center, right),
-      upper[Syntyche · Version 2],
+      upper[Syntyche],
       text(fill: blood)[◆ #counter(page).display() ◆],
       upper(footer-label))
   },
@@ -186,7 +186,7 @@
 // =====================================================================
 //  PAGE 1 — CORE
 // =====================================================================
-#title-band([CHARACTER SHEET], [Syntyche], text(font: display-font, size: 8.5pt, fill: dust, tracking: 0.1em)[VERSION 2 · CORE])
+#title-band([CHARACTER SHEET], [Syntyche], text(font: display-font, size: 8.5pt, fill: dust, tracking: 0.1em)[CORE])
 
 #grid(columns: (1fr, 1fr, 1fr), column-gutter: 12pt,
   wline(label: [Name]), wline(label: [Player]), wline(label: [Setting]))
