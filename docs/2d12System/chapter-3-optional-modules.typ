@@ -23,7 +23,7 @@ Module rules override core rules only where they say so: the Grind's 2-Woe tick 
 
 Anything a module doesn't cover is an open ruling, not permission to add effects, costs or resets. Each module lists its own.
 
-#strong[Sources.] Module A adapts the Cypher System; B, Mouse Guard; C, 2d20; D, Torchbearer and Imperium Maledictum. G, #emph[Witchery]. H adapts "True Names in Elf Games" by W. F. Smith (Prismatic Wasteland). I adapts the Consult the Bones oracle from #emph[Tales of Argosa] (Pickpocket Press) and the yes/no oracle ladder of #emph[Witches of the Wenderweald] (Odinson Games). C.8 and E.1A adapt Long Knives from #emph[Situations for Tabletop Roleplaying].
+#strong[Sources.] Module A adapts the Cypher System; B, Mouse Guard; C, 2d20; D, Torchbearer and Imperium Maledictum. G, #emph[Witchery]. H adapts "True Names in Elf Games" by W. F. Smith (Prismatic Wasteland). I adapts the Consult the Bones oracle from #emph[Tales of Argosa] (Pickpocket Press) and the yes/no oracle ladder of #emph[Witches of the Wenderweald] (Odinson Games). C.7 adapts #emph[Entanglements] by Ewen Cluney (Yaruki Zero Games). C.8 and E.1A adapt Long Knives from #emph[Situations for Tabletop Roleplaying] by Levi Kornelsen.
 ]
 
 #include "chapter-3-module-a-cyphers-and-artifacts.typ"
