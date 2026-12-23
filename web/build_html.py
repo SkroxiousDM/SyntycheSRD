@@ -166,9 +166,10 @@ def split_title(body, source_name):
 
 
 def headings(body, level=2):
+    """Return [(id, plain text)]; callers escape the text when they write HTML."""
     found = []
     for match in re.finditer(r'<h%d id="([^"]+)"[^>]*>(.*?)</h%d>' % (level, level), body, re.S):
-        found.append((match.group(1), re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', match.group(2))).strip()))
+        found.append((match.group(1), re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', match.group(2)))).strip()))
     return found
 
 
