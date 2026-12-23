@@ -62,7 +62,6 @@ When a PR merges, GitHub Actions on `main` rebuilds the PDFs with Typst 0.15.0 a
 
 | Workflow | Output |
 |---|---|
-| Build core rulebook | `pdf/the-2d12-system-v2-core-rulebook.pdf` |
 | Build core rulebook print edition | `pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf` |
 | Build generic character sheet | `pdf/generic-character-sheet.pdf` |
 | Build player quick reference sheets | `pdf/qr-sheet-core-resolution.pdf` and `pdf/qr-sheet-conflicts.pdf` |

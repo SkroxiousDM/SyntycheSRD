@@ -32,7 +32,7 @@ WEB = REPO / 'web'
 SOURCE = REPO / 'docs' / '2d12System'
 ROOT_FILE = 'the-2d12-system-v2-core-rulebook.typ'
 SITE_PATH = '/rules/core/'
-PDF_URL = 'https://github.com/SkroxiousDM/SyntycheSRD/blob/main/pdf/the-2d12-system-v2-core-rulebook.pdf'
+PDF_URL = 'https://github.com/SkroxiousDM/SyntycheSRD/blob/main/pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf'
 REPO_URL = 'https://github.com/SkroxiousDM/SyntycheSRD'
 TESTED_PANDOC = '3.7.0.2'
 BOOK_TITLE = 'Syntyche'
@@ -345,7 +345,7 @@ def build(out, commit):
         contents += '<div class="rulebook rb-contents">\n'
         contents += '<p class="rb-motto">%s</p>\n' % html.escape(BOOK_MOTTO)
         contents += ('<p>This is the web edition of the core rulebook, generated from the Typst manuscript. '
-                     'The <a href="%s">PDF</a> is the reference layout.</p>\n' % PDF_URL)
+                     'The <a href="%s">A4 print PDF</a> is the reference layout.</p>\n' % PDF_URL)
         contents += ('<p>© 2026 SkroxiousDM. The text and art are licensed under '
                      '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. '
                      'Other creators’ work is not covered by that licence.</p>\n')
