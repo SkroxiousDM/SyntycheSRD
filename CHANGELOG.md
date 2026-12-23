@@ -6,6 +6,12 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — "Version 2" label removed (2026-12-22)
+
+- Removed "Version 2" from the rulebook cover, credits and PDF title, the character sheet, quick reference sheets, blank adversary cards, web edition and README.
+- File names keep `v2` so links and builds keep working. Older entries, design notes and playtest files are unchanged.
+- No rule changed.
+
 ### Changed — Signed PDF updates (2026-12-22)
 
 - Commits that the four PDF workflows make on `main` are now signed by GitHub. The new script is `scripts/commit_signed.py`.
