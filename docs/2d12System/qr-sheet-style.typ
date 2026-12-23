@@ -20,7 +20,7 @@
     footer: context {
       set text(font: display-font, size: 6.4pt, fill: dust, tracking: 0.1em)
       grid(columns: (1fr, auto, 1fr), align: (left, center, right),
-        upper[Syntyche · Version 2],
+        upper[Syntyche],
         { diamond(size: 3.5pt, fill: brass); h(5pt); upper[Player Quick Reference]; h(5pt); diamond(size: 3.5pt, fill: brass) },
         upper[Full rules: Core Rulebook])
     },
