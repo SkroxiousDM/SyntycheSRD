@@ -10,6 +10,7 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 - C.7 is now **Session Zero: Shared Ties**. The map, entry types, steps and advice have new names, and letters replace the shapes. Object and Place share a letter, so the rule against repeating a type works as before. No procedure changed.
 - Updated the matching references in C.8, E.1A and the Glossary (*Ties map*, formerly *Entanglements*).
+- Reworded the steps in C.8 and E.1A that closely followed *Situations for Tabletop Roleplaying*. No procedure changed.
 
 ### Fixed — Module count in the Introduction (2026-12-22)
 
