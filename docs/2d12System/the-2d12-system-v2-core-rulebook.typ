@@ -80,7 +80,7 @@
     ]
     v(14pt)
     text(size: 9.5pt, fill: ash)[
-      
+      © 2026 SkroxiousDM. The rules text of this book is licensed under the #link("https://creativecommons.org/licenses/by/4.0/")[Creative Commons Attribution 4.0 International License] (creativecommons.org/licenses/by/4.0). The art and other creators’ work are not covered by that licence.
     ]
     v(14pt)
     text(size: 9pt, fill: dust, style: "italic")[
@@ -88,7 +88,7 @@
 
 Acknowledgements & Inspirations
 
-The Synthesis System owes a heartfelt thank-you to the creators of Blades in the Dark, :Otherscape, Cypher System, Fate, Mouse Guard, Torchbearer, Gumshoe, 2d20, Reign, Imperium Maledictum, Shadowrun: Anarchy 2.0, and Situations for Tabletop Roleplaying.
+The Synthesis System owes a heartfelt thank-you to the creators of Blades in the Dark, :Otherscape, Cypher System, Fate, Mouse Guard, Torchbearer, Gumshoe, 2d20, Reign, Imperium Maledictum, Shadowrun: Anarchy 2.0, Entanglements by Ewen Cluney, and Situations for Tabletop Roleplaying by Levi Kornelsen.
 
 In different ways, these games helped shape the questions behind this one: What makes a risk worth taking? What should success cost? How do a character’s beliefs and obligations become part of play? And what keeps people moving when the world is larger, stranger, and less forgiving than they are?
 
