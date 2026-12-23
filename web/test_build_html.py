@@ -1,5 +1,5 @@
 import unittest
-from build_html import chapter_plan, closing_art, fix_enum_starts, fix_glossary_entries, chapter_labels, heading_numbers, link_refs, resolve_refs, slug, split_title
+from build_html import bold_glossary_terms, chapter_plan, closing_art, fix_enum_starts, fix_glossary_entries, chapter_labels, heading_numbers, link_refs, resolve_refs, slug, split_title
 
 
 class BuildHtmlTests(unittest.TestCase):
@@ -19,6 +19,15 @@ class BuildHtmlTests(unittest.TestCase):
     def test_glossary_blank_lines_are_not_doubled(self):
         source = '#glossary-entry("Ad.", [x])\n\n#glossary-entry("Ae.", [y])\n'
         self.assertEqual(fix_glossary_entries(source), source)
+
+    def test_glossary_terms_are_wrapped_in_strong(self):
+        source = '#glossary-entry("Advance (Effect).", [Spend 1 Power. See also "Create".])\n'
+        self.assertEqual(bold_glossary_terms(source),
+                         '#glossary-entry(strong("Advance (Effect)."), [Spend 1 Power. See also "Create".])\n')
+
+    def test_glossary_term_wrapping_is_not_repeated(self):
+        source = '#glossary-entry(strong("Clock."), [See Progress clock.])\n'
+        self.assertEqual(bold_glossary_terms(source), source)
 
     def test_chapter_plan_attaches_art_to_previous_include(self):
         root = '#include "a.typ"\n// note\n#art-fill[Lantern.]\n#include "b.typ"\n'
