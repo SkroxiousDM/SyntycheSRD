@@ -10,13 +10,13 @@
     table.header([Effect], [Cost], [What it does],),
     table.hline(),
     [#strong[Attack];], [1 Power per tier], [Inflict a #strong[Status] (e.g. #emph[wounded −2];, #emph[rattled −1];, #emph[on fire −3];). In conflicts, Attack removes Disposition instead (@core-actions-effects)],
-    [#strong[Weaken];], [1 (one status tier or Suppress a tag); 2 per rating (Situational Condition)], [Reduce one of the target\'s statuses by 1 tier, reduce a harmful Situational Condition by 1 rating by addressing its cause, or #strong[Suppress] one of the target's tags for the scene. In conflicts, only with an explicit ability (@core-actions-effects)],
+    [#strong[Weaken];], [1 (one status tier or Suppress a tag); 2 per rating (Situational Condition)], [Reduce one of the target's statuses by 1 tier, reduce a harmful Situational Condition by 1 rating by addressing its cause, or #strong[Suppress] one of the target's tags for the scene. In conflicts, only with an explicit ability (@core-actions-effects)],
     [#strong[Create];], [2 (Truth) or 2 per rating (Situational Condition)], [Create a scene #strong[Truth] (#emph[A Rope Bridge Spans the Gap]; @core-truths) or a #strong[Situational Condition] (#emph[smoke cover 2], #emph[crowd on our side 1]; @core-situational-conditions). Either lasts for the scene or until its removal condition is met. +1 Power: it ignores the end of the scene. Record it in the standard format],
     [#strong[Enhance];], [1 per tier], [Give an ally a helpful personal status (#emph[inspired +2];)],
     [#strong[Restore];], [1 per tier], [Reduce a harmful status on yourself or an ally. Lasting injuries have limits (@core-treatment-healing)],
     [#strong[Discover];], [1], [Ask the GM one question; you get a true, useful answer],
     [#strong[Advance];], [1 per segment], [Tick a #strong[progress clock] (@core-progress-clocks)],
-    [#strong[Disrupt];], [3], [Cancel or delay an enemy\'s prepared action, or take 1 point off the GM\'s Woe. In conflicts, see @core-actions-effects],
+    [#strong[Disrupt];], [3], [Cancel or delay an enemy's prepared action, or take 1 point off the GM's Woe. In conflicts, see @core-actions-effects],
     [#strong[Extra Feat];], [1], [Achieve a second, related goal with the same action. In conflicts, once per action (@core-actions-effects)],
   )]
   , kind: table
