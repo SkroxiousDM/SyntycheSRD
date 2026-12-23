@@ -97,6 +97,15 @@ def fix_glossary_entries(text):
     return re.sub(r'(?<!\n)\n(?=[ \t]*#glossary-entry\()', '\n\n', text)
 
 
+def bold_glossary_terms(text):
+    """Pandoc drops the `text(weight: 700)` styling the PDF uses for a defined term.
+
+    Wrap each entry's term in `strong(...)` so it reads as bold on the web.
+    Only the quoted first argument changes; the entry body is untouched.
+    """
+    return re.sub(r'(#glossary-entry\()("(?:[^"\\]|\\.)*")(,)', r'\1strong(\2)\3', text)
+
+
 CHAPTER_LABEL = re.compile(r'ref-label:\s*"([\w-]+)"')
 
 
@@ -128,7 +137,7 @@ def prepare_source(work, plan):
         numbers.update(heading_numbers(path.read_text(encoding='utf-8')))
     for path in work.glob('*.typ'):
         text = path.read_text(encoding='utf-8')
-        fixed = link_refs(fix_glossary_entries(fix_enum_starts(text)), numbers, {k: v[0] for k, v in chapters.items()})
+        fixed = link_refs(bold_glossary_terms(fix_glossary_entries(fix_enum_starts(text))), numbers, {k: v[0] for k, v in chapters.items()})
         if fixed != text:
             path.write_text(fixed, encoding='utf-8')
     return chapters
