@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Signed PDF updates (2026-12-22)
+
+- Commits that the four PDF workflows make on `main` are now signed by GitHub. The new script is `scripts/commit_signed.py`.
+- A PDF update no longer fails when another change reaches `main` during the build. It is added on top of that change.
+
 ### Changed — Signed web edition updates (2026-12-22)
 
 - Commits that the web edition workflow sends to the site are now signed by GitHub, so its pull requests meet the site's signed-commit rule. The new script is `web/push_signed.py`.

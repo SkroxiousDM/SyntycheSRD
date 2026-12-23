@@ -57,18 +57,18 @@ jobs:
           done
       - name: Commit generated PDFs
         env:
+          GH_TOKEN: ${{ github.token }}
           TARGET_BRANCH: ${{ github.ref_name }}
         run: |
           set -euo pipefail
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -f -- pdf/qr-sheet-core-resolution.pdf pdf/qr-sheet-conflicts.pdf
           if git diff --cached --quiet; then
             echo 'Quick reference sheet PDFs are unchanged.'
             exit 0
           fi
-          git commit -m 'docs: update quick reference sheet PDFs [skip ci]'
-          git push origin "HEAD:refs/heads/$TARGET_BRANCH"
+          # GitHub signs this commit; one pushed with git would be unsigned.
+          python3 scripts/commit_signed.py --repo "$GITHUB_REPOSITORY" --branch "$TARGET_BRANCH" \
+            --message 'docs: update quick reference sheet PDFs [skip ci]'
       - name: Upload PDFs and diagnostic logs
         if: always()
         uses: actions/upload-artifact@v4
