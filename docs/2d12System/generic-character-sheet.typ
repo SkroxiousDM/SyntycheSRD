@@ -9,7 +9,7 @@
 //  Compile with:
 //      typst compile --root . --input print=true --input paper=a4 \
 //        docs/2d12System/generic-character-sheet.typ
-//  Fonts (free, Google Fonts / OFL): EB Garamond, Source Sans 3.
+//  Fonts (free, Google Fonts / OFL): EB Garamond, Cinzel.
 //  Symbols (★ ◆ ◈) fall back to DejaVu Sans.
 // =====================================================================
 
