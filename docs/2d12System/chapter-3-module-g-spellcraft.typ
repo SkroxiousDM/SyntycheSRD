@@ -61,7 +61,7 @@ Name a spell #strong[Element-Art Conduit]: a #emph[Fire-Warding Circle], a #emph
 
 #strong[Conduits] set how the spell is worked: what it needs, how long it takes and what it can reach. Roll when the spell takes effect, not when the conduit is made.
 
-#figure(table(columns: (17%, 43%, 40%),
+#figure(table(columns: (21%, 41%, 38%),
   table.header([Conduit], [Requires], [Reaches]),
   [*Brew*], [Fire, a vessel and an hour, during a rest or downtime. One dose.], [Whoever drinks, eats or is splashed with it],
   [*Circle*], [A few minutes to draw or lay it. It can't be drawn during a scripted conflict.], [Everyone and everything inside the circle],

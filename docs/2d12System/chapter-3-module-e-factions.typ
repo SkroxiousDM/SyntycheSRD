@@ -78,7 +78,7 @@ An improvement normally requires an appropriate 12- or 16-segment project, a con
 
 Standing measures the faction's normal policy toward the party, not the feelings of every member.
 
-#table(columns: (13%, 24%, 63%),
+#table(columns: (16%, 30%, 54%),
   table.header([Score], [Relationship], [Normal treatment]),
   [−3], [Enemy], [Actively seeks the party's capture, expulsion, destruction, or lasting defeat.],
   [−2], [Hostile], [Obstructs the party and supports credible action against its interests.],

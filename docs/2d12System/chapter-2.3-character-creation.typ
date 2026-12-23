@@ -27,7 +27,7 @@ These steps describe the order of creation; the subsections below group rules by
 ]
 
 #figure(table(
-  columns: (20%, 15%, 65%),
+  columns: (20%, 23%, 57%),
   table.header([Part], [Grammar], [What it gives you]),
   [Descriptor], [Adjective], [+2 pool points to one pool, 2 fixed double-sided tags, 1 suggested Instinct],
   [Playbook], [Noun], [Starting pools and Edge, choose 2 of 6 double-sided tags, special abilities, XP trigger, load-out, an anchor skill],

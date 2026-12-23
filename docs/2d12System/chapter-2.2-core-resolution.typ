@@ -50,7 +50,7 @@ Why 2d12 summed: it produces a bell curve (2--24, average 13) --- predictable fo
 === 2.2 Difficulty Ladder <core-difficulty-ladder>
 #figure(
   [#table(
-    columns: (19%, 11%, 70%),
+    columns: (24%, 18%, 58%),
     align: (auto,auto,auto,),
     table.header([Difficulty], [Target], [Example],),
     table.hline(),
@@ -185,7 +185,7 @@ In a versus interaction, one automatic success wins and neither actor rolls acti
 === 2.6 Complications and Responses <core-doubles>
 State each concrete complication and its original severity before choosing a response. Judge severity by impact in the current fiction, not its name. A delay matters only when time matters; exposure matters only when someone can act on it. A complication can't cancel or empty a purchased Effect.
 
-#figure(table(columns: (18%, 64%, 18%),
+#figure(table(columns: (21%, 58%, 21%),
   table.header([Severity], [Fictional impact], [Woe buyoff]),
   [Minor], [Changes the next decision or creates a limited problem], [1],
   [Moderate], [Significantly changes the scene or creates a substantial follow-up problem], [2],

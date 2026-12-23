@@ -32,7 +32,7 @@ The Grind uses its own rates, not the generic danger-clock rate, and failed conf
 === B.3 Grind Hardships (taken in order) <mod-grind-hardships>
 #figure(
   [#table(
-    columns: (13%, 22%, 30%, 35%),
+    columns: (16%, 23%, 28%, 33%),
     align: (auto,auto,auto,auto,),
     table.header([Order], [Hardship], [Effect], [Cleared by],),
     table.hline(),
