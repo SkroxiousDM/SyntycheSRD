@@ -6,7 +6,7 @@
 #quote(block: true)[
 Loyal to a fault. You go back for the fallen, every time.
 ]
-- #strong[PC link:] \"I once failed to save someone. \[PC\] reminds me of them.\"
+- #strong[PC link:] "I once failed to save someone. \[PC\] reminds me of them."
 - #strong[Tags:]
 
   #h(20pt)#emph[Everyone Comes Home]
@@ -67,7 +67,7 @@ Loyal to a fault. You go back for the fallen, every time.
 Captain, chief, or sergeant: people follow you.
 ]
 
-- #strong[PC link:] \"\[PC\] was the first person who ever followed my lead.\"
+- #strong[PC link:] "\[PC\] was the first person who ever followed my lead."
 - #strong[Tags:] 
 
   #h(20pt)#emph[Follow Me In]
@@ -128,7 +128,7 @@ Captain, chief, or sergeant: people follow you.
 Years of drill with one weapon: a blade, a rifle, a staff, bare fists.
 ]
 
-- #strong[PC link:] \"\[PC\] once saw me lose a duel, and kept it secret.\"
+- #strong[PC link:] "\[PC\] once saw me lose a duel, and kept it secret."
 - #strong[Tags:]
 
 #h(20pt)#emph[One With My \[Weapon\]]
@@ -189,7 +189,7 @@ Years of drill with one weapon: a blade, a rifle, a staff, bare fists.
 Honour is for people who can afford to lose.
 ]
 
-- #strong[PC link:] \"I taught \[PC\] that winning is the only thing that matters. They\'re still deciding if I was right.\"
+- #strong[PC link:] "I taught \[PC\] that winning is the only thing that matters. They're still deciding if I was right."
 - #strong[Tags:]
 
 #h(20pt)#emph[Winning Comes Before Honour]
@@ -220,7 +220,7 @@ Honour is for people who can afford to lose.
       benefit: [It gives #strong[+1 Attack or +1 Maneuver] as an action tag.],
       limit: [Within the tag cap.],
     )],
-    [2b], [#strong[Kick Them While They\'re Down];], [#ability(
+    [2b], [#strong[Kick Them While They're Down];], [#ability(
       trigger: [You Attack a target with a harmful status of tier 2+.],
       cost: [No additional cost.],
       benefit: [Gain #strong[+1 Power] on the Attack.],
