@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Repository links (2026-12-22)
+
+- The licence credit line, web edition links and web edition workflow now use the new repository name, `SyntycheSRD`.
+
 ### Changed — Module C.7 labels (2026-12-22)
 
 - C.7 is now **Session Zero: Shared Ties**. The map, entry types, steps and advice have new names, and letters replace the shapes. Object and Place share a letter, so the rule against repeating a type works as before. No procedure changed.
