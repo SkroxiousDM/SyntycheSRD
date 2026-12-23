@@ -5,7 +5,7 @@ This folder turns the Typst core rulebook into web pages for the [SkroxiousDM si
 ## How it works
 
 1. `build_html.py` copies `docs/2d12System/` to a temporary folder and swaps in the web versions of `common.typ` and `adversaries-common.typ` from this folder.
-2. It reads the chapter order from the `#include` lines in `the-2d12-system-v2-core-rulebook.typ`. An `#art-fill` line after an include belongs to that chapter.
+2. It reads the chapter order from the `#include` lines in `the-2d12-system-v2-core-rulebook.typ`. An `#art-fill` line after an include belongs to that chapter. If the include is left out of the web edition, the art goes at the bottom of the contents page.
 3. Pandoc converts each chapter to HTML, and `rulebook.lua` tidies the output.
 4. It writes one page per chapter, a contents page and the art those pages use:
 
