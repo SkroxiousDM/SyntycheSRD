@@ -1,6 +1,6 @@
-# The 2d12 System
+# The Synthesis System
 
-The **2d12 System** A setting-neutral engine of driven characters, tactical commitments and consequential success. 
+The **Synthesis System** A setting-neutral engine of driven characters, tactical commitments and consequential success. 
 
 Every action is one roll:
 
