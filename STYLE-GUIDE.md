@@ -1,8 +1,8 @@
-# 2d12 System contributor and AI editorial style guide
+# Syntyche contributor and AI editorial style guide
 
 ## 1. Purpose and scope
 
-Use this guide when writing, revising, or reviewing any part of the 2d12 System: core rules, optional modules, character creation, Descriptors, Playbooks, Focuses, abilities, equipment, adversaries, character sheets, reference material, examples of play, setting material, design notes, and contributor documentation.
+Use this guide when writing, revising, or reviewing any part of Syntyche: core rules, optional modules, character creation, Descriptors, Playbooks, Focuses, abilities, equipment, adversaries, character sheets, reference material, examples of play, setting material, design notes, and contributor documentation.
 
 Write in a plain, direct, table-facing voice. Help readers find a rule, understand it, and use it during play. Improve the explanation without changing the game.
 
@@ -139,7 +139,7 @@ Use the spelling, diacritics, and capitalization of the approved source, subject
 
 | Category | Forms |
 |---|---|
-| System | 2d12 System |
+| System | Syntyche |
 | Resources and related terms | Weal, Woe, Tychē Points, Refresh |
 | Pools | Sōma, Mētis, Psychē, Pneuma |
 | Pool shorthand | Sōm / Mēt / Psy / Pne |
@@ -466,7 +466,7 @@ For status notation corrections, review explanations, examples, abilities, equip
 ## 17. Reusable AI editing brief
 
 ```text
-Edit the specified 2d12 System material using STYLE-GUIDE.md.
+Edit the specified Syntyche material using STYLE-GUIDE.md.
 
 Use plain, direct, table-facing Canadian English.
 

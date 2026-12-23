@@ -1,5 +1,5 @@
 // =====================================================================
-//  THE 2d12 SYSTEM, VERSION 2
+//  SYNTYCHE, VERSION 2
 //  Core Rulebook · Setting-Neutral Rules
 //  Compiled for SkroxiousDM · #book-date
 //
@@ -41,9 +41,13 @@
   #place(top + center, dy: 13.6cm, block(width: 92%, {
     set align(center)
     text(font: display-font, size: 46pt, weight: 900, fill: on-dark, tracking: 0.02em, book-title)
-    v(8pt)
+    v(-10pt)
+    text(size: 12pt, style: "italic", fill: on-dark.darken(10%), book-say)
+    v(12pt)
     ornament-rule(width: 70%)
     v(10pt)
+    text(font: display-font, size: 14pt, weight: 700, fill: on-dark, tracking: 0.06em, book-descriptor)
+    v(8pt)
     text(font: display-font, size: 17pt, weight: 700, fill: brass, tracking: 0.12em, book-subtitle)
     v(6pt)
     text(font: display-font, size: 13pt, fill: on-dark.darken(8%), tracking: 0.3em, upper(book-kind))
@@ -70,6 +74,8 @@
     set par(justify: false)
     text(font: display-font, size: 20pt, fill: blood, weight: 700, book-title)
     v(2pt)
+    text(size: 9.5pt, style: "italic", fill: ash)[#book-say · #book-descriptor]
+    v(2pt)
     text(font: display-font, size: 11pt, fill: ash, tracking: 0.08em, [#book-subtitle · #book-kind])
     v(10pt)
     ornament-rule(width: 60%)
@@ -84,17 +90,17 @@
     ]
     v(14pt)
     text(size: 9pt, fill: dust, style: "italic")[
-      The 2d12 System is a setting-neutral tabletop roleplaying engine. Settings are published as separate books.
+      Syntyche is a setting-neutral tabletop roleplaying engine. Settings are published as separate books.
 
 Acknowledgements & Inspirations
 
-The 2d12 System owes a heartfelt thank-you to the creators of Blades in the Dark, :Otherscape, Cypher System, Fate, Mouse Guard, Torchbearer, Gumshoe, 2d20, Reign, Imperium Maledictum, Shadowrun: Anarchy 2.0, and Situations for Tabletop Roleplaying.
+Syntyche owes a heartfelt thank-you to the creators of Blades in the Dark, :Otherscape, Cypher System, Fate, Mouse Guard, Torchbearer, Gumshoe, 2d20, Reign, Imperium Maledictum, Shadowrun: Anarchy 2.0, and Situations for Tabletop Roleplaying.
 
 In different ways, these games helped shape the questions behind this one: What makes a risk worth taking? What should success cost? How do a character’s beliefs and obligations become part of play? And what keeps people moving when the world is larger, stranger, and less forgiving than they are?
 
 Thank you for the examples, the challenges, and the moments that made me stop and reconsider a rule—or an entire approach. Sometimes the inspiration was a particular idea. Sometimes it was the feeling a game could create at the table. Sometimes it was simply the encouragement to believe that another way of doing things was possible.
 
-2D12 system is my own answer to some of those questions, but I did not arrive at them alone. This acknowledgement is a small expression of gratitude for the work that helped me get here.
+Syntyche is my own answer to some of those questions, but I did not arrive at them alone. This acknowledgement is a small expression of gratitude for the work that helped me get here.
     ]
     v(14pt)
     text(size: 8.5pt, fill: dust)[Playtest draft — not yet playtested. Set in EB Garamond and Source Sans 3.]

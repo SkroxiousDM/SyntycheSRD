@@ -11,7 +11,7 @@
 #let qr-sheet(title: "", subtitle: "", embedded: false, body) = {
   // Included in the print edition, the book's own document title and author stay.
   show: it => if embedded { it } else {
-    set document(title: "The 2d12 System · " + title, author: "SkroxiousDM",
+    set document(title: "Syntyche · " + title, author: "SkroxiousDM",
       keywords: ("2d12", "quick reference", "player", "tabletop RPG"))
     it
   }
@@ -20,7 +20,7 @@
     footer: context {
       set text(font: display-font, size: 6.4pt, fill: dust, tracking: 0.1em)
       grid(columns: (1fr, auto, 1fr), align: (left, center, right),
-        upper[The 2d12 System · Version 2],
+        upper[Syntyche · Version 2],
         { diamond(size: 3.5pt, fill: brass); h(5pt); upper[Player Quick Reference]; h(5pt); diamond(size: 3.5pt, fill: brass) },
         upper[Full rules: Core Rulebook])
     },
@@ -69,7 +69,7 @@
   block(width: 100%, fill: bar-bg, inset: (x: 8pt, y: 6pt), radius: 2pt, below: 0.5em,
     grid(columns: (1fr, auto), align: (left + horizon, right + horizon),
       {
-        text(font: display-font, size: 6.8pt, fill: if grey { rgb("#444444") } else { brass.lighten(40%) }, tracking: 0.25em, weight: 700)[THE 2D12 SYSTEM · PLAYER QUICK REFERENCE]
+        text(font: display-font, size: 6.8pt, fill: if grey { rgb("#444444") } else { brass.lighten(40%) }, tracking: 0.25em, weight: 700)[SYNTYCHE · PLAYER QUICK REFERENCE]
         v(-3pt)
         text(font: display-font, size: 17pt, fill: bar-fg, weight: 700, title)
       },

@@ -4,13 +4,13 @@
 // =====================================================================
 #counter(page).update(1)
 #chapter("Introduction",
-  [The 2d12 System is a setting-neutral engine for tabletop roleplaying. This chapter explains what this book contains, how its rules are named and how settings build on it.],
+  [Syntyche (SIN-tih-kee) is a setting-neutral engine for tabletop roleplaying. This chapter explains what this book contains, how its rules are named and how settings build on it.],
   epigraph: [Roll 2d12 + Skill + Modifiers vs. Difficulty.])
 
 #columns(2, gutter: 5mm)[
 == About This Book
 
-This core rulebook holds the complete, setting-neutral rules of the 2d12 System: the engine, six optional modules, and generic Descriptors, Playbooks and Focuses that work in any genre.
+This core rulebook holds the complete, setting-neutral rules of Syntyche: the engine, six optional modules, and generic Descriptors, Playbooks and Focuses that work in any genre.
 
 #figure(table(columns: (10%, 20%, 70%),
   table.header([Ch.], [Chapter], [Contents]),
@@ -34,7 +34,7 @@ When a rule here mentions another chapter, it uses that chapter's name and secti
 - *Difficulty* is written by name and target, such as *Standard 15* or *Hard 18*.
 
 #sidebar("Settings")[
-  The 2d12 System has no setting of its own. A setting book adds Campaign Truths, a skill list, its own Descriptors, Playbooks and Focuses, and special rules for its creatures and dangers. Where a setting rule and a general rule conflict, the setting rule wins.
+  Syntyche has no setting of its own. A setting book adds Campaign Truths, a skill list, its own Descriptors, Playbooks and Focuses, and special rules for its creatures and dangers. Where a setting rule and a general rule conflict, the setting rule wins.
 ]
 
 == Terminology 

@@ -1,6 +1,6 @@
 # Encounter recalibration — session template
 
-For The 2d12 System. Draft test worksheet, not a rules amendment or completed test result.
+For Syntyche. Draft test worksheet, not a rules amendment or completed test result.
 
 This template measures the current rules against the retained encounter labels. It does not assume that the legacy P = 8 + party size benchmark or the old Standard and Hard expectations are correct. Record the exact rules commit used for each run.
 

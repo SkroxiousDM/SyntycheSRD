@@ -1,6 +1,6 @@
-# Contributing to the 2d12 System
+# Contributing to Syntyche
 
-This repository is the working source for **The 2d12 System** core rulebook. Errata, playtest reports, suggestions and pull requests are welcome.
+This repository is the working source for the **Syntyche** core rulebook. Errata, playtest reports, suggestions and pull requests are welcome.
 
 Read the [README](README.md) first for the layout, the book and how to build it.
 
@@ -110,7 +110,7 @@ Use these scopes so the history stays readable:
 
 | Scope     | For                                       |
 | --------- | ----------------------------------------- |
-| `core`    | The 2d12 System core rulebook             |
+| `core`    | The Syntyche core rulebook                |
 | `sheet`   | Character sheet                           |
 | `playtest`| Playtest reports, cards, tools and engine |
 | `web`     | The core rulebook web edition (`web/`)    |
@@ -219,7 +219,7 @@ If a change renumbers sections or changes a term, search the whole book, the cha
 
 ## Rights in Contributions
 
-The material in this repository is **all rights reserved** (see the [README](README.md#license)). By opening a pull request, you confirm the contribution is your own work, and you grant SkroxiousDM the right to use, change and publish it as part of the 2d12 System and works based on it.
+The material in this repository is **all rights reserved** (see the [README](README.md#license)). By opening a pull request, you confirm the contribution is your own work, and you grant SkroxiousDM the right to use, change and publish it as part of Syntyche and works based on it.
 
 ## Conduct
 

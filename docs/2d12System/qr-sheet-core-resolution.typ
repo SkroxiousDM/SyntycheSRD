@@ -1,5 +1,5 @@
 // =====================================================================
-//  THE 2d12 SYSTEM, VERSION 2 — PLAYER QUICK REFERENCE: CORE RESOLUTION
+//  SYNTYCHE, VERSION 2 — PLAYER QUICK REFERENCE: CORE RESOLUTION
 //  One A4 page, one side. Players only; core path only.
 //  Summarises Core Rules §§2–2.6, §5, §6 and §9.1. The rulebook governs.
 //
