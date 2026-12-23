@@ -1,5 +1,5 @@
 // =====================================================================
-//  SYNTYCHE, VERSION 2 — BLANK ADVERSARY CARDS
+//  SYNTYCHE — BLANK ADVERSARY CARDS
 //  One A4 landscape page with four blank adversary cards.
 //  Fields follow Adversaries §2, The Card. The card itself lives in
 //  blank-adversary-card.typ; the core rulebook prints the same cards
@@ -31,7 +31,7 @@
   body-font: body-font, display-font: display-font)
 
 #set document(
-  title: "Syntyche · Version 2 — Blank Adversary Cards",
+  title: "Syntyche — Blank Adversary Cards",
   author: "SkroxiousDM",
   keywords: ("2d12", "adversary", "stat block", "GM aid", "tabletop RPG"),
 )
@@ -41,7 +41,7 @@
   footer: context {
     set text(font: display-font, size: 6.5pt, fill: dust, tracking: 0.12em)
     grid(columns: (1fr, auto, 1fr), align: (left, center, right),
-      upper[Syntyche · Version 2],
+      upper[Syntyche],
       text(font: symbol-font, size: 0.85em, fill: brass)[◆],
       upper[Blank Adversary Cards · 2026-12-11])
   },
