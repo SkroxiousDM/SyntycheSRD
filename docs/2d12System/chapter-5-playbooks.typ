@@ -74,7 +74,7 @@ Before a mission, choose your #strong[load];. During play, declare items from yo
 
 #figure(
   [#table(
-    columns: (14%, 14%, 72%),
+    columns: (17%, 22%, 61%),
     align: (auto,auto,),
     table.header([Load], [Capacity], [Effect],),
     table.hline(),
@@ -101,7 +101,7 @@ Declare active conflict equipment before scripting each exchange. Switching gear
 === 2.3 Armour and Shields <pb-armour-shields>
 #figure(
   [#table(
-    columns: (28%, 8%, 64%),
+    columns: (28%, 14%, 58%),
     align: (auto,auto,),
     table.header([Item], [Load], [Effect],),
     table.hline(),
@@ -118,7 +118,7 @@ Armour that absorbs a tier-4+ hit is #emph[damaged] (−1 Armour) until repaired
 === 2.4 Common Gear (any playbook) <pb-common-gear>
 #figure(
   [#table(
-    columns: (8.08%, 34.34%, 31.31%, 26.26%),
+    columns: (14%, 32%, 29%, 25%),
     align: (auto,auto,auto,auto,),
     table.header([Load], [Fantasy], [Modern], [Sci-Fi],),
     table.hline(),
