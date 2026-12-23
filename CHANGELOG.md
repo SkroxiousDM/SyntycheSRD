@@ -8,8 +8,9 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ### Changed — Picture 38, Savant and Interlocutor art redrawn (2026-12-22)
 
-- Redrew the scholar and carved tablet at the end of the Focus *Remembers What Was Forgotten*. The old picture looked too photographic beside the rest of the art. The scholar is still the Savant.
-- Redrew the Savant and Interlocutor playbook portraits in pen and ink, matching the line work of the whispering broker in the Social Focuses (picture 39).
+- Redrew the scholar and carved tablet at the end of the Focus *Remembers What Was Forgotten*. The old picture looked too photographic beside the rest of the art. The scholar is still the Savant, and matches his new portrait.
+- Redrew the Savant and Interlocutor playbook portraits.
+- All three are pen and ink, matching the line work of the whispering broker in the Social Focuses (picture 39).
 
 ### Fixed — Closing art in the web edition (2026-12-22)
 
