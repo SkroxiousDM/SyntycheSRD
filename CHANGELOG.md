@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Print layout is now the default (2026-12-23)
+
+- `print-mode` in `docs/2d12System/common.typ` is now on by default. Pass `--input print=false` for the colour layout.
+- A plain compile now uses the original art. `scripts/build-print-pdf.sh` passes the new `--input grey-art=true` to use its greyscale copies, so the published rulebook looks the same.
+- The two player quick reference sheets are now greyscale on white, with the same light grey bars as in Appendix C. The published character sheet was already greyscale.
+- README, Building the PDFs, covers the new default. No rule changed.
+
 ### Removed — Colour core rulebook PDF (2026-12-23)
 
 - Removed `pdf/the-2d12-system-v2-core-rulebook.pdf` and the *Build core rulebook* workflow that made it. The A4 print edition, `pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf`, is now the only published PDF of the core rulebook.
