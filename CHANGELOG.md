@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Fixed — Web edition: apostrophes in plural possessives (2026-12-23)
+
+- Core rulebook web edition only. "Players' Turn" and similar phrases showed a closing double quotation mark instead of an apostrophe, and "'s" after a section reference showed an opening one. `web/build_html.py` now writes them as apostrophes. The Typst source and the PDF are unchanged.
+
 ### Changed — Web edition uses the book fonts (2026-12-23)
 
 - The website now loads Cinzel and EB Garamond itself, so the web edition matches the PDF fonts on every device. Titles, headings and table headings use Cinzel. Body text, menus and contents lists use EB Garamond.
