@@ -385,17 +385,17 @@
     v(2pt)
     text(size: 6.4pt, style: "italic", fill: dust)[Light armour (1 load) is Armour 1; heavy (2 load) is Armour 2 and Mētis Effort +1. When you Resist physical harm, reduce it by that many extra tiers. A tier-4+ hit damages armour until repaired in downtime.]
 
-    sec([Cyphers], sub: [Module A])
-    [#lbl(fill: ink, size: 6.5pt)[Cypher limit] #h(4pt) #cb() 2 #h(4pt) #cb() 3]
+    sec([Boons], sub: [Module A])
+    [#lbl(fill: ink, size: 6.5pt)[Boon Limit] #h(4pt) #cb() 2 #h(4pt) #cb() 3]
     v(3pt)
-    grid(columns: (1fr, 18pt, 1.2fr), column-gutter: 5pt, lbl[Cypher], align(center, lbl[Tier]), lbl[Effects])
+    grid(columns: (1fr, 18pt, 1.2fr), column-gutter: 5pt, lbl[Boon], align(center, lbl[Tier]), lbl[Effects])
     v(3pt)
     for i in range(3) {
       block(height: 16pt, spacing: 0pt, grid(columns: (1fr, 18pt, 1.2fr), column-gutter: 5pt, align: bottom,
         fline(0.5pt + ash), wbox(h: 12pt), fline(0.5pt + ash)))
     }
     v(3pt)
-    note[*Use:* an action, usually no roll. It makes Power equal to its tier, spent only on its listed Effects. *Over the limit:* at scene end the GM gains 1 Woe per extra cypher and may roll Volatile (d12): 1–4 one fires · 5–8 one is ruined · 9–12 nothing yet.]
+    note[*Use:* an action, usually no roll. It makes Power equal to its tier, spent only on its listed Effects. *Over the limit:* at scene end the GM gains 1 Woe per extra Boon and may roll Volatile (d12): 1–4 one fires · 5–8 one is ruined · 9–12 nothing yet.]
 
     sec([Artifacts], sub: [Module A · attune to 2 at most])
     for k in range(2) {
