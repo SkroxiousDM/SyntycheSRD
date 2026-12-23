@@ -1,6 +1,6 @@
-# The Synthesis System
+# Syntyche
 
-The **Synthesis System** A setting-neutral engine of driven characters, tactical commitments and consequential success. 
+**Syntyche** (SIN-tih-kee) is a setting-neutral engine of driven characters, tactical commitments and consequential success.
 
 Every action is one roll:
 
@@ -18,7 +18,7 @@ The core rulebook is the complete engine and is all you need to play. This repos
 
 | Book | What it contains | Source | PDF |
 |---|---|---|---|
-| **The Synthesis System** (core rulebook) | Core Rules, Optional Modules A to I, Adversaries, Generic Descriptors, Playbooks and Focuses, Quick Reference, Glossary, Printable Game Aids | [`.typ`](docs/2d12System/the-2d12-system-v2-core-rulebook.typ) | [PDF](pdf/the-2d12-system-v2-core-rulebook.pdf), [print A4](pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf) |
+| **Syntyche** (core rulebook) | Core Rules, Optional Modules A to I, Adversaries, Generic Descriptors, Playbooks and Focuses, Quick Reference, Glossary, Printable Game Aids | [`.typ`](docs/2d12System/the-2d12-system-v2-core-rulebook.typ) | [PDF](pdf/the-2d12-system-v2-core-rulebook.pdf), [print A4](pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf) |
 | **Character sheet** | Generic core sheet (2 pages) | [`.typ`](docs/2d12System/generic-character-sheet.typ) | [PDF](pdf/generic-character-sheet.pdf) |
 | **Player quick reference sheets** | Core resolution and conflicts | [`resolution`](docs/2d12System/qr-sheet-core-resolution.typ), [`conflicts`](docs/2d12System/qr-sheet-conflicts.typ) | [Resolution](pdf/qr-sheet-core-resolution.pdf), [Conflicts](pdf/qr-sheet-conflicts.pdf) |
 
@@ -47,12 +47,12 @@ The **Typst files are the source of truth**.
 
 ## Reading Order
 
-1. **The Synthesis System, Chapter II, Core Rules.** Start with §2 Core Resolution, §3 Character Creation and §10 Conflict System.
+1. **Syntyche, Chapter II, Core Rules.** Start with §2 Core Resolution, §3 Character Creation and §10 Conflict System.
 2. **Chapters IV to VI**, the generic Descriptors, Playbooks and Focuses, to build a character.
 3. **Chapter III, Optional Modules**, when you want longer campaigns.
 4. **A setting book**, if you use one, for a specific world. Setting rules win where they conflict with the core rules.
 
-Cross-references give a chapter name and section: *Core Rules §6.3* means section 6.3 of the Core Rules chapter in *The Synthesis System*. Setting books use the same names when they point back to the core rulebook.
+Cross-references give a chapter name and section: *Core Rules §6.3* means section 6.3 of the Core Rules chapter in *Syntyche*. Setting books use the same names when they point back to the core rulebook.
 
 ## Building the PDFs
 
@@ -77,7 +77,7 @@ Fonts are free from Google Fonts (OFL). Install them or pass `--font-path`:
 
 | Book | Body | Headings |
 |---|---|---|
-| The Synthesis System | EB Garamond | Source Sans 3 |
+| Syntyche | EB Garamond | Source Sans 3 |
 
 Symbols (★ ◆ ◈ →) use DejaVu Sans. Missing fonts fall back to Libertinus Serif, which changes the layout, so install the real fonts before committing a PDF.
 
@@ -93,11 +93,11 @@ Contributions go through pull requests into `main`, using conventional commit me
 
 Copyright © 2026 SkroxiousDM.
 
-The **Synthesis System SRD** is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0). You may share and adapt it, including commercially, as long as you give credit, link to the licence and say what you changed. The full legal text is in [`LICENSE`](LICENSE).
+The **Syntyche SRD** is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0). You may share and adapt it, including commercially, as long as you give credit, link to the licence and say what you changed. The full legal text is in [`LICENSE`](LICENSE).
 
 **The SRD is** the core rulebook (text and art), the character sheet, the quick reference sheets and the blank adversary cards: everything in `docs/2d12System/`, including `docs/2d12System/art/`, and the same material in `pdf/` and the web edition.
 
-Many of the illustrations are AI-generated. The licence covers whatever rights SkroxiousDM holds in it, which may be limited in some countries.
+Many of the illustrations are AI-generated. The licence covers whatever rights SkroxiousDM holds in them, which may be limited in some countries.
 
 **The licence doesn't cover:**
 
@@ -109,6 +109,6 @@ Those parts stay all rights reserved, or belong to their own creators.
 
 To give credit, use this line:
 
-> This work includes material from the Synthesis System SRD by SkroxiousDM, available at https://github.com/SkroxiousDM/SynthesisSystemSRD and licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+> This work includes material from the Syntyche SRD by SkroxiousDM, available at https://github.com/SkroxiousDM/SynthesisSystemSRD and licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
 If you changed the material, say so.

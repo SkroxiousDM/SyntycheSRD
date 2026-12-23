@@ -1,5 +1,5 @@
 // =====================================================================
-//  THE SYNTHESIS SYSTEM, VERSION 2 — PLAYER QUICK REFERENCE: CONFLICTS
+//  SYNTYCHE, VERSION 2 — PLAYER QUICK REFERENCE: CONFLICTS
 //  One A4 page, one side. Players only; core path only, setup to compromise.
 //  Summarises Core Rules §§10.1–10.13. The rulebook governs.
 //

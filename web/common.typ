@@ -31,7 +31,7 @@
 #let symbol-font  = ("DejaVu Sans",)
 
 // ---------------------------------------------------------------- metadata
-#let book-title    = "The Synthesis System"
+#let book-title    = "Syntyche"
 #let book-subtitle = "Version 2"
 #let book-kind     = "Core Rulebook"
 #let book-tagline  = "Setting-Neutral Roleplaying Rules"

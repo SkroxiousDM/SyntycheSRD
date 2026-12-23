@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to the Synthesis System will be documented here.
+All notable changes to Syntyche will be documented here.
 
 Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Dates are ISO 8601 (YYYY-MM-DD).
 
@@ -22,12 +22,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ### Changed — SRD licence and source credits (2026-12-22)
 
-- The core rulebook's text and art, character sheet, quick reference sheets and blank adversary cards are now released as the **Synthesis System SRD** under CC BY 4.0. Design notes, playtest material and code are not covered. The full text is in `LICENSE`.
+- The core rulebook's text and art, character sheet, quick reference sheets and blank adversary cards are now released as the **Syntyche SRD** under CC BY 4.0. Design notes, playtest material and code are not covered. The full text is in `LICENSE`.
 - Credited *Entanglements* by Ewen Cluney as the source of Module C.7, and named Levi Kornelsen as the author of *Situations for Tabletop Roleplaying*, with the permission note and link its 2022a edition asks for.
 
-### Changed — The game is now the Synthesis System (2026-12-22)
+### Changed — The game is now Syntyche (2026-12-22)
 
-- The game, formerly *The 2d12 System*, is now **The Synthesis System**: rulebook cover, credits, introduction, running heads, character sheet, quick reference sheets, blank adversary cards, web edition, README, CONTRIBUTING and STYLE-GUIDE.
+- The game, formerly *The 2d12 System*, is now **Syntyche** (SIN-tih-kee), a 2d12 roleplaying system: rulebook cover, credits, introduction, running heads, character sheet, quick reference sheets, blank adversary cards, web edition, README, CONTRIBUTING and STYLE-GUIDE.
+- The cover, credits, Introduction and README give the pronunciation, and the cover and credits add the subtitle *A 2d12 roleplaying system*.
 - File and folder names (`docs/2d12System/`, `the-2d12-system-v2-core-rulebook.*`) are unchanged so links and builds keep working. Older entries and design notes keep the old name.
 - No rule changed. The roll is still 2d12 + Skill + Modifiers vs. Difficulty.
 
