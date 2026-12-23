@@ -18,6 +18,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 - The two player quick reference sheets are now greyscale on white, with the same light grey bars as in Appendix C. The published character sheet was already greyscale.
 - README, Building the PDFs, covers the new default. No rule changed.
 
+### Fixed — Straight and reversed quotation marks (2026-12-23)
+
+- Quotation marks and apostrophes in the rulebook are now curly throughout. 283 of them were escaped in the source, so they showed as straight marks in the PDF and the web edition.
+- "Shove ’Em Off" now starts with an apostrophe, not an opening quotation mark.
+- The Glossary terms "GM’s Turn" and "Players’ Turn" have curly apostrophes too.
+- No wording or rule changed.
+
 ### Removed — Colour core rulebook PDF (2026-12-23)
 
 - Removed `pdf/the-2d12-system-v2-core-rulebook.pdf` and the *Build core rulebook* workflow that made it. The A4 print edition, `pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf`, is now the only published PDF of the core rulebook.
