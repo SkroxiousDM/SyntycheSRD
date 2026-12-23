@@ -131,7 +131,7 @@ The six options support a polymath, investigator, physician, engineer, establish
     align: (auto,auto,auto,),
     table.header([Genre], [Option A], [Option B],),
     table.hline(),
-    [Fantasy], [#strong[Annotated grimoire / great reference] (1) --- #emph[the answer is in here somewhere];; once per scene, +1 to Lore], [#strong[Physician\'s satchel] (1) --- #emph[herbs and blades];; Restore +1 tier once per scene; lasting-injury treatment limits still apply],
+    [Fantasy], [#strong[Annotated grimoire / great reference] (1) --- #emph[the answer is in here somewhere];; once per scene, +1 to Lore], [#strong[Physician's satchel] (1) --- #emph[herbs and blades];; Restore +1 tier once per scene; lasting-injury treatment limits still apply],
     [Modern], [#strong[Laptop with research databases] (1) --- #emph[online archive];], [#strong[Forensics kit] (1) --- #emph[evidence never lies];; +1 to Investigate at crime scenes],
     [Sci-Fi], [#strong[Datapad with AI assistant] (1) --- #emph[ask the archive];; one free Discover per session], [#strong[Bioscanner] (1) --- #emph[reads the body];; Medicine and Notice tag],
   )]
@@ -148,10 +148,10 @@ The six options support a polymath, investigator, physician, engineer, establish
     table.hline(),
     [1], [Journal, ink, and charcoal], [Notebook, camera, and voice recorder], [Holo-recorder],
     [1], [Magnifying lens & specimen jars], [UV light & evidence bags], [Spectral analyser],
-    [1], [Herbalist\'s kit], [Full first-aid kit], [Advanced medkit],
+    [1], [Herbalist's kit], [Full first-aid kit], [Advanced medkit],
     [1], [Quarterstaff --- #emph[+1 Defend];], [Taser --- #emph[+1 Maneuver];], [Stun baton --- #emph[+1 Maneuver];],
     [1], [Scroll case with maps], [Tablet with offline maps], [Star charts / topographic uplink],
-    [1], [Alchemist\'s reagents (1 Boon-like use: Create smoke, light, or acid)], [Chemistry kit], [Nanite sample kit],
+    [1], [Alchemist's reagents (1 Boon-like use: Create smoke, light, or acid)], [Chemistry kit], [Nanite sample kit],
   )]
   , kind: table
   )
@@ -159,8 +159,8 @@ The six options support a polymath, investigator, physician, engineer, establish
 #strong[Always carried (0):] Fantasy: spectacles, chalk. Modern: reading glasses, pen. Sci-Fi: translator earpiece, stylus.
 
 === 5.3 BIG Examples <pb-savant-big-examples>
-- #strong[Belief:] \"No knowledge is forbidden; only misused.\" / \"The dead deserve the truth about how they died.\"
-- #strong[Goal:] \"Translate the inscription before the eclipse.\" / \"Identify the poison.\"
-- #strong[Instinct:] \"Always take a sample.\" / \"Never trust a source I can\'t verify.\"
+- #strong[Belief:] "No knowledge is forbidden; only misused." / "The dead deserve the truth about how they died."
+- #strong[Goal:] "Translate the inscription before the eclipse." / "Identify the poison."
+- #strong[Instinct:] "Always take a sample." / "Never trust a source I can't verify."
 
 #strong[Relationships:] Ally --- a former teacher, a librarian, a patient who owes you their life. Rival --- an academic rival, an ex-colleague who stole your work, a cultist who wants your research.
