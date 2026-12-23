@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Signed web edition updates (2026-12-22)
+
+- Commits that the web edition workflow sends to the site are now signed by GitHub, so its pull requests meet the site's signed-commit rule. The new script is `web/push_signed.py`.
+
 ### Changed — Repository links (2026-12-22)
 
 - The licence credit line, web edition links and web edition workflow now use the new repository name, `SyntycheSRD`.

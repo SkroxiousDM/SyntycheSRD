@@ -90,11 +90,9 @@ jobs:
             echo 'result=unchanged' >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git checkout -B "$SITE_BRANCH"
-          git commit -q -m "rules: update core rulebook web edition from SyntycheSRD@${short}"
-          git push --force origin "HEAD:refs/heads/$SITE_BRANCH"
+          # GitHub signs these commits, which the site's main branch requires.
+          python3 "$GITHUB_WORKSPACE/web/push_signed.py" --repo "$SITE_REPO" --branch "$SITE_BRANCH" \
+            --message "rules: update core rulebook web edition from SyntycheSRD@${short}"
           body="Regenerated \`$SITE_DIR/\` from [SyntycheSRD@${short}](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/commit/${GITHUB_SHA}) by the [web edition workflow run](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}).
 
           The site's own build check runs on this pull request. Merge it to publish the update to the Rules page."
