@@ -18,7 +18,7 @@ The core rulebook is the complete engine and is all you need to play. This repos
 
 | Book | What it contains | Source | PDF |
 |---|---|---|---|
-| **Syntyche** (core rulebook) | Core Rules, Optional Modules A to I, Adversaries, Generic Descriptors, Playbooks and Focuses, Quick Reference, Glossary, Printable Game Aids | [`.typ`](docs/2d12System/the-2d12-system-v2-core-rulebook.typ) | [PDF](pdf/the-2d12-system-v2-core-rulebook.pdf), [print A4](pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf) |
+| **Syntyche** (core rulebook) | Core Rules, Optional Modules A to I, Adversaries, Generic Descriptors, Playbooks and Focuses, Quick Reference, Glossary, Printable Game Aids | [`.typ`](docs/2d12System/the-2d12-system-v2-core-rulebook.typ) | [Print A4](pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf) |
 | **Character sheet** | Generic core sheet (2 pages) | [`.typ`](docs/2d12System/generic-character-sheet.typ) | [PDF](pdf/generic-character-sheet.pdf) |
 | **Player quick reference sheets** | Core resolution and conflicts | [`resolution`](docs/2d12System/qr-sheet-core-resolution.typ), [`conflicts`](docs/2d12System/qr-sheet-conflicts.typ) | [Resolution](pdf/qr-sheet-core-resolution.pdf), [Conflicts](pdf/qr-sheet-conflicts.pdf) |
 
@@ -56,7 +56,7 @@ Cross-references give a chapter name and section: *Core Rules §6.3* means secti
 
 ## Building the PDFs
 
-The book is a multi-file [Typst](https://typst.app) document. Compile it from its own folder so the relative art paths resolve:
+The book is a multi-file [Typst](https://typst.app) document. The published PDF is the A4 print edition. The source also has a colour layout for reading on screen, which CI does not publish. To build a colour copy, compile the book from its own folder so the relative art paths resolve:
 
 ```sh
 cd docs/2d12System
@@ -65,7 +65,7 @@ typst compile the-2d12-system-v2-core-rulebook.typ
 
 ### Print edition of the core rulebook
 
-The print edition is greyscale on white paper, with a wide inside margin for duplex printing and each chapter opening on a right-hand page. It leaves out the dark cover and divider fills and the art placeholders, and uses lightened greyscale art. It is built from the same source as the screen edition:
+The print edition is greyscale on white paper, with a wide inside margin for duplex printing and each chapter opening on a right-hand page. It leaves out the dark cover and divider fills and the art placeholders, and uses lightened greyscale art. It is built from the same source as the colour layout:
 
 ```sh
 scripts/build-print-pdf.sh a4
