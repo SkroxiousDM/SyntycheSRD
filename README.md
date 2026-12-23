@@ -10,7 +10,7 @@ That one roll tells you whether you succeed, how much **Power** you earn and whe
 
 The system draws on Fate, the Cypher System, :Otherscape, Mouse Guard, Torchbearer, Blades in the Dark, Gumshoe, Imperium Maledictum,  Reign, and the 2d20 System. All trademarks belong to their owners.
 
-**Status:** Version 2, playtest draft.
+**Status:** Playtest draft.
 
 ## The Book
 
