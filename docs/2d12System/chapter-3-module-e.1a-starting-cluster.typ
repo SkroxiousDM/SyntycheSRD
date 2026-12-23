@@ -1,13 +1,13 @@
 // Included in chapter-3-module-e-factions.typ after E.1 and before E.2.
-// Uses Module E vocabulary (Qualities, Standing, Strain, projects). References C.7 for the story map.
+// Uses Module E vocabulary (Qualities, Standing, Strain, projects). References C.7 for the ties map.
 
 === E.1A Building the Starting Cluster <mod-building-starting-cluster>
-Use this when starting a campaign, after the C.7 story map is drawn. It produces the first faction records (E.1), their starting Standing and the opening situation, and takes about 30 to 45 minutes. It replaces C.8 when Module E is enabled.
+Use this when starting a campaign, after the C.7 ties map is drawn. It produces the first faction records (E.1), their starting Standing and the opening situation, and takes about 30 to 45 minutes. It replaces C.8 when Module E is enabled.
 
 #strong[Size.] Aim for #strong[four] factions: three #strong[active] (full records) and one #strong[background] (name, purpose and Standing).
 
 1. #strong[Place.] Name the location. Record it as the first Region Truth (C.1).
-2. #strong[Gather.] List the groups the PCs' lines point to: Organizations from the map, plus fragments of them. Note what each wants in the area and who would oppose it.
+2. #strong[Gather.] List the groups the PCs' lines point to: Groups from the map, plus fragments of them. Note what each wants in the area and who would oppose it.
 3. #strong[Cluster.] Pick four groups that would find one another aggravating. Law, a local lord or an imperial office often belong even if no PC touches them.
 4. #strong[Record.] Fill in each active faction's record (E.1) using the table.
 
