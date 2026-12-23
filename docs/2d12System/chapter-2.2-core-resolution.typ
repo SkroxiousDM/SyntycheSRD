@@ -105,7 +105,7 @@ You can add d12s to the roll. Always retain the Complication die and highest sin
     align: (auto,auto,),
     table.header([Source], [Cost],),
     table.hline(),
-    [#strong[Effort];], [3 points from the relevant pool, minus that pool\'s Edge (min 0), per use],
+    [#strong[Effort];], [3 points from the relevant pool, minus that pool's Edge (min 0), per use],
     [#strong[Weal];], [1 for the first die, 2 for the second],
     // PLAYTEST: Woe-bought dice cost the Weal price in Woe (M3)
     [#strong[Woe];], [Give the GM Woe equal to the Weal cost (1 for the first die, 2 for the second) (Playtest Value)],
@@ -148,7 +148,7 @@ Every total below Difficulty fails. Matching retained dice produce one critical 
 
 #strong[Tag Power.] Each relevant tag supplies #strong[+1 Power];, #strong[maximum +2 per action];. A tag is relevant only when it materially supports the declared approach; being on your sheet isn't enough. The same tag can help one action and be compelled in another (@core-tags, @core-tyche-points). On a Failure, tags supply nothing, and their Power doesn't become Weal.
 
-#strong[Power buys the result.] Spend Power on #strong[Effects] (@core-effects); the Effects you buy are what the action accomplishes. A successful roll lets you buy them, but doesn't grant the declared goal by itself. If your purchases meet the requirement agreed before the roll, the goal is achieved; if they fall short, record the progress they make. Any Power you don\'t spend becomes #strong[Weal] (party pool, max 6), and accomplishes nothing in the fiction now.
+#strong[Power buys the result.] Spend Power on #strong[Effects] (@core-effects); the Effects you buy are what the action accomplishes. A successful roll lets you buy them, but doesn't grant the declared goal by itself. If your purchases meet the requirement agreed before the roll, the goal is achieved; if they fall short, record the progress they make. Any Power you don't spend becomes #strong[Weal] (party pool, max 6), and accomplishes nothing in the fiction now.
 
 #strong[Failure Power.] Failure generates no Power, including Tag Power, and no automatic failure Woe. Accepting, mitigating or Resisting a complication grants no replacement Woe. Other explicit Woe triggers retain their own rules.
 
