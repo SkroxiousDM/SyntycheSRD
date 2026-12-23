@@ -45,10 +45,12 @@
 Use at most one helpful and one harmful modifier from each slot; equal ratings don't combine. A background, Knowledge Skill or tool grants permission to attempt, not a bonus.
 
 #sec-h[Difficulty]
-#table(columns: (1fr, auto, 1fr, auto, 1fr, auto, 1fr, auto),
-  table.header([Difficulty], [Target], [Difficulty], [Target], [Difficulty], [Target], [Difficulty], [Target]),
-  [Routine], [9], [Standard], [15], [Formidable], [21], [Epic], [27],
-  [Easy], [12], [Hard], [18], [Heroic], [24], [Divine], [30],
+#table(columns: (1.3fr, 1fr, 1.3fr, 1fr),
+  table.header([Difficulty], [Target], [Difficulty], [Target]),
+  [Routine], [9], [Formidable], [21],
+  [Easy], [12], [Heroic], [24],
+  [Standard], [15], [Epic], [27],
+  [Hard], [18], [Divine], [30],
 )
 Trivial actions don't roll; they happen. Each step is 3 points. A target pushed below 9 still needs a roll.
 
