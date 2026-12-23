@@ -1,6 +1,6 @@
-# The Synthesis System
+# Syntyche
 
-The **Synthesis System** A setting-neutral engine of driven characters, tactical commitments and consequential success. 
+**Syntyche** (SIN-tih-kee) is a setting-neutral engine of driven characters, tactical commitments and consequential success.
 
 Every action is one roll:
 
@@ -18,7 +18,7 @@ The core rulebook is the complete engine and is all you need to play. This repos
 
 | Book | What it contains | Source | PDF |
 |---|---|---|---|
-| **The Synthesis System** (core rulebook) | Core Rules, Optional Modules A to I, Adversaries, Generic Descriptors, Playbooks and Focuses, Quick Reference, Glossary, Printable Game Aids | [`.typ`](docs/2d12System/the-2d12-system-v2-core-rulebook.typ) | [PDF](pdf/the-2d12-system-v2-core-rulebook.pdf), [print A4](pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf) |
+| **Syntyche** (core rulebook) | Core Rules, Optional Modules A to I, Adversaries, Generic Descriptors, Playbooks and Focuses, Quick Reference, Glossary, Printable Game Aids | [`.typ`](docs/2d12System/the-2d12-system-v2-core-rulebook.typ) | [PDF](pdf/the-2d12-system-v2-core-rulebook.pdf), [print A4](pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf) |
 | **Character sheet** | Generic core sheet (2 pages) | [`.typ`](docs/2d12System/generic-character-sheet.typ) | [PDF](pdf/generic-character-sheet.pdf) |
 | **Player quick reference sheets** | Core resolution and conflicts | [`resolution`](docs/2d12System/qr-sheet-core-resolution.typ), [`conflicts`](docs/2d12System/qr-sheet-conflicts.typ) | [Resolution](pdf/qr-sheet-core-resolution.pdf), [Conflicts](pdf/qr-sheet-conflicts.pdf) |
 
@@ -47,12 +47,12 @@ The **Typst files are the source of truth**.
 
 ## Reading Order
 
-1. **The Synthesis System, Chapter II, Core Rules.** Start with §2 Core Resolution, §3 Character Creation and §10 Conflict System.
+1. **Syntyche, Chapter II, Core Rules.** Start with §2 Core Resolution, §3 Character Creation and §10 Conflict System.
 2. **Chapters IV to VI**, the generic Descriptors, Playbooks and Focuses, to build a character.
 3. **Chapter III, Optional Modules**, when you want longer campaigns.
 4. **A setting book**, if you use one, for a specific world. Setting rules win where they conflict with the core rules.
 
-Cross-references give a chapter name and section: *Core Rules §6.3* means section 6.3 of the Core Rules chapter in *The Synthesis System*. Setting books use the same names when they point back to the core rulebook.
+Cross-references give a chapter name and section: *Core Rules §6.3* means section 6.3 of the Core Rules chapter in *Syntyche*. Setting books use the same names when they point back to the core rulebook.
 
 ## Building the PDFs
 
@@ -77,7 +77,7 @@ Fonts are free from Google Fonts (OFL). Install them or pass `--font-path`:
 
 | Book | Body | Headings |
 |---|---|---|
-| The Synthesis System | EB Garamond | Source Sans 3 |
+| Syntyche | EB Garamond | Source Sans 3 |
 
 Symbols (★ ◆ ◈ →) use DejaVu Sans. Missing fonts fall back to Libertinus Serif, which changes the layout, so install the real fonts before committing a PDF.
 
@@ -93,4 +93,4 @@ Contributions go through pull requests into `main`, using conventional commit me
 
 Copyright © 2026 SkroxiousDM. **All rights reserved.**
 
-The Synthesis System and all text and art in this repository aren't licensed for reuse or redistribution yet. You may read them and use them in your own games at home. For anything else, including publishing, adapting or commercial use, ask first.
+Syntyche and all text and art in this repository aren't licensed for reuse or redistribution yet. You may read them and use them in your own games at home. For anything else, including publishing, adapting or commercial use, ask first.
