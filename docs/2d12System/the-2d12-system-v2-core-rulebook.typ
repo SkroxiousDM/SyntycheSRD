@@ -1,5 +1,5 @@
 // =====================================================================
-//  SYNTYCHE, VERSION 2
+//  SYNTYCHE
 //  Core Rulebook · Setting-Neutral Rules
 //  Compiled for SkroxiousDM · #book-date
 //
@@ -19,7 +19,7 @@
 #import "common.typ": *
 
 #set document(
-  title: book-title + " — " + book-subtitle + " — " + book-kind,
+  title: book-title + " — " + book-kind,
   author: book-author,
   date: book-date,
   keywords: ("2d12", "tabletop RPG", "rulebook", "core rules", "setting-neutral"),
@@ -48,8 +48,6 @@
     v(10pt)
     text(font: display-font, size: 14pt, weight: 700, fill: on-dark, tracking: 0.06em, book-descriptor)
     v(8pt)
-    text(font: display-font, size: 17pt, weight: 700, fill: brass, tracking: 0.12em, book-subtitle)
-    v(6pt)
     text(font: display-font, size: 13pt, fill: on-dark.darken(8%), tracking: 0.3em, upper(book-kind))
     v(16pt)
     text(size: 11pt, style: "italic", fill: on-dark.darken(10%), book-motto)
@@ -76,13 +74,13 @@
     v(2pt)
     text(size: 9.5pt, style: "italic", fill: ash)[#book-say · #book-descriptor]
     v(2pt)
-    text(font: display-font, size: 11pt, fill: ash, tracking: 0.08em, [#book-subtitle · #book-kind])
+    text(font: display-font, size: 11pt, fill: ash, tracking: 0.08em, book-kind)
     v(10pt)
     ornament-rule(width: 60%)
     v(12pt)
     text(size: 10.5pt)[
       Design, writing and development: *#book-author* \
-      Version 2 · Core compilation dated *#book-date.display()*
+      Core compilation dated *#book-date.display()*
     ]
     v(14pt)
     text(size: 9.5pt, fill: ash)[
