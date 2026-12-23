@@ -35,7 +35,7 @@ SITE_PATH = '/rules/core/'
 PDF_URL = 'https://github.com/SkroxiousDM/SynthesisSystemSRD/blob/main/pdf/the-2d12-system-v2-core-rulebook.pdf'
 REPO_URL = 'https://github.com/SkroxiousDM/SynthesisSystemSRD'
 TESTED_PANDOC = '3.7.0.2'
-BOOK_TITLE = 'The Synthesis System'
+BOOK_TITLE = 'Syntyche'
 BOOK_MOTTO = 'One roll, many outputs. Roll 2d12 + Skill + Modifiers vs. Difficulty.'
 
 ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII']
@@ -316,7 +316,7 @@ def build(out, commit):
         contents = front_matter(
             title=BOOK_TITLE + ' core rulebook',
             subtitle='Version 2 web edition · playtest draft',
-            description='The setting-neutral Synthesis System core rulebook, one page per chapter.',
+            description='The setting-neutral Syntyche core rulebook, one page per chapter.',
             permalink=SITE_PATH,
         )
         contents += '<div class="rulebook rb-contents">\n'
