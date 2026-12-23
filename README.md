@@ -56,22 +56,29 @@ Cross-references give a chapter name and section: *Core Rules §6.3* means secti
 
 ## Building the PDFs
 
-The book is a multi-file [Typst](https://typst.app) document. The published PDF is the A4 print edition. The source also has a colour layout for reading on screen, which CI does not publish. To build a colour copy, compile the book from its own folder so the relative art paths resolve:
+The book is a multi-file [Typst](https://typst.app) document. The published PDF is the A4 print edition, and the print layout is the default. Compile from the repository root:
 
 ```sh
-cd docs/2d12System
-typst compile the-2d12-system-v2-core-rulebook.typ
+typst compile --root . docs/2d12System/the-2d12-system-v2-core-rulebook.typ
 ```
+
+The source also has a colour layout for reading on screen, which CI does not publish. To build a colour copy, add `--input print=false`:
+
+```sh
+typst compile --root . --input print=false docs/2d12System/the-2d12-system-v2-core-rulebook.typ
+```
+
+The character sheet and quick reference sheets follow the same setting, so they are greyscale by default.
 
 ### Print edition of the core rulebook
 
-The print edition is greyscale on white paper, with a wide inside margin for duplex printing and each chapter opening on a right-hand page. It leaves out the dark cover and divider fills and the art placeholders, and uses lightened greyscale art. It is built from the same source as the colour layout:
+The print edition is greyscale on white paper, with a wide inside margin for duplex printing and each chapter opening on a right-hand page. It leaves out the dark cover and divider fills and the art placeholders, and uses lightened greyscale art. To build it with the greyscale art, as CI does:
 
 ```sh
 scripts/build-print-pdf.sh a4
 ```
 
-The script needs Typst and ImageMagick. It writes `pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf` (A4 only; pass a second argument to choose another path). To compile by hand, pass `--input print=true`, and point the art at the greyscale copies the script makes in `build/print-art/`. CI builds `pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf` after a merge.
+The script needs Typst and ImageMagick. It writes `pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf` (A4 only; pass a second argument to choose another path). A plain compile gives the same layout with the original art. The script makes greyscale copies of the art in `build/print-art/` and passes `--input grey-art=true` to use them. CI builds `pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf` after a merge.
 
 Fonts are free from Google Fonts (OFL). Install them or pass `--font-path`:
 
