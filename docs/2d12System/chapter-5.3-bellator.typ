@@ -114,7 +114,7 @@ The six options support a protector, veteran, enforcer, powerhouse, tactician or
     [◆], [#strong[Legend of the Field];], [#ability(
       trigger: [Your reputation applies as a Campaign Truth; a Fight conflict begins; or the GM brings in reinforcements while you remain an active participant in the conflict.],
       cost: [No activation cost. The GM pays +1 Woe for reinforcements while you remain an active participant in the conflict.],
-      benefit: [Your reputation is a #strong[Campaign Truth] (#emph[\"Everyone knows \[name\]\"]). In Fight conflicts, enemy starting Disposition is #strong[−2].],
+      benefit: [Your reputation is a #strong[Campaign Truth] (#emph["Everyone knows \[name\]"]). In Fight conflicts, enemy starting Disposition is #strong[−2].],
       limit: [The Disposition reduction is a flat modifier (@pb-ability-notation). The reinforcement surcharge ends when you cease to be an active participant in the conflict.],
     )],
   )]
@@ -149,7 +149,7 @@ The six options support a protector, veteran, enforcer, powerhouse, tactician or
     [2], [Plate harness (heavy armour)], [Riot gear (heavy armour)], [Combat exo-plate (heavy armour)],
     [1], [Throwing axes ×3 --- #emph[+1 Attack] (range)], [Collapsible baton --- #emph[+1 Attack];], [Concussion grenades ×2 --- #emph[+1 Maneuver];],
     [1], [Manacles & chain], [Zip-cuffs & pepper spray], [Mag-cuffs & stun prod],
-    [1], [Whetstone & armourer\'s kit], [Gun-cleaning kit & spare mags], [Field repair kit],
+    [1], [Whetstone & armourer's kit], [Gun-cleaning kit & spare mags], [Field repair kit],
     [1], [Flask of strong drink], [Energy drinks & painkillers], [Stim-shot (restore 2 Sōma, once)],
   )]
   , kind: table
@@ -158,9 +158,9 @@ The six options support a protector, veteran, enforcer, powerhouse, tactician or
 #strong[Always carried (0):] Fantasy: knuckle-wraps, battle trophy. Modern: brass knuckles, gym bag. Sci-Fi: reinforced gloves, unit insignia.
 
 === 3.3 BIG Examples <pb-bellator-big-examples>
-- #strong[Belief:] \"Strength is only worth something when it protects the weak.\" / \"Every fight I walk away from comes back worse.\"
-- #strong[Goal:] \"Get the merchant to the city gates alive.\" / \"Find out who hired the thugs.\"
-- #strong[Instinct:] \"Always stand between my friends and the door.\" / \"Never let an insult pass in public.\"
+- #strong[Belief:] "Strength is only worth something when it protects the weak." / "Every fight I walk away from comes back worse."
+- #strong[Goal:] "Get the merchant to the city gates alive." / "Find out who hired the thugs."
+- #strong[Instinct:] "Always stand between my friends and the door." / "Never let an insult pass in public."
 
-#strong[Relationships:] Ally --- an old comrade-in-arms, a trainer, a medic who\'s patched you up too often. Rival --- the one who beat you once, a former commander, a rival enforcer.
+#strong[Relationships:] Ally --- an old comrade-in-arms, a trainer, a medic who's patched you up too often. Rival --- the one who beat you once, a former commander, a rival enforcer.
 
