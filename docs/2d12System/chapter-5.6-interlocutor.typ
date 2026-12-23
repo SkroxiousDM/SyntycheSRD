@@ -4,7 +4,7 @@
 == 6. Interlocutor <pb-interlocutor>
 #playbook-art-side("generic-interlocutor.jpg", "Interlocutor playbook character art")[
 #quote(block: true)[
-Words open doors that swords can\'t. Diplomats, con artists, nobles, negotiators, preachers, captains.
+Words open doors that swords can't. Diplomats, con artists, nobles, negotiators, preachers, captains.
 ]
 
 #figure(
@@ -158,9 +158,9 @@ The six options support a negotiator, confidence artist, orator, connected opera
 #strong[Always carried (0):] Fantasy: perfume, deck of cards. Modern: smartphone with contacts, breath mints. Sci-Fi: translator implant, personal comm.
 
 === 6.3 BIG Examples <pb-interlocutor-big-examples>
-- #strong[Belief:] \"Every war ends at a table; I\'d rather start there.\" / \"A lie that saves a life is no sin.\"
-- #strong[Goal:] \"Get the guild master to sign the truce.\" / \"Find out what the duke really wants.\"
-- #strong[Instinct:] \"Always learn someone\'s name.\" / \"Never be the first to name a price.\"
+- #strong[Belief:] "Every war ends at a table; I'd rather start there." / "A lie that saves a life is no sin."
+- #strong[Goal:] "Get the guild master to sign the truce." / "Find out what the duke really wants."
+- #strong[Instinct:] "Always learn someone's name." / "Never be the first to name a price."
 
 #strong[Relationships:] Ally --- a well-placed patron, a loyal servant, a reporter. Rival --- a political opponent, a jilted lover, someone you conned who wants payback.
 
