@@ -38,7 +38,7 @@
 #let art-root = if print-mode { "/build/print-art/" } else { "art/" }
 
 #let body-font    = ("EB Garamond", "Libertinus Serif", "DejaVu Serif")
-#let display-font = ("Source Sans 3", "Libertinus Serif", "DejaVu Serif")
+#let display-font = ("Cinzel", "Libertinus Serif", "DejaVu Serif")
 #let symbol-font  = ("DejaVu Sans",)
 
 // ---------------------------------------------------------------- metadata
