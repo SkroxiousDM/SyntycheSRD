@@ -32,7 +32,6 @@
 
 // ---------------------------------------------------------------- metadata
 #let book-title    = "Syntyche"
-#let book-subtitle = "Version 2"
 #let book-kind     = "Core Rulebook"
 #let book-tagline  = "Setting-Neutral Roleplaying Rules"
 #let book-motto    = "One roll, many outputs. Roll 2d12 + Skill + Modifiers vs. Difficulty."
