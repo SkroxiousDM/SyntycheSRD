@@ -1,5 +1,5 @@
 import unittest
-from build_html import chapter_plan, fix_enum_starts, fix_glossary_entries, chapter_labels, heading_numbers, link_refs, resolve_refs, slug, split_title
+from build_html import chapter_plan, closing_art, fix_enum_starts, fix_glossary_entries, chapter_labels, heading_numbers, link_refs, resolve_refs, slug, split_title
 
 
 class BuildHtmlTests(unittest.TestCase):
@@ -23,6 +23,17 @@ class BuildHtmlTests(unittest.TestCase):
     def test_chapter_plan_attaches_art_to_previous_include(self):
         root = '#include "a.typ"\n// note\n#art-fill[Lantern.]\n#include "b.typ"\n'
         self.assertEqual(chapter_plan(root), [('a.typ', ['#art-fill[Lantern.]']), ('b.typ', [])])
+
+    def test_chapter_plan_reads_art_with_a_file(self):
+        art = '#art-fill(min: 4cm, file: "30-x.jpg")[Campfire.]'
+        root = '#include "a.typ"\n' + art + '\n#include "b.typ"\n'
+        self.assertEqual(chapter_plan(root), [('a.typ', [art]), ('b.typ', [])])
+
+    def test_closing_art_follows_pdf_only_parts(self):
+        art = '#art-fill(file: "32-x.jpg")[Dice.]'
+        root = '#include "a.typ"\n#include "authors-note.typ"\n' + art + '\n'
+        self.assertEqual(chapter_plan(root), [('a.typ', [])])
+        self.assertEqual(closing_art(root), [art])
 
     def test_split_title_reads_unnumbered_marker(self):
         title, numbered, rest = split_title('<h1 id="x">WEBUNNUMBERED Quick\nReference</h1>\n<p>Body</p>', 'q.typ')
