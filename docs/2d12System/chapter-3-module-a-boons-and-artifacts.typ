@@ -32,12 +32,12 @@ Boons are frequent, disposable power-ups that encourage players to use them rath
 - #strong[Using one:] an action, usually with #strong[no roll];. The Boon generates #strong[Power equal to its tier];, spent only on its listed Effects. Some create a Truth or Situational Condition instead. Fixed benefits, such as #emph[restore 3 Sōma], happen as written and aren't Power.
 - #strong[Boon Limit:] each PC can carry #strong[2] Boons. A setting ability may raise this.
 - #strong[Over the limit:] at the end of each scene, the GM gains 1 Woe per extra Boon and may trigger a #strong[Volatile] result (roll d12: 1--4 one Boon fires randomly; 5--8 one Boon is ruined; 9--12 nothing happens yet).
-- #strong[Subtle Boons] (setting option): instead of physical objects, Boons are luck, insights, or favours (\"a contact owes you\", \"a flash of insight\"). They work the same way and fit low-magic or modern games.
+- #strong[Subtle Boons] (setting option): instead of physical objects, Boons are luck, insights, or favours ("a contact owes you", "a flash of insight"). They work the same way and fit low-magic or modern games.
 - #strong[GM pacing:] give out 1--2 Boons per PC per session. They should feel like loot that gets spent.
 
 #strong[One Power budget.] Split the Power among the listed Effects; each Effect doesn't get the full budget. Create costs 2 Power for a Truth and 2 per Situational Condition rating (Core Rules @core-effects): a tier-2 Smoke charge buys #emph[smoke cover 1], and a tier-4 Firebomb that buys #emph[burning 2] has nothing left for its Attack.
 
-#strong[In a scripted conflict,] using a Boon still takes a scripted action, or a trigger the item states. \"No roll\" means automatic success on an action that's otherwise allowed: it doesn't rescue a trumped action, change the script or bypass rotation, and it can't be used while Taken Out (Core Rules @core-scripting-volleys). With no dice, there's no critical or complication.
+#strong[In a scripted conflict,] using a Boon still takes a scripted action, or a trigger the item states. "No roll" means automatic success on an action that's otherwise allowed: it doesn't rescue a trumped action, change the script or bypass rotation, and it can't be used while Taken Out (Core Rules @core-scripting-volleys). With no dice, there's no critical or complication.
 
 #strong[Which action.] A Boon with Attack among its Effects is used on a scripted Attack or Feint; any other Boon is used on a Maneuver. The Ward token is the exception: use it when a status would be inflicted on you, with no action, once per scene.
 // PLAYTEST: default Boon action mapping and Ward token reaction timing (optional modules pass 1, flag A1).
@@ -57,7 +57,7 @@ Boons are frequent, disposable power-ups that encourage players to use them rath
 A complete entry also states its action or trigger, targets, duration, removal conditions and any area or conflict exceptions.
 
 === A.2 Artifacts <mod-artifacts>
-- #strong[What they are:] reusable items of real power --- a flaming sword, a psychic amplifier, a starship\'s AI core.
+- #strong[What they are:] reusable items of real power --- a flaming sword, a psychic amplifier, a starship's AI core.
 - #strong[Tags:] an artifact has 1--2 tags (counting toward the +2 Tag Power cap) and usually a special ability. Its item tag and conflict gear tag don't both count for the same benefit on one roll (Core Rules @core-conflict-gear-assets).
 - #strong[Depletion:] each artifact has a depletion rating, e.g. #strong[1 in d12];. After each use, roll d12; on that number or lower, it is #strong[depleted] (broken, drained, or needs a downtime clock to restore).
 - #strong[Attunement:] powerful artifacts (marked ★) must be attuned and #strong[cost 1 Refresh] while attuned (Core Rules @core-refresh). A PC can attune to a maximum of 2 artifacts.
