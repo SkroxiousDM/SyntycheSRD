@@ -17,6 +17,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 - Core rulebook web edition only. Headings with "&" showed as `&amp;` in the contents page and the "In this chapter" lists, such as Module B, The Grind & Travel. `web/build_html.py` now escapes them once. Links, the Typst source and the PDF are unchanged.
 
+### Changed — Heading font is now Cinzel (2026-12-23)
+
+- Headings and display type in the core rulebook, character sheet and quick reference sheets are set in Cinzel instead of Source Sans 3. Body text stays in EB Garamond.
+- The PDF workflows now download Cinzel. Until this fix, they fell back to Libertinus Serif for headings.
+- The credits page, README, CONTRIBUTING and source file notes name the new font.
+- The web edition keeps the website's own fonts. No rule changed.
+
 ### Changed — Cyphers renamed Boons (2026-12-23)
 
 - Module A is now Boons & Artifacts. "Cypher" is now "Boon" and "Cypher Limit" is now "Boon Limit" throughout the core rulebook and the character sheet, always capitalized: Introduction, Recovery, Design Notes, Optional Modules, Modules A and D, Savant, Knowledge Focuses, Glossary and character sheet.

@@ -58,7 +58,7 @@ Keep each PR to one topic.
 
 ### What CI does
 
-When a PR merges, GitHub Actions on `main` rebuilds the PDFs with Typst 0.15.0 and the EB Garamond and Source Sans 3 fonts:
+When a PR merges, GitHub Actions on `main` rebuilds the PDFs with Typst 0.15.0 and the EB Garamond and Cinzel fonts:
 
 | Workflow | Output |
 |---|---|

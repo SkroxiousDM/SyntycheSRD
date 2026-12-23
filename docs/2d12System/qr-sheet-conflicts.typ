@@ -5,7 +5,7 @@
 //
 //  Compile with:
 //      typst compile --root . docs/2d12System/qr-sheet-conflicts.typ
-//  Fonts (free, Google Fonts / OFL): EB Garamond, Source Sans 3.
+//  Fonts (free, Google Fonts / OFL): EB Garamond, Cinzel.
 // =====================================================================
 
 #import "qr-sheet-style.typ": *
