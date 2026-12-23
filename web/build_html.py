@@ -323,9 +323,9 @@ def build(out, commit):
         contents += '<p class="rb-motto">%s</p>\n' % html.escape(BOOK_MOTTO)
         contents += ('<p>This is the web edition of the core rulebook, generated from the Typst manuscript. '
                      'The <a href="%s">PDF</a> is the reference layout.</p>\n' % PDF_URL)
-        contents += ('<p>© 2026 SkroxiousDM. The rules text is licensed under '
+        contents += ('<p>© 2026 SkroxiousDM. The text and art are licensed under '
                      '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. '
-                     'The art and other creators’ work are not covered by that licence.</p>\n')
+                     'Other creators’ work is not covered by that licence.</p>\n')
         contents += '<ol class="rb-chapters">\n'
         for chapter in chapters:
             contents += '<li>\n<p><span class="rb-chapter-label">%s</span> <a href="%s/">%s</a></p>\n' % (
