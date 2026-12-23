@@ -109,6 +109,6 @@ Those parts stay all rights reserved, or belong to their own creators.
 
 To give credit, use this line:
 
-> This work includes material from the Syntyche SRD by SkroxiousDM, available at https://github.com/SkroxiousDM/SynthesisSystemSRD and licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+> This work includes material from the Syntyche SRD by SkroxiousDM, available at https://github.com/SkroxiousDM/SyntycheSRD and licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
 If you changed the material, say so.
