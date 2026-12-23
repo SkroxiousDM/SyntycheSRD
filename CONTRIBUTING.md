@@ -219,7 +219,7 @@ If a change renumbers sections or changes a term, search the whole book, the cha
 
 ## Rights in Contributions
 
-The material in this repository is **all rights reserved** (see the [README](README.md#license)). By opening a pull request, you confirm the contribution is your own work, and you grant SkroxiousDM the right to use, change and publish it as part of Syntyche and works based on it.
+The SRD is licensed under CC BY 4.0, and the rest of the repository is all rights reserved (see the [README](README.md#license) for what falls where). By opening a pull request, you confirm the contribution is your own work, you license any part that goes into the SRD under CC BY 4.0, and you grant SkroxiousDM the right to use, change and publish it as part of Syntyche and works based on it.
 
 ## Conduct
 

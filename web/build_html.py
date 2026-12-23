@@ -32,8 +32,8 @@ WEB = REPO / 'web'
 SOURCE = REPO / 'docs' / '2d12System'
 ROOT_FILE = 'the-2d12-system-v2-core-rulebook.typ'
 SITE_PATH = '/rules/core/'
-PDF_URL = 'https://github.com/SkroxiousDM/SynthesisSystemSRD/blob/main/pdf/the-2d12-system-v2-core-rulebook.pdf'
-REPO_URL = 'https://github.com/SkroxiousDM/SynthesisSystemSRD'
+PDF_URL = 'https://github.com/SkroxiousDM/SyntycheSRD/blob/main/pdf/the-2d12-system-v2-core-rulebook.pdf'
+REPO_URL = 'https://github.com/SkroxiousDM/SyntycheSRD'
 TESTED_PANDOC = '3.7.0.2'
 BOOK_TITLE = 'Syntyche'
 BOOK_MOTTO = 'One roll, many outputs. Roll 2d12 + Skill + Modifiers vs. Difficulty.'
@@ -323,6 +323,9 @@ def build(out, commit):
         contents += '<p class="rb-motto">%s</p>\n' % html.escape(BOOK_MOTTO)
         contents += ('<p>This is the web edition of the core rulebook, generated from the Typst manuscript. '
                      'The <a href="%s">PDF</a> is the reference layout.</p>\n' % PDF_URL)
+        contents += ('<p>© 2026 SkroxiousDM. The text and art are licensed under '
+                     '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. '
+                     'Other creators’ work is not covered by that licence.</p>\n')
         contents += '<ol class="rb-chapters">\n'
         for chapter in chapters:
             contents += '<li>\n<p><span class="rb-chapter-label">%s</span> <a href="%s/">%s</a></p>\n' % (
@@ -333,7 +336,7 @@ def build(out, commit):
             contents += '</li>\n'
         contents += '</ol>\n'
         source_link = REPO_URL if not commit else '%s/tree/%s' % (REPO_URL, commit)
-        contents += ('<p class="rb-source">Generated %s from <a href="%s">SkroxiousDM/SynthesisSystemSRD%s</a>. '
+        contents += ('<p class="rb-source">Generated %s from <a href="%s">SkroxiousDM/SyntycheSRD%s</a>. '
                      'Edit the Typst source there; changes to these pages are overwritten.</p>\n'
                      % (today, source_link, (' at ' + commit[:7]) if commit else ''))
         contents += '</div>\n'
