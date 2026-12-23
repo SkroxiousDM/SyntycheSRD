@@ -30,7 +30,7 @@ Downtime is the stretch between expeditions when the party is safe enough to rec
 
 - #strong[If the clock fills:] the haven demands payment. The GM gains 2 Stay Woe, the party gains the Truth #emph[In Debt to the Haven] (removed when the debt is settled with a Sustain endeavour or agreed payment), and the clock resets to 2.
 - #strong[Routine provisioning] (restock party Supplies to 4, ordinary repairs) needs no roll and ticks Upkeep by 1.
-- #strong[Hospitality isn't free,] but a host creates an obligation only when the terms are agreed. A vague \"you owe me\" is an open negotiation (E.7).
+- #strong[Hospitality isn't free,] but a host creates an obligation only when the terms are agreed. A vague "you owe me" is an open negotiation (E.7).
 
 === D.4 Endeavours <mod-endeavours>
   An #strong[endeavour] is a stretch of focused effort during the stay.
