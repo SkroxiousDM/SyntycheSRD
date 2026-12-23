@@ -93,9 +93,9 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git checkout -B "$SITE_BRANCH"
-          git commit -q -m "rules: update core rulebook web edition from SynthesisSystemSRD@${short}"
+          git commit -q -m "rules: update core rulebook web edition from SyntycheSRD@${short}"
           git push --force origin "HEAD:refs/heads/$SITE_BRANCH"
-          body="Regenerated \`$SITE_DIR/\` from [SynthesisSystemSRD@${short}](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/commit/${GITHUB_SHA}) by the [web edition workflow run](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}).
+          body="Regenerated \`$SITE_DIR/\` from [SyntycheSRD@${short}](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/commit/${GITHUB_SHA}) by the [web edition workflow run](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}).
 
           The site's own build check runs on this pull request. Merge it to publish the update to the Rules page."
           existing="$(gh pr list --repo "$SITE_REPO" --head "$SITE_BRANCH" --state open --json number --jq '.[0].number // empty')"
