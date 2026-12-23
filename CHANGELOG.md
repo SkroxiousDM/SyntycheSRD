@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Fixed — Overprinted cypher table (2026-12-22)
+
+- Module A now starts on a new page, so the last rows of the sample cypher table no longer print over each other.
+
 ### Changed — SRD licence and source credits (2026-12-22)
 
 - The rules text, character sheet, quick reference sheets and blank adversary cards are now released as the **Synthesis System SRD** under CC BY 4.0. Art, design notes, playtest material and code are not covered. The full text is in `LICENSE`.
