@@ -77,7 +77,7 @@ Fonts are free from Google Fonts (OFL). Install them or pass `--font-path`:
 
 | Book | Body | Headings |
 |---|---|---|
-| Syntyche | EB Garamond | Source Sans 3 |
+| Syntyche | EB Garamond | Cinzel |
 
 Symbols (★ ◆ ◈ →) use DejaVu Sans. Missing fonts fall back to Libertinus Serif, which changes the layout, so install the real fonts before committing a PDF.
 
