@@ -8,7 +8,7 @@
 //
 //  Fonts (free, Google Fonts / OFL). Install them, or pass --font-path:
 //      EB Garamond   — body text
-//      Source Sans 3 — headings and display type
+//      Cinzel        — headings and display type
 //  If they are missing, Typst falls back to Libertinus Serif. Symbols
 //  (★ ◆ ◈ →) fall back to DejaVu Sans.
 //
@@ -101,7 +101,7 @@ Thank you for the examples, the challenges, and the moments that made me stop an
 Syntyche is my own answer to some of those questions, but I did not arrive at them alone. This acknowledgement is a small expression of gratitude for the work that helped me get here.
     ]
     v(14pt)
-    text(size: 8.5pt, fill: dust)[Playtest draft — not yet playtested. Set in EB Garamond and Source Sans 3.]
+    text(size: 8.5pt, fill: dust)[Playtest draft — not yet playtested. Set in EB Garamond and Cinzel.]
   }))
   #v(1fr)
 ]
