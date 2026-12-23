@@ -1,4 +1,4 @@
-# Synthesis System art prompts
+# Syntyche art prompts
 
 Full AI art prompts for the 42 art placeholders. Each prompt is the subject followed by the shared style block.
 
