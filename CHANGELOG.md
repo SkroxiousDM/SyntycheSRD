@@ -13,6 +13,12 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 - The colour layout stays in the Typst source, so a colour copy can still be built by hand (see README, Building the PDFs). The character sheet and quick reference sheets are unchanged.
 - No rule changed.
 
+### Fixed — Table headings that touched or overlapped (2026-12-23)
+
+- Cinzel is wider than the old heading font, so some table headings ran into each other. Columns are wider in Core Rules §2.2, §2.6 and §3, Modules A, B, C, D, E and G, the playbook equipment tables and the Conflicts quick reference sheet.
+- The Difficulty table on the Core Resolution quick reference sheet now has two pairs of columns instead of four. Its numbers are unchanged.
+- No rule changed.
+
 ### Fixed — Web edition: "&" in contents lists (2026-12-23)
 
 - Core rulebook web edition only. Headings with "&" showed as `&amp;` in the contents page and the "In this chapter" lists, such as Module B, The Grind & Travel. `web/build_html.py` now escapes them once. Links, the Typst source and the PDF are unchanged.
