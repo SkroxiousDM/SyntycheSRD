@@ -11,12 +11,15 @@
 // =====================================================================
 
 // ---------------------------------------------------------------- print mode
-// Print edition: compile with  --input print=true  (see scripts/build-print-pdf.sh)
+// The print layout is the default. Colour layout: compile with  --input print=false
+//   --input grey-art=true        use the greyscale art in build/print-art/, which
+//                                scripts/build-print-pdf.sh makes; otherwise the
+//                                original art is used
 //   --input paper=a4             page size (A4 only, the default)
 // Print mode uses a greyscale palette on white paper, drops the dark
 // full-page fills, widens the inside (binding) margin for duplex printing,
 // starts each chapter on a right-hand page and omits art placeholders.
-#let print-mode  = sys.inputs.at("print", default: "false") == "true"
+#let print-mode  = sys.inputs.at("print", default: "true") == "true"
 #let print-paper = sys.inputs.at("paper", default: "a4")
 #assert(print-paper == "a4", message: "The print edition is A4 only (paper=a4).")
 
@@ -35,7 +38,7 @@
 // light text on screen. In print they are white with dark text.
 #let dark-bg  = if print-mode { rgb("#ffffff") } else { ink }
 #let on-dark  = if print-mode { rgb("#111111") } else { moon }
-#let art-root = if print-mode { "/build/print-art/" } else { "art/" }
+#let art-root = if print-mode and sys.inputs.at("grey-art", default: "false") == "true" { "/build/print-art/" } else { "art/" }
 
 #let body-font    = ("EB Garamond", "Libertinus Serif", "DejaVu Serif")
 #let display-font = ("Cinzel", "Libertinus Serif", "DejaVu Serif")
