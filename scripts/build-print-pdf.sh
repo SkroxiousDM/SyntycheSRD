@@ -28,7 +28,7 @@ find "$SRC" -type f \( -iname '*.jpg' -o -iname '*.png' \) | while read -r f; do
 done
 
 mkdir -p "$(dirname "$OUT")"
-ARGS=(compile --root . --input print=true --input "paper=$PAPER")
+ARGS=(compile --root . --input print=true --input grey-art=true --input "paper=$PAPER")
 [ -n "$FONT_PATH" ] && ARGS+=(--font-path "$FONT_PATH")
 typst "${ARGS[@]}" docs/2d12System/the-2d12-system-v2-core-rulebook.typ "$OUT"
 echo "Wrote $OUT"

@@ -29,7 +29,7 @@
   // Embedded in the core rulebook (Appendix C): list the sheet once in the contents
   // and the sheets keep their own section headings out of the book's outline.
   if embedded { place(top + left, hide(heading(level: 2, outlined: true)[#title])) }
-  let grey = embedded and print-mode   // print edition: light grey bars, dark text
+  let grey = print-mode   // print edition: light grey bars, dark text
   let bar-bg = if grey { rgb("#d4d4d4") } else { blood }
   let bar-fg = if grey { rgb("#111111") } else { moon }
 
