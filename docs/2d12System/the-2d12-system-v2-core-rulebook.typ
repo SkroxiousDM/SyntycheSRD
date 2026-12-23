@@ -80,7 +80,7 @@
     ]
     v(14pt)
     text(size: 9.5pt, fill: ash)[
-      © 2026 SkroxiousDM. The rules text of this book is licensed under the #link("https://creativecommons.org/licenses/by/4.0/")[Creative Commons Attribution 4.0 International License] (creativecommons.org/licenses/by/4.0). The art and other creators’ work are not covered by that licence.
+      © 2026 SkroxiousDM. The text and art of this book are licensed under the #link("https://creativecommons.org/licenses/by/4.0/")[Creative Commons Attribution 4.0 International License] (creativecommons.org/licenses/by/4.0). Other creators’ work is not covered by that licence.
     ]
     v(14pt)
     text(size: 9pt, fill: dust, style: "italic")[
