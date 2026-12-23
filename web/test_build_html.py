@@ -1,5 +1,5 @@
 import unittest
-from build_html import bold_glossary_terms, chapter_plan, chapter_toc, closing_art, fix_enum_starts, fix_glossary_entries, chapter_labels, heading_numbers, headings, link_refs, resolve_refs, slug, split_title
+from build_html import bold_glossary_terms, chapter_plan, chapter_toc, closing_art, curl_apostrophes, fix_enum_starts, fix_glossary_entries, chapter_labels, heading_numbers, headings, link_refs, resolve_refs, slug, split_title
 
 
 class BuildHtmlTests(unittest.TestCase):
@@ -28,6 +28,14 @@ class BuildHtmlTests(unittest.TestCase):
     def test_glossary_term_wrapping_is_not_repeated(self):
         source = '#glossary-entry(strong("Clock."), [See Progress clock.])\n'
         self.assertEqual(bold_glossary_terms(source), source)
+
+    def test_apostrophes_after_words_and_labels_are_curled(self):
+        self.assertEqual(curl_apostrophes("The Players' Turn isn't @adv-bolt's or @adv-bolt[§]'s."),
+                         'The Players’ Turn isn’t @adv-bolt’s or @adv-bolt[§]’s.')
+
+    def test_escaped_and_opening_quotes_are_left_alone(self):
+        source = "The GM\\'s Turn; Shove 'Em Off"
+        self.assertEqual(curl_apostrophes(source), source)
 
     def test_chapter_plan_attaches_art_to_previous_include(self):
         root = '#include "a.typ"\n// note\n#art-fill[Lantern.]\n#include "b.typ"\n'

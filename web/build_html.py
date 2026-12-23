@@ -106,6 +106,15 @@ def bold_glossary_terms(text):
     return re.sub(r'(#glossary-entry\()("(?:[^"\\]|\\.)*")(,)', r'\1strong(\2)\3', text)
 
 
+def curl_apostrophes(text):
+    """Pandoc reads the `'` in "Players' Turn" or "@label's" as a quotation mark.
+
+    Write a `'` that follows a letter, number or closing bracket as `’`, which
+    is what the PDF shows. Escaped `\\'` stays straight, as in the PDF.
+    """
+    return re.sub(r"(?<=[\w\])])'", '’', text)
+
+
 CHAPTER_LABEL = re.compile(r'ref-label:\s*"([\w-]+)"')
 
 
@@ -137,7 +146,7 @@ def prepare_source(work, plan):
         numbers.update(heading_numbers(path.read_text(encoding='utf-8')))
     for path in work.glob('*.typ'):
         text = path.read_text(encoding='utf-8')
-        fixed = link_refs(bold_glossary_terms(fix_glossary_entries(fix_enum_starts(text))), numbers, {k: v[0] for k, v in chapters.items()})
+        fixed = link_refs(curl_apostrophes(bold_glossary_terms(fix_glossary_entries(fix_enum_starts(text)))), numbers, {k: v[0] for k, v in chapters.items()})
         if fixed != text:
             path.write_text(fixed, encoding='utf-8')
     return chapters
