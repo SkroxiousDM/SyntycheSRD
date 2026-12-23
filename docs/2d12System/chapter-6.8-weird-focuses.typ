@@ -6,7 +6,7 @@
 Monster-hunter, exorcist, or investigator of the strange.
 ]
 
-- #strong[PC link:] \"\[PC\] saw what I saw that night, and they\'re the only one who believes me.\"
+- #strong[PC link:] "\[PC\] saw what I saw that night, and they're the only one who believes me."
 - #strong[Tags:]
 
 #h(20pt)#emph[I Study What Hunts Us]
@@ -69,7 +69,7 @@ Compel: The hunt intrudes on a safe place, relationship, or unrelated obligation
 Touched by the spirit world, the Otherworld, or the deep net.
 ]
 
-- #strong[PC link:] \"\[PC\] anchors me. Without them, I\'d drift away.\"
+- #strong[PC link:] "\[PC\] anchors me. Without them, I'd drift away."
 - #strong[Tags:]
   
 #h(20pt)#emph[One Foot Across the Veil]
@@ -130,7 +130,7 @@ Compel: A being recognises you when you would rather remain unknown or calls upo
 Warlock, cursed heir, or desperate deal-maker. You have power, and a debt.
 ]
 
-- #strong[PC link:] \"\[PC\] knows what I traded, and hasn\'t told anyone.\"
+- #strong[PC link:] "\[PC\] knows what I traded, and hasn't told anyone."
 - #strong[Tags:]
  
 #h(20pt)#emph[My Patron Invested in Me]
@@ -151,7 +151,7 @@ Define the patron and the bargain's key terms at creation. These tags provide le
     align: (auto,auto,auto,),
     table.header([Tier], [Ability], [Effect],),
     table.hline(),
-    [1], [#strong[Patron\'s Gift];], [#ability(
+    [1], [#strong[Patron's Gift];], [#ability(
       trigger: [You perform a working within your patron's gift.],
       cost: [Pay the normal 1-point working cost from Pneuma, plus any Effort.],
       benefit: [Gain a minor Domain tied to your patron. Use Arcana for its workings. The patron Domain counts as a relevant tag on its workings, supplying Tag Power within the normal cap.],
@@ -192,7 +192,7 @@ Define the patron and the bargain's key terms at creation. These tags provide le
 Mutant, cyborg, half-fae, or carrier of a strange bloodline.
 ]
 
-- #strong[PC link:] \"\[PC\] saw me change and stayed anyway.\"
+- #strong[PC link:] "\[PC\] saw me change and stayed anyway."
 - #strong[Tags:]
   
 #h(20pt)#emph[My \[Trait\] Sets Me Apart]

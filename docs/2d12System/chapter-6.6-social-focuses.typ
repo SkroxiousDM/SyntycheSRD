@@ -6,7 +6,7 @@
 Charm, quick wit, and the right words at the right time.
 ]
 
-- #strong[PC link:] \"\[PC\] has bailed me out more than once; I owe them.\"
+- #strong[PC link:] "\[PC\] has bailed me out more than once; I owe them."
 - #strong[Tags:]
 
 #h(20pt)#emph[I Always Have an Explanation]
@@ -67,7 +67,7 @@ Compel: You keep talking after words have stopped helping.]
 Spy, impostor, or actor: you can be anyone.
 ]
 
-- #strong[PC link:] \"\[PC\] is the only one who knows my real name.\"
+- #strong[PC link:] "\[PC\] is the only one who knows my real name."
 - #strong[Tags:]
   
 #h(20pt)#emph[I Become Who They Expect]
@@ -125,10 +125,10 @@ Compel: Someone who needs an honest connection cannot tell whether to trust you.
 #colbreak()
 === 15. Knows Everyone Worth Knowing
 #quote(block: true)[
-Fixer, socialite, or broker: you\'re one call away from anyone.
+Fixer, socialite, or broker: you're one call away from anyone.
 ]
 
-- #strong[PC link:] \"I introduced \[PC\] to the people who matter.\"
+- #strong[PC link:] "I introduced \[PC\] to the people who matter."
 - #strong[Tags:]
 
 #h(20pt)#emph[Favours Run Both Ways]
@@ -189,7 +189,7 @@ Compel: Your attendance is expected, noticed, or taken as a public allegiance.]
 Noble, officer, executive, or chieftain: you hold authority, and it holds you.
 ]
 
-- #strong[PC link:] \"\[PC\] serves me, or is the one person who refuses to.\"
+- #strong[PC link:] "\[PC\] serves me, or is the one person who refuses to."
 - #strong[Tags:]
   
 #h(20pt)#emph[My Name Carries Authority]

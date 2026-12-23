@@ -11,7 +11,7 @@ Truths become the backbone of an open-world campaign: regions, sites, and factio
     align: (auto,auto,),
     table.header([Layer], [Example], [Lifespan],),
     table.hline(),
-    [#strong[Campaign];], [#emph[The old empire\'s roads still hold its magic];], [Changes only through major arcs],
+    [#strong[Campaign];], [#emph[The old empire's roads still hold its magic];], [Changes only through major arcs],
     [#strong[Region];], [#emph[Lawless borderland];, #emph[Endless rain];], [Changes through faction clocks],
     [#strong[Site];], [#emph[Flooded lower levels];, #emph[Ghosts guard the vault];], [Changes when PCs act on them],
     [#strong[Scene];], [#emph[Pitch Dark];, #emph[Hostile Crowd];], [One scene],
@@ -82,7 +82,7 @@ Without Module E, between sessions (or each in-world week), the GM takes a #stro
 
 + Each active faction rolls #strong[2d12 + its rating (+1 to +4)] vs. Standard 15 for its current project.
 + Resolve it with the core outcomes (Core Rules @core-outcomes), using the Complication die. Each #strong[asset tag] that materially supports the project supplies #strong[+1 Power], maximum +2, and adds nothing to the roll. A Success with Complication or Failure with Complication gives a concrete setback appropriate to the action, resolved narratively; Woe buyoff, mitigation and Resistance don't apply off-screen.
-+ Power ticks the faction\'s #strong[project clock] (sized by the change it makes, below).
++ Power ticks the faction's #strong[project clock] (sized by the change it makes, below).
 + When a clock fills, the faction #strong[creates, removes, or changes the appropriate Site or Region Truth] (e.g. #emph[The Guild controls the river] replaces #emph[The river is free];). Campaign Truths still require a major arc, not an ordinary completed clock.
 + PCs who hear about it can respond; PC actions can tick faction clocks forward or back using Advance.
 
@@ -91,7 +91,7 @@ A faction project changes a Site Truth with a 12-segment clock and a Region Trut
 === C.6 Player Influence on Truths <mod-player-influence-truths>
 - #strong[Discover] effects and Weal spends reveal hidden Truths.
 - #strong[Create] effects and 2 Weal create Scene Truths; bigger changes need a progress clock (12 segments for a Site Truth, 16 for a Region Truth).
-- Major arcs can rewrite Campaign Truths. These are the \"legacy\" moments of the campaign.
+- Major arcs can rewrite Campaign Truths. These are the "legacy" moments of the campaign.
 
 Create costs 2 Power for a scene Truth or 2 per Situational Condition rating (Core Rules @core-effects); 2 Weal buys a scene Truth, never a rating (Core Rules @core-weal-woe). A Scene Truth can't stand in for a Site or Region change.
 

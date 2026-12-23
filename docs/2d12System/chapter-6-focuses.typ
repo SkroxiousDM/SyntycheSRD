@@ -26,9 +26,9 @@
 
 Each Focus grants both listed tags. Neither is a separate weakness: each can supply Power when it helps your action or be compelled when the same trait creates a meaningful complication (Core Rules @core-tags, @core-tyche-points). Both uses must follow naturally from the tag's wording and the established fiction. These two tags, your two Descriptor tags and your two chosen Playbook tags form your six starting identity tags; tags granted separately by abilities or equipment remain additional.
 
-- #strong[The other option:] once you\'ve reached a tier, you may take its unchosen option later as a normal Advance.
+- #strong[The other option:] once you've reached a tier, you may take its unchosen option later as a normal Advance.
 - #strong[★ Major:] costs 1 extra Refresh when taken (Generic Playbooks @pb-ability-notation). Every Focus has exactly one ★ option, always at Tier 3, so you can always choose a path that keeps your Refresh.
-- #strong[Any playbook can take any Focus.] The \"Suits\" line is a suggestion.
+- #strong[Any playbook can take any Focus.] The "Suits" line is a suggestion.
 - #strong[Changing Focus:] at a major milestone, with GM approval, you can swap your Focus. You keep Tier 1 of the new one and rebuy higher tiers with Advances.
 
 === 1.2 Weird Focuses ◈ <foc-about-weird-focuses>

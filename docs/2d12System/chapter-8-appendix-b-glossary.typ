@@ -110,7 +110,7 @@
 
 == G
 #glossary-entry("Gain Position.", [A 1-Power Maneuver purchase granting one bonus die to the side's next scripted action. Only one may be pending per side. A no-roll action consumes it unused. Core Rules @core-actions-effects.])
-#glossary-entry("GM's Turn.", [Module B's expedition phase, when obstacles and action rolls advance the Grind; not a scripted conflict turn. Module B.1.])
+#glossary-entry("GM’s Turn.", [Module B's expedition phase, when obstacles and action rolls advance the Grind; not a scripted conflict turn. Module B.1.])
 #glossary-entry("Goal.", [A concrete current objective with an observable completion point: what the character wants next, rather than why they act. Core Rules @core-beliefs-goals-instincts.])
 #glossary-entry("Grind.", [Module B's accumulating pressure of time, exertion and hostile circumstances. Its repeating clock imposes hardships as it fills. Module B.2.])
 #glossary-entry("Grind hardship.", [Hungry & Thirsty, Weary, Exposed, Shaken, Sick and Broken, gained in that order under Module B. Each has specific effects and removal requirements, no ordinary tier, no stacking and no Resistance. Module B.3.])
@@ -163,7 +163,7 @@
 #glossary-entry("Personal status.", [A physical, mental or emotional state of tier 1–6. Apply the highest relevant helpful and harmful tiers; its scope may also restrict possibility. See also Stacking; Tier. Core Rules @core-personal-statuses.])
 #glossary-entry("Phased boss.", [An eligible adversary designated before setup to use Boss Phases. Thresholds use a fixed starting-Disposition reference. Rank or importance alone grants no phases. Adversaries @adv-boss-phases.])
 #glossary-entry("Playbook.", [The character sentence's noun, defining role and methods through base pools, Edge, an anchor skill, tags, abilities, XP trigger, gear and relationship prompts. The six generic playbooks are Adept, Bellator, Explorator, Furcifer, Interlocutor and Savant. Generic Playbooks @pb-what-playbook-gives-you.])
-#glossary-entry("Players' Turn.", [Module B's post-mission phase for spending Checks. Module D replaces it with its fuller downtime procedure when enabled. Modules B.4 and D.1.])
+#glossary-entry("Players’ Turn.", [Module B's post-mission phase for spending Checks. Module D replaces it with its fuller downtime procedure when enabled. Modules B.4 and D.1.])
 #glossary-entry("Pneuma.", [Will, presence, faith, emotional resilience and the supernatural; commonly Resists fear, despair, possession, corruption and social pressure. Core Rules @core-pools-edge.])
 #glossary-entry("Pool.", [One of Sōma, Mētis, Psychē and Pneuma: expendable reserves for Effort, Resistance and specified abilities, not attributes added to skill rolls. Core Rules @core-pools-edge.])
 #glossary-entry("Power.", [An action's budget from outcome, relevant tags and explicit sources. Buys permitted Effects; unspent Power normally becomes Weal. Distinct from roll total and Disposition loss. Core Rules @core-outcomes.])

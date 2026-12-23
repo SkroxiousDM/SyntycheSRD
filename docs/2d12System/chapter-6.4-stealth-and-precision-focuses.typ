@@ -6,7 +6,7 @@
 Silent, patient, and impossible to pin down.
 ]
 
-- #strong[PC link:] \"\[PC\] is the only one who always knows where I am.\"
+- #strong[PC link:] "\[PC\] is the only one who always knows where I am."
 - #strong[Tags:]
 
 #h(20pt)#emph[The Shadows Are My Shelter]
@@ -69,7 +69,7 @@ Compel: Allies or rescuers cannot follow you, or you delay to erase a revealing 
 Sniper, archer, gunslinger: steady breath and a sharp eye.
 ]
 
-- #strong[PC link:] \"\[PC\] owes their life to a shot I made.\"
+- #strong[PC link:] "\[PC\] owes their life to a shot I made."
 - #strong[Tags:]
   
 #h(20pt)#emph[I Wait for the Perfect Shot]
@@ -113,7 +113,7 @@ Compel: You give ground or separate from allies to avoid a close confrontation.]
       benefit: [The Attack #strong[Takes them Out]. In a conflict, it removes that participant and 1 additional Disposition.],
       limit: [Once per session. Non-major NPCs only.],
     )],
-    [3b], [#strong[★ Sniper\'s Patience];], [#ability(
+    [3b], [#strong[★ Sniper's Patience];], [#ability(
       trigger: [You spend a scene setting up a shot (4-segment clock).],
       cost: [The setup scene. Fill the clock with preparation rolls (Notice, Stealth, Shoot) at 1 Power per segment (Advance). On a failed preparation roll, the GM's move can advance a danger: the target moves, a guard notices.],
       benefit: [Once the clock is full, your shot gets #strong[+2 bonus dice] for free and #strong[+2 Power] on a success.],
@@ -128,10 +128,10 @@ Compel: You give ground or separate from allies to avoid a close confrontation.]
 #colbreak()
 === 7. Opens Every Lock
 #quote(block: true)[
-Locks, safes, firewalls, sealed doors: they\'re puzzles, and you love puzzles.
+Locks, safes, firewalls, sealed doors: they're puzzles, and you love puzzles.
 ]
 
-- #strong[PC link:] \"\[PC\] keeps me out of trouble, or tries to.\"
+- #strong[PC link:] "\[PC\] keeps me out of trouble, or tries to."
 - #strong[Tags:]
   
 #h(20pt)#emph[A Lock Is a Challenge]
@@ -194,7 +194,7 @@ Compel: You assume a system follows a sensible design when its builder did not.]
 You never walk into a room without knowing how to leave it.
 ]
 
-- #strong[PC link:] \"\[PC\] was with me during my worst getaway.\"
+- #strong[PC link:] "\[PC\] was with me during my worst getaway."
 - #strong[Tags:]
   
 #h(20pt)#emph[I Know How I Am Leaving]
@@ -238,7 +238,7 @@ Compel: You withhold something needed to make a shared plan succeed.]
       benefit: [Describe how you evade its source: cancel that status on yourself and move to a nearby position.],
       limit: [Once per scene. Disposition loss and other effects of the triggering action still apply.],
     )],
-    [3b], [#strong[★ Dead Man\'s Switch];], [#ability(
+    [3b], [#strong[★ Dead Man's Switch];], [#ability(
       trigger: [You're captured or confined, and you declare a contingency.],
       cost: [Give the GM #strong[2 Woe].],
       benefit: [At the start of your next scene it creates an opening (you slip one restraint, an exit opens, or an established contact helps), and you may at once make one escape roll, even if confinement would normally prevent it. In a conflict, resolve it before the next exchange.],

@@ -18,12 +18,12 @@
     [#strong[Edge];], [3 points: the fixed Edge listed, plus 1 point from the listed choices],
     [#strong[Anchor skill];], [Must be rated +3 or +4 in your pyramid],
     [#strong[Suggested skills];], [A recommended pyramid; change it freely],
-    [#strong[Playbook tags];], [Choose #strong[2] tags from the playbook\'s list],
+    [#strong[Playbook tags];], [Choose #strong[2] tags from the playbook's list],
     [#strong[XP trigger];], [One playbook behaviour that earns XP (Core Rules @core-earning-xp)],
     [#strong[Special abilities];], [1 free at creation, and up to 2 more at 1 Refresh each. A ★ Major costs 1 more (@pb-ability-notation)],
     [#strong[Starting equipment];], [Signature items (choose 1 of 2), playbook kit, and always-carried items],
     [#strong[BIG examples];], [Sample Beliefs, Goals, and Instincts],
-    [#strong[Relationships];], [1 ally and 1 rival from the playbook\'s list],
+    [#strong[Relationships];], [1 ally and 1 rival from the playbook's list],
   )]
   , kind: table
   )
@@ -62,7 +62,7 @@
     [#strong[Disposition];], [One shared total per side measuring its ability to pursue this conflict's objective, not individual health (@core-shared-disposition-participation)],
     [#strong[Injury trade];], [Once per character per conflict, accept a tier-2/3/4 injury to cancel 1/2/3 Disposition loss; at most one participant trades per Attack or Feint (@core-accepting-injury)],
     [#strong[#emph[Dying]];], [Life-threatening tier-6 physical harm with lethal stakes: 3-segment clock; Medicine vs. Hard 18 stabilises (@core-dying-stabilisation)],
-    [#strong[Checks / Grind];], [Players\' Turn currency and the hardship clock (Module B)],
+    [#strong[Checks / Grind];], [Players’ Turn currency and the hardship clock (Module B)],
   )]
   , kind: table
   )
@@ -80,7 +80,7 @@ Before a mission, choose your #strong[load];. During play, declare items from yo
     table.hline(),
     [#strong[Light];], [3], [You blend in; nothing obvious marks you as armed or burdened],
     [#strong[Normal];], [5], [You look ready for trouble],
-    [#strong[Heavy];], [7], [You\'re #emph[encumbered];: Mētis Effort costs +1 and Stealth Difficulty is one step higher],
+    [#strong[Heavy];], [7], [You're #emph[encumbered];: Mētis Effort costs +1 and Stealth Difficulty is one step higher],
   )]
   , kind: table
   )
@@ -91,7 +91,7 @@ Before a mission, choose your #strong[load];. During play, declare items from yo
 - Items marked #strong[(0)] cost no load.
 
 === 2.2 Gear as Tags <pb-gear-as-tags>
-- Every item is a #strong[tag];: when it\'s relevant it supplies Power, e.g. #emph[crowbar] when you force a door with Athletics. Item tags count toward the #strong[+2 Tag Power cap]; and add nothing to the roll.
+- Every item is a #strong[tag];: when it's relevant it supplies Power, e.g. #emph[crowbar] when you force a door with Athletics. Item tags count toward the #strong[+2 Tag Power cap]; and add nothing to the roll.
 - #strong[Weapons] also give one or more #strong[conflict action tags] (Core Rules @core-conflict-gear-assets), e.g. #emph[+1 Attack] (1 Tag Power on Attack). Do not count an item's general tag and action tag twice for the same benefit on one action.
 - #strong[Quality:] a fine or advanced item gives the one extra benefit its entry lists (it doesn't raise the cap). If you use the optional qualities in Core Rules @core-conflict-gear-assets, record each benefit once.
 - #strong[Escalation:] some items carry the #emph[Escalation] tag (Core Rules @core-escalation). Carried openly into a scene, each gives the GM 1 Woe.

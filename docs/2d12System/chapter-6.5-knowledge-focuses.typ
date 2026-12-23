@@ -3,10 +3,10 @@
 == 5. Knowledge Focuses <foc-knowledge-focuses>
 === 9. Builds Impossible Things
 #quote(block: true)[
-An artificer, engineer, or inventor who makes what shouldn\'t work, work.
+An artificer, engineer, or inventor who makes what shouldn't work, work.
 ]
 
-- #strong[PC link:] \"I built \[PC\]\'s gear, and I\'m still tinkering with it.\"
+- #strong[PC link:] "I built \[PC\]’s gear, and I'm still tinkering with it."
 - #strong[Tags:]
   
 #h(20pt)#emph[There Has to Be a Way to Build It]
@@ -67,7 +67,7 @@ Compel: You modify something reliable at the wrong moment or refuse to call it f
 Doctor, field medic, herbalist, or combat surgeon.
 ]
 
-- #strong[PC link:] \"I patched up \[PC\] when no one else would.\"
+- #strong[PC link:] "I patched up \[PC\] when no one else would."
 - #strong[Tags:] 
 
 #h(20pt)#emph[No One Is Beyond My Care]
@@ -111,7 +111,7 @@ Compel: A patient’s needs take priority over the mission or your own safety.]
       limit: [Once per session. It can't undo death. A settled defeat stays settled.],
     )],
     // PLAYTEST: R2/B8, short rest replaced by the Third rest only.
-    [3b], [#strong[★ Physician\'s Care];], [#ability(
+    [3b], [#strong[★ Physician's Care];], [#ability(
       trigger: [You treat allies during a Third rest.],
       cost: [No additional cost.],
       benefit: [They recover #strong[all] pool points instead of that rest's normal recovery.],
@@ -129,7 +129,7 @@ Compel: A patient’s needs take priority over the mission or your own safety.]
 Detective, investigator, or analyst: you follow the thread to the end.
 ]
 
-- #strong[PC link:] \"\[PC\] was part of the case that made me.\"
+- #strong[PC link:] "\[PC\] was part of the case that made me."
 - #strong[Tags:]
   
 #h(20pt)#emph[Every Detail Must Fit]
@@ -192,7 +192,7 @@ Compel: You cross a dangerous boundary or expose someone you wanted to protect.]
 Historian, archaeologist, or keeper of lost lore.
 ]
 
-- #strong[PC link:] \"\[PC\] helped me recover something that was lost.\"
+- #strong[PC link:] "\[PC\] helped me recover something that was lost."
 - #strong[Tags:]
   
 #h(20pt)#emph[The Past Still Has Something to Say]

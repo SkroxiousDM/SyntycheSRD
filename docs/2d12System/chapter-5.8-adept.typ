@@ -187,9 +187,9 @@ Every Adept has a #strong[Domain];: a broad tag describing what they can do (#em
 #strong[Always carried (0):] Fantasy: a small familiar token, incense. Modern: tarot deck, phone. Sci-Fi: diagnostic implant, data spike.
 
 === 8.4 BIG Examples <pb-adept-big-examples>
-- #strong[Belief:] \"Power is a debt, and I always pay my debts.\" / \"Knowledge should be free; locks are an insult.\"
-- #strong[Goal:] \"Seal the rift before the new moon.\" / \"Crack the corporation\'s archive.\"
-- #strong[Instinct:] \"Always ward the room before I sleep.\" / \"Never use my power in front of the authorities.\"
+- #strong[Belief:] "Power is a debt, and I always pay my debts." / "Knowledge should be free; locks are an insult."
+- #strong[Goal:] "Seal the rift before the new moon." / "Crack the corporation's archive."
+- #strong[Instinct:] "Always ward the room before I sleep." / "Never use my power in front of the authorities."
 
-#strong[Relationships:] Ally --- your teacher, a fellow initiate, an entity you\'ve bargained with. Rival --- a rival practitioner, a hunter of your kind, the order that cast you out.
+#strong[Relationships:] Ally --- your teacher, a fellow initiate, an entity you've bargained with. Rival --- a rival practitioner, a hunter of your kind, the order that cast you out.
 

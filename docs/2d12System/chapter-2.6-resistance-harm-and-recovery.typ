@@ -5,8 +5,8 @@
 When an imposed harmful status or a complication lands on you (a complication might cost you gear or put you in a bad position), you may #strong[Resist], subject to the exclusions below:
 
 + Choose the pool that fits (see @core-pools-edge: Sōma for harm, Mētis to dodge, Psychē against deception and confusion, Pneuma against fear and the supernatural).
-+ Roll a number of d12s equal to #strong[2 + that pool\'s Edge] and read only the #strong[highest die];. If penalties take the pool's Edge below 0, see #strong[Negative Edge] below.
-+ Pay the listed cost in pool points. #strong[Don\'t subtract Edge] from it; Edge has already helped by adding dice. If #strong[two or more dice show 12];, pay 0 and clear one tier-1 status:
++ Roll a number of d12s equal to #strong[2 + that pool's Edge] and read only the #strong[highest die];. If penalties take the pool's Edge below 0, see #strong[Negative Edge] below.
++ Pay the listed cost in pool points. #strong[Don't subtract Edge] from it; Edge has already helped by adding dice. If #strong[two or more dice show 12];, pay 0 and clear one tier-1 status:
 
 #figure(
   [#table(
@@ -45,7 +45,7 @@ The chance columns show Edge 0 to 3 (2d to 5d). A single 12 is simply a highest 
   , kind: table
   )
 
-#strong[Ability thresholds.] Your #strong[Resistance result] is the die you read: the highest die, or the single die at negative Edge. A threshold such as \"on a Resistance result of 5+\" checks it and grants only the benefit it names. A cost made 0 by an ability doesn't also clear a tier-1 status; only the double-12 result does that.
+#strong[Ability thresholds.] Your #strong[Resistance result] is the die you read: the highest die, or the single die at negative Edge. A threshold such as "on a Resistance result of 5+" checks it and grants only the benefit it names. A cost made 0 by an ability doesn't also clear a tier-1 status; only the double-12 result does that.
 
 #strong[Imposed harm, in order.] When an effect imposes a harmful status:
 + The GM names the status, its source and its incoming tier, and says whether it stacks with a status you already have (@core-personal-statuses).

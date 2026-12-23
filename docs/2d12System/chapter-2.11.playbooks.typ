@@ -7,7 +7,7 @@ A playbook gives your character base pools and Edge, an anchor skill (+3 or +4),
 - #strong[At creation:] 1 special ability free, and up to 2 more at 1 Refresh each (@core-starting-resources).
 - #strong[Later:] new abilities, veteran abilities and capstones follow @core-spending-xp.
 
-Settings rename and reskin playbooks (Adept becomes \"Hedge Witch\" in fantasy, \"Netrunner\" in cyberpunk) but keep the structure.
+Settings rename and reskin playbooks (Adept becomes "Hedge Witch" in fantasy, "Netrunner" in cyberpunk) but keep the structure.
 ]
  
 === 11.1 Generic Core Playbooks <core-generic-core-playbooks>

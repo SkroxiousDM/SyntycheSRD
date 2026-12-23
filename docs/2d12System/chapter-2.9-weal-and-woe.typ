@@ -29,7 +29,7 @@
 
 #strong[Paying with Woe.] When the party is short, the GM may let you pay any spend except #emph[Reduce Woe], in whole or in part, by giving the GM 1 Woe per Weal. Bonus dice can always be paid this way (@core-bonus-dice-effort).
 
-=== 9.2 Woe (the GM\'s pool) <core-woe>
+=== 9.2 Woe (the GM's pool) <core-woe>
 #strong[Starting Woe:] 2 per PC at the start of a session.
 
 #strong[The GM gains Woe from:]

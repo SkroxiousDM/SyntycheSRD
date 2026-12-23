@@ -72,7 +72,7 @@ You fill doorways. People step aside before you ask.
 
 - #strong[Identity:] Your size clears a path, and it also means you're never easy to miss.
 - #strong[Pool:] +2 Sōma
-- #strong[Suggested Instinct:] \"If something is heavy, I pick it up myself.\"
+- #strong[Suggested Instinct:] "If something is heavy, I pick it up myself."
 - #strong[Hook:] What did you carry, haul or break before this life began?
 - #strong[Tags:]
 
@@ -94,7 +94,7 @@ When you speak, people stop and listen, whether they want to or not.
 
 - #strong[Identity:] You draw attention because you want it, and losing an audience's favour stings.
 - #strong[Pool:] +2 Pneuma
-- #strong[Suggested Instinct:] \"If a crowd gathers, I take the stage.\"
+- #strong[Suggested Instinct:] "If a crowd gathers, I take the stage."
 - #strong[Hook:] Who once followed you, and where did you lead them?
 - #strong[Tags:]
 
@@ -116,7 +116,7 @@ You have never walked past someone in pain. You have paid for that more than onc
 
 - #strong[Identity:] Other people's suffering moves you to act. The kindness that opens hearts also makes it hard to walk away.
 - #strong[Pool:] +2 Pneuma
-- #strong[Suggested Instinct:] \"If someone is hurting, I stop to help.\"
+- #strong[Suggested Instinct:] "If someone is hurting, I stop to help."
 - #strong[Hook:] Whose suffering did you fail to ease, and does it still weigh on you?
 - #strong[Tags:]
 
@@ -138,7 +138,7 @@ You see the board, the pieces and the hand moving them.
 
 - #strong[Identity:] You see the hidden angle, and that confidence makes it hard to trust a plan you didn't make.
 - #strong[Pool:] +2 Psychē
-- #strong[Suggested Instinct:] \"If someone offers a deal, I look for the catch.\"
+- #strong[Suggested Instinct:] "If someone offers a deal, I look for the catch."
 - #strong[Hook:] Whose plan did you once see through, and what did it cost them?
 - #strong[Tags:]
   
@@ -155,13 +155,13 @@ You see the board, the pieces and the hand moving them.
 #block(breakable: false, width: 100%)[
 === 5. Curious
 #quote(block: true)[
-A locked door is a question. You\'ve never been good at leaving questions alone.
+A locked door is a question. You've never been good at leaving questions alone.
 ]
 
 - #strong[Identity:] The hunger that uncovers answers also pulls you toward things better left closed.
 - #strong[Pool:] +2 Psychē
-- #strong[Suggested Instinct:] \"If something is hidden, I look inside.\"
-- #strong[Hook:] What secret did you uncover that you wish you hadn\'t?
+- #strong[Suggested Instinct:] "If something is hidden, I look inside."
+- #strong[Hook:] What secret did you uncover that you wish you hadn't?
 - #strong[Tags:]
   
 #emph[I Have to Know Why]
@@ -182,7 +182,7 @@ You keep to walls and corners. Being noticed has never gone well for you.
 
 - #strong[Identity:] You're at home in the margins and exposed without them.
 - #strong[Pool:] +2 Mētis
-- #strong[Suggested Instinct:] \"If I enter a room, I check the shadows first.\"
+- #strong[Suggested Instinct:] "If I enter a room, I check the shadows first."
 - #strong[Hook:] Who are you keeping out of sight of, and why?
 - #strong[Tags:]
   
@@ -199,12 +199,12 @@ Compel: Your evasiveness makes an ally doubt you.]
 #block(breakable: false, width: 100%)[
 === 7. Hardy
 #quote(block: true)[
-Cold, hunger and pain are old companions. You\'ve learned to walk on with them.
+Cold, hunger and pain are old companions. You've learned to walk on with them.
 ]
 
 - #strong[Identity:] You endure what others can't, including hurts you should be tending.
 - #strong[Pool:] +2 Sōma
-- #strong[Suggested Instinct:] \"If I\'m hurt, I keep going until the job is done.\"
+- #strong[Suggested Instinct:] "If I'm hurt, I keep going until the job is done."
 - #strong[Hook:] What hardship did you survive that killed others?
 - #strong[Tags:]
   
@@ -226,7 +226,7 @@ Something from your past follows you. Some nights you can almost hear it.
 
 - #strong[Identity:] What you survived taught you about the dark, and it still follows you.
 - #strong[Pool:] +2 Pneuma
-- #strong[Suggested Instinct:] \"If I\'m alone at night, I keep a light on.\"
+- #strong[Suggested Instinct:] "If I'm alone at night, I keep a light on."
 - #strong[Hook:] What did you see that you can never forget?
 - #strong[Tags:]
   
@@ -248,7 +248,7 @@ Things find their way into your hands. You rarely remember deciding to take them
 
 - #strong[Identity:] Your hands are fast, and they itch to prove it.
 - #strong[Pool:] +2 Mētis
-- #strong[Suggested Instinct:] \"If something valuable is left unattended, I take it.\"
+- #strong[Suggested Instinct:] "If something valuable is left unattended, I take it."
 - #strong[Hook:] What is the one thing you stole that you can never give back?
 - #strong[Tags:]
   
@@ -270,7 +270,7 @@ You chose your people. Nothing will make you abandon them.
 
 - #strong[Identity:] Your devotion holds firm, even when the people you trust don't deserve it.
 - #strong[Pool:] +2 Pneuma
-- #strong[Suggested Instinct:] \"If someone I trust is threatened, I step between them and it.\"
+- #strong[Suggested Instinct:] "If someone I trust is threatened, I step between them and it."
 - #strong[Hook:] Who did you swear to stand by, and have they earned it?
 - #strong[Tags:]
   
@@ -292,7 +292,7 @@ Haste makes mistakes. You check everything twice and trust your notes.
 
 - #strong[Identity:] Care makes your work reliable and makes you slow when time runs short.
 - #strong[Pool:] +2 Psychē
-- #strong[Suggested Instinct:] \"If I\'m unsure, I make a list.\"
+- #strong[Suggested Instinct:] "If I'm unsure, I make a list."
 - #strong[Hook:] What disaster taught you never to skip a step?
 - #strong[Tags:]
   
@@ -314,7 +314,7 @@ You move like water, over walls and through gaps others never see.
 
 - #strong[Identity:] Your agility carries you through, until your confidence outruns the ground.
 - #strong[Pool:] +2 Mētis
-- #strong[Suggested Instinct:] \"If the ground gives way, I move before I think.\"
+- #strong[Suggested Instinct:] "If the ground gives way, I move before I think."
 - #strong[Hook:] What did you learn to escape from, and who taught you?
 - #strong[Tags:]
   
@@ -336,7 +336,7 @@ You notice the scuffed boot, the nervous glance, the window left open.
 
 - #strong[Identity:] You notice everything, and sometimes that means you notice the wrong thing.
 - #strong[Pool:] +2 Psychē
-- #strong[Suggested Instinct:] \"If I enter a place, I count the exits and the people.\"
+- #strong[Suggested Instinct:] "If I enter a place, I count the exits and the people."
 - #strong[Hook:] What small detail once saved your life?
 - #strong[Tags:]
   
@@ -358,7 +358,7 @@ Thinking is for later. Right now, something needs doing.
 
 - #strong[Identity:] Your boldness gets you there first, before anyone has checked what's waiting.
 - #strong[Pool:] +2 Sōma
-- #strong[Suggested Instinct:] \"If there\'s danger ahead, I go at it head-on.\"
+- #strong[Suggested Instinct:] "If there's danger ahead, I go at it head-on."
 - #strong[Hook:] Who got hurt the last time you charged in?
 - #strong[Tags:]
   
@@ -375,12 +375,12 @@ Compel: You accept a gamble you cannot afford to lose.]
 #block(breakable: false, width: 100%)[
 === 15. Relentless
 #quote(block: true)[
-You don\'t stop. Not when you\'re tired, not when you\'re hurt, not when it\'s hopeless.
+You don't stop. Not when you're tired, not when you're hurt, not when it's hopeless.
 ]
 
 - #strong[Identity:] You keep going after others stop, even when stopping would be wiser.
 - #strong[Pool:] +2 Sōma
-- #strong[Suggested Instinct:] \"If I start a chase, I finish it.\"
+- #strong[Suggested Instinct:] "If I start a chase, I finish it."
 - #strong[Hook:] What did you chase and never catch?
 - #strong[Tags:]
   
@@ -402,7 +402,7 @@ Your word is iron. Once you decide, the world bends or breaks against you.
 
 - #strong[Identity:] Your will doesn't bend, even when the situation demands it.
 - #strong[Pool:] +2 Pneuma
-- #strong[Suggested Instinct:] \"If I give my word, I keep it.\"
+- #strong[Suggested Instinct:] "If I give my word, I keep it."
 - #strong[Hook:] What promise are you still keeping, and to whom?
 - #strong[Tags:]
 
@@ -424,7 +424,7 @@ Stillness itches. You need to move, act, see what is over the next hill.
 
 - #strong[Identity:] Your energy keeps you moving, and patience is the price.
 - #strong[Pool:] +2 Mētis
-- #strong[Suggested Instinct:] \"If things go quiet, I go looking for trouble.\"
+- #strong[Suggested Instinct:] "If things go quiet, I go looking for trouble."
 - #strong[Hook:] What place could never hold you, and who did you leave there?
 - #strong[Tags:]
   
@@ -446,7 +446,7 @@ You have read more than most people will ever hear spoken.
 
 - #strong[Identity:] You know a great deal from study and less from hard experience.
 - #strong[Pool:] +2 Psychē
-- #strong[Suggested Instinct:] \"If a problem is new, I look for precedent.\"
+- #strong[Suggested Instinct:] "If a problem is new, I look for precedent."
 - #strong[Hook:] Which book or teacher shaped you, and what did it leave unanswered?
 - #strong[Tags:]
   
@@ -468,7 +468,7 @@ Storms rage around you. Inside, you are still water.
 
 - #strong[Identity:] Your calm steadies others, and it can leave you still when action is needed.
 - #strong[Pool:] +2 Pneuma
-- #strong[Suggested Instinct:] \"If panic spreads, I stay still and speak softly.\"
+- #strong[Suggested Instinct:] "If panic spreads, I stay still and speak softly."
 - #strong[Hook:] What taught you peace, and what would shatter it?
 - #strong[Tags:]
   
@@ -490,7 +490,7 @@ There is always another way in, another word to say, another deal to make.
 
 - #strong[Identity:] You always find an angle, and people have learned to doubt your word.
 - #strong[Pool:] +2 Mētis
-- #strong[Suggested Instinct:] \"If there\'s a shortcut, I find it.\"
+- #strong[Suggested Instinct:] "If there's a shortcut, I find it."
 - #strong[Hook:] Who did you outwit, and are they still looking for you?
 - #strong[Tags:]
   
@@ -507,12 +507,12 @@ Compel: You insult someone or jeopardise a fair agreement by pushing for more.]
 #block(breakable: false, width: 100%)[
 === 21. Steady
 #quote(block: true)[
-Your hands don\'t shake. When everyone else panics, you are the one who aims.
+Your hands don't shake. When everyone else panics, you are the one who aims.
 ]
 
 - #strong[Identity:] Your control is precise because you take your time to find it.
 - #strong[Pool:] +2 Mētis
-- #strong[Suggested Instinct:] \"If the moment is tense, I breathe and take my time.\"
+- #strong[Suggested Instinct:] "If the moment is tense, I breathe and take my time."
 - #strong[Hook:] When did your steadiness matter most, and who was counting on you?
 - #strong[Tags:]
   
@@ -529,12 +529,12 @@ Compel: You remain committed after the useful moment has passed.]
 #block(breakable: false, width: 100%)[
 === 22. Stubborn
 #quote(block: true)[
-You\'ve been told no all your life. You\'ve ignored it all your life.
+You've been told no all your life. You've ignored it all your life.
 ]
 
 - #strong[Identity:] You hold your ground, including when the ground is wrong.
 - #strong[Pool:] +2 Sōma
-- #strong[Suggested Instinct:] \"If someone tells me to stop, I dig in.\"
+- #strong[Suggested Instinct:] "If someone tells me to stop, I dig in."
 - #strong[Hook:] What did everyone say was impossible that you did anyway?
 - #strong[Tags:]
   
@@ -551,12 +551,12 @@ Compel: You reject good advice because it sounds like an order to quit.]
 #block(breakable: false, width: 100%)[
 === 23. Suspicious
 #quote(block: true)[
-Everyone wants something. You just haven\'t worked out what yet.
+Everyone wants something. You just haven't worked out what yet.
 ]
 
 - #strong[Identity:] Your wariness spots real danger and invents some too.
 - #strong[Pool:] +2 Psychē
-- #strong[Suggested Instinct:] \"If a stranger is too friendly, I watch their hands.\"
+- #strong[Suggested Instinct:] "If a stranger is too friendly, I watch their hands."
 - #strong[Hook:] Who betrayed you, and how did you not see it coming?
 - #strong[Tags:]
   
@@ -578,7 +578,7 @@ Wind, sun and years have worn you down to something hard and lasting.
 
 - #strong[Identity:] Hard years taught you to stay calm, and they left marks that still hurt.
 - #strong[Pool:] +2 Sōma
-- #strong[Suggested Instinct:] \"If conditions turn harsh, I take the worst of it first.\"
+- #strong[Suggested Instinct:] "If conditions turn harsh, I take the worst of it first."
 - #strong[Hook:] Where did you earn your scars, and who was with you?
 - #strong[Tags:]
   

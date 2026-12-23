@@ -18,11 +18,11 @@ Recovery follows four successive rest stages:
   , kind: table
   )
 
-- #strong[Divide the recovered points among Sōma, Mētis, Psychē and Pneuma however you wish], without exceeding a pool\'s maximum. They don\'t have to go to whichever pool was drained most recently.
+- #strong[Divide the recovered points among Sōma, Mētis, Psychē and Pneuma however you wish], without exceeding a pool's maximum. They don't have to go to whichever pool was drained most recently.
 
 - #strong[Edge does not apply to recovery.] It already cuts Effort costs and adds Resistance dice (@core-bonus-dice-effort, @core-resistance-harm-recovery).
 - After the 4th rest, the cycle resets --- your next rest that day (or the start of a new day) is a First rest again.
-- Each PC rests and rolls independently. If two of five party members stop for 10 minutes to recover, the other three don\'t have to stop or roll.
+- Each PC rests and rolls independently. If two of five party members stop for 10 minutes to recover, the other three don't have to stop or roll.
 
 #strong[Recovering running-dry statuses.] Restoring a pool doesn't clear its running-dry status, and clearing the status doesn't refill the pool. Each status has one category, Depletion unless its source says otherwise:
 - #strong[Depletion] (exhaustion, strain, temporary overload): the default. It recovers through rest, as described below.

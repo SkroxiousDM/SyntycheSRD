@@ -146,7 +146,7 @@ Both work in any conflict type where the opening helps the approach, such as a p
     table.hline(),
     [Fantasy], [#strong[Twin daggers] (1) --- #emph[+1 Attack];, #emph[+1 Feint];], [#strong[Shortbow & black-fletched arrows] (1) --- #emph[+1 Attack] (range), #emph[silent shots];],
     // PLAYTEST: lockpicks advance security clocks only on a success.
-    [Modern], [#strong[Suppressed pistol] (1) --- #emph[+1 Attack];, #emph[quiet];], [#strong[Lockpicks & bypass kit] (1) --- #emph[opens what\'s closed];, Advance security clocks +1 on a successful roll],
+    [Modern], [#strong[Suppressed pistol] (1) --- #emph[+1 Attack];, #emph[quiet];], [#strong[Lockpicks & bypass kit] (1) --- #emph[opens what's closed];, Advance security clocks +1 on a successful roll],
     [Sci-Fi], [#strong[Needle pistol] (1) --- #emph[+1 Attack];, #emph[silent];, #emph[toxin-loaded];], [#strong[Holo-cloak] (1) --- #emph[+1 Feint];, #emph[bends light] (Stealth tag)],
   )]
   , kind: table
@@ -160,7 +160,7 @@ Both work in any conflict type where the opening helps the approach, such as a p
     align: (auto,auto,auto,auto,),
     table.header([Load], [Fantasy], [Modern], [Sci-Fi],),
     table.hline(),
-    [1], [Thieves\' tools], [Lockpicks & electronic bypass], [Slicer kit],
+    [1], [Thieves’ tools], [Lockpicks & electronic bypass], [Slicer kit],
     [1], [Grappling hook & silk cord], [Climbing harness & line], [Monofilament line & grapple gun],
     [1], [Dark hooded cloak --- #emph[shadow-dyed];], [Black clothing & balaclava], [Thermal-masking suit],
     [1], [Caltrops & smoke vials --- #emph[+1 Maneuver];], [Smoke grenade --- #emph[+1 Maneuver];], [Sensor jammer --- #emph[+1 Maneuver];],
@@ -173,9 +173,9 @@ Both work in any conflict type where the opening helps the approach, such as a p
 #strong[Always carried (0):] Fantasy: hidden blade, chalk. Modern: hairpin picks, earpiece. Sci-Fi: implanted lockpick, false ID chip.
 
 === 4.3 BIG Examples <pb-furcifer-big-examples>
-- #strong[Belief:] \"Everyone has a price; I just haven\'t found mine.\" / \"The less blood, the better the job.\"
-- #strong[Goal:] \"Get the ledger out of the counting house.\" / \"Learn who sold out my old crew.\"
-- #strong[Instinct:] \"Always check for a second way out.\" / \"Never touch anything without gloves.\"
+- #strong[Belief:] "Everyone has a price; I just haven't found mine." / "The less blood, the better the job."
+- #strong[Goal:] "Get the ledger out of the counting house." / "Learn who sold out my old crew."
+- #strong[Instinct:] "Always check for a second way out." / "Never touch anything without gloves."
 
-#strong[Relationships:] Ally --- a fence, a forger, a former mentor. Rival --- an inspector who\'s close to catching you, a rival thief, the partner who betrayed you.
+#strong[Relationships:] Ally --- a fence, a forger, a former mentor. Rival --- an inspector who's close to catching you, a rival thief, the partner who betrayed you.
 

@@ -80,7 +80,7 @@ The six options support a tracker, guide, respectful forager, endurance travelle
       benefit: [Each Discover gives #strong[two answers].],
       limit: [No additional limit.],
     )],
-    [4], [#strong[Hunter\'s Eye];], [#ability(
+    [4], [#strong[Hunter's Eye];], [#ability(
       trigger: [You roll Shoot.],
       cost: [No additional cost.],
       benefit: [Ignore one harmful Situational Condition from cover, distance or weather. At long range, gain #strong[+1 Power] on a success.],
@@ -131,7 +131,7 @@ The six options support a tracker, guide, respectful forager, endurance travelle
     align: (auto,auto,auto,),
     table.header([Genre], [Option A], [Option B],),
     table.hline(),
-    [Fantasy], [#strong[Longbow] (2) --- #emph[+1 Attack] (range), #emph[hunter\'s draw];], [#strong[Spear & hatchet] (2) --- #emph[+1 Maneuver] (spear), #emph[+1 Attack] (hatchet)],
+    [Fantasy], [#strong[Longbow] (2) --- #emph[+1 Attack] (range), #emph[hunter's draw];], [#strong[Spear & hatchet] (2) --- #emph[+1 Maneuver] (spear), #emph[+1 Attack] (hatchet)],
     [Modern], [#strong[Scoped hunting rifle] (2) --- #emph[+1 Attack] (range), #emph[+1 Maneuver];], [#strong[Canoe or 4×4 truck] (vehicle, 0 load) --- #emph[my rig];, Drive/Pilot tag],
     [Sci-Fi], [#strong[Long-las rifle] (2) --- #emph[+1 Attack] (range), #emph[thermal scope];], [#strong[Grav-bike or skiff] (vehicle, 0 load) --- #emph[my rig];, Drive/Pilot tag],
   )]
@@ -159,9 +159,9 @@ The six options support a tracker, guide, respectful forager, endurance travelle
 #strong[Always carried (0):] Fantasy: tinderbox, whistle. Modern: ferro rod, bug spray. Sci-Fi: emergency beacon, rebreather.
 
 === 7.3 BIG Examples <pb-explorator-big-examples>
-- #strong[Belief:] \"The land gives to those who respect it.\" / \"No one gets left on the trail.\"
-- #strong[Goal:] \"Reach the trading post before the freeze.\" / \"Find the lost survey team.\"
-- #strong[Instinct:] \"Always check the sky before setting out.\" / \"Never camp where you can\'t see the approach.\"
+- #strong[Belief:] "The land gives to those who respect it." / "No one gets left on the trail."
+- #strong[Goal:] "Reach the trading post before the freeze." / "Find the lost survey team."
+- #strong[Instinct:] "Always check the sky before setting out." / "Never camp where you can't see the approach."
 
 #strong[Relationships:] Ally --- a trapper, a bush pilot, a village elder. Rival --- a poacher, a rival guide, the company that wants your land.
 
