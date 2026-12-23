@@ -33,6 +33,8 @@
 #glossary-entry("Belief.", [A conviction paired with a commitment to act. Each PC has a World, Other and Self Belief. Beliefs guide decisions and can justify compels, but supply no modifier or Power. Core Rules @core-beliefs-goals-instincts.])
 #glossary-entry("Bodies.", [Members represented by a minion-group entry. Outside conflicts, Attacks can remove Bodies under the minion rules; ordinary conflict loss does not. The group is one participant, not one per Body. Adversaries @adv-minion-bodies.])
 #glossary-entry("Bonus die.", [An additional action d12. Always retain the designated Complication die and highest single other action die. At most two bonus dice from all sources, including free dice. Resistance dice and the separate Risk die use their own procedures. Core Rules @core-bonus-dice-effort.])
+#glossary-entry("Boon.", [In Module A, a one-use item or effect of tier 1–6. Usually no roll: its tier supplies one Power budget for its listed Effects. Fixed written benefits instead happen as stated. Module A.1.])
+#glossary-entry("Boon Limit.", [In Module A, the number a PC can safely carry, normally two. Extras generate Woe and risk a Volatile result at scene end. Module A.1.])
 #glossary-entry("Boosted skill.", [In Module F, a marked skill that restores 1 point to the paying pool after Buying an Insight. Recovery is after payment, not a discount, and does not prevent running dry. Module F.4.])
 #glossary-entry("Burned tag.", [A relevant tag made temporarily unusable to gain +1 Power on a success, outside the usual +2 Tag Power cap. Recover it through the applicable downtime or milestone procedure. Core Rules @core-tags.])
 #glossary-entry("Buy.", [In Module F, gain one Insight without rolling by paying 4 − relevant pool Edge, minimum 1. Pay in full. See also Insight; Probe. Module F.2.])
@@ -61,8 +63,6 @@
 #glossary-entry("Critical.", [An action outcome from matching final retained dice: Critical Success on success, Critical Failure on failure. Double 1s and double 12s have no special action overrides. Exact versus ties receive no comparison-based critical. Resistance uses a separate procedure. Core Rules @core-outcomes; @core-resistance-harm-recovery.])
 #glossary-entry("Critical Failure.", [A failed action with matching final retained dice. Generates no Power and triggers one major complication within the named danger and stakes. Cancelling or reducing the complication does not turn failure into success. Core Rules @core-outcomes; @core-doubles.])
 #glossary-entry("Critical Success.", [A successful action with matching final retained dice. Adds +1 Power to normal success Power and a fitting flourish, not an unpaid Effect. Independent complications still apply. Core Rules @core-outcomes.])
-#glossary-entry("Cypher.", [In Module A, a one-use item or effect of tier 1–6. Usually no roll: its tier supplies one Power budget for its listed Effects. Fixed written benefits instead happen as stated. Module A.1.])
-#glossary-entry("Cypher Limit.", [In Module A, the number a PC can safely carry, normally two. Extras generate Woe and risk a Volatile result at scene end. Module A.1.])
 
 == D
 #glossary-entry("Danger.", [An explicitly established hazard or listed harmful outcome, not something inferred from a high tier or rating. Record exposure, consequence and avoidance or mitigation. Core Rules @core-dangers-conflicts.])
@@ -227,7 +227,7 @@
 #glossary-entry("Taken Out.", [Unable to continue an activity or pursue the side's objective through status, effect, withdrawal or circumstance. Not automatically unconscious, injured or dying; subtracts no shared Disposition. Core Rules @core-being-taken-out.])
 #glossary-entry("Tell.", [An observable sign hinting at an adversary's best action or tactic, without automatically revealing its whole script. Adversaries @adv-principles.])
 #glossary-entry("Threat.", [Adversary encounter-budget cost, equal to Grit; not an additional health track. Adversaries @adv-card.])
-#glossary-entry("Tier.", [A personal status's magnitude, 1–6. Cyphers and Focus abilities use distinct tier systems. Not a Truth's scale or Condition's rating. Core Rules @core-personal-statuses; Module A.1; Generic Focuses @foc-what-focus-gives-you.])
+#glossary-entry("Tier.", [A personal status's magnitude, 1–6. Boons and Focus abilities use distinct tier systems. Not a Truth's scale or Condition's rating. Core Rules @core-personal-statuses; Module A.1; Generic Focuses @foc-what-focus-gives-you.])
 #glossary-entry("Ties map.", [Module C's collaborative session-zero map connecting PCs to people, groups, objects, places and troubles. Relationships establish fiction, not automatic bonuses. Module C.7.])
 #glossary-entry("Treated.", [Marks a lasting injury after its ordinary one-tier treatment reduction. Further ordinary treatment waits until a healing interval actually removes a tier. Core Rules @core-treatment-healing.])
 #glossary-entry("Treatment.", [Appropriate care addressing harm's cause. Routine care needs no roll or Power; ordinary treatment removes at most one lasting-injury tier before marking treated. Core Rules @core-treatment-healing.])
