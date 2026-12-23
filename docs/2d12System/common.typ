@@ -1,5 +1,5 @@
 // =====================================================================
-//  common.typ — shared definitions and style for The Synthesis System
+//  common.typ — shared definitions and style for Syntyche
 //
 //  In every file that needs a helper (chapter(), sidebar(), colours...):
 //      #import "common.typ": *
@@ -42,7 +42,9 @@
 #let symbol-font  = ("DejaVu Sans",)
 
 // ---------------------------------------------------------------- metadata
-#let book-title    = "The Synthesis System"
+#let book-title    = "Syntyche"
+#let book-say      = "SIN-tih-kee"
+#let book-descriptor = "A 2d12 roleplaying system"
 #let book-subtitle = "Version 2"
 #let book-kind     = "Core Rulebook"
 #let book-tagline  = "A setting-neutral game of driven characters,\ntactical commitments and consequential success."
