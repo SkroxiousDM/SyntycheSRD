@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Removed — Colour core rulebook PDF (2026-12-23)
+
+- Removed `pdf/the-2d12-system-v2-core-rulebook.pdf` and the *Build core rulebook* workflow that made it. The A4 print edition, `pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf`, is now the only published PDF of the core rulebook.
+- The web edition, README and CONTRIBUTING now point to the print edition.
+- The colour layout stays in the Typst source, so a colour copy can still be built by hand (see README, Building the PDFs). The character sheet and quick reference sheets are unchanged.
+- No rule changed.
+
 ### Fixed — Web edition: "&" in contents lists (2026-12-23)
 
 - Core rulebook web edition only. Headings with "&" showed as `&amp;` in the contents page and the "In this chapter" lists, such as Module B, The Grind & Travel. `web/build_html.py` now escapes them once. Links, the Typst source and the PDF are unchanged.
