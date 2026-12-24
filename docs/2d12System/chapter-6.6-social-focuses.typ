@@ -1,6 +1,7 @@
 #import "common.typ": *
 #pagebreak() 
 == 6. Social Focuses <foc-social-focuses>
+#focus-art-side(file: "13-focuses-social.jpg")[A smooth talker grinning past a pair of suspicious guards.][
 === 13. Talks Their Way Out of Anything
 #quote(block: true)[
 Charm, quick wit, and the right words at the right time.
@@ -18,6 +19,7 @@ Compel: Your explanation commits you to a lie that becomes difficult to maintain
 
 #pad(left: 40pt)[Power: Buy time and turn a confrontation into a conversation. \
 Compel: You keep talking after words have stopped helping.]
+]
 
 #figure(
   [#table(
@@ -59,9 +61,8 @@ Compel: You keep talking after words have stopped helping.]
   )]
   , kind: table
   )
-// ART: A smooth talker grinning past a pair of suspicious guards.
-#art-fill(min: 6cm, file: "13-focuses-social.jpg")[A smooth talker grinning past a pair of suspicious guards.]
 #colbreak()
+#focus-art-side(file: "14-focuses-social.jpg")[A row of masks on a dressing table, one missing.][
 === 14. Wears a Hundred Masks
 #quote(block: true)[
 Spy, impostor, or actor: you can be anyone.
@@ -79,6 +80,7 @@ Compel: Maintaining the role requires an unwanted action or obligation.]
 
 #pad(left: 40pt)[Power: Protect your identity and conceal personal motives. \
 Compel: Someone who needs an honest connection cannot tell whether to trust you.]
+]
 
 #figure(
   [#table(
@@ -120,9 +122,8 @@ Compel: Someone who needs an honest connection cannot tell whether to trust you.
   , kind: table
   )
 
-// ART: A row of masks on a dressing table, one missing.
-#art-fill(min: 6cm, file: "14-focuses-social.jpg")[A row of masks on a dressing table, one missing.]
 #colbreak()
+#focus-art-side(file: "39-focuses-social.jpg", width: 40%)[A broker at a crowded party, whispering into an ear.][
 === 15. Knows Everyone Worth Knowing
 #quote(block: true)[
 Fixer, socialite, or broker: you're one call away from anyone.
@@ -140,6 +141,7 @@ Compel: A contact calls in a favour at a difficult time.]
 
 #pad(left: 40pt)[Power: Gain introductions, invitations, and access to influential circles. \
 Compel: Your attendance is expected, noticed, or taken as a public allegiance.]
+]
 
 #figure(
   [#table(
@@ -181,9 +183,8 @@ Compel: Your attendance is expected, noticed, or taken as a public allegiance.]
   , kind: table
   )
 
-// ART: A broker at a crowded party, whispering into an ear.
-#art-fill(min: 6cm, file: "39-focuses-social.jpg")[A broker at a crowded party, whispering into an ear.]
 #colbreak()
+#focus-art-side(file: "40-focuses-social.jpg")[A ruler on a worn throne, petitioners waiting below.][
 === 16. Carries the Weight of a Crown
 #quote(block: true)[
 Noble, officer, executive, or chieftain: you hold authority, and it holds you.
@@ -201,6 +202,7 @@ Compel: You become the focus of resentment, challenge, or political demands.]
 
 #pad(left: 40pt)[Power: Represent their interests and rally their support. \
 Compel: Your duty to them conflicts with personal loyalty or the party’s plans.]
+]
 
 #figure(
   [#table(
@@ -242,5 +244,3 @@ Compel: Your duty to them conflicts with personal loyalty or the party’s plans
   )]
   , kind: table
   )
-// ART: A ruler on a worn throne, petitioners waiting below.
-#art-fill(min: 6cm, file: "40-focuses-social.jpg")[A ruler on a worn throne, petitioners waiting below.]
