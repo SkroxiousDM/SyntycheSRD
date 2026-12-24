@@ -61,8 +61,12 @@ Every Descriptor works in any genre. Choose one from this chapter or, when playi
   )]
   , kind: table
   )
+// ART: fills the space under the table when 4.5 cm or more is free
+#art-fill(file: "29-generic_descriptors-closing_fill.jpg")[A row of six faces, each a different temperament: burly, sly, haunted, serene, suspicious, weathered.]
 #pagebreak()
 #columns(2, gutter: 2mm)[
+// Tighter bullets keep four Descriptors on every page, including the first.
+#set list(spacing: 0.6em)
 == 3. Descriptors <desc-descriptors>
 #block(breakable: false, width: 100%)[
 === 1. Burly
