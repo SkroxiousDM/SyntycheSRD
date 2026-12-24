@@ -1,6 +1,6 @@
 # Syntyche art prompts
 
-Full AI art prompts for the 42 art placeholders. Each prompt is the subject followed by the shared style block.
+Full AI art prompts for the 62 art pieces. Each prompt is the subject followed by the shared style block.
 
 ## Shared style block
 
@@ -305,3 +305,143 @@ A forager kneeling by a fire with a basket of roots and berries. Black and white
 - **Prompt:**
 
 A battered wagon skidding around a mountain bend. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 43. Core rules: Character creation
+
+- **Source file:** `chapter-2.3-character-creation.typ`
+- **Prompt:**
+
+A traveller packing by lamplight, gear laid out on a rough blanket. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 44. Core rules: Tychē Points
+
+- **Source file:** `chapter-2.4-tyche-points.typ`
+- **Prompt:**
+
+A ferryman waiting at a dark landing, a coin already in his palm. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 45. Core rules: Effects
+
+- **Source file:** `chapter-2.5-effects.typ`
+- **Prompt:**
+
+A weary figure leaning on a staff, bandaged and mud-streaked, still walking. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 46. Core rules: Supplementary Effects
+
+- **Source file:** `chapter-2.10-conflict-system.typ`
+- **Prompt:**
+
+A sword knocked from its owner's grip, caught in mid-air between two fighters. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 47. Core rules: Protected payments
+
+- **Source file:** `chapter-2.10-conflict-system.typ`
+- **Prompt:**
+
+A wounded guard holding a doorway alone while others escape behind. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 48. Core rules: Design notes
+
+- **Source file:** `chapter-2.14-design-notes.typ`
+- **Prompt:**
+
+A cluttered workbench: dice, scraps of paper and a half-built clockwork. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 49. Modules: Combining modules
+
+- **Source file:** `chapter-3-optional-modules.typ`
+- **Prompt:**
+
+Nine keys of different shapes hanging from one iron ring. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 50. Module A: Boons and artifacts
+
+- **Source file:** `chapter-3-module-a-boons-and-artifacts.typ`
+- **Prompt:**
+
+A longsword wreathed in flame, driven point-down into bare rock. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 51. Module B: The Grind and travel
+
+- **Source file:** `chapter-3-module-b-the-grind-and-travel.typ`
+- **Prompt:**
+
+Small figures carrying a boat over a rocky portage beneath a storm front. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 52. Module C: Entanglements
+
+- **Source file:** `chapter-3-module-c.7-entanglements.typ`
+- **Prompt:**
+
+A web of string and pinned notes linking faces and places on a wall. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 53. Module E: Favours
+
+- **Source file:** `chapter-3-module-e.7-favours.typ`
+- **Prompt:**
+
+Two gloved hands exchanging a sealed letter across a table. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 54. Adversaries: Guardian Self-Repair
+
+- **Source file:** `chapter-adversaries-part-2.typ`
+- **Prompt:**
+
+A towering stone guardian fitting its own broken arm back into place. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 55. Descriptors: Descriptor Rules
+
+- **Source file:** `chapter-4-descriptors.typ`
+- **Prompt:**
+
+A row of worn boots by a door, no two pairs alike. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 56. Playbooks: Equipment
+
+- **Source file:** `chapter-5-playbooks.typ`
+- **Prompt:**
+
+A loaded pack, coiled rope and lantern hanging from a peg. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 57. Playbooks: Bellator
+
+- **Source file:** `chapter-5.3-bellator.typ`
+- **Prompt:**
+
+A battered shield and notched sword leaning against a gatepost. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 58. Playbooks: Furcifer
+
+- **Source file:** `chapter-5.4-furcifer.typ`
+- **Prompt:**
+
+A gloved hand easing open a window above a moonlit street. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 59. Playbooks: Savant
+
+- **Source file:** `chapter-5.5-savant.typ`
+- **Prompt:**
+
+A magnifying lens held over a cracked, inscribed tablet. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 60. Playbooks: Interlocutor
+
+- **Source file:** `chapter-5.6-interlocutor.typ`
+- **Prompt:**
+
+Two rivals at a long table, a third figure standing between them. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 61. Playbooks: Explorator
+
+- **Source file:** `chapter-5.7-explorator.typ`
+- **Prompt:**
+
+A lone scout on a ridge, reading the sky above endless forest. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 62. Glossary
+
+- **Source file:** `chapter-8-appendix-b-glossary.typ`
+- **Prompt:**
+
+An open book on a lectern, its ribbon trailing into shadow. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
