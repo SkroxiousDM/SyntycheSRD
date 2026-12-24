@@ -53,6 +53,7 @@ python3 -m unittest discover -s web -p 'test_*.py'
 | `sidebar(title)[…]` | Dark box, `rb-sidebar` |
 | `statblock(…)` | Bordered card, `rb-statblock` |
 | `playbook-art-side(…)` | Art floated beside the playbook quote and stats, `rb-art-side` |
+| `focus-art-side(…)` | Art floated beside the Focus heading, quote and tags, `rb-art-side`. Without a file, the words and then an `rb-art-note` |
 | `art-fill[brief]` | Dashed note with the art brief, `rb-art-note` |
 | Cover, credits page, contents page, divider pages, running heads, ornaments, columns | Left out. The site builds its own contents and navigation |
 
