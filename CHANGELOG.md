@@ -9,7 +9,7 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 ### Changed — Focus art moved to the top right (2026-12-24)
 
 - Generic Focuses, §3–§8. Each Focus now shows its own square picture at the top right, inside the margins, with the heading, quote, PC link and tags to its left and the abilities table underneath. The pictures at the bottom of those pages are gone. The closing picture is unchanged.
-- Made a Bargain With Something Old and Is More Than Human have no art yet. The colour layout shows a square placeholder and the web edition shows a note. The print edition leaves them out.
+- Made a Bargain With Something Old and Is More Than Human have no art yet. The PDF shows a square placeholder, in print too, and the web edition shows a note.
 - Never Leaves Anyone Behind: the second tag's text is now indented like the others.
 - New helper `focus-art-side` in `docs/2d12System/common.typ`, with a matching one in `web/common.typ`. No wording or rule changed.
 
