@@ -165,9 +165,6 @@ Syntyche is my own answer to some of those questions, but I did not arrive at th
 //  CHAPTER — GENERIC DESCRIPTORS
 // =====================================================================
 #include "chapter-4-descriptors.typ"
-  
-// ART: fills the end of the previous chapter when 4.5 cm or more is free
-#art-fill(file: "29-generic_descriptors-closing_fill.jpg")[A row of six faces, each a different temperament: burly, sly, haunted, serene, suspicious, weathered.]
 
 // =====================================================================
 //  CHAPTER — GENERIC PLAYBOOKS

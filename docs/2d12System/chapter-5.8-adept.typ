@@ -56,37 +56,12 @@ The six options support a disciplined practitioner, experimental tinkerer, devot
     #pad(left: 20pt)[Power: Improvise with your established abilities or recognise an intuitive solution. \
     Compel: You bypass a safeguard or struggle to explain a method that others must trust.]
 
-=== 8.1 Core Feature --- Domain (free) <pb-adept-core-feature>
-Every Adept has a #strong[Domain];: a broad tag describing what they can do (#emph[fire];, #emph[healing];, #emph[telekinesis];, #emph[shadows];, #emph[machines];, #emph[networks];, #emph[the dead];, #emph[weather];).
 
-#ability(
-  trigger: [You attempt a #strong[working]: an effect within your Domain.],
-  cost: [#strong[1 point] from Pneuma (Arcana) or Psychē (Tech), plus any Effort.],
-  benefit: [Attempt any effect in your Domain with your anchor skill, at the Difficulty the GM sets by scope (below). Your Domain counts as a relevant tag on workings, supplying Tag Power (inside the +2 cap).],
-  limit: [#strong[Backlash:] whenever a working produces a complication, including a Critical Failure or an independent Risk-die complication, it also causes a backlash. The GM picks a fitting status for you (#emph[burned −2], #emph[drained −2], #emph[glitched −2]) or a wild effect, in addition to that complication. Backlash still applies in conflicts. In a scripted conflict, see below.],
-)
 
+=== 8.1 Special Abilities <pb-adept-special-abilities>
 #figure(
   [#table(
-    columns: (21.78%, 32.67%, 45.54%),
-    align: (auto,auto,auto,),
-    table.header([Scope], [Difficulty], [Example (Domain: fire)],),
-    table.hline(),
-    [Minor, personal], [Easy 12], [Light a candle, warm your hands],
-    [Significant], [Standard 15], [Hurl a firebolt, melt a lock],
-    [Dramatic], [Hard 18], [Wall of flame across a street],
-    [Spectacular], [Formidable 21], [Set a ship ablaze],
-    [World-shaking], [Heroic 24 (usually a Ritual)], [Call down a firestorm],
-  )]
-  , kind: table
-  )
-
-#strong[In a scripted conflict,] Domain scope decides only whether a working fits and what it can affect. The working uses a permitted scripted action and resolves normally (independent or versus); scope doesn't change the Difficulty or add a roll. It adds no status to an ordinary Attack (Core Rules @core-scripting-volleys[§]--@core-actions-effects[]).
-
-=== 8.2 Special Abilities <pb-adept-special-abilities>
-#figure(
-  [#table(
-    columns: (5%, 14%, 81%),
+    columns: (3%, 10%, 87%),
     align: (auto,auto,auto,),
     table.header([\#], [Ability], [Effect],),
     table.hline(),
@@ -149,6 +124,32 @@ Every Adept has a #strong[Domain];: a broad tag describing what they can do (#em
   )]
   , kind: table
   )
+=== 8.2 Core Feature --- Domain (free) <pb-adept-core-feature>
+Every Adept has a #strong[Domain];: a broad tag describing what they can do (#emph[fire];, #emph[healing];, #emph[telekinesis];, #emph[shadows];, #emph[machines];, #emph[networks];, #emph[the dead];, #emph[weather];).
+
+#ability(
+  trigger: [You attempt a #strong[working]: an effect within your Domain.],
+  cost: [#strong[1 point] from Pneuma (Arcana) or Psychē (Tech), plus any Effort.],
+  benefit: [Attempt any effect in your Domain with your anchor skill, at the Difficulty the GM sets by scope (below). Your Domain counts as a relevant tag on workings, supplying Tag Power (inside the +2 cap).],
+  limit: [#strong[Backlash:] whenever a working produces a complication, including a Critical Failure or an independent Risk-die complication, it also causes a backlash. The GM picks a fitting status for you (#emph[burned −2], #emph[drained −2], #emph[glitched −2]) or a wild effect, in addition to that complication. Backlash still applies in conflicts. In a scripted conflict, see below.],
+)
+
+#figure(
+  [#table(
+    columns: (21.78%, 32.67%, 45.54%),
+    align: (auto,auto,auto,),
+    table.header([Scope], [Difficulty], [Example (Domain: fire)],),
+    table.hline(),
+    [Minor, personal], [Easy 12], [Light a candle, warm your hands],
+    [Significant], [Standard 15], [Hurl a firebolt, melt a lock],
+    [Dramatic], [Hard 18], [Wall of flame across a street],
+    [Spectacular], [Formidable 21], [Set a ship ablaze],
+    [World-shaking], [Heroic 24 (usually a Ritual)], [Call down a firestorm],
+  )]
+  , kind: table
+  )
+
+#strong[In a scripted conflict,] Domain scope decides only whether a working fits and what it can affect. The working uses a permitted scripted action and resolves normally (independent or versus); scope doesn't change the Difficulty or add a roll. It adds no status to an ordinary Attack (Core Rules @core-scripting-volleys[§]--@core-actions-effects[]).
 
 === 8.3 Starting Equipment <pb-adept-starting-equipment>
 #strong[Signature focus (choose 1)]
