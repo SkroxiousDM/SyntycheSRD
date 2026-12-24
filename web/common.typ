@@ -57,6 +57,14 @@
   web-box("art-note", [#strong[Art placeholder] \ #brief])
 }
 
+// focus-art-side: the Focus art beside its heading, quote and tags; without
+// `file`, the words and then a small note with the art brief
+#let focus-art-side(brief, body, file: none, width: none) = if file != none {
+  web-box("art-side", [#image("art/" + file, alt: brief) #body])
+} else {
+  [#body #web-box("art-note", [#strong[Art placeholder] \ #brief])]
+}
+
 // ---------------------------------------------------------------- ornaments
 #let diamond(size: none, fill: none) = []
 #let ornament-rule(width: none, color: none) = []
