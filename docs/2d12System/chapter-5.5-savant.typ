@@ -164,3 +164,6 @@ The six options support a polymath, investigator, physician, engineer, establish
 - #strong[Instinct:] "Always take a sample." / "Never trust a source I can't verify."
 
 #strong[Relationships:] Ally --- a former teacher, a librarian, a patient who owes you their life. Rival --- an academic rival, an ex-colleague who stole your work, a cultist who wants your research.
+
+// ART: A magnifying lens held over a cracked, inscribed tablet.
+#art-fill(min: 6cm)[A magnifying lens held over a cracked, inscribed tablet.]
