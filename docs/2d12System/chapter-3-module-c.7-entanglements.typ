@@ -1,3 +1,4 @@
+#import "common.typ": *
 // Included by chapter-3-module-c-truth-driven-sandbox.typ inside its columns block after C.6.
 // C.5 supplies the basic faction-turn procedure; Module E replaces it when enabled.
 
@@ -56,3 +57,6 @@ If Module E is in use, use E.1A instead. Otherwise, build the starting factions 
 8. #strong[Involvement.] Give each PC a reason to step in. When a faction asks for help, it tells its own side and leaves out what it doesn't know.
 
 #strong[The incident is history.] It happened before play starts; it can't later cancel a PC's action, skip a conflict or complete a project. Once play begins, use C.5 or Module E. Campaign Truths still need a major arc.
+
+// ART: A web of string and pinned notes linking faces and places on a wall.
+#art-fill(min: 6cm)[A web of string and pinned notes linking faces and places on a wall.]

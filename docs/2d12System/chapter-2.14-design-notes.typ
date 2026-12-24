@@ -35,3 +35,6 @@
 - #strong[Specialists in scripted conflicts:] if a character has no legal specialist contribution under the action lists, treat it as an action-design question; don't let a Specialisation override the script.
 - #strong[Prepared in Advance] (@core-prepared-advance): watch Tychē use and overlap with the Furcifer's ★ #emph[Flashback].
 - #strong[Playtest flags in the text:] @core-roll status and Condition range; @core-personal-statuses stacking; @core-situational-conditions Condition accumulation; @core-resistance-harm-recovery negative Edge; @core-woe dangerous-circumstance Woe cap; @core-scenery-maneuvers Floor Collapse and Make a Hazard prices; @core-tier-6-scars one Scar per scene; @core-superiority PC/opposition symmetry and Superiority eligibility; @core-scripting-volleys Feint versus Maneuver; @core-compromise four-step compromise; @core-area-effects area effects. These notes don't settle them.
+
+// ART: A cluttered workbench: dice, scraps of paper and a half-built clockwork.
+#art-fill(min: 6cm)[A cluttered workbench: dice, scraps of paper and a half-built clockwork.]

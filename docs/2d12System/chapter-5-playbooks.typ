@@ -130,6 +130,8 @@ Armour that absorbs a tier-4+ hit is #emph[damaged] (−1 Armour) until repaired
   )]
   , kind: table
   )
+// ART: A loaded pack, coiled rope and lantern hanging from a peg.
+#art-fill(min: 6cm)[A loaded pack, coiled rope and lantern hanging from a peg.]
 ]
 #pagebreak()
 #include "chapter-5.3-bellator.typ"

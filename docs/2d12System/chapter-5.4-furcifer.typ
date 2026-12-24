@@ -179,3 +179,5 @@ Both work in any conflict type where the opening helps the approach, such as a p
 
 #strong[Relationships:] Ally --- a fence, a forger, a former mentor. Rival --- an inspector who's close to catching you, a rival thief, the partner who betrayed you.
 
+// ART: A gloved hand easing open a window above a moonlit street.
+#art-fill(min: 6cm)[A gloved hand easing open a window above a moonlit street.]

@@ -164,3 +164,5 @@ The six options support a protector, veteran, enforcer, powerhouse, tactician or
 
 #strong[Relationships:] Ally --- an old comrade-in-arms, a trainer, a medic who's patched you up too often. Rival --- the one who beat you once, a former commander, a rival enforcer.
 
+// ART: A battered shield and notched sword leaning against a gatepost.
+#art-fill(min: 6cm)[A battered shield and notched sword leaning against a gatepost.]

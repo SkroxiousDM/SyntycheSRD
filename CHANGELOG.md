@@ -6,6 +6,14 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Art placeholders in the print edition (2026-12-24)
+
+- Twenty large blank areas in the core book now have a labelled art placeholder: eleven in Core Rules and Optional Modules, one each in Adversaries, Descriptors and the Glossary, and one each in Equipment Rules and the Bellator, Furcifer, Savant, Interlocutor and Explorator equipment pages.
+- Placeholders now print, and each box covers the whole space its picture will fill. `art-fill` in `docs/2d12System/common.typ` changed. The web edition shows each one as a note.
+- Adversaries, §7.15. The war-band leader picture was hidden for lack of room. It now shares a page with the palisade picture.
+- Prompts 43–62 for the new pieces are in `docs/2d12System/art/2d12-art-prompts.md`.
+- No wording or rule changed. The print edition stays at 200 pages.
+
 ### Changed — Four Descriptors on every page (2026-12-24)
 
 - Generic Descriptors, §3. The bullets are slightly closer together, so all 24 Descriptors fit on six pages, four to a page. Weathered no longer sits alone on a seventh.

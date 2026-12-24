@@ -151,7 +151,10 @@ Disposition recovery from 0 isn't allowed in this window. Use the post-repair to
 Each guardian tracks its own use. Failed, tied, trumped or unperformed actions don't qualify. An unused opportunity expires at the end of the volley; an extra volley within the same exchange doesn't refresh it.
 
 Choose Disposition or status repair, not both. Neither repairs the other layer, refills pools, erases Scars, returns a Taken Out participant or affects a protected payment (Core Rules @core-costs-failures-complications). At or above the cap, Disposition repair restores nothing but doesn't reduce any excess.
-
+// Starts a new column, because the text above fills this one. Remove the break if the text grows.
+#colbreak(weak: true)
+// ART: A towering stone guardian fitting its own broken arm back into place.
+#art-fill(min: 6cm)[A towering stone guardian fitting its own broken arm back into place.]
 ]
 
 #include "chapter-adversaries-part-3.typ"

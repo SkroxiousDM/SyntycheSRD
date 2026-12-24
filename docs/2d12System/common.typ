@@ -18,7 +18,7 @@
 //   --input paper=a4             page size (A4 only, the default)
 // Print mode uses a greyscale palette on white paper, drops the dark
 // full-page fills, widens the inside (binding) margin for duplex printing,
-// starts each chapter on a right-hand page and omits art placeholders.
+// starts each chapter on a right-hand page. Art placeholders show in both looks.
 #let print-mode  = sys.inputs.at("print", default: "true") == "true"
 #let print-paper = sys.inputs.at("paper", default: "a4")
 #assert(print-paper == "a4", message: "The print edition is A4 only (paper=a4).")
@@ -70,13 +70,13 @@
 // art-fill(brief, file: none): fills the rest of the current column or page.
 // With `file`, it shows that image from art/ fitted to the full space (also in
 // print mode) and uses `brief` as the alt text. Without `file`, it draws a
-// labelled placeholder box (screen only). It draws nothing when less than `min`
+// labelled placeholder box over the same space, in print mode too. It draws nothing when less than `min`
 // space is left, so a chapter that grows simply loses its art.
-#let art-fill(brief, min: 4.5cm, file: none) = if file == none and print-mode { none } else { block(width: 100%, height: 1fr, above: 1em, below: 0pt,
+#let art-fill(brief, min: 4.5cm, file: none) = block(width: 100%, height: 1fr, above: 1em, below: 0pt,
   layout(size => if size.height < min { none } else if file != none {
     align(center + horizon, image("art/" + file, width: 100%, height: size.height, fit: "contain", alt: _plain-text(brief)))
   } else {
-    rect(width: 100%, height: 50%, radius: 2pt, fill: tint,
+    rect(width: 100%, height: 100%, radius: 2pt, fill: tint,
       stroke: (paint: brass, thickness: 0.8pt, dash: "dashed"),
       align(center + horizon, block(width: 80%, {
         set par(justify: false)
@@ -84,14 +84,14 @@
         v(4pt)
         text(size: 10pt, fill: ash, style: "italic", brief)
       })))
-  })) }
+  }))
 
 // ---------------------------------------------------------------- focus art
 // focus-art-side(brief, file: none, width: 45%)[heading, quote, PC link and tags]:
 // a square image from art/ at the top right of a Focus page, inside the margins, with the
 // body to its left. What follows (the abilities table) runs full width underneath.
 // `brief` is the alt text. Lower `width` if a long Focus spills onto a second page.
-// Without `file`, it draws a square placeholder, in print mode too (unlike art-fill).
+// Without `file`, it draws a square placeholder, in print mode too.
 #let focus-art-side(brief, body, file: none, width: 45%) = {
   grid(columns: (1fr, width), column-gutter: 6mm, align: top,
     body, if file != none {

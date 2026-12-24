@@ -27,6 +27,8 @@ Each entry also has a #strong[hook];: one question to answer at character creati
 
 Every Descriptor works in any genre. Choose one from this chapter or, when playing in a setting, from that setting book's Descriptors.
 
+// ART: A row of worn boots by a door, no two pairs alike.
+#art-fill(min: 6cm)[A row of worn boots by a door, no two pairs alike.]
 == 2. Quick Reference <desc-quick-reference>
 #figure(
   [#table(
