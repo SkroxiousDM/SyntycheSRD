@@ -72,7 +72,7 @@ The character sheet and quick reference sheets follow the same setting, so they 
 
 ### Print edition of the core rulebook
 
-The print edition is greyscale on white paper, with a wide inside margin for duplex printing and each chapter opening on a right-hand page. It leaves out the dark cover and divider fills and the art placeholders, and uses lightened greyscale art. To build it with the greyscale art, as CI does:
+The print edition is greyscale on white paper, with a wide inside margin for duplex printing and each chapter opening on a right-hand page. It leaves out the dark cover and divider fills and uses lightened greyscale art. To build it with the greyscale art, as CI does:
 
 ```sh
 scripts/build-print-pdf.sh a4
