@@ -91,9 +91,8 @@
 // a square image from art/ at the top right of a Focus page, inside the margins, with the
 // body to its left. What follows (the abilities table) runs full width underneath.
 // `brief` is the alt text. Lower `width` if a long Focus spills onto a second page.
-// Without `file`, it draws a square placeholder on screen; in print mode the body
-// takes the full width instead.
-#let focus-art-side(brief, body, file: none, width: 45%) = if file == none and print-mode { body } else {
+// Without `file`, it draws a square placeholder, in print mode too (unlike art-fill).
+#let focus-art-side(brief, body, file: none, width: 45%) = {
   grid(columns: (1fr, width), column-gutter: 6mm, align: top,
     body, if file != none {
       image(art-root + file, width: 100%, alt: _plain-text(brief))
