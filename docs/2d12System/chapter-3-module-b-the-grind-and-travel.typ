@@ -90,3 +90,5 @@ Spot Trouble cancels a prepared encounter, not a resolved action or an ongoing c
 #strong[Prices.] Each role option costs 1 Power; Make Time advances the Journey clock 1 segment per Power. A failed hard stretch ticks the Grind clock twice in total, replacing the normal roll tick.
 // PLAYTEST: 1-Power travel role options and hard-stretch tick total (optional modules pass 1, flag B3).
 ]
+// ART: Small figures carrying a boat over a rocky portage beneath a storm front.
+#art-fill(min: 6cm)[Small figures carrying a boat over a rocky portage beneath a storm front.]
