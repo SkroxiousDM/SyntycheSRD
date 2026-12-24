@@ -1,6 +1,7 @@
 #import "common.typ": *
 #pagebreak() 
 == 4. Stealth & Precision Focuses <foc-stealth-precision-focuses>
+#focus-art-side(file: "09-focuses-stealth_and_precision.jpg")[A cloaked figure flattened against a wall as a lantern passes.][
 === 5. Moves Like a Shadow
 #quote(block: true)[
 Silent, patient, and impossible to pin down.
@@ -18,6 +19,7 @@ Compel: You cling to concealment when helping requires stepping into view.]
 
 #pad(left: 40pt)[Power: Move quietly and conceal evidence of your passage. \
 Compel: Allies or rescuers cannot follow you, or you delay to erase a revealing trace.]
+]
 
 #figure(
   [#table(
@@ -61,9 +63,8 @@ Compel: Allies or rescuers cannot follow you, or you delay to erase a revealing 
   , kind: table
   )
 
-// ART: A cloaked figure flattened against a wall as a lantern passes.
-#art-fill(min: 6cm, file: "09-focuses-stealth_and_precision.jpg")[A cloaked figure flattened against a wall as a lantern passes.]
 #colbreak()
+#focus-art-side(file: "10-focuses-stealth_and_precision.jpg")[An archer drawing breath before a long shot across a valley.][
 === 6. Never Misses
 #quote(block: true)[
 Sniper, archer, gunslinger: steady breath and a sharp eye.
@@ -81,6 +82,7 @@ Compel: You let a fleeting opportunity pass while waiting for a better one.]
 
 #pad(left: 40pt)[Power: Control sightlines and engage threats from range. \
 Compel: You give ground or separate from allies to avoid a close confrontation.]
+]
 
 #figure(
   [#table(
@@ -123,9 +125,8 @@ Compel: You give ground or separate from allies to avoid a close confrontation.]
   , kind: table
   )
 
-// ART: An archer drawing breath before a long shot across a valley.
-#art-fill(min: 6cm, file: "10-focuses-stealth_and_precision.jpg")[An archer drawing breath before a long shot across a valley.]
 #colbreak()
+#focus-art-side(file: "35-focuses-stealth_and_precision.jpg")[Steady hands working a lockpick into an ornate strongbox.][
 === 7. Opens Every Lock
 #quote(block: true)[
 Locks, safes, firewalls, sealed doors: they're puzzles, and you love puzzles.
@@ -143,6 +144,7 @@ Compel: You attempt an unnecessary breach to prove that you can.]
 
 #pad(left: 40pt)[Power: Understand security layouts and anticipate their safeguards. \
 Compel: You assume a system follows a sensible design when its builder did not.]
+]
 
 #figure(
   [#table(
@@ -186,9 +188,8 @@ Compel: You assume a system follows a sensible design when its builder did not.]
   )]
   , kind: table
   )
-// ART: Steady hands working a lockpick into an ornate strongbox.
-#art-fill(min: 6cm, file: "35-focuses-stealth_and_precision.jpg")[Steady hands working a lockpick into an ornate strongbox.]
 #colbreak()
+#focus-art-side(file: "36-focuses-stealth_and_precision.jpg")[A thief slipping out a high window as the door bursts open.][
 === 8. Always Has an Escape Plan
 #quote(block: true)[
 You never walk into a room without knowing how to leave it.
@@ -206,6 +207,7 @@ Compel: You reject an important opportunity because it lacks a secure escape rou
 
 #pad(left: 40pt)[Power: Preserve a fallback, reserve, or hidden resource. \
 Compel: You withhold something needed to make a shared plan succeed.]
+]
 
 #figure(
   [#table(
@@ -247,5 +249,3 @@ Compel: You withhold something needed to make a shared plan succeed.]
   )]
   , kind: table
   )
-// ART: A thief slipping out a high window as the door bursts open.
-#art-fill(min: 6cm, file: "36-focuses-stealth_and_precision.jpg")[A thief slipping out a high window as the door bursts open.]
