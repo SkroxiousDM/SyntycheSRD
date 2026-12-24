@@ -75,4 +75,5 @@ Artifact abilities follow the same conflict limits as Boons. Switching equipment
 
 Ember-Brand only adds #emph[burning] to a status something else inflicts. Its Attack tag doesn't inflict a status, and Disposition loss doesn't become #emph[burning];.
 ]
-  
+// ART: A longsword wreathed in flame, driven point-down into bare rock.
+#art-fill(min: 6cm)[A longsword wreathed in flame, driven point-down into bare rock.]
