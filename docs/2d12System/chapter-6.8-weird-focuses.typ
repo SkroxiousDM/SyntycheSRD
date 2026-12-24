@@ -189,7 +189,7 @@ Define the patron and the bargain's key terms at creation. These tags provide le
   )
 
 #colbreak()
-#focus-art-side[A figure whose shadow is not quite human.][
+#focus-art-side[A figure caught mid-change into a wolf-like beast under a full moon.][
 === 24. Is More Than Human ◈
 #quote(block: true)[
 Mutant, cyborg, half-fae, or carrier of a strange bloodline.
