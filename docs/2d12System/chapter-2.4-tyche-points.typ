@@ -56,4 +56,6 @@ Once per session, you may spend #strong[1 Tychē Point] to establish one plausib
 - #strong[Declaration limits apply.] Like Declare, it can't resolve an action by itself, buy status tiers, Condition ratings or Disposition, change Truths above scene scale, or recalculate Superiority after setup. In scripted conflicts, @core-conflict-limits-reference sets its timing.
     
 Load covers what you brought; contacts cover what you can find now (@core-starting-resources); a flashback covers what you arranged earlier.
+// ART: A ferryman waiting at a dark landing, a coin already in his palm.
+#art-fill(min: 6cm)[A ferryman waiting at a dark landing, a coin already in his palm.]
 ]
