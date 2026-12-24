@@ -1,6 +1,7 @@
 #import "common.typ": *
 #pagebreak() 
 == 5. Knowledge Focuses <foc-knowledge-focuses>
+#focus-art-side(file: "11-focuses-knowledge.jpg")[A workbench crowded with a half-built contraption and scattered tools.][
 === 9. Builds Impossible Things
 #quote(block: true)[
 An artificer, engineer, or inventor who makes what shouldn't work, work.
@@ -18,6 +19,7 @@ Compel: You pursue an expensive or dangerous construction instead of accepting a
 
 #pad(left: 40pt)[Power: Repair, adapt, or refine a device. \
 Compel: You modify something reliable at the wrong moment or refuse to call it finished.]
+]
 
 #figure(
   [#table(
@@ -59,9 +61,8 @@ Compel: You modify something reliable at the wrong moment or refuse to call it f
   , kind: table
   )
 
-// ART: A workbench crowded with a half-built contraption and scattered tools.
-#art-fill(min: 6cm, file: "11-focuses-knowledge.jpg")[A workbench crowded with a half-built contraption and scattered tools.]
 #colbreak()
+#focus-art-side(file: "12-focuses-knowledge.jpg")[A field medic stitching a wound by lamplight.][
 === 10. Heals the Broken
 #quote(block: true)[
 Doctor, field medic, herbalist, or combat surgeon.
@@ -79,6 +80,7 @@ Compel: You help someone whom your allies need you to refuse.]
 
 #pad(left: 40pt)[Power: Make clear treatment decisions and protect someone in your care. \
 Compel: A patient’s needs take priority over the mission or your own safety.]
+]
 
 #figure(
   [#table(
@@ -121,9 +123,8 @@ Compel: A patient’s needs take priority over the mission or your own safety.]
   , kind: table
   )
   
-// ART: A field medic stitching a wound by lamplight.
-#art-fill(min: 6cm, file: "12-focuses-knowledge.jpg")[A field medic stitching a wound by lamplight.]
 #colbreak()
+#focus-art-side(file: "37-focuses-knowledge.jpg")[A detective holding a single clue up to the light.][
 === 11. Solves the Unsolvable
 #quote(block: true)[
 Detective, investigator, or analyst: you follow the thread to the end.
@@ -141,6 +142,7 @@ Compel: You fixate on an inconsistency while a pressing danger develops.]
 
 #pad(left: 40pt)[Power: Pursue difficult evidence and challenge convenient explanations. \
 Compel: You cross a dangerous boundary or expose someone you wanted to protect.]
+]
 
 #figure(
   [#table(
@@ -184,9 +186,8 @@ Compel: You cross a dangerous boundary or expose someone you wanted to protect.]
   , kind: table
   )
 
-// ART: A detective holding a single clue up to the light.
-#art-fill(min: 6cm, file: "37-focuses-knowledge.jpg")[A detective holding a single clue up to the light.]
 #colbreak()
+#focus-art-side(file: "38-focuses-knowledge.jpg")[A scholar brushing dust from a carved tablet in a ruin.][
 === 12. Remembers What Was Forgotten
 #quote(block: true)[
 Historian, archaeologist, or keeper of lost lore.
@@ -204,6 +205,7 @@ Compel: You give an old precedent more weight than present circumstances deserve
 
 #pad(left: 40pt)[Power: Recover, identify, and safeguard endangered knowledge or relics. \
 Compel: You risk people or resources rather than abandon a discovery.]
+]
 
 #figure(
   [#table(
@@ -246,5 +248,3 @@ Compel: You risk people or resources rather than abandon a discovery.]
   )]
   , kind: table
   )
-// ART: A scholar brushing dust from a carved tablet in a ruin.
-#art-fill(min: 6cm, file: "38-focuses-knowledge.jpg")[A scholar brushing dust from a carved tablet in a ruin.]

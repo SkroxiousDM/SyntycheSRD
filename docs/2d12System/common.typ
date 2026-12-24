@@ -86,6 +86,28 @@
       })))
   })) }
 
+// ---------------------------------------------------------------- focus art
+// focus-art-side(brief, file: none, width: 45%)[heading, quote, PC link and tags]:
+// a square image from art/ at the top right of a Focus page, inside the margins, with the
+// body to its left. What follows (the abilities table) runs full width underneath.
+// `brief` is the alt text. Lower `width` if a long Focus spills onto a second page.
+// Without `file`, it draws a square placeholder, in print mode too (unlike art-fill).
+#let focus-art-side(brief, body, file: none, width: 45%) = {
+  grid(columns: (1fr, width), column-gutter: 6mm, align: top,
+    body, if file != none {
+      image(art-root + file, width: 100%, alt: _plain-text(brief))
+    } else {
+      layout(size => rect(width: 100%, height: size.width, radius: 2pt, fill: tint,
+        stroke: (paint: brass, thickness: 0.8pt, dash: "dashed"),
+        align(center + horizon, block(width: 80%, {
+          set par(justify: false)
+          text(font: display-font, size: 8pt, fill: dust, tracking: 0.3em, weight: 700)[ART PLACEHOLDER]
+          v(4pt)
+          text(size: 10pt, fill: ash, style: "italic", brief)
+        }))))
+    })
+}
+
 // ---------------------------------------------------------------- ornaments
 #let diamond(size: 5pt, fill: brass) = box(baseline: -0.15em,
   polygon(fill: fill, (0pt, size/2), (size/2, 0pt), (size, size/2), (size/2, size)))

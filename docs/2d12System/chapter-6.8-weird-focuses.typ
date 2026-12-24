@@ -1,6 +1,7 @@
 #import "common.typ": *
 #pagebreak() 
 == 8. Weird Focuses ◈ <foc-weird-focuses>
+#focus-art-side(file: "17-focuses-weird.jpg")[A hunter with a lantern stepping into a cellar full of eyes.][
 === 21. Hunts the Things in the Dark ◈
 #quote(block: true)[
 Monster-hunter, exorcist, or investigator of the strange.
@@ -18,6 +19,7 @@ Compel: You approach something dangerous to learn more or test a theory.]
 
 #pad(left: 40pt)[Power: Recognise signs of your quarry and draw resolve from your purpose. \
 Compel: The hunt intrudes on a safe place, relationship, or unrelated obligation.]
+]
 
 #figure(
   [#table(
@@ -61,9 +63,8 @@ Compel: The hunt intrudes on a safe place, relationship, or unrelated obligation
   , kind: table
   )
 
-// ART: A hunter with a lantern stepping into a cellar full of eyes.
-#art-fill(min: 6cm, file: "17-focuses-weird.jpg")[A hunter with a lantern stepping into a cellar full of eyes.]
 #colbreak()
+#focus-art-side(file: "18-focuses-weird.jpg")[A figure half-stepping through a shimmering veil between worlds.][
 === 22. Walks Between Worlds ◈
 #quote(block: true)[
 Touched by the spirit world, the Otherworld, or the deep net.
@@ -81,6 +82,7 @@ Compel: Otherworldly concerns distract you or make ordinary life difficult.]
 
 #pad(left: 40pt)[Power: Establish recognition and relationships with otherworldly beings. \
 Compel: A being recognises you when you would rather remain unknown or calls upon that relationship.]
+]
 
 #figure(
   [#table(
@@ -122,9 +124,8 @@ Compel: A being recognises you when you would rather remain unknown or calls upo
   , kind: table
   )
   
-// ART: A figure half-stepping through a shimmering veil between worlds.
-#art-fill(min: 6cm, file: "18-focuses-weird.jpg")[A figure half-stepping through a shimmering veil between worlds.]
 #colbreak()
+#focus-art-side[A deal-maker clasping hands with something old and unseen.][
 === 23. Made a Bargain With Something Old ◈
 #quote(block: true)[
 Warlock, cursed heir, or desperate deal-maker. You have power, and a debt.
@@ -144,6 +145,7 @@ Compel: Your patron intervenes to protect its investment rather than your wishes
 Compel: A condition, prohibition, or payment becomes inconveniently relevant.]
 
 Define the patron and the bargain's key terms at creation. These tags provide leverage and complications; they do not introduce unspecified powers or retroactively invent contractual protections.
+]
 
 #figure(
   [#table(
@@ -187,6 +189,7 @@ Define the patron and the bargain's key terms at creation. These tags provide le
   )
 
 #colbreak()
+#focus-art-side[A figure caught mid-change into a wolf-like beast under a full moon.][
 === 24. Is More Than Human ◈
 #quote(block: true)[
 Mutant, cyborg, half-fae, or carrier of a strange bloodline.
@@ -206,6 +209,7 @@ Compel: That same trait exposes your nature or creates a concrete physical or so
 Compel: An established need, reaction, or incompatibility conflicts with ordinary expectations.]
 
 Define the trait and unusual nature at creation. Both helpful uses and complications must follow from those established features; the tags grant no capabilities beyond the Focus and its abilities.
+]
 
 #figure(
   [#table(

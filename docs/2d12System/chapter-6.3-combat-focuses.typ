@@ -2,6 +2,7 @@
   
 #pagebreak()
 == 3. Combat Focuses <foc-combat-focuses>
+#focus-art-side(file: "07-focuses-combat.jpg")[A veteran dragging a wounded comrade out of the line of fire.][
 === 1. Never Leaves Anyone Behind
 #quote(block: true)[
 Loyal to a fault. You go back for the fallen, every time.
@@ -16,8 +17,9 @@ Loyal to a fault. You go back for the fallen, every time.
 
   #h(20pt)#emph[Their Safety Is My Responsibility]
 
-    #h(40pt)Power: Anticipate threats to others and coordinate their protection. \
-    #h(40pt)Compel: You take control of someone’s safety against their wishes or accept too much risk yourself.
+    #pad(left: 40pt)[Power: Anticipate threats to others and coordinate their protection. \
+    Compel: You take control of someone’s safety against their wishes or accept too much risk yourself.]
+]
 
 #figure(
   [#table(
@@ -59,9 +61,8 @@ Loyal to a fault. You go back for the fallen, every time.
   )]
   , kind: table
   )
-// ART: A veteran dragging a wounded comrade out of the line of fire.
-#art-fill(min: 6cm, file: "07-focuses-combat.jpg")[A veteran dragging a wounded comrade out of the line of fire.]
 #colbreak()
+#focus-art-side(file: "08-focuses-combat.jpg")[A captain at the front of a charge, banner raised.][
 === 2. Leads From the Front
 #quote(block: true)[
 Captain, chief, or sergeant: people follow you.
@@ -79,6 +80,7 @@ Captain, chief, or sergeant: people follow you.
 
     #pad(left: 40pt)[Power: Rally followers and steady a wavering group. \
     Compel: You conceal your doubts or accept a challenge to preserve their faith in you.]
+]
 
 #figure(
   [#table(
@@ -120,9 +122,8 @@ Captain, chief, or sergeant: people follow you.
   , kind: table
   )
 
-// ART: A captain at the front of a charge, banner raised.
-#art-fill(min: 6cm, file: "08-focuses-combat.jpg")[A captain at the front of a charge, banner raised.]
 #colbreak()
+#focus-art-side(file: "33-focuses-combat.jpg")[A fighter mid-drill with one well-worn weapon.][
 === 3. Masters a Weapon
 #quote(block: true)[
 Years of drill with one weapon: a blade, a rifle, a staff, bare fists.
@@ -140,6 +141,7 @@ Years of drill with one weapon: a blade, a rifle, a staff, bare fists.
 
     #pad(left: 40pt)[Power: React through disciplined, deeply practised technique. \
     Compel: An opponent exploits your habits, or an unconventional situation defeats your routine.]
+]
 
 #figure(
   [#table(
@@ -181,9 +183,8 @@ Years of drill with one weapon: a blade, a rifle, a staff, bare fists.
   , kind: table
   )
 
-// ART: A fighter mid-drill with one well-worn weapon.
-#art-fill(min: 6cm, file: "33-focuses-combat.jpg")[A fighter mid-drill with one well-worn weapon.]
 #colbreak()
+#focus-art-side(file: "34-focuses-combat.jpg")[A brawler flinging sand into an opponent's eyes.][
 === 4. Fights Dirty
 #quote(block: true)[
 Honour is for people who can afford to lose.
@@ -201,6 +202,7 @@ Honour is for people who can afford to lose.
 
     #pad(left: 40pt)[Power: Exploit distraction, injury, pride, or poor positioning. \
     Compel: You take a tempting cheap shot that exposes you or escalates the conflict.]
+]
 
 #figure(
   [#table(
@@ -241,5 +243,3 @@ Honour is for people who can afford to lose.
   )]
   , kind: table
   )
-// ART: A brawler flinging sand into an opponent's eyes.
-#art-fill(min: 6cm, file: "34-focuses-combat.jpg")[A brawler flinging sand into an opponent's eyes.]

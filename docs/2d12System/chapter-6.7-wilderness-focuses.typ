@@ -1,6 +1,7 @@
 #import "common.typ": *
 #pagebreak() 
 == 7. Wilderness & Travel Focuses <foc-wilderness-travel-focuses>
+#focus-art-side(file: "15-focuses-wilderness.jpg")[A musher and dog team racing across a frozen lake.][
 === 17. Runs With the Pack
 #quote(block: true)[
 Beast handler, rider, falconer, or dog-musher.
@@ -18,6 +19,7 @@ Compel: You misread a human relationship through the expectations of pack behavi
 
 #pad(left: 40pt)[Power: Calm, motivate, and care for animals bonded to you. \
 Compel: You refuse to leave an animal behind or accept its mistreatment.]
+]
 
 #figure(
   [#table(
@@ -60,9 +62,8 @@ Compel: You refuse to leave an animal behind or accept its mistreatment.]
   , kind: table
   )
 
-// ART: A musher and dog team racing across a frozen lake.
-#art-fill(min: 6cm, file: "15-focuses-wilderness.jpg")[A musher and dog team racing across a frozen lake.]
 #colbreak()
+#focus-art-side(file: "16-focuses-wilderness.jpg")[A surveyor sketching a map at the edge of a blank coastline.][
 === 18. Charts the Unknown
 #quote(block: true)[
 Explorer, navigator, or surveyor drawn to the blank parts of the map.
@@ -80,6 +81,7 @@ Compel: You divert toward an unexplored place despite the expedition’s priorit
 
 #pad(left: 40pt)[Power: Survey terrain and build an accurate picture of an area. \
 Compel: You linger to complete a survey when the group needs to move.]
+]
 
 #figure(
   [#table(
@@ -121,9 +123,8 @@ Compel: You linger to complete a survey when the group needs to move.]
   , kind: table
   )
   
-// ART: A surveyor sketching a map at the edge of a blank coastline.
-#art-fill(min: 6cm, file: "16-focuses-wilderness.jpg")[A surveyor sketching a map at the edge of a blank coastline.]
 #colbreak()
+#focus-art-side(file: "41-focuses-wilderness.jpg")[A forager kneeling by a fire with a basket of roots and berries.][
 === 19. Lives Off the Land
 Requires Module B. This Focus uses the Grind, hardships, and Supplies throughout and is unavailable when that module is not used.
 
@@ -143,6 +144,7 @@ Compel: You carry unnecessary salvage or spend precious time recovering it.]
 
 #pad(left: 40pt)[Power: Find food, shelter, and useful natural materials. \
 Compel: You reject outside supplies or assistance that would make the journey safer.]
+]
 
 #figure(
   [#table(
@@ -185,9 +187,8 @@ Compel: You reject outside supplies or assistance that would make the journey sa
   , kind: table
   )
 
-// ART: A forager kneeling by a fire with a basket of roots and berries.
-#art-fill(min: 6cm, file: "41-focuses-wilderness.jpg")[A forager kneeling by a fire with a basket of roots and berries.]
 #colbreak()
+#focus-art-side(file: "42-focuses-wilderness.jpg")[A battered wagon skidding around a mountain bend.][
 === 20. Was Born Behind the Wheel
 #quote(block: true)[
 Driver, pilot, sailor, or rider: you and your vehicle are one.
@@ -205,6 +206,7 @@ Compel: You refuse to abandon it or entrust it to someone else.]
 
 #pad(left: 40pt)[Power: Stay composed during a high-speed manoeuvre or pursuit. \
 Compel: You accelerate when caution or stopping would be wiser.]
+]
 
 #figure(
   [#table(
@@ -245,5 +247,3 @@ Compel: You accelerate when caution or stopping would be wiser.]
   )]
   , kind: table
   )
-// ART: A battered wagon skidding around a mountain bend.
-#art-fill(min: 6cm, file: "42-focuses-wilderness.jpg")[A battered wagon skidding around a mountain bend.]
