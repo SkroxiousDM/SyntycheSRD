@@ -195,6 +195,6 @@ A spell above Hard 18 can't be a Blessing, but holding Favour still removes its 
 - Whether a downtime endeavour, such as tending a shrine, can also earn Favour.
 - Whether a table should cap how many Blessings a caster can have per session.
 - Whether a patron's tag counts toward the tag cap. This draft treats it as additional, like the corruption tag.
-
+#colbreak()
 #strong[Sources.] Module G adapts the Element, Art and Conduit structure and the list of dangers from #link("https://levikornelsen.itch.io/witchery")[Witchery: A System of Magic for Tabletop Roleplaying]."Some text is from Witchery by Levi Kornelsen; used with permission." G.8's Vow and G.10 adapt the ideas of the Cultist's Favour in #emph[Tales of Argosa] (Pickpocket Press) and of temple vows in #emph[Witches of the Wenderweald] (Odinson Games).
 ]

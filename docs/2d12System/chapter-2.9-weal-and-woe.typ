@@ -69,7 +69,7 @@
 === 9.3 Escalation <core-escalation>
 Some acts and items make a situation more dangerous just by being there. They carry the #strong[Escalation] tag. It supplies no Power and doesn't count toward the tag cap.
 
-- #strong[Escalation items.] Openly carrying an Escalation item into a scene gives the GM #strong[+1 Woe], once per item per scene. An item hidden before the scene starts doesn't count until it's drawn.
+- #strong[Escalation items.] Openly carrying an Escalation item into a scene gives the GM #strong[+1 Woe], once per item per scene. An item hidden before the scene starts doesn't count until it's drawn. #colbreak()
 - #strong[Escalation actions.] Declaring an Escalation action (reading a forbidden text, waking a dead
 machine, breaking a sacred taboo) gives the GM #strong[+1 Woe] before any roll.
 - #strong[Keep it rare.] A playbook's starting kit should hold no more than one or two Escalation items. Settings list their own.

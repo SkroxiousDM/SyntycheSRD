@@ -104,7 +104,7 @@ Scene types: *Introduction*, *Core* (holds core clues), *Alternate* (another rou
 
 - *Cover the skills.* Build an Investigator Matrix, a table of the party's skills against the case's scenes. Give each PC a scene where their skills matter most.
 - *Be generous.* Give information freely. Let players chase red herrings. Give minor NPCs a past and a want.
-- *Core clues lead to the end, not through it.* Following them only gets the party to the last scene. Insight and good reasoning decide whether they arrive prepared.
+- *Core clues lead to the end, not through it.* Following them only gets the party to the last scene. Insight and good reasoning decide whether they arrive prepared.#colbreak()
 - *Listen and improvise.* When players theorise, borrow their best ideas, provided they do not contradict a core clue or the Truth.
 - *Share the world.* A good Insight lets the player describe the contact, the rumour or the detail, within the Truths already established.
 - *Prompt early.* For the first session or two, remind players what their skills can do.
@@ -120,7 +120,7 @@ Oracles, divinations, scrying, speaking to the dead and similar methods are tool
   *Boosted skill:* Buy with it → regain 1 point after payment. \
   *Case clock:* 6 segments; tick on noise or delay, including a Probe complication that costs time or makes noise. \
   *Danger:* a separate scene, not an automatic resource reset; clues never depend on winning.
-]
+]]
 // ART: An investigator's wall of pinned notes and string converging on one name.
 #art-fill(min: 6cm, file: "25-module_f-inquiry.jpg")[An investigator's wall of pinned notes and string converging on one name.]
-]
+#pagebreak()

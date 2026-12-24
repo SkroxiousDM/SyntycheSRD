@@ -198,6 +198,5 @@ If the association undertakes an additional urgent funding action that turn, Tre
   [What is owed?], [A written favour or obligation with scope, limits, and settlement.],
   [What causes collapse?], [Permanent Cohesion 0 opens a Fracture crisis, not instant disappearance.],
 )
-#colbreak()
 For a faction record, copy E.1 and leave space for five ratings, five Strain marks, Standing, personal exceptions, one project clock, and outstanding promises. Keep rating explanations concrete and show the players changes their characters can observe.
 

@@ -1,5 +1,5 @@
 #import "common.typ": *
-
+#pagebreak()
 == Module D --- Downtime
 #columns(2, gutter: 4mm)[ 
 Downtime is the stretch between expeditions when the party is safe enough to recover, prepare, build and answer to the people around them. It has three equal jobs: #strong[recover and prepare] (treat injuries, restore tags, restock), #strong[make and grow] (craft, research, adapt to loss) and #strong[connect] (tend allies, settle obligations, push on the wider world). Module D adds #strong[no new currency]. It runs on Checks, Power, clocks and Woe, all of which already exist.
@@ -55,12 +55,12 @@ For an unlisted activity, the GM names a skill, a Light or Strenuous tag and the
 
 - #strong[Recuperate] counts as appropriate care (Core Rules @core-treatment-healing) but doesn't change treatment limits: at most 1 tier per lasting injury, then #emph[treated] until a healing interval removes a tier. It restores #strong[one] burned tag (Core Rules @core-tags). It can't remove a Scar, refill pools or clear an affliction beyond what its source allows, and it doesn't return a Taken Out participant to a conflict (Core Rules @core-being-taken-out).
 - #strong[Prepare] can supply Superiority (Core Rules @core-superiority) only against #strong[named opposition declared beforehand], only one category per stay, and only if the preparation is concrete. The cap of 3 per conflict still applies, and one preparation can't be renamed into several categories.
-
+#colbreak()
 === D.5 Projects <mod-projects>
   A #strong[project] is any goal too big for one endeavour. Use an #strong[8- or 12-segment clock] (16 for a Region Truth, C.6) (Core Rules @core-progress-clocks), ticked by Advance. Each roll toward it costs 1 Check.
 
 #figure( [#table( columns: (62%, 10%, 28%), align: (auto,auto,auto,), table.header([Project], [Size], [Notes],), table.hline(), [Crafting a notable item, restoring a workshop], [8], [Needs access and materials], [Restoring a depleted artifact (A.2)], [8], [Needs fitting tools], [Adapting to permanent harm (Core Rules @core-permanent-harm): prosthesis, retraining, workaround], [8], [Does not remove a Scar], [Changing a Scar (Core Rules @core-tier-6-scars)], [12], [Completing the clock counts as the milestone], [Changing a site (C.6)], [12], [A Site Truth], [Changing a region (C.6)], [16], [A Region Truth], )] , kind: table )
-
+#colbreak()
 // PLAYTEST: clock stages renamed from milestones (M1)
 - #strong[Clock stages.] For long projects, the GM names 2--3 clock stages along the clock, such as #emph[secure the premises];, #emph[obtain equipment];, #emph[complete the work];.
 - #strong[Minimum time.] A project cannot finish faster than the fiction allows, whatever the Checks.
@@ -69,11 +69,12 @@ For an unlisted activity, the GM names a skill, a Light or Strenuous tag and the
 
 === D.6 Between-Adventure Events <mod-between-adventure-events>
   Roll d12 once at the start of an ordinary stay, #strong[before] endeavours are declared, or choose a result that fits the fiction. In an Extended stay, roll again every second interval after the first. An event should offer a choice, not remove the stay.
-
+]
 // ART: A messenger arriving at a frontier inn, a sealed letter held high.
 #art-fill(min: 6cm,file: "24-module_d-downtime.jpg")[A messenger arriving at a frontier inn, a sealed letter held high.]
-#figure( [#table( columns: (9%, 16%, 24%, 33%, 18%), align: (auto,auto,auto,auto,auto,), table.header([d12], [Family], [What changed], [Offer], [If ignored],), table.hline(), [1--2], [#strong[Quiet];], [Nothing disturbs the party], [Plans proceed], [---], [3], [#strong[Oppor-tunity];], [A specialist passes through], [One endeavour gets −1 step Difficulty (#emph[Expert Help];)], [They leave], [4], [#strong[Oppor-tunity];], [A bargain on supplies], [Routine provisioning ticks no Upkeep], [The chance passes], [5], [#strong[Relation-ship];], [An ally is in trouble], [A shared endeavour helps them; create a favour Truth], [Their clock ticks], [6], [#strong[Relation-ship];], [A rival or old acquaintance arrives], [Compel a tag or Belief; Connect or Intimidate to change the relationship], [They act against the party], [7], [#strong[Obli-gation];], [A past promise comes due], [1 Check discharges it if it is within the agreed terms (E.7). Refusing it follows E.7 (one Standing).], [The creditor presses the claim], [8], [#strong[Obli-gation];], [Costs rise], [+1 Upkeep tick; Sustain is −1 step this stay], [Debt grows], [9], [#strong[Settle-ment];], [A service is short-handed], [Situational Condition #emph[short-handed 2];: hinders Recuperate and Make], [Services stay limited], [10], [#strong[Settle-ment];], [A dispute, festival or quarantine], [Connect gets −1 step; arrival or departure may be restricted], [The mood hardens], [#box[11--12]], [#strong[Conse-quence];], [A faction's plan shows], [Reveal the result of that faction's latest declared project action (E.10). This is not an extra tick.], [It is harder to answer next stay], )] , kind: table )
-
+#pagebreak()
+#figure( [#table( columns: (6%, 14%, 20%, 39%, 18%), align: (auto,auto,auto,auto,auto,), table.header([d12], [Family], [What changed], [Offer], [If ignored],), table.hline(), [1--2], [#strong[Quiet];], [Nothing disturbs the party], [Plans proceed], [---], [3], [#strong[Opportunity];], [A specialist passes through], [One endeavour gets −1 step Difficulty (#emph[Expert Help];)], [They leave], [4], [#strong[Opportunity];], [A bargain on supplies], [Routine provisioning ticks no Upkeep], [The chance passes], [5], [#strong[Relationship];], [An ally is in trouble], [A shared endeavour helps them; create a favour Truth], [Their clock ticks], [6], [#strong[Relationship];], [A rival or old acquaintance arrives], [Compel a tag or Belief; Connect or Intimidate to change the relationship], [They act against the party], [7], [#strong[Obligation];], [A past promise comes due], [1 Check discharges it if it is within the agreed terms (E.7). Refusing it follows E.7 (one Standing).], [The creditor presses the claim], [8], [#strong[Obligation];], [Costs rise], [+1 Upkeep tick; Sustain is −1 step this stay], [Debt grows], [9], [#strong[Settlement];], [A service is short-handed], [Situational Condition #emph[short-handed 2];: hinders Recuperate and Make], [Services stay limited], [10], [#strong[Settlement];], [A dispute, festival or quarantine], [Connect gets −1 step; arrival or departure may be restricted], [The mood hardens], [#box[11--12]], [#strong[Consequence];], [A faction's plan shows], [Reveal the result of that faction's latest declared project action (E.10). This is not an extra tick.], [It is harder to answer next stay], )] , kind: table )
+#columns(2, gutter: 4mm)[ 
 === D.7 Reputation in Downtime <mod-reputation-downtime>
 Downtime does not create reputation by itself. Distinguish the following:
 

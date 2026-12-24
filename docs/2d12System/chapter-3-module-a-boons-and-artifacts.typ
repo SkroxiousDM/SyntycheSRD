@@ -47,11 +47,13 @@ Boons are frequent, disposable power-ups that encourage players to use them rath
 #strong[Healing.] Restore on a Boon follows the normal limit for lasting injuries: treatment removes at most 1 tier, unless the item says otherwise (Core Rules @core-treatment-healing). Restoring Sōma or Pneuma doesn't clear statuses, refund injury trades, erase Scars or return a Taken Out ally to the conflict (Core Rules @core-being-taken-out).
 
 #strong[Area.] Words like grenade or blast don't create an area effect by themselves. An item with an explicit area effect uses Core Rules @core-area-effects.
-
+#colbreak()
 #strong[Boon format:]
 
 #quote(block: true)[
-#strong[Flashbang] (Tier 3) --- #emph[Effects:] Attack (#emph[dazed]), Weaken. #emph[Form:] palm-sized canister. #strong[Draught of Iron Skin] (Tier 2) --- #emph[Effects:] Enhance (#emph[armoured]), Restore. Lasts one scene.
+#strong[Flashbang] (Tier 3) --- #emph[Effects:] Attack (#emph[dazed]), Weaken. #emph[Form:] palm-sized canister.
+  
+#strong[Draught of Iron Skin] (Tier 2) --- #emph[Effects:] Enhance (#emph[armoured]), Restore. Lasts one scene.
 ]
 
 A complete entry also states its action or trigger, targets, duration, removal conditions and any area or conflict exceptions.
@@ -59,7 +61,7 @@ A complete entry also states its action or trigger, targets, duration, removal c
 === A.2 Artifacts <mod-artifacts>
 - #strong[What they are:] reusable items of real power --- a flaming sword, a psychic amplifier, a starship's AI core.
 - #strong[Tags:] an artifact has 1--2 tags (counting toward the +2 Tag Power cap) and usually a special ability. Its item tag and conflict gear tag don't both count for the same benefit on one roll (Core Rules @core-conflict-gear-assets).
-- #strong[Depletion:] each artifact has a depletion rating, e.g. #strong[1 in d12];. After each use, roll d12; on that number or lower, it is #strong[depleted] (broken, drained, or needs a downtime clock to restore).
+- #strong[Depletion:] each artifact has a depletion rating, e.g. #strong[1 in d12];. After each use, roll d12; on that number or lower, it is #strong[depleted] (broken, drained, or needs a downtime clock to restore).#colbreak()
 - #strong[Attunement:] powerful artifacts (marked ★) must be attuned and #strong[cost 1 Refresh] while attuned (Core Rules @core-refresh). A PC can attune to a maximum of 2 artifacts.
 - #strong[Artifact quirks:] each artifact has a quirk tag that is usually compelled for Tychē Points (#emph[thirsts for blood];, #emph[talks too much];, #emph[draws the Hunters];).
 

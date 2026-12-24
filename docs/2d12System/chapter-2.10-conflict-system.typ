@@ -99,7 +99,7 @@ Setup defeat inflicts no injury, pool loss or Taken Out by itself, and doesn't s
 // PLAYTEST: retain the existing PC/opposition symmetry and eligibility flag.
 
 ==== Preparation and Other Benefits
-An asset may retain its normal benefits while also contributing to Superiority. A map might justify preparation and later help an action. These benefits perform different jobs:
+An asset may retain its normal benefits while also contributing to Superiority. A map might justify preparation and later help an action. These benefits perform different jobs: #colbreak()
 - Superiority represents preparation at setup.
 - An action tag supplies Power to a particular action.
 - A Situational Condition modifies relevant rolls; a Truth establishes what is possible.
@@ -163,10 +163,10 @@ In short: Feint beats Defend and loses to Attack; two Attacks, two Defends or tw
 
 ==== Independent Tests
 Roll against Standard 15, adjusted by explicit difficulty modifiers such as adversary Guard; statuses and Situational Conditions modify the roll (@core-roll), and Truths decide what is possible (@core-truths). Tags add nothing to the roll. Classify each action's outcome and Power separately under @core-outcomes, and don't compare the actors' totals. A failed action generates no Power. Complete both independent actions before checking defeat or mutual defeat.
-   
+  #colbreak() 
 ==== Versus Tests
 Both actors roll, retaining their Complication die and highest other action die (@core-roll). Compare final totals. The higher total wins and generates its Tag Power + 1 Power, plus 1 for every full 3 points of margin. The loser generates no Power, including Tag Power.
-#colbreak()
+
 Each actor's own retained faces classify their outcome (@core-outcomes). The winner's Critical Success adds +1 Power. Matching dice never override a higher opposing total.
 Winning prevents the opposing action's normal effect, even if all Power funds permitted supplementary Effects rather than loss or recovery. Cancelling or reducing the loser's complication doesn't turn their action into a success or prevent the winner's purchased Effects.
 

@@ -56,7 +56,7 @@ When the owner obeys a command unrelated to the sentence, it adds a limitation, 
 - Later commands must fit the new sentence to count as related.
 - The GM plays the owner to match the new sentence.
 - Sharpening is a GM change. Weal and Woe can't buy it (@core-weal).
-
+#colbreak()
 === H.6 Example <mod-tn-example>
 #emph[Wording example, not a new rule.]
 

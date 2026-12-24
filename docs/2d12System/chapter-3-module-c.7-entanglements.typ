@@ -47,7 +47,6 @@ If Module E is in use, use E.1A instead. Otherwise, build the starting factions 
 3. #strong[Cluster.] Keep about #strong[four] factions whose aims collide. You can add one with no line to a PC, such as the town watch or a landowner.
 4. #strong[Sheet.] For each faction write:
 - #strong[Has]: its best-known asset and a quieter one, each written as an #strong[asset tag] (#emph[toll-barge fleet], #emph[the magistrate's ear]). Together they set its #strong[rating]: +1 limited, +2 established, +3 strong, +4 exceptional. On a World Turn each relevant asset tag supplies +1 Power (C.5).
-#colbreak()
 - #strong[Wants]: its current project, with a clock sized by the change it makes (12 for a Site Truth, 16 for a Region Truth; C.6) and the #strong[result Truth] it creates or changes when the clock fills.
 - #strong[Link]: how it connects to the PCs.
 - #strong[Relations]: allied or hostile toward each other faction. Where it matters, write the relation as a Truth (Core Rules @core-truths).

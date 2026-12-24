@@ -87,7 +87,7 @@ A #strong[Situational Condition] is an external circumstance that helps or hinde
 
 === 5.3 Example Statuses and Conditions <core-example-statuses-conditions>
 The following names are examples, not a closed list. When recording one, give a personal status a signed value and tier, or a Situational Condition a rating, along with a specific scope and removal condition (@core-personal-statuses, @core-situational-conditions). Use a more precise name whenever it makes the effect clearer. These examples grant no new permission to purchase or inflict anything; normal Effect costs and conflict permissions still apply.
-]
+
 #table(
   columns: (22%, 78%),
   table.header([Helpful status], [Typical scope]),
@@ -119,7 +119,7 @@ The following names are examples, not a closed list. When recording one, give a 
   [Concealed], [Helps hiding or moving unseen through smoke, darkness or cover.],
   [Obstructed], [Hinders movement or sight through terrain, weather, smoke or darkness.],
 )
-#columns(2, gutter: 6mm)[
+
 #strong[Make the scope specific.] Prepared and Supported need an established basis: name the plan, information, allies, or backing involved. Trusted and Discredited apply to a named audience and subject, not everyone or every interaction. They are not universal reputation scores and do not automatically decide what another character believes. #emph[Exhausted] should identify the depleted capacity rather than penalise everything.
 
 #block(sticky: true)[#strong[Recording examples.]]
