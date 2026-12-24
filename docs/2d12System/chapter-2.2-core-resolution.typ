@@ -271,8 +271,8 @@ A face change belongs only to its roll. Keeping that roll preserves the change; 
 Costs remain spent even if a later manipulation replaces the affected roll or removes its benefit. A generic action reroll leaves the separate Risk die unchanged unless a rule explicitly permits rerolling it; the original Risk result remains. Invoke is such a rule: it rerolls any Risk die, and the new result replaces the old (@core-tyche-points).
 
 #emph[Example:] change a retained die, then use an ability offering a reroll and a choice of which complete roll to keep. Choose between the modified original roll and the reroll before using another manipulation ability. Keeping the original preserves its face change; keeping the reroll loses it. Further manipulation requires another eligible use and its normal cost.
-
+  ]
 // ART: A climber on a fraying rope bridge, one odd-coloured die tumbling into the gorge below.
 #art-fill(min: 6cm, file: "01-core_rules-resolution.jpg")[A climber on a fraying rope bridge, one odd-coloured die tumbling into the gorge below.]
-
-  ]
+#pagebreak()
+  

@@ -180,7 +180,7 @@ This is pricing guidance, not an unrestricted spend menu. Write a Special's trig
   table.header([Party size], [2], [3], [4], [5]),
   [Legacy P], [10], [11], [12], [13],
 ))
-#colbreak()
+
 - #strong[Mix at least two Roles.] A Controller with a Skirmisher pack and a Minor Brute gives players script decisions.
 - #strong[Keep actors to party size + 1 or fewer.] Put extra bodies into minion groups.
 - #strong[Count Woe separately.] Session Woe (2 per PC) plus any setting-provided introduction Woe can stack fast. If the encounter already carries introduction Woe, treat Hard as Standard plus Woe.

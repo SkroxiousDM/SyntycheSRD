@@ -27,7 +27,7 @@
 Each Focus grants both listed tags. Neither is a separate weakness: each can supply Power when it helps your action or be compelled when the same trait creates a meaningful complication (Core Rules @core-tags, @core-tyche-points). Both uses must follow naturally from the tag's wording and the established fiction. These two tags, your two Descriptor tags and your two chosen Playbook tags form your six starting identity tags; tags granted separately by abilities or equipment remain additional.
 
 - #strong[The other option:] once you've reached a tier, you may take its unchosen option later as a normal Advance.
-- #strong[★ Major:] costs 1 extra Refresh when taken (Generic Playbooks @pb-ability-notation). Every Focus has exactly one ★ option, always at Tier 3, so you can always choose a path that keeps your Refresh.
+- #strong[★ Major:] costs 1 extra Refresh when taken (Generic Playbooks @pb-ability-notation). Every Focus has exactly one ★ option, always at Tier 3, so you can always choose a path that keeps your Refresh. 
 - #strong[Any playbook can take any Focus.] The "Suits" line is a suggestion.
 - #strong[Changing Focus:] at a major milestone, with GM approval, you can swap your Focus. You keep Tier 1 of the new one and rebuy higher tiers with Advances.
 
@@ -37,9 +37,7 @@ Focuses marked #strong[◈ Weird] assume the supernatural, impossible technology
 #strong[Module requirements and benefits.] "Requires Module X" means the ability is unavailable without that module. "With Module X" introduces an additional benefit or procedure; the rest of the ability works without that module.
 
 The generic Focuses are usable with the core rules except #strong[Lives Off the Land], which requires Module B. Module benefits do not grant additional actions or waive costs unless they explicitly say so.
-// ART: A surgeon's kit unrolled on a field table beside a lantern.
-#art-fill(min: 6cm, file: "05-focuses-intro.jpg")[A surgeon's kit unrolled on a field table beside a lantern.]
-#colbreak()
+  
 === 1.3 Ability Limits <foc-ability-limits>
 Focus abilities use the same four fields (Trigger, Cost, Benefit, Limit) and follow the #strong[Ability limits] in Generic Playbooks @pb-ability-notation (free costs, no extra turns, separate bonuses, protected payments). In addition, so the entries don't repeat them:
 - Free bonus dice still count toward the #strong[+2 bonus die maximum];.
@@ -50,7 +48,9 @@ Focus abilities use the same four fields (Trigger, Cost, Benefit, Limit) and fol
 - #strong[Crews, packs and allies] that act in a conflict are one participant in your side's script and rotation, with no Disposition track or injury trade of their own. Free Help waives only the pool-point cost.
 - #strong[Healing] treats existing statuses. Unless an ability explicitly states otherwise, it follows the ordinary treatment limits and does not erase Scars (Core Rules @core-treatment-healing). Healing does not restore Disposition or refresh an injury trade, and a Taken Out ally returns to an ongoing conflict only when an ability says so (Core Rules @core-being-taken-out).
 ]
-  
+// ART: A surgeon's kit unrolled on a field table beside a lantern.
+#art-fill(min: 6cm, file: "05-focuses-intro.jpg")[A surgeon's kit unrolled on a field table beside a lantern.]
+#pagebreak()  
 == 2. Quick Reference <foc-quick-reference>
 #figure(
   [#table(

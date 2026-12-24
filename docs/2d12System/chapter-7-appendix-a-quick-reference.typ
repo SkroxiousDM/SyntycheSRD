@@ -142,7 +142,7 @@ Pool recovery and status healing do not restore Disposition, refresh injury trad
 Life-threatening tier-6 harm with lethal stakes can start a 3-segment _Dying_ clock. Medicine vs. Hard 18 stabilises. Explicit creature breaking-point rules replace generic outcomes only where stated.
 
 #emph[Core Rules @core-effects[§§]–@core-rest-recovery[]; currencies in @core-core-resolution[§§]–@core-tyche-points[] and @core-weal-woe.]
-#colbreak()
+
 == 3. Run a Conflict <qr-run-conflict>
 Use scripting when the stakes matter, opposition actively resists and several tactical choices matter.
 
@@ -158,10 +158,10 @@ Use scripting when the stakes matter, opposition actively resists and several ta
 Backing is free and committed before the setup roll. Each backer explains a meaningful contribution and joins the side's stakes. It is not Help and grants no die. Free-Help abilities add no further setup benefit unless explicit.
 
 Grit-built adversary sides use their listed setup instead of the Disposition roll.
-
+#colbreak()
 // PLAYTEST: marker unified (M6)
 *Superiority:* one per distinct, relevant preparation category—Know Thy Foe, Know Thy Battlefield, Know Thy Players—maximum 3. Use Core Rules @core-superiority for eligibility. PC/opposition symmetry and eligibility remain (Playtest Value).
-#colbreak()
+
 #table(columns: (40%, 60%),
   table.header([Adjusted totals], [Setup outcome]),
   [Only one side at 0], [Its opponent wins at no cost within the stakes.],
@@ -175,7 +175,7 @@ Each side secretly commits *three actions and their assigned actors*. Reveal one
 
 Track rotation continuously across exchanges:
 - Everyone available acts once per round.
-- Nobody acts in consecutive volleys unless they are the only available participant.#colbreak()
+- Nobody acts in consecutive volleys unless they are the only available participant.
 - Helping does not count as a turn.
 - Update rotation when someone joins, withdraws or becomes unable to act.
 
