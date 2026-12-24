@@ -234,6 +234,8 @@ Identify the disabled asset and explain how. Disabling one asset removes an acti
 A successful action may buy its primary effect and the permitted supplementary Effects below, using one Power budget. No primary purchase is mandatory. On a success, choose the permitted Effects and reserve their costs before spending Power on complication mitigation (@core-doubles). Fund at least one permitted Effect; it needn't be the primary purchase. Preserve any minimum Effect agreed before rolling.
 
 Fictional relevance is required, but doesn't unlock prohibited purchases or harmful-status purchases on ordinary Attacks or Feints. General prices and treatment rules remain in @core-effects.
+// ART: A sword knocked from its owner's grip, caught in mid-air between two fighters.
+#art-fill(min: 6cm)[A sword knocked from its owner's grip, caught in mid-air between two fighters.]
 ]
 #figure(table(columns: (15%, 20%, 23%, 42%),
   table.header([Effect], [Permitted actions], [Price / limit], [Scope]),
@@ -290,7 +292,10 @@ Abilities, hazards, Risky rolls, scenery Dangers and other explicit rules may im
 #strong[Disposition.] Generic wording such as ignore harm, cancel a consequence, take the hit or protect an ally doesn't affect shared Disposition. A rule must explicitly mention Disposition to reduce, redirect, restore or prevent its loss.
 
 #strong[Afterwards.] Once recorded, a status can be treated or healed through the applicable procedure. Later healing doesn't refund the benefit, restore Disposition, refresh an injury trade or erase a Scar.
-
+// Starts a new column, because the text above fills this one. Remove the break if the text grows.
+#colbreak(weak: true)
+// ART: A wounded guard holding a doorway alone while others escape behind.
+#art-fill(min: 6cm)[A wounded guard holding a doorway alone while others escape behind.]
 ]
 
 #include "chapter-2.10-conflict-system-aftermath.typ"
