@@ -88,12 +88,13 @@ The reserve uses Variant C Self-Repair (@adv-guardian-self-repair), doesn't gain
 Arrive at current exchange end if the conflict continues and a usable route exists. Route blockage after payment retains commitment and delays arrival to a later eligible exchange end without further cost. Once the order is received, later caller or link loss doesn't cancel or delay otherwise eligible arrival. No arrival into an ended conflict. Apply @adv-reinforcements[§§] and @adv-shared-special-timing[]. Each band is one participant, not one per Body.
 
 Command applies only while the Marshal remains able to participate; removal ends Command, not accepted commitments or the bands' participation. Phase availability grants no free call, extra reserve or duplicate Command. All callers share recorded copies; no call replenishes them. Retain the Raider Band's tags, weakness, Tell and Wants unless separately revised cosmetically; the reskin adds no mechanical benefits.
+]
+// The text above fills its page, so both pictures share the next one.
+#pagebreak(weak: true)
 // ART: A war-band leader signalling from a ridge as raiders pour into the valley below.
 #art-fill(min: 6cm, file: "20-adversaries-part_3.jpg")[A war-band leader signalling from a ridge as raiders pour into the valley below.]
-#colbreak()
 // ART: Raiders on horseback charging through smoke toward a palisade.
 #art-fill(min: 6cm, file: "21-adversaries-part_3.jpg")[Raiders on horseback charging through smoke toward a palisade.]
-]
 #pagebreak() 
 == 8. Templates <adv-templates>
 #columns(2, gutter: 2mm)[
