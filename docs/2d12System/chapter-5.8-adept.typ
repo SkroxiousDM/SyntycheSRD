@@ -81,7 +81,7 @@ Every Adept has a #strong[Domain];: a broad tag describing what they can do (#em
   , kind: table
   )
 
-#strong[In a scripted conflict,] Domain scope decides only whether a working fits and what it can affect. The working uses a permitted scripted action and resolves normally (independent or versus); scope doesn't change the Difficulty or add a roll. It adds no status to an ordinary Attack (Core Rules @core-scripting-volleys[§]--@core-actions-effects[]). The Testament of Dust Occultist uses the same rule.
+#strong[In a scripted conflict,] Domain scope decides only whether a working fits and what it can affect. The working uses a permitted scripted action and resolves normally (independent or versus); scope doesn't change the Difficulty or add a roll. It adds no status to an ordinary Attack (Core Rules @core-scripting-volleys[§]--@core-actions-effects[]).
 
 === 8.2 Special Abilities <pb-adept-special-abilities>
 #figure(
