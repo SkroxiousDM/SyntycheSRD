@@ -1,5 +1,5 @@
 #import "common.typ": *
-
+#pagebreak()
 == Module C --- Truth-Driven Sandbox
 #columns(2, gutter: 4mm)[
 Truths become the backbone of an open-world campaign: regions, sites, and factions are defined by Truths that players can discover, exploit, and change.
@@ -31,8 +31,26 @@ Each location gets a short sheet:
 - #strong[Rumours] (see C.4)
 
 Give the danger clock a real trigger or deadline. It doesn't tick on every failed conflict action (Core Rules @core-progress-clocks, @core-costs-failures-complications).
+  
+=== C.3 Rumours <mod-rumours>
+A #strong[rumour] is an unconfirmed claim, not yet an established Truth. When players test it through Discover, investigation or arriving, the GM rolls d12 to determine what is actually true:
 
-=== C.3 Truth Generator Tables (d12) <mod-truth-generator-tables>
+#figure(
+  [#table(
+    columns: (12%, 88%),
+    align: (auto,auto,),
+    table.header([d12], [Result],),
+    table.hline(),
+    [1--4], [#strong[False] --- and someone benefits from spreading it],
+    [5--8], [#strong[Twisted] --- partly true, with a dangerous difference],
+    [9--12], [#strong[True] --- becomes a Truth],
+  )]
+  , kind: table
+  )
+
+Use the table only for an unsettled rumour, never to overturn something already established. Record what's actually true, including how it differs from the claim. Discovering a hidden Truth reveals it; it doesn't create the fact you wanted.
+
+=== C.4 Truth Generator Tables (d12) <mod-truth-generator-tables>
 Roll once per column or pick.
 
 #figure(
@@ -57,23 +75,6 @@ Roll once per column or pick.
   , kind: table
   )
 
-=== C.4 Rumours <mod-rumours>
-A #strong[rumour] is an unconfirmed claim, not yet an established Truth. When players test it through Discover, investigation or arriving, the GM rolls d12 to determine what is actually true:
-
-#figure(
-  [#table(
-    columns: (12%, 88%),
-    align: (auto,auto,),
-    table.header([d12], [Result],),
-    table.hline(),
-    [1--4], [#strong[False] --- and someone benefits from spreading it],
-    [5--8], [#strong[Twisted] --- partly true, with a dangerous difference],
-    [9--12], [#strong[True] --- becomes a Truth],
-  )]
-  , kind: table
-  )
-
-Use the table only for an unsettled rumour, never to overturn something already established. Record what's actually true, including how it differs from the claim. Discovering a hidden Truth reveals it; it doesn't create the fact you wanted.
 
 === C.5 Faction Turns <mod-faction-turns>
 #strong[With Module E,] use its World Turn (E.10) instead of this section, after the stay's endeavours if Module D is in use (D.7). The rest of Module C still applies.
