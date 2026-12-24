@@ -6,6 +6,12 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Four Descriptors on every page (2026-12-24)
+
+- Generic Descriptors, §3. The bullets are slightly closer together, so all 24 Descriptors fit on six pages, four to a page. Weathered no longer sits alone on a seventh.
+- The chapter's closing picture now fills the space under the §2 Quick Reference table, in the PDF and the web edition.
+- No wording or rule changed.
+
 ### Changed — Focus art moved to the top right (2026-12-24)
 
 - Generic Focuses, §3–§8. Each Focus now shows its own square picture at the top right, inside the margins, with the heading, quote, PC link and tags to its left and the abilities table underneath. The pictures at the bottom of those pages are gone. The closing picture is unchanged.
