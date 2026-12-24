@@ -164,3 +164,5 @@ The six options support a negotiator, confidence artist, orator, connected opera
 
 #strong[Relationships:] Ally --- a well-placed patron, a loyal servant, a reporter. Rival --- a political opponent, a jilted lover, someone you conned who wants payback.
 
+// ART: Two rivals at a long table, a third figure standing between them.
+#art-fill(min: 6cm)[Two rivals at a long table, a third figure standing between them.]
