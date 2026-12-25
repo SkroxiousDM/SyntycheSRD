@@ -235,5 +235,9 @@ Specific rules override general rules only on the subject addressed.
 - Negotiate one coherent compromise package, not accumulating penalties.
 
 Disposition around 8--11 is the initial pacing target. Aim for two or three exchanges and roughly 15--20 minutes, then adjust through playtesting rather than adding steps.
+// Starts the right column, which the text above leaves empty. Remove the break if the text grows.
+#colbreak(weak: true)
+// ART: A sand timer running out beside three face-down cards.
+#art-fill(min: 6cm, height: 12.3cm)[A sand timer running out beside three face-down cards.]
 ]
 

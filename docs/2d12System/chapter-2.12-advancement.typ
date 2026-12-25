@@ -58,4 +58,6 @@ Keep one World, one Other and one Self Belief. Rewrite a Goal when it's accompli
 
 === 12.4 Rewriting Identity Tags <core-rewriting-identity-tags>
 At a milestone, you may rewrite an identity tag without spending an Advance when established events have changed the character. The replacement must have comparable opportunities to help and cause trouble; it cannot broaden the tag's useful scope or remove a meaningful limitation without an Advance. This does not add a tag or remove a Scar.
+// ART: A traveller at a crossroads, setting down an old mask and walking on.
+#art-fill(min: 6cm, height: 7.8cm)[A traveller at a crossroads, setting down an old mask and walking on.]
 ]

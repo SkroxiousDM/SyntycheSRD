@@ -190,5 +190,9 @@ This is pricing guidance, not an unrestricted spend menu. Write a Special's trig
 
 // PLAYTEST: Budget experiments, not calibrated difficulty labels.
 Test legal opposition near a declared party profile's expected setup start, that expectation +2 and +4, before opposing Superiority. Record actual Grit where legal packages can't match. Retain Threat = Grit and rank construction. Keep builds, resources, tactics, interaction matrix, reserve packages, deferred cap and initial Woe fixed within matched comparisons; vary Woe separately. Record outcome, mutual defeat, compromise, volleys, Woe, repair, protection, phases, reserve Grit introduced and lasting costs. Track initial Grit, available reserve Grit, actual introduced Grit and call costs separately. No validated reserve-budget surcharge or numerical recalibration is established. Win rate alone is insufficient.
+// Starts the right column, which the text above leaves empty. Remove the break if the text grows.
+#colbreak(weak: true)
+// ART: A set of balance scales, a lone sword outweighing a heap of small daggers.
+#art-fill(min: 6cm, height: 12.2cm)[A set of balance scales, a lone sword outweighing a heap of small daggers.]
 ]
 #include "chapter-adversaries-part-2.typ"

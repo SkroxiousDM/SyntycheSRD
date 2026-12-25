@@ -51,7 +51,7 @@
 
 // art-fill: with `file`, the image from art/ with the brief as its alt text;
 // without it, a small note with the art brief
-#let art-fill(brief, min: none, file: none) = if file != none {
+#let art-fill(brief, min: none, file: none, height: none) = if file != none {
   web-box("art-figure", [#image("art/" + file, alt: brief)])
 } else {
   web-box("art-note", [#strong[Art placeholder] \ #brief])
