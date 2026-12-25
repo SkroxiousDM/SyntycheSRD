@@ -71,8 +71,9 @@
 // With `file`, it shows that image from art/ fitted to the full space (also in
 // print mode) and uses `brief` as the alt text. Without `file`, it draws a
 // labelled placeholder box over the same space, in print mode too. It draws nothing when less than `min`
-// space is left, so a chapter that grows simply loses its art.
-#let art-fill(brief, min: 4.5cm, file: none) = block(width: 100%, height: 1fr, above: 1em, below: 0pt,
+// space is left, so a chapter that grows simply loses its art. Set `height` to fill a
+// short column beside a longer one, when another section follows on the same page.
+#let art-fill(brief, min: 4.5cm, file: none, height: 1fr) = block(width: 100%, height: height, above: 1em, below: 0pt,
   layout(size => if size.height < min { none } else if file != none {
     align(center + horizon, image("art/" + file, width: 100%, height: size.height, fit: "contain", alt: _plain-text(brief)))
   } else {
