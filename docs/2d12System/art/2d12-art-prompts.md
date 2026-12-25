@@ -1,6 +1,6 @@
 # Syntyche art prompts
 
-Full AI art prompts for the 62 art pieces. Each prompt is the subject followed by the shared style block.
+Full AI art prompts for the 65 art pieces. Each prompt is the subject followed by the shared style block.
 
 ## Shared style block
 
@@ -445,3 +445,24 @@ A lone scout on a ridge, reading the sky above endless forest. Black and white i
 - **Prompt:**
 
 An open book on a lectern, its ribbon trailing into shadow. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 63. Core rules: Keeping It Fast
+
+- **Source file:** `chapter-2.10-conflict-system-aftermath.typ`
+- **Prompt:**
+
+A sand timer running out beside three face-down cards. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 64. Core rules: Rewriting identity tags
+
+- **Source file:** `chapter-2.12-advancement.typ`
+- **Prompt:**
+
+A traveller at a crossroads, setting down an old mask and walking on. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 65. Adversaries: Encounter Budget
+
+- **Source file:** `chapter-adversaries.typ`
+- **Prompt:**
+
+A set of balance scales, a lone sword outweighing a heap of small daggers. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
