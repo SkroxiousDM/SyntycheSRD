@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Art placeholders beside short columns (2026-12-25)
+
+- Three gaps in the middle of a page now have a labelled art placeholder: beside Core Rules §10.16, under §12.4, and beside the end of Adversaries §5.
+- `art-fill` in `docs/2d12System/common.typ` takes an optional `height`, with a match in `web/common.typ`, so a box can fill a short column when another section follows on the page.
+- Prompts 63–65 for the new pieces are in `docs/2d12System/art/2d12-art-prompts.md`.
+- No wording or rule changed. The print edition stays at 200 pages.
+
 ### Changed — Art placeholders in the print edition (2026-12-24)
 
 - Twenty large blank areas in the core book now have a labelled art placeholder: eleven in Core Rules and Optional Modules, one each in Adversaries, Descriptors and the Glossary, and one each in Equipment Rules and the Bellator, Furcifer, Savant, Interlocutor and Explorator equipment pages.
