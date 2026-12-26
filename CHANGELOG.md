@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Fixed — Tarin's tag in the ledger example (2026-12-26)
+
+- Core Rules §13.2 and the teaching-first pilot spread use *My Hands Have a Mind of Their Own* from the Light-Fingered Descriptor, in place of *quick hands*, which is on no tag list.
+- No numbers or outcomes changed.
+
 ### Added — Teaching-first volley spread (2026-12-26)
 
 - `docs/design/Rules Audit/simplicity-flow/teaching-first-volley-spread.typ` is a two-page Pass 2 prototype that walks through the three volleys of the Core Rules §13.1 example by §10.6 step number, with a labelled what-if complication.
