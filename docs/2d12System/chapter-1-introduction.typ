@@ -4,9 +4,36 @@
 // =====================================================================
 #counter(page).update(1)
 #chapter("Introduction",
-  [Syntyche (SIN-tih-kee) is a setting-neutral engine for tabletop roleplaying. This chapter explains what this book contains, how its rules are named and how settings build on it.],
+  [Syntyche (SIN-tih-kee) is a setting-neutral engine for tabletop roleplaying. This chapter shows how play works and where to read next, then explains what this book contains and how its rules are named.],
   epigraph: [Roll 2d12 + Skill + Modifiers vs. Difficulty.])
 
+#columns(2, gutter: 5mm)[
+== Start Here
+
+One person is the *Game Master* (GM). Everyone else plays a *player character* (PC). The GM describes the world and plays everyone else in it. You say what your character does, and the group finds out what happens.
+
+=== What You Need
+
+- A character sheet for each PC.
+- Twelve-sided dice (d12s): at least four for each player, one of them a different colour to be the Complication die. Risky rolls, which are optional, add one more in another colour.
+- A way to track Weal, Woe and Tychē Points, such as tokens.
+
+#colbreak()
+=== Where to Read Next
+
+#figure(table(columns: (32%, 68%),
+  table.header([If you are], [Read]),
+  [*A new player*], [Learn to Play, below, then Core Rules @core-character-creation to make a character],
+  [*Joining tonight*], [Learn to Play units 1–5 and 8, with Tarin (unit 2) or a character your GM supplies; units 6, 7 and 9 as they come up],
+  [*A new GM*], [Learn to Play, then Core Rules @core-core-resolution, @core-tyche-points, @core-truths and @core-weal-woe, then @core-conflict-system and Adversaries],
+  [*Building a character*], [Core Rules @core-character-creation, then Generic Descriptors, Playbooks and Focuses],
+  [*Looking up a rule*], [Quick Reference and Glossary],
+  [*Planning a campaign*], [Optional Modules, only those you will use],
+))
+
+]
+#include "chapter-1-primer.typ"
+#pagebreak(weak: true)
 #columns(2, gutter: 5mm)[
 == About This Book
 
@@ -14,7 +41,7 @@ This core rulebook holds the complete, setting-neutral rules of Syntyche: the en
 
 #figure(table(columns: (10%, 20%, 70%),
   table.header([Ch.], [Chapter], [Contents]),
-  [I], [Introduction], [Terminology, renamed stats, notation, settings],
+  [I], [Introduction], [How play works, reading routes, a primer, notation, terminology, settings],
   [II], [Core Rules], [The 2d12 roll, character creation, Tychē Points, Effects, Resistance and recovery, clocks, Truths, Weal and Woe, the conflict system, playbooks, advancement],
   [III], [Adversaries], [GM rules for adversaries and opposition],
   [IV], [Generic Descriptors], [Descriptor rules and 24 setting-neutral Descriptors, six per pool],
