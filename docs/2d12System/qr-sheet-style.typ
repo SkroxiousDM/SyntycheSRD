@@ -26,7 +26,7 @@
     },
     footer-descent: 35%)
 
-  // Embedded in the core rulebook (Appendix C): list the sheet once in the contents
+  // Embedded in the core rulebook (Appendix B): list the sheet once in the contents
   // and the sheets keep their own section headings out of the book's outline.
   if embedded { place(top + left, hide(heading(level: 2, outlined: true)[#title])) }
   let grey = print-mode   // print edition: light grey bars, dark text
