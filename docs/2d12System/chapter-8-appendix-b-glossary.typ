@@ -189,7 +189,7 @@
 #glossary-entry("Role.", [An adversary's tactical specialty, such as Brute or Bulwark, identifying its best action and a role trait. Adversaries @adv-building-adversary.])
 #glossary-entry("Rotation.", [Continuous conflict participation order. Each available participant acts once per round; no consecutive volleys unless only one is available. Helping is not a turn. Core Rules @core-scripting-volleys.])
 #glossary-entry("Rumour.", [In Module C, an unconfirmed claim. Investigation establishes what is true; this procedure cannot overturn already established facts. Module C.4.])
-#glossary-entry("Running dry.", [A positive cost empties or overruns a pool. Finish the triggering action or Resistance, then apply incoming running-dry tier 1 + overrun. An empty pool is not itself an ongoing penalty. Core Rules @core-running-dry.])
+#glossary-entry("Running dry.", [A positive cost empties or overruns a pool. Apply incoming running-dry tier 1 + overrun straight away, then finish the triggering action or Resistance. An empty pool is not itself an ongoing penalty. Core Rules @core-running-dry.])
 
 == S
 #glossary-entry("Scale.", [A Truth's reach: Scene, Site, Region or Campaign. Not strength or a modifier; a scene purchase cannot rewrite a larger-scale fact. Core Rules @core-scale.])
