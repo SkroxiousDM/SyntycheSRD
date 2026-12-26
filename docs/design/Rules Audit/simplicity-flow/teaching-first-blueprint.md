@@ -123,19 +123,22 @@ Tick an item when the primer teaches it and links to its full rule.
 - [ ] Defeat, concession and compromise (§10.12, §10.13)
 - [ ] What persists and recovers (§6.5, §6.6)
 
-## 6. Open items
+## 6. Rulings and open items
 
-Decide these one at a time.
+Ruled on 2026-12-26, not yet in the rulebook:
 
-1. **§10.15 step 11.** "Make permitted post-roll choices" isn't defined, and it comes before complications are named in step 12. §2.6 assigns post-success Power after buyoff choices. Needs a ruling before diagram E shows volley timing.
-2. **Scenery Danger.** §10.8 lets the GM trigger a listed Danger for 1 Woe, but §10.15 has no step for it.
-3. **Supplied character.** Complete Tarin, or build a new one.
-4. **Primer length.**
-5. **Optional Modules.** Before or after character options.
-6. **Task lookup.** In the book, on a reference sheet, or both.
+- **§10.15 step 11.** The "post-roll choices" step is removed. Invoke resolves with dice manipulation. Extra Power is bought during Power allocation, after Woe buyoff.
+- **Scenery Danger.** The GM triggers it at the reveal, for 1 Woe (§10.8). Diagram E shows it there.
 
-Items 1 and 2 came from an earlier volley audit and are still visible on `main`. Items 4–6 are the note's own open decisions. Diagrams C and E also overlap the queued conflict-flow and complication-aid work, so build each aid once and reuse it.
+Still open. Decide these one at a time.
+
+1. **Supplied character.** Complete Tarin, or build a new one.
+2. **Primer length.**
+3. **Optional Modules.** Before or after character options.
+4. **Task lookup.** In the book, on a reference sheet, or both.
+
+Items 2–4 are the note's own open decisions. Diagrams C and E also overlap the queued conflict-flow and complication-aid work, so build each aid once and reuse it.
 
 ## 7. Next step
 
-Pass 2: the dice and outcome spread (diagram A) and the Power and ledger spread (diagram B). Neither depends on items 1 or 2.
+Pass 2: the dice and outcome spread (diagram A) and the Power and ledger spread (diagram B).
