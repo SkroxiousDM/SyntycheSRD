@@ -6,10 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
-### Changed — Hatching instead of grey wash in eight pictures (2026-12-25)
+### Changed — Hatching instead of grey wash in twelve pictures (2026-12-25)
 
 - Pictures 28, 31 and 36 in `docs/2d12System/art/` are redrawn with hatching and stippling in place of grey wash. The compositions are unchanged.
 - Pictures 06, 13, 25, 26 and 40 are cleaned up to remove faint grey and tinted paper. The drawings are unchanged.
+- The generic Adept, Bellator, Explorator and Furcifer portraits are redrawn the same way, to match the Savant and Interlocutor. Poses, clothing and gear are unchanged, except that the Bellator's shield no longer has dark stains.
 - File names are the same, so no layout changed. No wording or rule changed. The print edition stays at 200 pages.
 
 ### Added — Art for every remaining placeholder (2026-12-25)
