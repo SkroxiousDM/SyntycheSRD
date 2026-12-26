@@ -3,7 +3,7 @@
 //  One A4 landscape page with four blank adversary cards.
 //  Fields follow Running Syntyche §2, The Card. The card itself lives in
 //  blank-adversary-card.typ; the core rulebook prints the same cards
-//  as Appendix C.
+//  as Appendix B.
 //  Styled to match docs/2d12System/generic-character-sheet.typ.
 //
 //  Compile with:
