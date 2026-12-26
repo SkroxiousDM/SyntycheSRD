@@ -6,6 +6,15 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Negative Edge and Effort cost (2026-12-26)
+
+- Core Rules §2.4 and the Core Resolution quick reference now state that negative Edge raises the cost of Effort: 4 at Edge −1 and 5 at Edge −2.
+
+### Changed — Quick reference sheets checked against the core rules (2026-12-26)
+
+- Conflicts sheet: corrected the complication limit to allow explicit rule exceptions; added that the winner owes the compromise concession to the loser, that each side's own faces set its versus outcome (with +1 Power for the winner's Critical Success), and that Disrupt can't stop a scripted action.
+- Core Resolution sheet: added resisting with negative Edge, GM-bought complications and the timing of Power bought after success.
+
 ### Removed — Quick Reference appendix (2026-12-26)
 
 - The Quick Reference appendix is gone. The one-page Core Resolution and Scripted Conflicts sheets remain in Printable Game Aids. Glossary is now Appendix A and Printable Game Aids Appendix B.
