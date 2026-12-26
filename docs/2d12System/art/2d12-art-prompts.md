@@ -16,7 +16,7 @@ colour, watercolour, grey tones, soft shading, airbrush, photorealistic, 3D rend
 |---|---|---|---|
 | 1 | Core rules: Resolution | A climber on a fraying rope bridge, one odd-looking die tumbling into the gorge below. | `chapter-2.2-core-resolution.typ` |
 | 2 | Core rules: Area and limits | A ring of torches marking the edge of a battlefield as two lines close in. | `chapter-2.10-area-and-limits.typ` |
-| 3 | Core rules: Example of play (not in use) | Players around a kitchen table mid-game: dice, tokens and a half-filled clock between them. | None: the section was removed |
+| 3 | Introduction: facing the chapter opener | Players around a kitchen table mid-game: dice, tokens and a half-filled clock between them. | `chapter-1-introduction.typ` |
 | 4 | Playbook: Savant | A cluttered study: open books, an astrolabe and notes pinned under a candle. | `chapter-5.5-savant.typ` |
 | 5 | Focuses: intro | A surgeon's kit unrolled on a field table beside a lantern. | `chapter-6-focuses.typ` |
 | 6 | Focuses: intro | A wall of portraits, each subject marked by a different craft: blade, quill, mask, map, ward. | `chapter-6-focuses.typ` |
