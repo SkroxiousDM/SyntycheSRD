@@ -101,7 +101,7 @@ Thank you for the examples, the challenges, and the moments that made me stop an
 Syntyche is my own answer to some of those questions, but I did not arrive at them alone. This acknowledgement is a small expression of gratitude for the work that helped me get here.
     ]
     v(14pt)
-    text(size: 8.5pt, fill: dust)[Playtest draft — not yet playtested. Set in EB Garamond and Cinzel.]
+    text(size: 8.5pt, fill: dust)[Playtest draft — not yet playtested. Set in EB Garamond and Cinzel. Polymath dice font by Jesse Ross.]
   }))
   #v(1fr)
 ]
@@ -116,12 +116,27 @@ Syntyche is my own answer to some of those questions, but I did not arrive at th
   #align(center, ornament-rule(width: 45%))
   #v(10pt)
   #set par(justify: false)
+  // A chapter's group is the <toc-group> marker on its divider page. The group
+  // name prints above its first chapter, and grouped chapters are indented.
+  #let group-of(el) = {
+    let found = query(<toc-group>).filter(m => m.location().page() == el.location().page())
+    if found.len() > 0 { found.first().value }
+  }
   #show outline.entry.where(level: 1): it => {
+    let group = group-of(it.element)
+    let earlier = query(heading.where(level: 1, outlined: true).before(it.element.location()))
+      .filter(h => h.location() != it.element.location())
+    let opens = group != none and (earlier.len() == 0 or group-of(earlier.last()) != group)
     v(9pt, weak: true)
-    block(above: 9pt, below: 4pt, link(it.element.location(), grid(columns: (auto, 1fr, auto), column-gutter: 5pt, align: bottom,
-      text(font: display-font, size: 9.8pt, fill: blood, weight: 700)[#if it.element.numbering != none [#numbering("I", ..counter(heading).at(it.element.location()).slice(0, 1)) · ] else [Appendix · ]#it.element.body],
-      box(width: 100%, repeat(text(fill: brass, size: 7pt)[ · ])),
-      text(font: display-font, size: 9.8pt, fill: blood, weight: 700, it.page()))))
+    if opens {
+      block(above: 11pt, below: 5pt, sticky: true,
+        text(font: display-font, size: 8pt, fill: ash, weight: 700, tracking: 0.2em, upper(group)))
+    }
+    block(above: 9pt, below: 4pt, inset: (left: if group != none { 0.7em } else { 0pt }),
+      link(it.element.location(), grid(columns: (auto, 1fr, auto), column-gutter: 5pt, align: bottom,
+        text(font: display-font, size: 9.8pt, fill: blood, weight: 700)[#if it.element.numbering != none [#numbering("I", ..counter(heading).at(it.element.location()).slice(0, 1)) · ] else [Appendix · ]#it.element.body],
+        box(width: 100%, repeat(text(fill: brass, size: 7pt)[ · ])),
+        text(font: display-font, size: 9.8pt, fill: blood, weight: 700, it.page()))))
   }
   #show outline.entry.where(level: 2): it => block(above: 3.2pt, below: 3.2pt, link(it.element.location(),
     grid(columns: (0.7em, auto, 1fr, auto), column-gutter: 3pt, align: bottom, [],
