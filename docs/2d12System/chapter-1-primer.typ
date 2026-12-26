@@ -200,7 +200,11 @@ Full rule: Core Rules @core-doubles and @core-resistance-harm-recovery.
 === Unit 8: Fictional Elements
 
 Four kinds of fact can matter to a roll. Each does a different job.
+  
+Suppose Tarin has a cut hand and poor light, and rolls 4 and 12: 4 + 12 + Stealth 2 − _cut hand_ 2 − _dim lamplight_ 2 = *14*. He needs 15, so he fails. One status and one Condition both count. Among several of the same kind, use only the highest helpful and the highest harmful.
 
+Full rule: Core Rules @core-tags, @core-personal-statuses, @core-situational-conditions and @core-truths.
+  
 #figure(table(columns: (30%, 42%, 28%),
   table.header([Element], [On the roll], [Ends when]),
   [*Tag* \ who you are \ _My Hands Have a Mind of Their Own_], [1 Power on a success. No modifier.], [It stays.],
@@ -208,10 +212,6 @@ Four kinds of fact can matter to a roll. Each does a different job.
   [*Situational Condition* \ an outside circumstance \ _dim lamplight 2_], [−2 to reading and copying.], [Someone brings more light.],
   [*Truth* \ an established fact \ _the office has one door_], [No modifier. It decides what is possible.], [The fact changes.],
 ))
-
-Suppose Tarin has a cut hand and poor light, and rolls 4 and 12: 4 + 12 + Stealth 2 − _cut hand_ 2 − _dim lamplight_ 2 = *14*. He needs 15, so he fails. One status and one Condition both count. Among several of the same kind, use only the highest helpful and the highest harmful.
-
-Full rule: Core Rules @core-tags, @core-personal-statuses, @core-situational-conditions and @core-truths.
 
 === Unit 9: Resources
 
