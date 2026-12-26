@@ -277,6 +277,37 @@ def resolve_refs(body, homes, own_slug, chapter_homes=None):
     return WEB_REF.sub(replace, body)
 
 
+# The Polymath dice font is published with the pages that show dice.
+FONTS = REPO / 'fonts' / 'polymath'
+FONT_FILES = ('Polymath.otf', 'Polymath-Bold.otf', 'LICENSE.txt')
+WEB_DIE = re.compile(r'WEBDIE:(comp|plain|out):(\d+):([A-Za-z]+);')
+DIE_STYLE = """<style>
+@font-face { font-family: "Polymath"; font-weight: 400; font-display: block; src: url("../fonts/Polymath.otf") format("opentype"); }
+@font-face { font-family: "Polymath"; font-weight: 700; font-display: block; src: url("../fonts/Polymath-Bold.otf") format("opentype"); }
+.rb-die { display: inline-block; min-width: 5.5em; margin: 0 .2em; text-align: center; vertical-align: top; }
+.rb-die-face { display: block; font: 400 3rem/1.1 "Polymath"; font-variant-ligatures: normal; letter-spacing: normal; text-transform: none; color: #111; }
+.rb-die-comp .rb-die-face { font-weight: 700; }
+.rb-die-out .rb-die-face { color: #888; }
+.rb-die-label { display: block; font-size: .8em; }
+.rb-die-value { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+"""
+
+
+def render_dice(body):
+    """Turn die markers into Polymath dice.
+
+    Uppercase gives the pentagon d12. The face is hidden from screen readers,
+    which read the label and the number instead.
+    """
+    def die(match):
+        kind, number, label = match.groups()
+        return ('<span class="rb-die rb-die-%s"><span class="rb-die-face" aria-hidden="true">%s_ON_D12</span>'
+                '<span class="rb-die-label">%s <span class="rb-die-value">%s</span></span></span>'
+                % (kind, number, label, number))
+    return WEB_DIE.sub(die, body)
+
+
 def front_matter(**fields):
     lines = ['---']
     for key, value in fields.items():
@@ -370,6 +401,13 @@ def build(out, commit):
             match = re.match(r'\s*(<div class="rb-chapter-blurb">.*?</div>)\s*', body, re.S)
             if match:
                 blurb, body = match.group(1) + '\n', body[match.end():]
+            dice = render_dice(body)
+            if dice != body:
+                page += DIE_STYLE
+                body = dice
+                (out / 'fonts').mkdir(exist_ok=True)
+                for name in FONT_FILES:
+                    shutil.copy(FONTS / name, out / 'fonts' / name)
             page += '<div class="rulebook">\n'
             page += pager(chapters, index)
             if blurb:
