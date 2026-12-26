@@ -9,6 +9,7 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 ### Added — Tavern picture facing the Introduction (2026-12-26)
 
 - Picture 03, the players around a table, now fills printed page 1, which was blank. The page count stays at 196. In the web edition it opens the Introduction page.
+
 ### Added — An Advance can remove a Scar (2026-12-26)
 
 - **Spending XP** (Core Rules §12.2): new *Scar* option, open from the 1st Advance at no extra cost. The removed Scar no longer counts toward the fourth; any permanent harm stays.
