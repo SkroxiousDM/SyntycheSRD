@@ -12,7 +12,7 @@ The book is split into chapter and section files. Its top-level `.typ` file is o
 
 | You want to change | Edit this |
 |---|---|
-| Core rules (§2.1–2.14) | `docs/2d12System/chapter-2.*.typ` (for example, `chapter-2.10-conflict-system.typ`) |
+| Core rules (§2.1–2.13) | `docs/2d12System/chapter-2.*.typ` (for example, `chapter-2.10-conflict-system.typ`) |
 | An Optional Module | `docs/2d12System/chapter-3-module-<letter>-<name>.typ` (see [Optional Modules](#optional-modules)) |
 | Generic Descriptors, Playbooks or Focuses | `docs/2d12System/chapter-4-descriptors.typ`, `chapter-5*.typ`, `chapter-6*.typ` |
 | Running Syntyche (adversaries) | `docs/2d12System/chapter-adversaries*.typ` and `adversaries-common.typ` |
