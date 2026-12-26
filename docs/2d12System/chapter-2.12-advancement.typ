@@ -12,9 +12,11 @@ A #strong[milestone] is the end of a story arc or the completion of a major Goal
 - Did you #strong[accomplish your Goal]? (1, or 2 in a scene with lethal stakes or a listed Danger)
 - Did one or more of your #strong[World, Other, or Self Beliefs] drive a meaningful decision?
 - Did your #strong[Instinct] get you into trouble or save the day?
-- Did you face consequences from a #strong[compelled tag or Scar]?
+- Did you face consequences from a #strong[compelled tag, Scar, Belief or Instinct]?
 
 The Belief question awards at most #strong[1 XP per session], not 1 XP per Belief. Upholding, questioning, or acting against a Belief can qualify when it drives a meaningful decision; merely reciting or rewriting it does not.
+
+The compel question also awards at most #strong[1 XP per session], no matter how many compels you faced. A compelled Belief or Instinct can also earn XP from its own question.
 
 #strong[MVP vote:] the table votes on one standout moment each session; that player gets +1 Tychē Point at the next session (above Refresh, within the cap).
 
@@ -63,7 +65,7 @@ If you still have 6 XP, you can take another.
   - Goal? Yes: he left with the copy of the ledger, and nothing lethal was at stake. 1 XP.
   - A Belief? Yes: he opened a way out for a friend. 1 XP.
   - His Instinct? Yes: he found the way out first, and it saved the day. 1 XP.
-  - A compelled tag? Yes: he pocketed the seal ring, and it caught up with him. 1 XP.
+  - A compel? Yes, on a tag: he pocketed the seal ring, and it caught up with him. 1 XP.
 
   He now has 7 XP. He spends 6 on his 1st Advance and saves 1. He wants Lore +2, but that would leave four skills at +2 and only three at +1. He adds #emph[Craft +1] instead. With five skills at +1, his next Advance can raise Lore.
 ]

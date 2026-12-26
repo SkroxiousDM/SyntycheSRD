@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Compelled Beliefs and Instincts earn XP (2026-12-26)
+
+- **Earning XP** (Core Rules §12.1): the compel question now covers a compelled tag, Scar, Belief or Instinct. It awards at most 1 XP per session. A compelled Belief or Instinct can also earn XP from its own question. The character sheet matches.
+
 ### Added — Tavern picture facing the Introduction (2026-12-26)
 
 - Picture 03, the players around a table, now fills printed page 1, which was blank. The page count stays at 196. In the web edition it opens the Introduction page.
