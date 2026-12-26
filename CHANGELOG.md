@@ -6,11 +6,6 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
-### Fixed — Running-dry status timing (2026-12-26)
-
-- Core Rules §6.1 and the Glossary: a running-dry status is taken straight away, then you finish the action or Resistance that caused the cost.
-- §6.1: the new status doesn't penalise the roll that caused it.
-
 ### Fixed — Print PDF too large to upload (2026-12-25)
 
 - The print edition grew to about 48 MB with the new art, and GitHub refused the upload, so the PDF in `pdf/` stopped updating after pictures 43–67 were added.
