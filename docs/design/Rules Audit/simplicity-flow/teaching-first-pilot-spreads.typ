@@ -162,7 +162,7 @@ Only a successful roll makes Power.
     [For a Critical Success], [+1],
   ))
 
-Tarin's tag _quick hands_ is relevant here. With a total of 18, he gets 1 for succeeding, 1 for beating 15 by 3, and 1 for the tag: *3 Power*.
+Tarin's tag _My Hands Have a Mind of Their Own_ is relevant here. With a total of 18, he gets 1 for succeeding, 1 for beating 15 by 3, and 1 for the tag: *3 Power*.
 
 === Spend it on Effects
 
@@ -179,7 +179,7 @@ After a success, you can spend Effort for *+1 Power*. It costs 3 points from the
 
 == One goal, four results
 
-The same action, rolled four different ways. Each panel is a separate roll with Stealth +2, _quick hands_ and Standard 15. Tarin buys no bonus die.
+The same action, rolled four different ways. Each panel is a separate roll with Stealth +2, _My Hands Have a Mind of Their Own_ and Standard 15. Tarin buys no bonus die.
 
 #let result(title, dice, total, power, filled, body) = panel(title)[
   #text(size: 9.5pt)[
