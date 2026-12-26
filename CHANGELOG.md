@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Chapter I teaches play first (2026-12-26)
+
+- `docs/2d12System/chapter-1-primer.typ` adds Learn to Play, a teaching-first primer in Units 1–11, inside Chapter I. The reading routes take the place of unit 12.
+- Chapter I now opens with Start Here, then Learn to Play, then About This Book, Notation and Terminology.
+- "Joining tonight" now points to units 1–5 and 8, with Tarin or a supplied character.
+- The primer teaches the existing rules. Where it differs from a full rule, the full rule applies.
+
 ### Added — Teaching-first primer, units 10–12 (2026-12-26)
 
 - `docs/design/Rules Audit/simplicity-flow/teaching-first-primer-units-10-12.typ` is a Pass 3 draft covering a conflict, what continues afterwards and reading routes.
