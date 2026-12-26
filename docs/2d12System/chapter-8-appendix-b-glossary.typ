@@ -249,5 +249,5 @@
 #glossary-entry("World Turn.", [Faction activity between adventures or at an agreed cadence. Module E replaces C's simpler procedure; with Module D, one World Turn per stay. Module E.10.])
 #glossary-entry("XP.", [Experience earned through session-end questions, including Goals, meaningful Belief-driven decisions and playbook triggers. Every 6 XP purchases one Advance. Core Rules @core-earning-xp; @core-spending-xp.])
 // ART: An open book on a lectern, its ribbon trailing into shadow.
-#art-fill(min: 6cm)[An open book on a lectern, its ribbon trailing into shadow.]
+#art-fill(min: 6cm, file: "62-glossary-open_book.jpg")[An open book on a lectern, its ribbon trailing into shadow.]
 ]
