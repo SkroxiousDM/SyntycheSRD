@@ -166,4 +166,4 @@ The six options support a tracker, guide, respectful forager, endurance travelle
 #strong[Relationships:] Ally --- a trapper, a bush pilot, a village elder. Rival --- a poacher, a rival guide, the company that wants your land.
 
 // ART: A lone scout on a ridge, reading the sky above endless forest.
-#art-fill(min: 6cm)[A lone scout on a ridge, reading the sky above endless forest.]
+#art-fill(min: 6cm, file: "61-playbook-explorator.jpg")[A lone scout on a ridge, reading the sky above endless forest.]
