@@ -126,6 +126,17 @@
   place(center + horizon, dy: 0.12 * r, text(font: display-font, size: r * 0.62, weight: 700, fill: moon, number-type: "lining", num))
 })
 
+// a rolled die with its label, set in Polymath (fonts/polymath/). Uppercase
+// gives the pentagon d12. Bold is the black Complication die, regular the other
+// dice; a discarded die is grey.
+#let die(n, label, comp: false, keep: true) = box(width: 1.45cm, align(center, {
+  text(font: "Polymath", size: 30pt, weight: if comp { "bold" } else { "regular" },
+    fill: if keep { black } else { rgb("#888888") }, fallback: false, hyphenate: false,
+    n + "_ON_D12")
+  linebreak()
+  text(size: 7.5pt, hyphenate: false, label)
+}))
+
 // ---------------------------------------------------------------- page frame
 #let running-header = context {
   let chs = query(heading.where(level: 1).before(here()))
@@ -187,7 +198,7 @@
 }
 
 // full-page chapter divider; the chapter's content starts on the next page
-#let chapter(title, blurb, epigraph: none, numbered: true, label-text: none, ref-label: none) = {
+#let chapter(title, blurb, epigraph: none, numbered: true, label-text: none, ref-label: none, group: none) = {
   pagebreak(weak: true, to: if print-mode { "odd" } else { none })
   page(fill: dark-bg, header: none, footer: none, margin: (x: 2.2cm, top: 2.6cm, bottom: 0cm))[
     #set text(fill: on-dark)
@@ -198,6 +209,8 @@
       align(center, text(font: display-font, size: 11pt, fill: brass, tracking: 0.35em, weight: 700, upper(label-text)))
       v(14pt)
     }
+    // read by the contents page to print the group heading and indent its chapters
+    #if group != none [#metadata(group) <toc-group>]
     #{
       let h = heading(level: 1, numbering: if numbered { "I" } else { none }, outlined: true, title)
       if ref-label != none [#h#label(ref-label)] else { h }
