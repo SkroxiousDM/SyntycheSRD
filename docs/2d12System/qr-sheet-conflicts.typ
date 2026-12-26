@@ -1,7 +1,7 @@
 // =====================================================================
 //  SYNTYCHE — PLAYER QUICK REFERENCE: CONFLICTS
 //  One A4 page, one side. Players only; core path only, setup to compromise.
-//  Summarises Core Rules §§10.1–10.13. The rulebook governs.
+//  Summarises Core Rules §§10.1–10.14. The rulebook governs.
 //
 //  Compile with:
 //      typst compile --root . docs/2d12System/qr-sheet-conflicts.typ
@@ -13,7 +13,7 @@
 #let qr-conflicts(embedded: false) = [
 // section heading; in the book it stays out of the contents (the sheet is listed once)
 #let sec-h(b) = heading(level: 2, outlined: not embedded, b)
-#show: qr-sheet.with(title: "Scripted Conflicts", subtitle: [Core Rules §§10.1–10.13], embedded: embedded)
+#show: qr-sheet.with(title: "Scripted Conflicts", subtitle: [Core Rules §§10.1–10.14], embedded: embedded)
 #set text(size: 8.1pt)
 #set par(spacing: 0.55em)
 
@@ -118,7 +118,7 @@ Compare the winner's remaining Disposition with its recorded start, without roun
 
 ])
 
-#pointer[Not on this sheet: lethal stakes and continuing a conflict (Core Rules §10.2), scenery Maneuvers (§10.8), companions and reinforcements (§10.9), gear qualities (§10.10), finishing procedures (§10.12), area effects (§10.17).]
+#pointer[Not on this sheet: lethal stakes and continuing a conflict (Core Rules §10.2), scenery Maneuvers (§10.9), companions and reinforcements (§10.10), gear qualities (§10.11), finishing procedures (§10.13), area effects (§10.17).]
 ]
 
 #qr-conflicts()
