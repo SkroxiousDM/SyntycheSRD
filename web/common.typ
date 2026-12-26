@@ -70,6 +70,8 @@
 #let ornament-rule(width: none, color: none) = []
 #let d12-face(..args) = []
 #let horizontalrule = line()
+// print draws a die; the web edition names it and gives its number
+#let die(n, label, comp: false, keep: true) = [#label *#n*. ]
 
 // ---------------------------------------------------------------- helpers
 #let sidebar(title, body) = web-box("sidebar", [#strong(title) \ #body])
@@ -79,7 +81,7 @@
 
 // chapter divider: an h1 (lifted into the page title by build_html.py)
 // followed by the blurb and epigraph
-#let chapter(title, blurb, epigraph: none, numbered: true, label-text: none, ref-label: none) = [
+#let chapter(title, blurb, epigraph: none, numbered: true, label-text: none, ref-label: none, group: none) = [
   #heading(level: 1, if numbered { title } else { [WEBUNNUMBERED #title] })
   #web-box("chapter-blurb", [#emph(blurb) #if epigraph != none [\ #epigraph]])
 ]
