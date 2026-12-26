@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Teaching-first volley spread (2026-12-26)
+
+- `docs/design/Rules Audit/simplicity-flow/teaching-first-volley-spread.typ` is a two-page Pass 2 prototype that walks through the three volleys of the Core Rules §13.1 example by §10.6 step number, with a labelled what-if complication.
+- It is a design prototype, not rules text. The core book is unchanged.
+
 ### Added — Teaching-first pilot spread (2026-12-26)
 
 - `docs/design/Rules Audit/simplicity-flow/teaching-first-pilot-spreads.typ` is a one-spread Pass 2 prototype for reading the dice and outcome, and turning success into results.
