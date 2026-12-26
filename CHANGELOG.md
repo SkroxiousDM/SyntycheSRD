@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Teaching-first primer, units 10–12 (2026-12-26)
+
+- `docs/design/Rules Audit/simplicity-flow/teaching-first-primer-units-10-12.typ` is a Pass 3 draft covering a conflict, what continues afterwards and reading routes.
+- It is a design draft, not rules text. The core book is unchanged.
+
 ### Added — Teaching-first primer, units 7–9 (2026-12-26)
 
 - `docs/design/Rules Audit/simplicity-flow/teaching-first-primer-units-7-9.typ` is a Pass 3 draft covering complications, fictional elements and resources.
