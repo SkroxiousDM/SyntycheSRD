@@ -14,8 +14,8 @@
 // section heading; in the book it stays out of the contents (the sheet is listed once)
 #let sec-h(b) = heading(level: 2, outlined: not embedded, b)
 #show: qr-sheet.with(title: "Scripted Conflicts", subtitle: [Core Rules §§10.1–10.14], embedded: embedded)
-#set text(size: 8.1pt)
-#set par(spacing: 0.55em)
+#set text(size: 8pt)
+#set par(spacing: 0.5em)
 
 #keyline[Declare intent, set Disposition, secretly script three actions. Reveal and resolve one volley at a time.]
 
@@ -60,14 +60,14 @@ Each side secretly scripts *three actions in order* and assigns an eligible part
 *Trumps:* your action rolls as an independent test; the other is trumped. Feint beats Defend and loses to Attack. Two Attacks, two Defends or two Maneuvers are independent; every other pair is versus.
 
 - *Independent:* roll against Standard 15, adjusted by explicit modifiers such as Guard. Classify each action separately. Finish both before checking defeat.
-- *Versus:* both roll; the higher total wins and generates Tag Power + 1, +1 per full 3 points of margin. The loser generates no Power. Winning prevents the opposing action's normal effect.
+- *Versus:* both roll; the higher total wins and generates Tag Power + 1, +1 per full 3 points of margin. The loser generates no Power. Each side's own retained faces set its outcome; the winner's Critical Success adds +1 Power. Winning prevents the opposing action's normal effect.
 - *Exact tie:* neither side generates Power or produces its normal effect. Paid costs stay spent.
 - *Trumped:* no roll, no Power, no normal effect. Paid costs stay spent; no replacement action.
 
 #sec-h[What conflicts change]
 - *Three layers.* Disposition is the side's ability to keep pursuing its objective; Pools fuel Effort, abilities and Resistance; statuses are what happened to a character. Ordinary Attack and Feint remove Disposition only, and armour and Resistance don't reduce that loss.
 - Failing, losing, tying or being trumped generates no automatic Woe, automatic injury or extra Disposition loss.
-- A complication from your roll, even a Critical Failure, can't add Disposition loss or a harmful status, change the script or cancel an independent action.
+- Unless a rule explicitly permits it, a complication from your roll, even a Critical Failure, can't add Disposition loss or a harmful status, change the script or cancel an independent action.
 
 ], [
 
@@ -90,7 +90,7 @@ Buy Impede, Gain Position and Disarm at most once each per Maneuver. Impede and 
   [Restore], [Defend], [Normal tier price.],
   [Discover], [Any successful action], [1 per question.],
   [Advance], [Attack or Maneuver], [1 per segment of a separate clock.],
-  [Disrupt], [Maneuver], [3; once per Maneuver.],
+  [Disrupt], [Maneuver], [3; once per Maneuver. Can't stop a scripted action.],
   [Extra Feat], [Any successful action], [1; once per action.],
   [Weaken], [Explicit ability only], [As the ability states.],
 )
@@ -106,7 +106,7 @@ The injury must follow from the action, be new or worsen a status, and stay belo
 #sec-h[Defeat and compromise]
 A side loses at 0 Disposition, or when none of its participants can keep pursuing its objective. The winner achieves its intent within the stakes. Defeat doesn't automatically inflict injury. If both sides fall in the same volley, it's mutual defeat: resolve compatible parts of both intents and a shared setback.
 
-Compare the winner's remaining Disposition with its recorded start, without rounding:
+The winner owes the loser a concession, graded by the winner's remaining Disposition against its recorded start (don't round):
 #table(columns: (58%, 42%),
   table.header([Starting Disposition lost], [Compromise]),
   [None], [None],
