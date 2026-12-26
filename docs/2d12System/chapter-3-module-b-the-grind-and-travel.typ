@@ -70,7 +70,7 @@ A journey is a #strong[Journey clock] (6 for a short trip, 8 for a hard trip, 12
     align: (auto,auto,auto,),
     table.header([Role], [Skill], [On success, spend Power on],),
     table.hline(),
-    [#strong[Guide];], [Survival or Drive/Pilot], [#strong[Make Time] --- Advance the Journey clock],
+    [#strong[Guide];], [Survival or Drive/Pilot], [#strong[Make Time] --- Tick the Journey clock],
     [#strong[Scout];], [Notice or Stealth], [#strong[Spot Trouble] --- Discover, or cancel one encounter the GM has prepared],
     [#strong[Quarter-master];], [Survival or Craft], [#strong[Forage / Ration] --- clear #emph[Hungry] for the party, or +1 Supplies],
     [#strong[Lookout];], [Notice or Will], [#strong[Keep Watch] --- the party isn't surprised; Restore #emph[Shaken]],
@@ -83,7 +83,7 @@ A journey is a #strong[Journey clock] (6 for a short trip, 8 for a hard trip, 12
 - #strong[Encounters:] the GM spends Woe (1 for a minor encounter, 3 for a major one), or uses the Scout's failed roll.
 - #strong[Portages and hard stretches:] a special leg (Endure or Athletics roll for every PC); failure ticks the Grind clock twice.
 #colbreak()
-#strong[Journeys and conflicts.] Advance buys 1 Journey segment per Power (Core Rules @core-progress-clocks). Journey progress and Disposition don't affect each other. A travel encounter uses the conflict test (Core Rules @core-when-use-conflict): one obstacle may need a single roll, while a sustained chase may be a conflict. Travel roles don't become conflict actions.
+#strong[Journeys and conflicts.] Tick buys 1 Journey segment per Power (Core Rules @core-progress-clocks). Journey progress and Disposition don't affect each other. A travel encounter uses the conflict test (Core Rules @core-when-use-conflict): one obstacle may need a single roll, while a sustained chase may be a conflict. Travel roles don't become conflict actions.
 
 Spot Trouble cancels a prepared encounter, not a resolved action or an ongoing conflict. Moving from travel into a chase doesn't reset a conflict already under way (Core Rules @core-setup).
 
