@@ -184,30 +184,31 @@ On an exact tie, neither action generates Power, produces its normal effect or r
 4. Script the exchange and assign actors.
 
 #strong[Each volley]
-5. Reveal the next volley.
+Independent actions resolve concurrently: take each of steps 7–18 for both before moving to the next. Neither action waits for the other or changes its roll, and both finish before step 19.
+
+5. Reveal the next volley. The GM may now trigger a listed scenery Danger for 1 Woe (@core-scenery-maneuvers); resolve its status at step 18.
 6. Determine the interaction.
-7. Pay pre-roll costs; resolve running dry.
+7. Pay pre-roll costs; resolve running dry (@core-running-dry).
 8. Roll the action dice, and the Risk die if the action is Risky. A trumped action makes no roll.
-9. Resolve permitted dice manipulation, one ability at a time (@core-dice-manipulation).
-10. Classify the outcome from the final retained faces and determine Power (@core-outcomes).
-11. Make permitted post-roll choices and pay their costs.
-12. Name each complication and its severity, including one the GM buys with Woe (@core-woe); offer Woe buyoff (@core-doubles).
-13. Allocate Power: reserve permitted Effects first, then spend any surplus on mitigation (@core-doubles).
-14. Resist eligible narrative complications, once each (@core-doubles).
+9. Resolve Invoke and permitted dice manipulation, one ability at a time (@core-dice-manipulation).
+10. Classify the outcome from the final retained faces and total, and determine Power (@core-outcomes).
+11. Name each complication and its severity, including one the GM buys with Woe (@core-woe); offer Woe buyoff (@core-doubles).
+12. After a success, buy any extra Power with Effort or Weal (@core-bonus-dice-effort, @core-weal). Reserve permitted Effects, then spend any surplus on mitigation (@core-doubles). Declare and pay for supplementary Specials (Adversaries @adv-shared-special-timing).
+13. Resist eligible narrative complications, once each (@core-doubles). No more Power can be bought once Resistance begins.
+14. Close supplementary declarations and purchases. Resolve permitted reactions, then uncancelled effects (Adversaries @adv-shared-special-timing).
 15. Calculate Disposition loss separately from statuses.
 16. Offer eligible injury trades.
 17. Apply remaining Disposition loss.
 18. Resist eligible statuses, stack what remains and resolve tier 6, including explicit creature exceptions.
-19. Complete any independent opposing action.
-20. Check removal, victory and mutual defeat.
-21. Before the next roll, allow concession proposals.
+19. Resolve end-of-volley Specials (Adversaries @adv-shared-special-timing), then check removal, victory and mutual defeat.
+20. Before the next roll, allow concession proposals.
 
-Repeat steps 5–21 for each volley, and step 4 for each new exchange, until a side is defeated or concedes.
+Repeat steps 5–20 for each volley, and step 4 for each new exchange, until a side is defeated or concedes.
 
 #strong[Ending]
-22. Resolve permitted creature finishing procedures before compromise.
-23. Settle compromise or concession.
-24. Recover each layer only through its own procedure (@core-rest-recovery).
+21. Resolve permitted creature finishing procedures before compromise.
+22. Settle compromise or concession.
+23. Recover each layer only through its own procedure (@core-rest-recovery).
 
 Specific rules override general rules only on the subject addressed.
 ]
