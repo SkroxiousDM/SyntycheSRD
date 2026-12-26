@@ -16,7 +16,7 @@ colour, watercolour, grey tones, soft shading, airbrush, photorealistic, 3D rend
 |---|---|---|---|
 | 1 | Core rules: Resolution | A climber on a fraying rope bridge, one odd-looking die tumbling into the gorge below. | `chapter-2.2-core-resolution.typ` |
 | 2 | Core rules: Area and limits | A ring of torches marking the edge of a battlefield as two lines close in. | `chapter-2.10-area-and-limits.typ` |
-| 3 | Core rules: Example of play | Players around a kitchen table mid-game: dice, tokens and a half-filled clock between them. | `chapter-2.13-example-of-play.typ` |
+| 3 | Core rules: Example of play (not in use) | Players around a kitchen table mid-game: dice, tokens and a half-filled clock between them. | None: the section was removed |
 | 4 | Playbook: Savant | A cluttered study: open books, an astrolabe and notes pinned under a candle. | `chapter-5.5-savant.typ` |
 | 5 | Focuses: intro | A surgeon's kit unrolled on a field table beside a lantern. | `chapter-6-focuses.typ` |
 | 6 | Focuses: intro | A wall of portraits, each subject marked by a different craft: blade, quill, mask, map, ward. | `chapter-6-focuses.typ` |
@@ -61,7 +61,7 @@ colour, watercolour, grey tones, soft shading, airbrush, photorealistic, 3D rend
 | 45 | Core rules: Effects | A weary figure leaning on a staff, bandaged and mud-streaked, still walking. | `chapter-2.5-effects.typ` |
 | 46 | Core rules: Supplementary Effects | A sword knocked from its owner's grip, caught in mid-air between two fighters. | `chapter-2.10-conflict-system.typ` |
 | 47 | Core rules: Protected payments | A wounded guard holding a doorway alone while others escape behind. | `chapter-2.10-conflict-system.typ` |
-| 48 | Core rules: Design notes | A cluttered workbench: dice, scraps of paper and a half-built clockwork. | `chapter-2.14-design-notes.typ` |
+| 48 | Core rules: Design notes | A cluttered workbench: dice, scraps of paper and a half-built clockwork. | `chapter-2.13-design-notes.typ` |
 | 49 | Modules: Combining modules | Nine keys of different shapes hanging from one iron ring. | `chapter-3-optional-modules.typ` |
 | 50 | Module A: Boons and artifacts | A longsword wreathed in flame, driven point-down into bare rock. | `chapter-3-module-a-boons-and-artifacts.typ` |
 | 51 | Module B: The Grind and travel | Small figures carrying a boat over a rocky portage beneath a storm front. | `chapter-3-module-b-the-grind-and-travel.typ` |
