@@ -57,5 +57,5 @@ Once per session, you may spend #strong[1 Tychē Point] to establish one plausib
     
 Load covers what you brought; contacts cover what you can find now (@core-starting-resources); a flashback covers what you arranged earlier.
 // ART: A ferryman waiting at a dark landing, a coin already in his palm.
-#art-fill(min: 6cm)[A ferryman waiting at a dark landing, a coin already in his palm.]
+#art-fill(min: 6cm, file: "44-core_rules-tyche_points.jpg")[A ferryman waiting at a dark landing, a coin already in his palm.]
 ]
