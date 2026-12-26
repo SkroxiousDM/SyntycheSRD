@@ -1,5 +1,5 @@
 import unittest
-from build_html import bold_glossary_terms, chapter_group, contents_list, redirect_page, chapter_plan, chapter_toc, closing_art, curl_apostrophes, fix_enum_starts, fix_glossary_entries, chapter_labels, heading_numbers, headings, link_refs, resolve_refs, slug, split_title
+from build_html import bold_glossary_terms, chapter_group, contents_list, redirect_page, render_dice, chapter_plan, chapter_toc, closing_art, curl_apostrophes, fix_enum_starts, fix_glossary_entries, chapter_labels, heading_numbers, headings, link_refs, resolve_refs, slug, split_title
 
 
 class BuildHtmlTests(unittest.TestCase):
@@ -103,6 +103,12 @@ class BuildHtmlTests(unittest.TestCase):
         self.assertLess(page.index('Options'), page.index('href="b/"'))
         self.assertLess(page.index('href="c/"'), page.index('</ol>\n</li>'))
         self.assertLess(page.index('</ol>\n</li>'), page.index('href="d/"'))
+
+    def test_render_dice_uses_pentagon_faces(self):
+        page = render_dice('<td>WEBDIE:comp:4:Complication;</td>')
+        self.assertIn('class="rb-die rb-die-comp"', page)
+        self.assertIn('aria-hidden="true">4_ON_D12<', page)
+        self.assertNotIn('WEBDIE', page)
 
     def test_redirect_page_keeps_the_anchor(self):
         page = redirect_page('adversaries', 'running-syntyche')
