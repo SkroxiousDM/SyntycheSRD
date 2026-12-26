@@ -70,8 +70,11 @@
 #let ornament-rule(width: none, color: none) = []
 #let d12-face(..args) = []
 #let horizontalrule = line()
-// print draws a die; the web edition names it and gives its number
-#let die(n, label, comp: false, keep: true) = [#label *#n*. ]
+// print draws a die; here it leaves a marker that build_html.py turns into one
+#let die(n, label, comp: false, keep: true) = {
+  let kind = if not keep { "out" } else if comp { "comp" } else { "plain" }
+  "WEBDIE:" + kind + ":" + n + ":" + label + ";"
+}
 
 // ---------------------------------------------------------------- helpers
 #let sidebar(title, body) = web-box("sidebar", [#strong(title) \ #body])
