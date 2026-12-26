@@ -18,7 +18,7 @@ The core rulebook is the complete engine and is all you need to play. This repos
 
 | Book | What it contains | Source | PDF |
 |---|---|---|---|
-| **Syntyche** (core rulebook) | Core Rules, Running Syntyche, Character Options (Generic Descriptors, Playbooks and Focuses), Optional Modules A to I, References (Quick Reference, Glossary, Printable Game Aids) | [`.typ`](docs/2d12System/the-2d12-system-v2-core-rulebook.typ) | [Print A4](pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf) |
+| **Syntyche** (core rulebook) | Core Rules, Running Syntyche, Character Options (Generic Descriptors, Playbooks and Focuses), Optional Modules A to I, References (Glossary, Printable Game Aids) | [`.typ`](docs/2d12System/the-2d12-system-v2-core-rulebook.typ) | [Print A4](pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf) |
 | **Character sheet** | Generic core sheet (2 pages) | [`.typ`](docs/2d12System/generic-character-sheet.typ) | [PDF](pdf/generic-character-sheet.pdf) |
 | **Player quick reference sheets** | Core resolution and conflicts | [`resolution`](docs/2d12System/qr-sheet-core-resolution.typ), [`conflicts`](docs/2d12System/qr-sheet-conflicts.typ) | [Resolution](pdf/qr-sheet-core-resolution.pdf), [Conflicts](pdf/qr-sheet-conflicts.pdf) |
 
