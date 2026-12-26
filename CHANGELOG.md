@@ -10,6 +10,7 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 - Chapter I no longer has the chapter table or the playbook name table, and About This Book follows the primer without a page break. The chapter ends on page 6 and the print edition is 204 pages.
 - Table headings in the Encounter Budget, faction pacing and Oracle odds tables no longer touch.
+- The Keeping It Fast art is back beside its section instead of on the following page.
 
 ### Added — Polymath dice in the web edition (2026-12-26)
 
