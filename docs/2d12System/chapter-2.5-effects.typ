@@ -131,5 +131,5 @@ The following names are examples, not a closed list. When recording one, give a 
 
 #strong[Special conditions stay separate.] These examples use the normal status and Situational Condition rules. Grind hardships --- #emph[Hungry & Thirsty], #emph[Weary], #emph[Exposed], #emph[Shaken], #emph[Sick], and #emph[Broken] --- use their listed effects and recovery requirements (Module B.3), not generic tiers inferred from their order. Running-dry statuses also follow their pool-specific procedure (@core-running-dry-statuses). Impede is a temporary conflict effect, not a status (@core-actions-effects).
 // ART: A weary figure leaning on a staff, bandaged and mud-streaked, still walking.
-#art-fill(min: 6cm)[A weary figure leaning on a staff, bandaged and mud-streaked, still walking.]
+#art-fill(min: 6cm, file: "45-core_rules-effects.jpg")[A weary figure leaning on a staff, bandaged and mud-streaked, still walking.]
 ]
