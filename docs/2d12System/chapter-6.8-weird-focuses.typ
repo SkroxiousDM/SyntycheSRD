@@ -125,7 +125,7 @@ Compel: A being recognises you when you would rather remain unknown or calls upo
   )
   
 #colbreak()
-#focus-art-side[A deal-maker clasping hands with something old and unseen.][
+#focus-art-side(file: "66-focuses-weird.jpg")[A deal-maker clasping hands with something old and unseen.][
 === 23. Made a Bargain With Something Old ◈
 #quote(block: true)[
 Warlock, cursed heir, or desperate deal-maker. You have power, and a debt.
@@ -189,7 +189,7 @@ Define the patron and the bargain's key terms at creation. These tags provide le
   )
 
 #colbreak()
-#focus-art-side[A figure caught mid-change into a wolf-like beast under a full moon.][
+#focus-art-side(file: "67-focuses-weird.jpg")[A figure caught mid-change into a wolf-like beast under a full moon.][
 === 24. Is More Than Human ◈
 #quote(block: true)[
 Mutant, cyborg, half-fae, or carrier of a strange bloodline.

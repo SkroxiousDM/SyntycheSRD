@@ -193,6 +193,6 @@ Test legal opposition near a declared party profile's expected setup start, that
 // Starts the right column, which the text above leaves empty. Remove the break if the text grows.
 #colbreak(weak: true)
 // ART: A set of balance scales, a lone sword outweighing a heap of small daggers.
-#art-fill(min: 6cm, height: 12.2cm)[A set of balance scales, a lone sword outweighing a heap of small daggers.]
+#art-fill(min: 6cm, file: "65-adversaries-encounter_budget.jpg", height: 12.2cm)[A set of balance scales, a lone sword outweighing a heap of small daggers.]
 ]
 #include "chapter-adversaries-part-2.typ"

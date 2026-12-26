@@ -243,5 +243,5 @@ The GM might offer a delegation in exchange for escorting a vulnerable supply ca
 
 #strong[Ordinary gear, borrowed or bought locally.] Getting an ordinary item you didn't bring is a contact or circle question, not a separate inventory. Load covers what you brought; a contact covers what you can find now; an optional flashback covers what you arranged earlier (@core-prepared-advance).
 // ART: A traveller packing by lamplight, gear laid out on a rough blanket.
-#art-fill(min: 6cm)[A traveller packing by lamplight, gear laid out on a rough blanket.]
+#art-fill(min: 6cm, file: "43-core_rules-character_creation.jpg")[A traveller packing by lamplight, gear laid out on a rough blanket.]
 ]

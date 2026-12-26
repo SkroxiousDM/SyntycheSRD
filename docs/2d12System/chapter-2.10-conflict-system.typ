@@ -235,7 +235,7 @@ A successful action may buy its primary effect and the permitted supplementary E
 
 Fictional relevance is required, but doesn't unlock prohibited purchases or harmful-status purchases on ordinary Attacks or Feints. General prices and treatment rules remain in @core-effects.
 // ART: A sword knocked from its owner's grip, caught in mid-air between two fighters.
-#art-fill(min: 6cm)[A sword knocked from its owner's grip, caught in mid-air between two fighters.]
+#art-fill(min: 6cm, file: "46-core_rules-supplementary_effects.jpg")[A sword knocked from its owner's grip, caught in mid-air between two fighters.]
 ]
 #figure(table(columns: (15%, 20%, 23%, 42%),
   table.header([Effect], [Permitted actions], [Price / limit], [Scope]),
@@ -295,7 +295,7 @@ Abilities, hazards, Risky rolls, scenery Dangers and other explicit rules may im
 // Starts a new column, because the text above fills this one. Remove the break if the text grows.
 #colbreak(weak: true)
 // ART: A wounded guard holding a doorway alone while others escape behind.
-#art-fill(min: 6cm)[A wounded guard holding a doorway alone while others escape behind.]
+#art-fill(min: 6cm, file: "47-core_rules-protected_payments.jpg")[A wounded guard holding a doorway alone while others escape behind.]
 ]
 
 #include "chapter-2.10-conflict-system-aftermath.typ"
