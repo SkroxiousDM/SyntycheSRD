@@ -1,6 +1,6 @@
 // =====================================================================
 //  blank-adversary-card.typ — shared blank adversary card
-//  Fields follow Adversaries @adv-card (The Card).
+//  Fields follow Running Syntyche @adv-card (The Card).
 //  Used by:
 //      blank-adversary-cards.typ                       (standalone A4 sheet)
 //      chapter-9-appendix-c-printable-game-aids.typ  (core rulebook appendix)
