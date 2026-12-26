@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Print layout review (2026-12-26)
+
+- Chapter I no longer has the chapter table or the playbook name table, and About This Book follows the primer without a page break. The chapter ends on page 6 and the print edition is 204 pages.
+- Table headings in the Encounter Budget, faction pacing and Oracle odds tables no longer touch.
+
 ### Added — Polymath dice in the web edition (2026-12-26)
 
 - The web edition shows the primer Unit 4 rolls with the same Polymath dice as the book. Screen readers hear each die's label and number.
@@ -14,7 +19,7 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 ### Changed — Running Syntyche and contents groupings (2026-12-26)
 
 - The Adversaries chapter is now titled Running Syntyche. References to the chapter use the new name; "adversaries" still means the creatures and opposition. Section numbers and rules are unchanged.
-- The book and web contents group Generic Descriptors, Playbooks and Focuses under Character Options, and the appendices under References. Chapter I's chapter table does the same.
+- The book and web contents group Generic Descriptors, Playbooks and Focuses under Character Options, and the appendices under References.
 - The web address `/rules/core/adversaries/` now forwards to `/rules/core/running-syntyche/`.
 - The README, CONTRIBUTING and the encounter playtest template use the new name.
 
