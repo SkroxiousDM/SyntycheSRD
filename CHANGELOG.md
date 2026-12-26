@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Two hidden pictures restored (2026-12-26)
+
+- The Focuses introduction picture and the Running Syntyche knife-feint picture now show; both were being dropped for lack of space.
+
 ### Changed — Negative Edge and Effort cost (2026-12-26)
 
 - Core Rules §2.4 and the Core Resolution quick reference now state that negative Edge raises the cost of Effort: 4 at Edge −1 and 5 at Edge −2.
