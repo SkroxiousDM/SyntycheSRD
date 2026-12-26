@@ -6,6 +6,12 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Art for every remaining placeholder (2026-12-25)
+
+- Pictures 43–67 in `docs/2d12System/art/` replace the last 25 art placeholders: Core Rules §2–§14, Optional Modules, Adversaries, Descriptors, Equipment Rules, the Bellator, Furcifer, Savant, Interlocutor and Explorator equipment pages, the Focuses Made a Bargain With Something Old and Is More Than Human, and the Glossary.
+- The pictures are AI-generated in black ink, with hatching and stippling instead of grey wash. Each has a PNG original and the JPG used in the book.
+- No wording or rule changed. The print edition stays at 200 pages.
+
 ### Changed — Shorter art prompts file, with the last two Focuses added (2026-12-25)
 
 - Prompts 66 and 67 in `docs/2d12System/art/2d12-art-prompts.md` cover Made a Bargain With Something Old and Is More Than Human. Every art placeholder in the core book now has a prompt.
