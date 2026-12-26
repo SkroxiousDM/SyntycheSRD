@@ -11,15 +11,15 @@ Date: 2026-12-26. Status: approved 2026-12-26.
 | Refresh | Maximum 3, minimum 1. An Advance buys back 1 Refresh spent on a ★ ability, a veteran ability or an extra ability bought at creation. |
 | Attuned artifacts | Their Refresh can't be bought back; it returns when the attunement ends. |
 | Unlocks | The 3rd, 6th, 9th or 12th Advance can itself buy the option it opens. |
+| Scars | An Advance removes one Scar. Permanent harm stays. |
 | Saving XP | No limit. Unlocks count Advances taken, not XP saved. |
 | Clock Effect | *Advance* is renamed *Tick*. |
 | §13 Example of Play | Removed. Design Notes is now §13. |
 
 ## Open flags
 
-1. **Scars and permanent harm.** §6.3 and §6.5 say an Advance can change them, but the §12.2 table has no such option.
-2. **Compelled Beliefs.** The XP question covers a compelled tag or Scar, not a compelled Belief or Instinct.
-3. **Setting books.** Testament of Dust still uses *Advance* for the clock Effect. It is in the private settings repository and needs its own pass.
+1. **Compelled Beliefs.** The XP question covers a compelled tag or Scar, not a compelled Belief or Instinct.
+2. **Setting books.** Testament of Dust still uses *Advance* for the clock Effect. It is in the private settings repository and needs its own pass.
 
 ## Lost with §13
 
