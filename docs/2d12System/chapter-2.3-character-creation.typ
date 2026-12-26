@@ -62,7 +62,7 @@ Ten rated skills from a list of 20:
   [+1 Average], [4],
 ))
 
-The playbook's anchor skill must sit at +3 or +4. The pyramid rule (each tier must have at least as many skills as the tier above it) still applies when you advance.
+The playbook's anchor skill must sit at +3 or +4. The pyramid rule (each tier must have at least as many skills as the tier above it) still applies when you advance. An Advance can also add a new skill at +1 (@core-spending-xp).
 
 #strong[Generic skill list by default pool:]
 
