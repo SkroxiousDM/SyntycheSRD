@@ -115,6 +115,8 @@ You can add d12s to the roll. Always retain the Complication die and highest sin
   , kind: table
   )
 
+#strong[Negative Edge] raises the cost of Effort: 4 at Edge −1 and 5 at Edge −2. Resistance has its own rule for negative Edge (@core-resistance-harm-recovery).
+
 #strong[Effort.] You can use Effort up to your #strong[Effort Level] times per roll (1 at start; advancement unlocks 2 and 3). Each use buys one of:
 
 - #strong[+1 bonus die] --- declared before rolling.
@@ -210,7 +212,7 @@ Retain enough Power to fund the required Effect agreed before rolling; don't shr
 
 On a successful scripted action, choose permitted Effects and reserve their costs before mitigation. Fund at least one permitted Effect; it needn't be the action's primary purchase. Scripting an action category doesn't itself commit Power to its primary Effect or require a numerical target before rolling. Preserve any minimum requirement agreed before rolling. Insufficient Power leaves no surplus; a cheaper purchase doesn't satisfy that requirement or free Power for mitigation. Eligible additional Power purchases may supply more. Don't spend Power twice; a flourish or fictional opening isn't a funded Effect. This reservation requirement applies only to Power mitigation, not Woe buyoff or eligible Resistance, and grants no Power or purchases to failed, tied or trumped actions (@core-costs-failures-complications).
 
-Reserve Effect Power and declare mitigation before supplementary declarations close. Cancellation leaves purchases spent, frees no Power for mitigation and doesn't reopen declarations. Preserve expressly later ability windows, including Self-Repair (Adversaries @adv-shared-special-timing).
+Reserve Effect Power and declare mitigation before supplementary declarations close. Cancellation leaves purchases spent, frees no Power for mitigation and doesn't reopen declarations. Preserve expressly later ability windows, including Self-Repair (Running Syntyche @adv-shared-special-timing).
 
 #strong[Narrative Resistance.] After mitigation, or without spending Power first, Resist a remaining imposed narrative complication once to reduce it by one band, including minor to none. Describe a fitting response and choose its pool. The GM states the reduced consequence before the player commits. Use the normal Resistance roll and pool cost (@core-resistance-harm-recovery); the roll determines cost, not whether reduction occurs. Each distinct complication requires its own roll and payment and can be Resisted only once.
 

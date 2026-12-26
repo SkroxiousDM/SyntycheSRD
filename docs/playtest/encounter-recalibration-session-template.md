@@ -75,7 +75,7 @@ Number of actors on each side:
 
 Record each Superiority category separately. If one adjusted side reaches 0 at setup, record the no-cost outcome; if both reach 0, record mutual defeat without scripting. Do not reroll to force an encounter. The retained labels are hypotheses, not promises of difficulty.
 
-Rules references: [Core setup](../2d12System/chapter-2.10-conflict-system.typ), [Adversaries budget](../2d12System/chapter-adversaries.typ).
+Rules references: [Core setup](../2d12System/chapter-2.10-conflict-system.typ), [Running Syntyche budget](../2d12System/chapter-adversaries.typ).
 
 ## Volley log
 

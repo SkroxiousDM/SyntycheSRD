@@ -66,7 +66,7 @@ The leader normally rolls #strong[2d12 + Disposition skill + highest Edge in tha
 
 Record the adjusted total. It stays fixed for the conflict as the recovery cap and compromise reference, even if participants later leave (@core-shared-disposition-participation).
 
-#strong[Adversary exception.] Sides built with Grit use the Adversaries setup procedure instead of the leader's Disposition roll.
+#strong[Adversary exception.] Sides built with Grit use the Running Syntyche setup procedure instead of the leader's Disposition roll.
 
 ==== Continuing the Same Conflict
 Set fresh Disposition only for a genuinely new conflict with a materially different objective or changed circumstances. Passing through a doorway, changing tactics, or turning a Fight into a Chase doesn't by itself begin a new conflict. Carry forward:
@@ -173,7 +173,47 @@ Winning prevents the opposing action's normal effect, even if all Power funds pe
 On an exact tie, neither action generates Power, produces its normal effect or receives a comparison-based benefit, complication or critical. Costs already paid remain spent. Independent complications, including a triggered Risk die, still resolve under @core-costs-failures-complications.
 ]
 
-=== 10.6 Actions and Effects <core-actions-effects>
+=== 10.6 Order of Resolution <core-order-resolution>
+#columns(2, gutter: 6mm)[
+#strong[Setup]
+1. Establish objectives, stakes, participants and exits.
+2. Calculate starting Disposition and Superiority.
+3. Determine both adjusted totals and resolve any setup defeat (@core-superiority).
+
+#strong[Each exchange]
+4. Script the exchange and assign actors.
+
+#strong[Each volley]
+Independent actions resolve concurrently: take each of steps 7–18 for both before moving to the next. Neither action waits for the other or changes its roll, and both finish before step 19.
+
+5. Reveal the next volley. The GM may now trigger a listed scenery Danger for 1 Woe (@core-scenery-maneuvers); resolve its status at step 18.
+6. Determine the interaction.
+7. Pay pre-roll costs; resolve running dry (@core-running-dry).
+8. Roll the action dice, and the Risk die if the action is Risky. A trumped action makes no roll.
+9. Resolve Invoke and permitted dice manipulation, one ability at a time (@core-dice-manipulation).
+10. Classify the outcome from the final retained faces and total, and determine Power (@core-outcomes).
+11. Name each complication and its severity, including one the GM buys with Woe (@core-woe); offer Woe buyoff (@core-doubles).
+12. After a success, buy any extra Power with Effort or Weal (@core-bonus-dice-effort, @core-weal). Reserve permitted Effects, then spend any surplus on mitigation (@core-doubles). Declare and pay for supplementary Specials (Running Syntyche @adv-shared-special-timing).
+13. Resist eligible narrative complications, once each (@core-doubles). No more Power can be bought once Resistance begins.
+14. Close supplementary declarations and purchases. Resolve permitted reactions, then uncancelled effects (Running Syntyche @adv-shared-special-timing).
+15. Calculate Disposition loss separately from statuses.
+16. Offer eligible injury trades.
+17. Apply remaining Disposition loss.
+18. Resist eligible statuses, stack what remains and resolve tier 6, including explicit creature exceptions.
+19. Resolve end-of-volley Specials (Running Syntyche @adv-shared-special-timing), then check removal, victory and mutual defeat.
+20. Before the next roll, allow concession proposals.
+
+Repeat steps 5–20 for each volley, and step 4 for each new exchange, until a side is defeated or concedes.
+
+#strong[Ending]
+21. Resolve permitted creature finishing procedures before compromise.
+22. Settle compromise or concession.
+23. Recover each layer only through its own procedure (@core-rest-recovery).
+
+Specific rules override general rules only on the subject addressed.
+]
+
+=== 10.7 Actions and Effects <core-actions-effects>
 Describe how the action pursues your side's objective.
 #figure(table(columns: (12%, 22%, 22%, 22%, 22%),
   table.header([Action], [Purpose], [Fight], [Argument], [Chase]),
@@ -257,14 +297,14 @@ Disrupt can't generically cancel, replace, reveal or delay a committed scripted 
 
 Extra Feat can't duplicate primary Disposition effects, disguise a prohibited purchase, cancel an independent opposing action or achieve an objective outside the stakes.
 
-#strong[Adversary Specials.] Specials that trigger on a successful action follow Adversaries @adv-shared-special-timing.
+#strong[Adversary Specials.] Specials that trigger on a successful action follow Running Syntyche @adv-shared-special-timing.
 
 ==== Offensive Bonuses
 Additional Power, additional Disposition loss and additional status tiers are separate bonuses. Each applies only to the component it names; a bonus meant for more than one must say so. If an effect inflicts both Disposition loss and a status, the ability must name the component a bonus improves, or let you choose.
 
 Attack bonuses don't apply to Feint or finishing procedures unless stated.
 
-=== 10.7 Costs, Failures and Complications <core-costs-failures-complications>
+=== 10.8 Costs, Failures and Complications <core-costs-failures-complications>
 Use normal Effort, Weal, Woe, Tychē Points, tags, Situational Conditions and Truths subject to these restrictions and the limits in @core-conflict-limits-reference.
 
 ==== Ordinary Failure

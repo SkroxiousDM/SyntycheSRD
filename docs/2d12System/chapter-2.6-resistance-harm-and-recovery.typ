@@ -63,7 +63,7 @@ The chance columns show Edge 0 to 3 (2d to 5d). A single 12 is simply a highest 
 #strong[Protected payments.] You can't Resist a protected payment (@core-costs-failures-complications). Treatment and healing still work on a recorded status (@core-treatment-healing). Compromise statuses imposed under @core-compromise aren't protected payments. You can Resist them, but that doesn't revoke the concession, and removing the injury creates no replacement cost. Taking a complication instead of buying it off isn't accepting a payment: you can still Resist it (@core-doubles).
 
 === 6.1 Running Dry <core-running-dry>
-#strong[Trigger.] You #strong[run dry] when a positive cost brings a pool to 0 or is more than the points left in it. Finish the action or Resistance that caused the cost, then take a harmful #strong[running-dry status] for that pool (@core-running-dry-statuses). Running dry does not, on its own, take you out, give you a Scar or refill the pool.
+#strong[Trigger.] You #strong[run dry] when a positive cost brings a pool to 0 or is more than the points left in it. Take a harmful #strong[running-dry status] for that pool straight away (@core-running-dry-statuses), then finish the action or Resistance that caused the cost. Running dry does not, on its own, take you out, give you a Scar or refill the pool.
 
 #strong[Overrun.] Work out the final cost after Edge (for Effort), Tychē and every other permitted reduction, then compare it with the points left in the pool:
 
@@ -92,11 +92,11 @@ Overrun beyond tier 6 has no extra effect unless a rule or an established stake 
 
 #strong[Which costs can overrun.] Only #strong[Resistance] and costs #strong[imposed] on you. Effort, Help and ability activation costs must be paid in full unless the ability says it can overrun. You may spend your exact last points on purpose: the pool runs dry and you take a tier-1 status. A cost you accept as payment for a benefit is not an imposed cost.
 
-#strong[Pay as you go.] Pay each cost at the point its rule says, and resolve any running dry straight away. If that status takes you out, finish only the action or Resistance whose cost caused it: you can't add more Effort, buy more Power or activate more abilities for that action. The action still resolves. If it is one of two independent actions in a volley, both resolve before victory is checked (@core-defeat-mutual-defeat-concession).
+#strong[Pay as you go.] Pay each cost at the point its rule says, and resolve any running dry straight away. The new status doesn't penalise the roll that caused it. If that status takes you out, finish only the action or Resistance whose cost caused it: you can't add more Effort, buy more Power or activate more abilities for that action. The action still resolves. If it is one of two independent actions in a volley, both resolve before victory is checked (@core-defeat-mutual-defeat-concession).
 
 #strong[Separate costs stay separate.] Each cost listed separately is its own payment. You can't split one cost into smaller payments, or combine separate costs, to change overrun or stacking. When one effect takes several points from the same pool at once, total them as one imposed cost unless the effect says otherwise. Costs from different pools are resolved separately.
 
-#strong[Resisting on empty.] You can Resist with a low or empty pool unless your condition prevents it (@core-being-taken-out), and the Resistance still takes effect. Resolve protection, the Resistance and the original consequence first, then apply the running-dry status. The new status doesn't penalise that Resistance roll or undo its result.
+#strong[Resisting on empty.] You can Resist with a low or empty pool unless your condition prevents it (@core-being-taken-out), and the Resistance still takes effect. Apply the running-dry status straight away, then finish resolving protection, the Resistance and the original consequence. The new status doesn't penalise that Resistance roll or undo its result.
 
 #strong[Zero costs and empty pools.] A final cost of 0 never makes you run dry, even from an empty pool. Being at 0 isn't an event in itself: time passing, a new turn or an action that costs nothing adds no status. An empty pool has no penalty of its own; its running-dry status does that work. You can keep acting with other resources or with actions that cost nothing, and the pool stays at 0 until rest restores it (@core-rest-recovery).
 

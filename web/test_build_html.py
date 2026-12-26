@@ -1,5 +1,5 @@
 import unittest
-from build_html import bold_glossary_terms, chapter_plan, chapter_toc, closing_art, curl_apostrophes, fix_enum_starts, fix_glossary_entries, chapter_labels, heading_numbers, headings, link_refs, resolve_refs, slug, split_title
+from build_html import bold_glossary_terms, chapter_group, contents_list, redirect_page, render_dice, chapter_plan, chapter_toc, closing_art, curl_apostrophes, fix_enum_starts, fix_glossary_entries, chapter_labels, heading_numbers, headings, link_refs, resolve_refs, slug, split_title
 
 
 class BuildHtmlTests(unittest.TestCase):
@@ -90,6 +90,30 @@ class BuildHtmlTests(unittest.TestCase):
         body = '<a href="WEBREF:chapter-focuses">Chapter VII</a>'
         self.assertEqual(resolve_refs(body, {}, 'core-rules', {'chapter-focuses': 'generic-focuses'}),
                          '<a href="../generic-focuses/">Chapter VII</a>')
+
+    def test_chapter_group_reads_the_chapter_call(self):
+        self.assertEqual(chapter_group('#chapter("A", [b], group: "References")\n'), 'References')
+        self.assertIsNone(chapter_group('#chapter("A", [b])\ngroup: "x"\n'))
+
+    def test_contents_list_nests_grouped_chapters(self):
+        def chapter(slug, group):
+            return {'slug': slug, 'title': slug, 'label': 'Chapter', 'sections': [], 'group': group}
+        page = contents_list([chapter('a', None), chapter('b', 'Options'), chapter('c', 'Options'), chapter('d', None)])
+        self.assertEqual(page.count('class="rb-group"'), 1)
+        self.assertLess(page.index('Options'), page.index('href="b/"'))
+        self.assertLess(page.index('href="c/"'), page.index('</ol>\n</li>'))
+        self.assertLess(page.index('</ol>\n</li>'), page.index('href="d/"'))
+
+    def test_render_dice_uses_pentagon_faces(self):
+        page = render_dice('<td>WEBDIE:comp:4:Complication;</td>')
+        self.assertIn('class="rb-die rb-die-comp"', page)
+        self.assertIn('aria-hidden="true">4_ON_D12<', page)
+        self.assertNotIn('WEBDIE', page)
+
+    def test_redirect_page_keeps_the_anchor(self):
+        page = redirect_page('adversaries', 'running-syntyche')
+        self.assertIn('permalink: "/rules/core/adversaries/"', page)
+        self.assertIn('location.replace("../running-syntyche/" + location.hash)', page)
 
     def test_chapter_plan_skips_pdf_only_parts(self):
         root = '#include "a.typ"\n#include "authors-note.typ"\n#include "chapter-9-appendix-c-printable-game-aids.typ"\n'

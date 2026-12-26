@@ -39,6 +39,8 @@ jobs:
             git clone --depth 1 --filter=blob:none --sparse https://github.com/google/fonts.git .build-fonts
             git -C .build-fonts sparse-checkout set ofl/ebgaramond ofl/cinzel
             git -C .build-fonts rev-parse HEAD
+            # the dice font is kept in the repository, not in google/fonts
+            cp -r fonts/polymath .build-fonts/ofl/
             test -n "$(find .build-fonts/ofl/ebgaramond -name '*.ttf' -print -quit)"
             test -n "$(find .build-fonts/ofl/cinzel -name '*.ttf' -print -quit)"
           } 2>&1 | tee build/core-beliefs/font-setup.log
@@ -50,6 +52,7 @@ jobs:
           typst fonts --font-path .build-fonts/ofl > build/core-beliefs/fonts.txt
           grep -Fx 'EB Garamond' build/core-beliefs/fonts.txt
           grep -Fx 'Cinzel' build/core-beliefs/fonts.txt
+          grep -Fx 'Polymath' build/core-beliefs/fonts.txt
       - name: Compile the print edition
         run: |
           set -euo pipefail

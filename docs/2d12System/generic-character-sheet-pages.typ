@@ -2,7 +2,7 @@
 //  generic-character-sheet-pages.typ — the two pages of the generic
 //  character sheet, as a function.
 //      generic-character-sheet()               standalone sheet (A4, its own palette)
-//      generic-character-sheet(embedded: true) Appendix C of the core rulebook
+//      generic-character-sheet(embedded: true) Appendix B of the core rulebook
 //  A setting sheet can reuse these pages standalone and add its own insert:
 //      generic-character-sheet(paper-size: "us-letter", doc-title: "...",
 //        footer-label: [...], insert: helpers => [...])
@@ -23,7 +23,7 @@
 ) = [
 // ---------------------------------------------------------------- palette
 // Standalone: the sheet's own palette, Cinzel, A4.
-// Embedded in the core rulebook (Appendix C): the book's palette and fonts, and
+// Embedded in the core rulebook (Appendix B): the book's palette and fonts, and
 // in the print edition greyscale on the print paper size.
 #let ink      = if embedded { cm.ink } else { rgb("#16130f") }
 #let ash      = if embedded { cm.ash } else { rgb("#2a2420") }

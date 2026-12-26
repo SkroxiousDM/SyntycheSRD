@@ -52,6 +52,8 @@ Automatic success replaces the roll for an otherwise permitted action. It suppli
 On an independent test, apply the listed Power plus applicable Tag Power without rolling. Add no calculated margin, base-success point or matching-dice bonus. No action dice means no comparison-based complication, but independent consequences remain, including a permitted Risky action's separate Risk die unless a rule exempts it. The actor may buy Power with Effort after the award (@core-bonus-dice-effort).
 
 In a versus test, one automatic success wins, neither side rolls action dice, and the winner uses its listed Power. The opponent generates no Power and receives no comparison-based benefit, complication or critical. If both sides succeed automatically, it's a neutral stalemate unless a specific rule says otherwise: neither generates Power or produces its normal effect, and paid costs stay spent (@core-outcomes).
+// Starts the right column, which the text above leaves empty.
+#colbreak(weak: true)
 // ART: A ring of torches marking the edge of a battlefield as two lines close in.
 #art-fill(min: 6cm, file: "02-core_rules-area_and_limits.jpg")[A ring of torches marking the edge of a battlefield as two lines close in.]
 ]

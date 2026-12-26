@@ -12,6 +12,7 @@ on:
     paths:
       - 'docs/2d12System/**'
       - 'web/**'
+      - 'fonts/**'
       - '.github/workflows/build-core-html.yml'
   workflow_dispatch:
 permissions:

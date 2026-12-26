@@ -4,7 +4,7 @@
 //  Built from: 2d12System/the-2d12-system-v2-core-rulebook.typ
 //  Derived from TestamentOfDust/2d12-character-sheet-v2.typ (pages 1–2).
 //
-//  Matches Appendix C of the A4 print edition: greyscale, book fonts.
+//  Matches Appendix B of the A4 print edition: greyscale, book fonts.
 //
 //  Compile with:
 //      typst compile --root . --input print=true --input paper=a4 \

@@ -78,7 +78,7 @@ Ask a question once. Ask it again only after materially new information or circu
 === I.7 Odds Reference <mod-oracle-odds>
 Chance of each answer by likelihood. Figures assume fair dice, no bonus dice, no Tychē and the mandatory Complication-die rule.
 
-#figure(table(columns: (24%, 15.2%, 15.2%, 15.2%, 15.2%, 15.2%),
+#figure(table(columns: (19%, 15%, 15%, 13%, 19%, 19%),
   table.header([Answer], [Very likely], [Likely], [Even], [Unlikely], [Very unlikely]),
   [Yes, and], [6.2%], [5.6%], [4.2%], [3.5%], [2.1%],
   [Yes], [41.7%], [34.7%], [25.0%], [13.9%], [6.2%],

@@ -18,7 +18,7 @@ The core rulebook is the complete engine and is all you need to play. This repos
 
 | Book | What it contains | Source | PDF |
 |---|---|---|---|
-| **Syntyche** (core rulebook) | Core Rules, Optional Modules A to I, Adversaries, Generic Descriptors, Playbooks and Focuses, Quick Reference, Glossary, Printable Game Aids | [`.typ`](docs/2d12System/the-2d12-system-v2-core-rulebook.typ) | [Print A4](pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf) |
+| **Syntyche** (core rulebook) | Core Rules, Running Syntyche, Character Options (Generic Descriptors, Playbooks and Focuses), Optional Modules A to I, References (Glossary, Printable Game Aids) | [`.typ`](docs/2d12System/the-2d12-system-v2-core-rulebook.typ) | [Print A4](pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf) |
 | **Character sheet** | Generic core sheet (2 pages) | [`.typ`](docs/2d12System/generic-character-sheet.typ) | [PDF](pdf/generic-character-sheet.pdf) |
 | **Player quick reference sheets** | Core resolution and conflicts | [`resolution`](docs/2d12System/qr-sheet-core-resolution.typ), [`conflicts`](docs/2d12System/qr-sheet-conflicts.typ) | [Resolution](pdf/qr-sheet-core-resolution.pdf), [Conflicts](pdf/qr-sheet-conflicts.pdf) |
 
@@ -49,7 +49,7 @@ The **Typst files are the source of truth**.
 
 1. **Syntyche, Chapter II, Core Rules.** Start with §2 Core Resolution, §3 Character Creation and §10 Conflict System.
 2. **Chapters IV to VI**, the generic Descriptors, Playbooks and Focuses, to build a character.
-3. **Chapter III, Optional Modules**, when you want longer campaigns.
+3. **Chapter VII, Optional Modules**, when you want longer campaigns.
 4. **A setting book**, if you use one, for a specific world. Setting rules win where they conflict with the core rules.
 
 Cross-references give a chapter name and section: *Core Rules §6.3* means section 6.3 of the Core Rules chapter in *Syntyche*. Setting books use the same names when they point back to the core rulebook.

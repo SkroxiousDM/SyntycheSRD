@@ -2,7 +2,7 @@
 
 #chapter("Glossary",
   [An alphabetical reference to the core rules, character options, equipment, adversaries and optional modules. Entries explain terminology rather than catalogue individual abilities. Module-specific entries identify their module. Full procedures and explicit exceptions remain in the referenced rules.],
-  numbered: false, label-text: "Appendix B")
+  numbered: false, label-text: "Appendix A", group: "References")
 
 #let glossary-entry(term, body) = block(above: 0.65em, below: 0pt, breakable: true)[
   #text(font: display-font, weight: 700, term)#h(0.35em)#body
@@ -16,7 +16,7 @@
 #glossary-entry("Advance (character advancement).", [A permanent improvement purchased with 6 XP. Options include skills, pools, Edge, Refresh, Effort Level, tags, Specialisations and abilities. See also Advancement; XP. Core Rules @core-spending-xp.])
 #glossary-entry("Advance (Effect).", [Spend 1 Power per segment on an established progress clock. A procedure may also permit removing progress through sabotage. It cannot substitute a duplicate clock for Disposition or bypass a disputed objective without an established relationship. Core Rules @core-actions-effects; Module E.10.])
 #glossary-entry("Advancement.", [Character development through XP and Advances. Meeting an improvement's eligibility threshold makes it available; it does not grant it automatically. Core Rules @core-advancement.])
-#glossary-entry("Adversary.", [Opposition represented by a simplified entry with action ratings, Grit, Guard, tags and listed features. Ordinary adversaries have no character pools or generic Effort. Woe funds only listed purchases; it grants no generic purchase of additional Power. See also Grit; Rank; Role; Special. Adversaries @adv-principles; Core Rules @core-doubles.])
+#glossary-entry("Adversary.", [Opposition represented by a simplified entry with action ratings, Grit, Guard, tags and listed features. Ordinary adversaries have no character pools or generic Effort. Woe funds only listed purchases; it grants no generic purchase of additional Power. See also Grit; Rank; Role; Special. Running Syntyche @adv-principles; Core Rules @core-doubles.])
 #glossary-entry("Affliction.", [A harmful condition with an ongoing or unusual cause, such as disease, poison, possession or a curse. Its source determines worsening, treatment and recovery rather than the ordinary injury-healing intervals. Core Rules @core-treatment-healing.])
 #glossary-entry("Anchor skill.", [A playbook's defining skill, which must occupy a +3 or +4 position in the starting skill pyramid. Core Rules @core-skill-pyramid.])
 #glossary-entry("Area effect.", [An effect reaching everyone within its established area unless specified otherwise. Ordinary conflict loss applies once to shared Disposition with its additional-participant bonus; explicit statuses resolve separately against affected targets. Core Rules @core-area-effects.])
@@ -31,7 +31,7 @@
 == B
 #glossary-entry("Backing.", [Supporting a side at conflict setup through a meaningful contribution and accepting its stakes. Each eligible backer adds +1 starting Disposition. Backing costs no pool points and is not Help. Core Rules @core-setup.])
 #glossary-entry("Belief.", [A conviction paired with a commitment to act. Each PC has a World, Other and Self Belief. Beliefs guide decisions and can justify compels, but supply no modifier or Power. Core Rules @core-beliefs-goals-instincts.])
-#glossary-entry("Bodies.", [Members represented by a minion-group entry. Outside conflicts, Attacks can remove Bodies under the minion rules; ordinary conflict loss does not. The group is one participant, not one per Body. Adversaries @adv-minion-bodies.])
+#glossary-entry("Bodies.", [Members represented by a minion-group entry. Outside conflicts, Attacks can remove Bodies under the minion rules; ordinary conflict loss does not. The group is one participant, not one per Body. Running Syntyche @adv-minion-bodies.])
 #glossary-entry("Bonus die.", [An additional action d12. Always retain the designated Complication die and highest single other action die. At most two bonus dice from all sources, including free dice. Resistance dice and the separate Risk die use their own procedures. Core Rules @core-bonus-dice-effort.])
 #glossary-entry("Boon.", [In Module A, a one-use item or effect of tier 1–6. Usually no roll: its tier supplies one Power budget for its listed Effects. Fixed written benefits instead happen as stated. Module A.1.])
 #glossary-entry("Boon Limit.", [In Module A, the number a PC can safely carry, normally two. Extras generate Woe and risk a Volatile result at scene end. Module A.1.])
@@ -114,8 +114,8 @@
 #glossary-entry("Goal.", [A concrete current objective with an observable completion point: what the character wants next, rather than why they act. Core Rules @core-beliefs-goals-instincts.])
 #glossary-entry("Grind.", [Module B's accumulating pressure of time, exertion and hostile circumstances. Its repeating clock imposes hardships as it fills. Module B.2.])
 #glossary-entry("Grind hardship.", [Hungry & Thirsty, Weary, Exposed, Shaken, Sick and Broken, gained in that order under Module B. Each has specific effects and removal requirements, no ordinary tier, no stacking and no Resistance. Module B.3.])
-#glossary-entry("Grit.", [An adversary's contribution to starting shared Disposition, not an individual health track to deplete. Adversaries @adv-card.])
-#glossary-entry("Guard.", [Added to Standard 15 when a PC's independent conflict roll targets that adversary. It modifies Difficulty, not a versus total. Adversaries @adv-card.])
+#glossary-entry("Grit.", [An adversary's contribution to starting shared Disposition, not an individual health track to deplete. Running Syntyche @adv-card.])
+#glossary-entry("Guard.", [Added to Standard 15 when a PC's independent conflict roll targets that adversary. It modifies Difficulty, not a versus total. Running Syntyche @adv-card.])
 
 == H
 #glossary-entry("Haven.", [In Module D, shelter, food and sufficient safety to begin downtime. Arrival does not automatically refill pools, heal injuries or remove Scars. Module D.1.])
@@ -138,7 +138,7 @@
 == J–K
 #glossary-entry("Journey clock.", [Module B's journey-completion clock. Travel roles advance it or address associated needs; progress is separate from conflict Disposition. Module B.5.])
 #glossary-entry("Kept dice.", [Also called the retained dice. The designated Complication die and highest single other action die. Retention is mandatory; do not select a lower die to create a match. Use this pair for both total and outcome comparison. Explicit face changes preserve die identity and do not reopen discarded dice. Core Rules @core-roll; @core-dice-manipulation.])
-#glossary-entry("Kind.", [An adversary category such as Human, Beast or Guardian supplying traits and available Specials; distinct from Rank and Role. Adversaries @adv-kind-packages.])
+#glossary-entry("Kind.", [An adversary category such as Human, Beast or Guardian supplying traits and available Specials; distinct from Rank and Role. Running Syntyche @adv-kind-packages.])
 #glossary-entry("Knowledge Skill.", [An unrated expertise establishing knowledge and permission, not dice or modifiers. Routine professional facts need no roll. Core Rules @core-skill-pyramid.])
 
 == L–M
@@ -161,7 +161,7 @@
 #glossary-entry("Permission.", [The expertise, tools, credentials, Truth or other fictional basis making an approach possible. Not a bonus or guaranteed success. Core Rules @core-difficulty-ladder.])
 #glossary-entry("Personal exception.", [In Module E, a relationship changing one character's faction treatment. Its relationship Condition replaces rather than stacks with the party's for that subject. Module E.4.])
 #glossary-entry("Personal status.", [A physical, mental or emotional state of tier 1–6. Apply the highest relevant helpful and harmful tiers; its scope may also restrict possibility. See also Stacking; Tier. Core Rules @core-personal-statuses.])
-#glossary-entry("Phased boss.", [An eligible adversary designated before setup to use Boss Phases. Thresholds use a fixed starting-Disposition reference. Rank or importance alone grants no phases. Adversaries @adv-boss-phases.])
+#glossary-entry("Phased boss.", [An eligible adversary designated before setup to use Boss Phases. Thresholds use a fixed starting-Disposition reference. Rank or importance alone grants no phases. Running Syntyche @adv-boss-phases.])
 #glossary-entry("Playbook.", [The character sentence's noun, defining role and methods through base pools, Edge, an anchor skill, tags, abilities, XP trigger, gear and relationship prompts. The six generic playbooks are Adept, Bellator, Explorator, Furcifer, Interlocutor and Savant. Generic Playbooks @pb-what-playbook-gives-you.])
 #glossary-entry("Players’ Turn.", [Module B's post-mission phase for spending Checks. Module D replaces it with its fuller downtime procedure when enabled. Modules B.4 and D.1.])
 #glossary-entry("Pneuma.", [Will, presence, faith, emotional resilience and the supernatural; commonly Resists fear, despair, possession, corruption and social pressure. Core Rules @core-pools-edge.])
@@ -177,7 +177,7 @@
 
 == Q–R
 #glossary-entry("Quality (faction).", [One of Might, Treasure, Influence, Territory and Cohesion, rated 0 to +4 and justified by actual resources. Not added directly to PC rolls. Module E.2.])
-#glossary-entry("Rank.", [Adversary danger category: Minion group, Minor, Established, Great or Paramount. Sets construction values, distinct from Kind and Role. Adversaries @adv-building-adversary.])
+#glossary-entry("Rank.", [Adversary danger category: Minion group, Minor, Established, Great or Paramount. Sets construction values, distinct from Kind and Role. Running Syntyche @adv-building-adversary.])
 #glossary-entry("Rating.", [A Situational Condition's value, or another specifically named feature's value. A Condition rating is not a status tier and does not itself cause a Scar or Take Out. Core Rules @core-situational-conditions.])
 #glossary-entry("Recovery roll.", [Rest-generated points distributed among pools or permitted depletion recovery. Edge does not apply; recovery does not automatically heal injuries, erase Scars or restore Disposition. Core Rules @core-rest-recovery.])
 #glossary-entry("Red herring.", [In Module F, true but misleading information with a source and reason, not a narrator's false statement presented as fact. Module F.6.])
@@ -186,10 +186,10 @@
 #glossary-entry("Resistance; Resist.", [Reduce an incoming harmful status by 2 tiers or an imposed narrative complication by one severity band, including minor to none—not both from the same Resistance. Normally roll 2 + Edge d12, read the highest and pay its pool cost; the roll determines cost, not whether reduction occurs. Each distinct complication may be Resisted once, after any Power mitigation. Negative Edge has its own procedure. Does not normally affect Disposition loss or protected payments. Core Rules @core-resistance-harm-recovery; @core-doubles.])
 #glossary-entry("Restore.", [Spend 1 Power per tier to reduce a harmful status. Lasting injuries retain treatment limits unless an explicit healing exception applies. Core Rules @core-effects; @core-treatment-healing.])
 #glossary-entry("Risky roll.", [Optional Risky 1–3 uses a separate Risk d12. At or below the rating, it triggers an independent complication on any outcome. Never retain it, add it to the total or count it toward the bonus-dice cap. Generic action rerolls and face changes leave it unchanged unless explicitly permitted; Invoke rerolls it, and the new result replaces the old. Core Rules @core-risky-rolls.])
-#glossary-entry("Role.", [An adversary's tactical specialty, such as Brute or Bulwark, identifying its best action and a role trait. Adversaries @adv-building-adversary.])
+#glossary-entry("Role.", [An adversary's tactical specialty, such as Brute or Bulwark, identifying its best action and a role trait. Running Syntyche @adv-building-adversary.])
 #glossary-entry("Rotation.", [Continuous conflict participation order. Each available participant acts once per round; no consecutive volleys unless only one is available. Helping is not a turn. Core Rules @core-scripting-volleys.])
 #glossary-entry("Rumour.", [In Module C, an unconfirmed claim. Investigation establishes what is true; this procedure cannot overturn already established facts. Module C.4.])
-#glossary-entry("Running dry.", [A positive cost empties or overruns a pool. Finish the triggering action or Resistance, then apply incoming running-dry tier 1 + overrun. An empty pool is not itself an ongoing penalty. Core Rules @core-running-dry.])
+#glossary-entry("Running dry.", [A positive cost empties or overruns a pool. Apply incoming running-dry tier 1 + overrun straight away, then finish the triggering action or Resistance. An empty pool is not itself an ongoing penalty. Core Rules @core-running-dry.])
 
 == S
 #glossary-entry("Scale.", [A Truth's reach: Scene, Site, Region or Campaign. Not strength or a modifier; a scene purchase cannot rewrite a larger-scale fact. Core Rules @core-scale.])
@@ -198,7 +198,7 @@
 #glossary-entry("Script.", [Three secretly committed actions and assigned actors, revealed one volley at a time. Paid changes normally retain the actor. Core Rules @core-scripting-volleys.])
 #glossary-entry("Self Belief.", [A personal principle or identity conviction with a commitment showing how the character intends to live by it under pressure. Core Rules @core-beliefs-goals-instincts.])
 #glossary-entry("Shared endeavour.", [In Module D, collective work costing two pooled Checks. One lead rolls, others may Help, and participants share the result. Module D.4.])
-#glossary-entry("Shrug.", [An adversary's limited free Resist reducing imposed status harm by two tiers. Extra Shrugs cost Woe; ordinary NPCs cannot combine repeated reductions on one application. Adversaries @adv-card.])
+#glossary-entry("Shrug.", [An adversary's limited free Resist reducing imposed status harm by two tiers. Extra Shrugs cost Woe; ordinary NPCs cannot combine repeated reductions on one application. Running Syntyche @adv-card.])
 #glossary-entry("Signature item.", [A defining creation choice counting against load when carried. Loss has an established recovery or replacement route, not repurchase of the character option. Generic Playbooks @pb-load.])
 #glossary-entry("Situational Condition.", [An external circumstance rated 1–6. Apply the highest relevant helpful and harmful ratings separately from personal statuses. See also Rating; Stacking; Truth. Core Rules @core-situational-conditions.])
 #glossary-entry("Skill.", [A rated capability added to action rolls. Starting PCs have ten rated skills from +1 to +4; untrained skills are +0. Core Rules @core-skill-pyramid.])
@@ -206,7 +206,7 @@
 #glossary-entry("Social circle.", [Associates recorded as a contact Truth, identifying who might help, not a separate Network skill or loyalty resource. Core Rules @core-starting-resources.])
 #glossary-entry("Success with Complication.", [A successful action with the Complication die higher than the other retained die. Generates normal success Power and triggers a complication within the established danger. The complication cannot cancel or empty a purchased Effect. Core Rules @core-outcomes.])
 #glossary-entry("Sōma.", [Strength, endurance and toughness; commonly Resists wounds, poison, exhaustion and cold. Core Rules @core-pools-edge.])
-#glossary-entry("Special.", [An adversary ability with a defined trigger, cost, effect and limits. Grants only written exceptions; its Woe price is not permission for additional effects or turns. Adversaries @adv-building-adversary.])
+#glossary-entry("Special.", [An adversary ability with a defined trigger, cost, effect and limits. Grants only written exceptions; its Woe price is not permission for additional effects or turns. Running Syntyche @adv-building-adversary.])
 #glossary-entry("Specialisation.", [A narrow application of a rated skill granting one free bonus die when directly relevant to the approach. Counts toward the two-die cap with no substitute benefit at the cap. Core Rules @core-skill-pyramid.])
 #glossary-entry("Stabilisation.", [Stopping a Dying clock, normally Medicine vs. Hard 18. Does not erase segments, lower injury, refill pools or return the patient to a conflict. Core Rules @core-dying-stabilisation.])
 #glossary-entry("Stacking.", [Repeated applications of the same status or Condition use six boxes. Mark the incoming value's box, or the next empty box to its right if occupied; retain earlier marks. The highest mark is current value. Reductions shift every mark left, discarding those below 1; clearing erases all marks. Core Rules @core-personal-statuses; @core-situational-conditions.])
@@ -223,10 +223,10 @@
 
 == T
 #glossary-entry("Tag.", [A description supplying +1 Power when it materially supports success, normally maximum +2 per action. No roll modifier; can also justify a compel. Core Rules @core-tags.])
-#glossary-entry("Tag Power.", [Power supplied by applicable tags on success, separate from base, critical and other Power. Failed, tied and trumped actions generate none. Ordinary adversaries use their flat applicable Tag Power rule. Core Rules @core-outcomes; Adversaries @adv-principles.])
+#glossary-entry("Tag Power.", [Power supplied by applicable tags on success, separate from base, critical and other Power. Failed, tied and trumped actions generate none. Ordinary adversaries use their flat applicable Tag Power rule. Core Rules @core-outcomes; Running Syntyche @adv-principles.])
 #glossary-entry("Taken Out.", [Unable to continue an activity or pursue the side's objective through status, effect, withdrawal or circumstance. Not automatically unconscious, injured or dying; subtracts no shared Disposition. Core Rules @core-being-taken-out.])
-#glossary-entry("Tell.", [An observable sign hinting at an adversary's best action or tactic, without automatically revealing its whole script. Adversaries @adv-principles.])
-#glossary-entry("Threat.", [Adversary encounter-budget cost, equal to Grit; not an additional health track. Adversaries @adv-card.])
+#glossary-entry("Tell.", [An observable sign hinting at an adversary's best action or tactic, without automatically revealing its whole script. Running Syntyche @adv-principles.])
+#glossary-entry("Threat.", [Adversary encounter-budget cost, equal to Grit; not an additional health track. Running Syntyche @adv-card.])
 #glossary-entry("Tier.", [A personal status's magnitude, 1–6. Boons and Focus abilities use distinct tier systems. Not a Truth's scale or Condition's rating. Core Rules @core-personal-statuses; Module A.1; Generic Focuses @foc-what-focus-gives-you.])
 #glossary-entry("Ties map.", [Module C's collaborative session-zero map connecting PCs to people, groups, objects, places and troubles. Relationships establish fiction, not automatic bonuses. Module C.7.])
 #glossary-entry("Treated.", [Marks a lasting injury after its ordinary one-tier treatment reduction. Further ordinary treatment waits until a healing interval actually removes a tier. Core Rules @core-treatment-healing.])
@@ -242,7 +242,7 @@
 #glossary-entry("Volley.", [One paired reveal and resolution within an exchange, following the interaction between the assigned actions. Core Rules @core-scripting-volleys.])
 #glossary-entry("Weaken.", [Reduce a status, address a harmful Situational Condition or Suppress a tag at its listed price. In conflicts, requires explicit ability permission. Core Rules @core-effects; @core-actions-effects.])
 #glossary-entry("Weal.", [Party reserve from unspent Power, maximum 6. Buys listed benefits such as dice, questions and scene Truths; lose 1 at each scene's end. Core Rules @core-weal.])
-#glossary-entry("Weakness tag.", [An adversary vulnerability to Discover and exploit. Its explicit exploitation Power is outside the usual tag cap. Adversaries @adv-building-adversary.])
+#glossary-entry("Weakness tag.", [An adversary vulnerability to Discover and exploit. Its explicit exploitation Power is outside the usual tag cap. Running Syntyche @adv-building-adversary.])
 #glossary-entry("Weird (◈).", [A Focus requiring supernatural abilities, impossible technology or both. Unavailable in mundane settings. Generic Focuses @foc-about-weird-focuses.])
 #glossary-entry("Woe.", [GM reserve for listed opposition benefits, complications, hazards and abilities. Normally starts at 2 per PC each session. Failure alone generates no automatic Woe, including failed independent actions; neither do versus losses, ties or trumped actions. Complication buyoffs grant Woe at original severity. Accepting, mitigating or Resisting a complication grants no replacement Woe. Core Rules @core-woe; @core-costs-failures-complications.])
 #glossary-entry("World Belief.", [A conviction about an important campaign problem, institution, faction or conflict, with a personal reason and commitment to act. Core Rules @core-beliefs-goals-instincts.])

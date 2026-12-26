@@ -14,6 +14,8 @@
 // section heading; in the book it stays out of the contents (the sheet is listed once)
 #let sec-h(b) = heading(level: 2, outlined: not embedded, b)
 #show: qr-sheet.with(title: "The Core Resolution Roll", subtitle: [Core Rules §§2–2.6], embedded: embedded)
+#set text(size: 8pt)
+#set par(spacing: 0.5em)
 
 #keyline[Roll 2d12 + Skill + Modifiers vs. Difficulty. Meet or exceed it to succeed.]
 
@@ -81,7 +83,7 @@ When the party is short, the GM may let you pay any spend except Reduce Woe by g
 Maximum *+2 bonus dice* from all sources, free dice included. Retain the Complication die and the highest other action die; never pick a lower die to make a match.
 #table(columns: (25%, 75%),
   table.header([Source], [Cost]),
-  [Effort], [3 points from the relevant pool, minus that pool's Edge (minimum 0), per use.],
+  [Effort], [3 points from the relevant pool, minus that pool's Edge (minimum 0), per use. Negative Edge raises it: 4 at −1, 5 at −2.],
   [Weal], [1 for the first die, 2 for the second.],
   [Woe], [Give the GM 1 Woe for the first die, 2 for the second (Playtest Value).],
   [Help], [An ally spends 1 pool point and shares the consequences.],
@@ -122,10 +124,14 @@ Compare the retained faces, without Skill or modifiers.
   [Moderate], [Significantly changes the scene or creates a substantial follow-up problem.], [2 Woe],
   [Major], [Dramatically escalates the situation or creates serious, lasting trouble.], [3 Woe],
 )
+The GM may also spend that much Woe to add one complication to your roll, whatever the outcome.
+
+Buy extra Power with Effort or Weal once all complications are named and buyoffs chosen, before any Resistance.
+
 For each complication, in order:
 + *Buy it off:* give the GM Woe at its original severity to cancel it, or decline.
 + *Mitigate:* each surplus Power reduces it one band. Reserve the agreed Effect's Power first.
-+ *Resist* once: roll 2 + pool Edge d12, read the highest. Cost: 9–12 → 1, 5–8 → 2, 1–4 → 3; two or more 12s → 0 and clear a tier-1 status. It reduces a complication one band or an incoming harmful status 2 tiers. Don't subtract Edge from the cost.
++ *Resist* once: roll 2 + pool Edge d12, read the highest. Cost: 9–12 → 1, 5–8 → 2, 1–4 → 3; two or more 12s → 0 and clear a tier-1 status. It reduces a complication one band or an incoming harmful status 2 tiers. Don't subtract Edge from the cost. Edge below 0: roll 1d12; at −2 or lower, the cost is 1 higher (maximum 3).
 + *Resolve* what remains. A complication can't cancel or empty an Effect you bought.
 
 ])

@@ -20,6 +20,7 @@ All links between pages are relative, so the site's baseurl doesn't matter.
 import argparse
 import datetime
 import html
+import itertools
 import re
 import shutil
 import subprocess
@@ -113,6 +114,46 @@ def curl_apostrophes(text):
     is what the PDF shows. Escaped `\\'` stays straight, as in the PDF.
     """
     return re.sub(r"(?<=[\w\])])'", '’', text)
+
+
+CHAPTER_GROUP = re.compile(r'\bgroup:\s*"([^"]+)"')
+# Old page addresses that now forward to a renamed chapter.
+MOVED = {'adversaries': 'running-syntyche', 'quick-reference': 'core-rules'}
+
+
+def chapter_group(source_text):
+    """Return the contents-page group named in a chapter() call, or None."""
+    call = re.search(r'#chapter\((?:.|\n)*?\)\s*(?:\n|$)', source_text)
+    found = call and CHAPTER_GROUP.search(call.group(0))
+    return found.group(1) if found else None
+
+
+def contents_list(chapters):
+    """Write the contents list, nesting neighbouring chapters that share a group."""
+    parts = ['<ol class="rb-chapters">\n']
+    for group, members in itertools.groupby(chapters, key=lambda chapter: chapter.get('group')):
+        if group:
+            parts.append('<li class="rb-group">\n<p class="rb-group-title">%s</p>\n<ol style="list-style: none; padding: 0">\n' % html.escape(group))
+        for chapter in members:
+            parts.append('<li>\n<p><span class="rb-chapter-label">%s</span> <a href="%s/">%s</a></p>\n' % (
+                chapter['label'], chapter['slug'], html.escape(chapter['title'])))
+            if chapter['sections']:
+                parts.append('<ul>\n' + ''.join('<li><a href="%s/#%s">%s</a></li>\n' % (chapter['slug'], anchor, html.escape(text))
+                                               for anchor, text in chapter['sections']) + '</ul>\n')
+            parts.append('</li>\n')
+        if group:
+            parts.append('</ol>\n</li>\n')
+    parts.append('</ol>\n')
+    return ''.join(parts)
+
+
+def redirect_page(old, new):
+    """A page at the old address that forwards to the new one, keeping the #anchor."""
+    target = '../%s/' % new
+    return (front_matter(title='Page moved', permalink=SITE_PATH + old + '/')
+            + '<p>This page has moved to <a href="%s">its new address</a>.</p>\n' % target
+            + '<script>location.replace("%s" + location.hash);</script>\n' % target
+            + '<noscript><meta http-equiv="refresh" content="0; url=%s"></noscript>\n' % target)
 
 
 CHAPTER_LABEL = re.compile(r'ref-label:\s*"([\w-]+)"')
@@ -236,6 +277,37 @@ def resolve_refs(body, homes, own_slug, chapter_homes=None):
     return WEB_REF.sub(replace, body)
 
 
+# The Polymath dice font is published with the pages that show dice.
+FONTS = REPO / 'fonts' / 'polymath'
+FONT_FILES = ('Polymath.otf', 'Polymath-Bold.otf', 'LICENSE.txt')
+WEB_DIE = re.compile(r'WEBDIE:(comp|plain|out):(\d+):([A-Za-z]+);')
+DIE_STYLE = """<style>
+@font-face { font-family: "Polymath"; font-weight: 400; font-display: block; src: url("../fonts/Polymath.otf") format("opentype"); }
+@font-face { font-family: "Polymath"; font-weight: 700; font-display: block; src: url("../fonts/Polymath-Bold.otf") format("opentype"); }
+.rb-die { display: inline-block; min-width: 5.5em; margin: 0 .2em; text-align: center; vertical-align: top; }
+.rb-die-face { display: block; font: 400 3rem/1.1 "Polymath"; font-variant-ligatures: normal; letter-spacing: normal; text-transform: none; color: #111; }
+.rb-die-comp .rb-die-face { font-weight: 700; }
+.rb-die-out .rb-die-face { color: #888; }
+.rb-die-label { display: block; font-size: .8em; }
+.rb-die-value { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+"""
+
+
+def render_dice(body):
+    """Turn die markers into Polymath dice.
+
+    Uppercase gives the pentagon d12. The face is hidden from screen readers,
+    which read the label and the number instead.
+    """
+    def die(match):
+        kind, number, label = match.groups()
+        return ('<span class="rb-die rb-die-%s"><span class="rb-die-face" aria-hidden="true">%s_ON_D12</span>'
+                '<span class="rb-die-label">%s <span class="rb-die-value">%s</span></span></span>'
+                % (kind, number, label, number))
+    return WEB_DIE.sub(die, body)
+
+
 def front_matter(**fields):
     lines = ['---']
     for key, value in fields.items():
@@ -290,7 +362,8 @@ def build(out, commit):
             else:
                 label = 'Appendix'
             chapters.append({'source': include, 'title': title, 'label': label, 'slug': slug(title), 'body': body,
-                             'sections': headings(body)})
+                             'sections': headings(body),
+                             'group': chapter_group((work / include).read_text(encoding='utf-8'))})
         closing, closing_lines = '', closing_art(root_text)
         if closing_lines:
             (work / '_web_closing.typ').write_text('#import "common.typ": *\n%s\n' % '\n'.join(closing_lines), encoding='utf-8')
@@ -328,6 +401,13 @@ def build(out, commit):
             match = re.match(r'\s*(<div class="rb-chapter-blurb">.*?</div>)\s*', body, re.S)
             if match:
                 blurb, body = match.group(1) + '\n', body[match.end():]
+            dice = render_dice(body)
+            if dice != body:
+                page += DIE_STYLE
+                body = dice
+                (out / 'fonts').mkdir(exist_ok=True)
+                for name in FONT_FILES:
+                    shutil.copy(FONTS / name, out / 'fonts' / name)
             page += '<div class="rulebook">\n'
             page += pager(chapters, index)
             if blurb:
@@ -338,6 +418,12 @@ def build(out, commit):
             page += '</div>\n'
             (out / chapter['slug']).mkdir()
             (out / chapter['slug'] / 'index.html').write_text(page, encoding='utf-8')
+
+        for old, new in MOVED.items():
+            if new not in slugs:
+                raise SystemExit('Redirect target has no page: ' + new)
+            (out / old).mkdir()
+            (out / old / 'index.html').write_text(redirect_page(old, new), encoding='utf-8')
 
         for src in sorted(art):
             target = out / src
@@ -358,15 +444,7 @@ def build(out, commit):
         contents += ('<p>© 2026 SkroxiousDM. The text and art are licensed under '
                      '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. '
                      'Other creators’ work is not covered by that licence.</p>\n')
-        contents += '<ol class="rb-chapters">\n'
-        for chapter in chapters:
-            contents += '<li>\n<p><span class="rb-chapter-label">%s</span> <a href="%s/">%s</a></p>\n' % (
-                chapter['label'], chapter['slug'], html.escape(chapter['title']))
-            if chapter['sections']:
-                contents += '<ul>\n' + ''.join('<li><a href="%s/#%s">%s</a></li>\n' % (chapter['slug'], anchor, html.escape(text))
-                                              for anchor, text in chapter['sections']) + '</ul>\n'
-            contents += '</li>\n'
-        contents += '</ol>\n'
+        contents += contents_list(chapters)
         if closing:
             contents += raw(closing.replace('<img src="art/', '<img loading="lazy" src="art/'))
         source_link = REPO_URL if not commit else '%s/tree/%s' % (REPO_URL, commit)

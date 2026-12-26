@@ -6,6 +6,119 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Two hidden pictures restored (2026-12-26)
+
+- The Focuses introduction picture and the Running Syntyche knife-feint picture now show; both were being dropped for lack of space.
+
+### Changed — Negative Edge and Effort cost (2026-12-26)
+
+- Core Rules §2.4 and the Core Resolution quick reference now state that negative Edge raises the cost of Effort: 4 at Edge −1 and 5 at Edge −2.
+
+### Changed — Quick reference sheets checked against the core rules (2026-12-26)
+
+- Conflicts sheet: corrected the complication limit to allow explicit rule exceptions; added that the winner owes the compromise concession to the loser, that each side's own faces set its versus outcome (with +1 Power for the winner's Critical Success), and that Disrupt can't stop a scripted action.
+- Core Resolution sheet: added resisting with negative Edge, GM-bought complications and the timing of Power bought after success.
+
+### Removed — Quick Reference appendix (2026-12-26)
+
+- The Quick Reference appendix is gone. The one-page Core Resolution and Scripted Conflicts sheets remain in Printable Game Aids. Glossary is now Appendix A and Printable Game Aids Appendix B.
+- The web address `/rules/core/quick-reference/` forwards to the Core Rules page.
+- The torch-ring battlefield art now shows after the conflict rules.
+
+### Changed — Print layout review (2026-12-26)
+
+- Chapter I no longer has the chapter table or the playbook name table, and About This Book follows the primer without a page break. The chapter ends on page 6 and the print edition is 204 pages.
+- Table headings in the Encounter Budget, faction pacing and Oracle odds tables no longer touch.
+- The Keeping It Fast art is back beside its section instead of on the following page.
+
+### Added — Polymath dice in the web edition (2026-12-26)
+
+- The web edition shows the primer Unit 4 rolls with the same Polymath dice as the book. Screen readers hear each die's label and number.
+- The web build publishes the font files and licence with the pages, and runs again when they change.
+
+### Changed — Running Syntyche and contents groupings (2026-12-26)
+
+- The Adversaries chapter is now titled Running Syntyche. References to the chapter use the new name; "adversaries" still means the creatures and opposition. Section numbers and rules are unchanged.
+- The book and web contents group Generic Descriptors, Playbooks and Focuses under Character Options, and the appendices under References.
+- The web address `/rules/core/adversaries/` now forwards to `/rules/core/running-syntyche/`.
+- The README, CONTRIBUTING and the encounter playtest template use the new name.
+
+### Added — Dice pictures in primer Unit 4 (2026-12-26)
+
+- Unit 4 shows its example rolls as pentagon dice: a black Complication die, white action and bonus dice, and a grey discarded die.
+- The dice use the Polymath font by Jesse Ross, added in `fonts/polymath/` under the SIL Open Font License 1.1. The credits page names it.
+- The print build workflow loads the font.
+
+### Changed — Chapter I teaches play first (2026-12-26)
+
+- `docs/2d12System/chapter-1-primer.typ` adds Learn to Play, a teaching-first primer in Units 1–11, inside Chapter I. The reading routes take the place of unit 12.
+- Chapter I now opens with Start Here, then Learn to Play, then About This Book, Notation and Terminology.
+- "Joining tonight" now points to units 1–5 and 8, with Tarin or a supplied character.
+- The primer teaches the existing rules. Where it differs from a full rule, the full rule applies.
+
+### Added — Teaching-first primer, units 10–12 (2026-12-26)
+
+- `docs/design/Rules Audit/simplicity-flow/teaching-first-primer-units-10-12.typ` is a Pass 3 draft covering a conflict, what continues afterwards and reading routes.
+- It is a design draft, not rules text. The core book is unchanged.
+
+### Added — Teaching-first primer, units 7–9 (2026-12-26)
+
+- `docs/design/Rules Audit/simplicity-flow/teaching-first-primer-units-7-9.typ` is a Pass 3 draft covering complications, fictional elements and resources.
+- It is a design draft, not rules text. The core book is unchanged.
+
+### Changed — Optional Modules moved before the appendices (2026-12-26)
+
+- The Optional Modules chapter now follows Generic Focuses. It was Chapter III and is now Chapter VII.
+- Adversaries is now Chapter III, Generic Descriptors IV, Generic Playbooks V and Generic Focuses VI.
+- The introduction's chapter table and the README reading order use the new numbers. No rule wording changed.
+
+### Added — Teaching-first primer, units 1–3 (2026-12-26)
+
+- `docs/design/Rules Audit/simplicity-flow/teaching-first-primer-units-1-3.typ` is a Pass 3 draft covering what play looks like, a proposed pregenerated Tarin, and what to agree before a roll.
+- It is a design draft, not rules text. The core book is unchanged.
+
+### Fixed — Tarin's tag in the ledger example (2026-12-26)
+
+- Core Rules §13.2 and the teaching-first pilot spread use *My Hands Have a Mind of Their Own* from the Light-Fingered Descriptor, in place of *quick hands*, which is on no tag list.
+- No numbers or outcomes changed.
+
+### Added — Teaching-first volley spread (2026-12-26)
+
+- `docs/design/Rules Audit/simplicity-flow/teaching-first-volley-spread.typ` is a two-page Pass 2 prototype that walks through the three volleys of the Core Rules §13.1 example by §10.6 step number, with a labelled what-if complication.
+- It is a design prototype, not rules text. The core book is unchanged.
+
+### Added — Teaching-first pilot spread (2026-12-26)
+
+- `docs/design/Rules Audit/simplicity-flow/teaching-first-pilot-spreads.typ` is a one-spread Pass 2 prototype for reading the dice and outcome, and turning success into results.
+- It is a design prototype, not rules text. The core book is unchanged.
+
+### Changed — Volley order in scripted conflicts (2026-12-26)
+
+- The order of resolution drops its separate post-roll choices step. Invoke resolves with dice manipulation, and extra Power is bought after Woe buyoff.
+- The GM triggers a scenery Danger at the reveal.
+- Independent actions resolve concurrently.
+- The order now includes supplementary Specials, reactions and end-of-volley Specials.
+
+### Changed — Order of Resolution moved beside the interaction matrix (2026-12-26)
+
+- Core Rules §10.15, Order of Resolution, is now §10.6, straight after the interaction matrix in §10.5.
+- The former §§10.6–10.14 are now §§10.7–10.15. §§10.16–10.18 keep their numbers.
+- The conflict quick reference uses the new section numbers.
+- No step or rule wording changed.
+
+### Fixed — Running-dry status timing (2026-12-26)
+
+- Core Rules §6.1 and the Glossary: a running-dry status is taken straight away, then you finish the action or Resistance that caused the cost.
+- §6.1: the new status doesn't penalise the roll that caused it.
+
+### Added — Teaching-first structure Pass 1 blueprint (2026-12-26)
+
+- Added `docs/design/Rules Audit/simplicity-flow/teaching-first-blueprint.md`: reading routes, a primer outline, supplied-character needs, diagram briefs, a coverage checklist and open items. Design note only; no rules, wording or structure changed.
+
+### Added — Teaching-first structure design note (2026-12-25)
+
+- Added `docs/design/Rules Audit/simplicity-flow/teaching-first-structure-notes.md`: a proposal for a visual primer, reading guidance, page-aware references and a task-based lookup in the Core Rules. Proposal only; no rules, wording or structure changed.
+
 ### Fixed — Print PDF too large to upload (2026-12-25)
 
 - The print edition grew to about 48 MB with the new art, and GitHub refused the upload, so the PDF in `pdf/` stopped updating after pictures 43–67 were added.
