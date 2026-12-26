@@ -2,7 +2,7 @@
 
 #chapter("Glossary",
   [An alphabetical reference to the core rules, character options, equipment, adversaries and optional modules. Entries explain terminology rather than catalogue individual abilities. Module-specific entries identify their module. Full procedures and explicit exceptions remain in the referenced rules.],
-  numbered: false, label-text: "Appendix B", group: "References")
+  numbered: false, label-text: "Appendix A", group: "References")
 
 #let glossary-entry(term, body) = block(above: 0.65em, below: 0pt, breakable: true)[
   #text(font: display-font, weight: 700, term)#h(0.35em)#body
