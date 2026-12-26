@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Polymath dice on the cover and chapter openers (2026-12-26)
+
+- The two dice on the front cover use the Polymath font, one black and one white, to match the dice in the primer.
+- The die in the corner of each chapter opener is the black Polymath die.
+
 ### Changed — Dice pictures in primer Unit 6 (2026-12-26)
 
 - Unit 6 shows Tarin's four rolls as small Polymath dice, black for the Complication die, with the total in its own column. The rolls and results are unchanged.
