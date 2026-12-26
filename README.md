@@ -49,7 +49,7 @@ The **Typst files are the source of truth**.
 
 1. **Syntyche, Chapter II, Core Rules.** Start with §2 Core Resolution, §3 Character Creation and §10 Conflict System.
 2. **Chapters IV to VI**, the generic Descriptors, Playbooks and Focuses, to build a character.
-3. **Chapter III, Optional Modules**, when you want longer campaigns.
+3. **Chapter VII, Optional Modules**, when you want longer campaigns.
 4. **A setting book**, if you use one, for a specific world. Setting rules win where they conflict with the core rules.
 
 Cross-references give a chapter name and section: *Core Rules §6.3* means section 6.3 of the Core Rules chapter in *Syntyche*. Setting books use the same names when they point back to the core rulebook.
