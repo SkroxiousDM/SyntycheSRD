@@ -6,6 +6,23 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Removed — Core Rules §13 Example of Play (2026-12-26)
+
+- The Learn to Play primer already teaches the ledger roll and the warehouse gate conflict, so the separate examples in §13 are gone. Design Notes is now §13 (was §14).
+- The primer no longer points to §13. Picture 03 stays in `art/` but isn't used.
+
+### Changed — Clearer advancement rules; the *Advance* Effect is now *Tick* (2026-12-26)
+
+- **Spending XP** (Core Rules §12.2) is now one table: what each option gives, which Advance opens it, and any extra cost. A Tarin example shows a full session's XP and one Advance.
+- **New skills:** an Advance can add a new skill at +1, following the pyramid.
+- **Goal XP:** accomplishing your Goal earns 1 XP, or 2 in a scene with lethal stakes or a listed Danger. It was always 2.
+- **Refresh:** the maximum is 3 and no longer rises with Advances. An Advance buys back 1 Refresh spent on a ★ ability, a veteran ability or an extra ability bought at creation, but not Refresh held by an attuned artifact.
+- **Unlocks:** the 3rd, 6th, 9th or 12th Advance can itself buy the option it opens. Saved XP doesn't count.
+- **Saving XP:** you can save any amount.
+- **Rename:** the clock Effect *Advance* is now *Tick* throughout. *Advance* now means only the 6 XP improvement.
+- The primer's last unit now mentions XP, and the character sheet, quick reference sheets and glossary match.
+- Review notes: `docs/design/Rules Audit/simplicity-flow/advancement-clarity-notes.md`.
+
 ### Changed — Polymath dice on the cover and chapter openers (2026-12-26)
 
 - The two dice on the front cover use the Polymath font, one black and one white, to match the dice in the primer.
