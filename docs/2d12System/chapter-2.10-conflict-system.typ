@@ -284,14 +284,14 @@ Fictional relevance is required, but doesn't unlock prohibited purchases or harm
   [Enhance], [Defend or Maneuver], [Normal tier price (@core-effects)], [A helpful personal status; normal scope and stacking. Harmful statuses need an explicit harm permission.],
   [Restore], [Defend], [Normal tier price (@core-effects)], [Normal scope, stacking and treatment limits. Maneuver has no default permission.],
   [Discover], [Any successful action], [1 Power per question; repeatable], [Only answers that follow from this action, not unrelated or remote investigation.],
-  [Advance], [Attack or Maneuver], [1 Power per segment; repeatable], [A separate established clock genuinely advanced by the action, not a duplicate Disposition track.],
+  [Tick], [Attack or Maneuver], [1 Power per segment; repeatable], [A separate established clock genuinely advanced by the action, not a duplicate Disposition track.],
   [Disrupt], [Maneuver], [3 Power; once per Maneuver], [Cancel or delay an established prepared action outside the committed script, or remove 1 available GM Woe.],
   [Extra Feat], [Any successful action], [Normal price (@core-effects); once per action unless expressly overridden], [One related secondary accomplishment within the action's scope, not another turn, roll or scripted action.],
 ))
 #columns(2, gutter: 6mm)[
 #strong[Exceptions.] Other actions require explicit permission. An exception grants only its named purchase, trigger, cost, frequency and scope; a procedure replacing ordinary Maneuver effects retains that restriction. Each ability that grants an exception states its own limits.
 
-#strong[Objective and script limits.] Advance can't automatically convert segments into Disposition loss or bypass a still-disputed objective. If clock completion would settle the conflict, establish that relationship before scripting.
+#strong[Objective and script limits.] Tick can't automatically convert segments into Disposition loss or bypass a still-disputed objective. If clock completion would settle the conflict, establish that relationship before scripting.
 
 Disrupt can't generically cancel, replace, reveal or delay a committed scripted action; an ability or scenery procedure must expressly permit interference. Removing Woe can't reverse an existing spend or cancel an accepted payment.
 
