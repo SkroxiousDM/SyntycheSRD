@@ -3,7 +3,7 @@
 
 #chapter("Quick Reference",
   [Player procedures in table order, followed by a short GM strip. Full procedures and ability exceptions remain in their referenced sections.],
-  numbered: false, label-text: "Appendix")
+  numbered: false, label-text: "Appendix", group: "References")
 
 #let player-first-reference() = [
   #set text(size: 10.3pt)
@@ -326,7 +326,7 @@ If accepted, apply the terms without another roll or additional compromise unles
 #v(1em)
 #block(width: 100%, inset: 8pt, stroke: 0.6pt + luma(140), radius: 2pt, breakable: true)[
 == GM Strip
-Full adversary procedures govern; this strip grants no additional activation permission. Bulwark is the adversary role that carries Interpose; Self-Repair, Bolt, Lockdown and Last Stand are adversary Specials (Adversaries @adv-special-rulings).
+Full adversary procedures govern; this strip grants no additional activation permission. Bulwark is the adversary role that carries Interpose; Self-Repair, Bolt, Lockdown and Last Stand are adversary Specials (Running Syntyche @adv-special-rulings).
 
 #table(columns: (25%, 75%),
   table.header([Reminder], [Procedure]),
@@ -334,11 +334,11 @@ Full adversary procedures govern; this strip grants no additional activation per
   [NPC complication], [Pay existing Woe at original severity: 1/2/3. Pay in full before mitigation; declining generates no Woe. Otherwise mitigate with surplus action Power after Effect reservation. No ordinary-NPC Effort, narrative Resistance or generic Woe-to-Power purchase.],
   [GM-bought complication], [One per roll, added after it resolves and before the player responds: 1/2/3 Woe for minor/moderate/major. State the consequence and severity first. Normal buyoff, mitigation and Resistance; the Woe isn't refunded if bought off. Conflict limits still apply (Core Rules @core-doubles; @core-costs-failures-complications).],
   [NPC injury trades], [Ordinary NPCs and groups cannot trade; full-PC rivals and explicit exceptions use Core Rules @core-npcs-harm.],
-  [Bulwark (Interpose)], [Once per exchange, choose one. Take an ally's incoming status in their place, declared before their Resistance or reduction. Or Hold the Line: reduce one successful opposing Attack's ordinary loss by 1. Neither touches protected payments. Full rules: Adversaries @adv-interpose.],
-  [Declarations and reactions], [Determine Power, reserve Effect Power and declare mitigation before Power purchases and action-triggered supplementary declarations close. Resolve permitted reactions, then uncancelled effects. Cancellation leaves purchases spent, frees no Power for mitigation and does not reopen declarations. Preserve expressly later windows, including Self-Repair (Adversaries @adv-shared-special-timing).],
+  [Bulwark (Interpose)], [Once per exchange, choose one. Take an ally's incoming status in their place, declared before their Resistance or reduction. Or Hold the Line: reduce one successful opposing Attack's ordinary loss by 1. Neither touches protected payments. Full rules: Running Syntyche @adv-interpose.],
+  [Declarations and reactions], [Determine Power, reserve Effect Power and declare mitigation before Power purchases and action-triggered supplementary declarations close. Resolve permitted reactions, then uncancelled effects. Cancellation leaves purchases spent, frees no Power for mitigation and does not reopen declarations. Preserve expressly later windows, including Self-Repair (Running Syntyche @adv-shared-special-timing).],
   [End of volley], [Complete both independent actions → Self-Repair → Bolt → defeat / eligible Last Stand → eligible phases → eligible exchange-end arrivals → participation and rotation. No Disposition repair from 0; status repair does not cancel pending defeat. Arrivals create no extra action or phase check.],
   [Calls and Last Stand], [Calls use pre-reveal windows. Last Stand creates no call window or new exchange boundary. If activated after volley three, check that exchange's arrivals once before the extension, never again afterward; pending-defeat recovery remains prohibited.],
-  [Special exceptions], [Use Adversaries @adv-last-stand[§§]–@adv-caller-specific-reserve-packages[] for participation, aftermath order, delayed arrivals and same-volley Lockdown/Bolt. Deferred records: once per named Special per target per conflict across sources; resolve individually after every outcome.],
+  [Special exceptions], [Use Running Syntyche @adv-last-stand[§§]–@adv-caller-specific-reserve-packages[] for participation, aftermath order, delayed arrivals and same-volley Lockdown/Bolt. Deferred records: once per named Special per target per conflict across sources; resolve individually after every outcome.],
 )
 // PLAYTEST retained: Bulwark, repair, declarations, arrival timing and deferred cap.
 ]
