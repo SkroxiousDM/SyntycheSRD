@@ -15,7 +15,7 @@
     [#strong[Enhance];], [1 per tier], [Give an ally a helpful personal status (#emph[inspired +2];)],
     [#strong[Restore];], [1 per tier], [Reduce a harmful status on yourself or an ally. Lasting injuries have limits (@core-treatment-healing)],
     [#strong[Discover];], [1], [Ask the GM one question; you get a true, useful answer],
-    [#strong[Advance];], [1 per segment], [Tick a #strong[progress clock] (@core-progress-clocks)],
+    [#strong[Tick];], [1 per segment], [Fill in a #strong[progress clock] (@core-progress-clocks)],
     [#strong[Disrupt];], [3], [Cancel or delay an enemy's prepared action, or take 1 point off the GM's Woe. In conflicts, see @core-actions-effects],
     [#strong[Extra Feat];], [1], [Achieve a second, related goal with the same action. In conflicts, once per action (@core-actions-effects)],
   )]
