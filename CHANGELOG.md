@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Order of Resolution moved beside the interaction matrix (2026-12-26)
+
+- Core Rules §10.15, Order of Resolution, is now §10.6, straight after the interaction matrix in §10.5.
+- The former §§10.6–10.14 are now §§10.7–10.15. §§10.16–10.18 keep their numbers.
+- The conflict quick reference uses the new section numbers.
+- No step or rule wording changed.
+
 ### Fixed — Print PDF too large to upload (2026-12-25)
 
 - The print edition grew to about 48 MB with the new art, and GitHub refused the upload, so the PDF in `pdf/` stopped updating after pictures 43–67 were added.
