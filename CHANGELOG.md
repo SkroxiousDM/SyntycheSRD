@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Volley order in scripted conflicts (2026-12-26)
+
+- The order of resolution drops its separate post-roll choices step. Invoke resolves with dice manipulation, and extra Power is bought after Woe buyoff.
+- The GM triggers a scenery Danger at the reveal.
+- Independent actions resolve concurrently.
+- The order now includes supplementary Specials, reactions and end-of-volley Specials.
+
 ### Changed — Order of Resolution moved beside the interaction matrix (2026-12-26)
 
 - Core Rules §10.15, Order of Resolution, is now §10.6, straight after the interaction matrix in §10.5.
