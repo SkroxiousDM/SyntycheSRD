@@ -66,7 +66,7 @@ The leader normally rolls #strong[2d12 + Disposition skill + highest Edge in tha
 
 Record the adjusted total. It stays fixed for the conflict as the recovery cap and compromise reference, even if participants later leave (@core-shared-disposition-participation).
 
-#strong[Adversary exception.] Sides built with Grit use the Adversaries setup procedure instead of the leader's Disposition roll.
+#strong[Adversary exception.] Sides built with Grit use the Running Syntyche setup procedure instead of the leader's Disposition roll.
 
 ==== Continuing the Same Conflict
 Set fresh Disposition only for a genuinely new conflict with a materially different objective or changed circumstances. Passing through a doorway, changing tactics, or turning a Fight into a Chase doesn't by itself begin a new conflict. Carry forward:
@@ -193,14 +193,14 @@ Independent actions resolve concurrently: take each of steps 7–18 for both bef
 9. Resolve Invoke and permitted dice manipulation, one ability at a time (@core-dice-manipulation).
 10. Classify the outcome from the final retained faces and total, and determine Power (@core-outcomes).
 11. Name each complication and its severity, including one the GM buys with Woe (@core-woe); offer Woe buyoff (@core-doubles).
-12. After a success, buy any extra Power with Effort or Weal (@core-bonus-dice-effort, @core-weal). Reserve permitted Effects, then spend any surplus on mitigation (@core-doubles). Declare and pay for supplementary Specials (Adversaries @adv-shared-special-timing).
+12. After a success, buy any extra Power with Effort or Weal (@core-bonus-dice-effort, @core-weal). Reserve permitted Effects, then spend any surplus on mitigation (@core-doubles). Declare and pay for supplementary Specials (Running Syntyche @adv-shared-special-timing).
 13. Resist eligible narrative complications, once each (@core-doubles). No more Power can be bought once Resistance begins.
-14. Close supplementary declarations and purchases. Resolve permitted reactions, then uncancelled effects (Adversaries @adv-shared-special-timing).
+14. Close supplementary declarations and purchases. Resolve permitted reactions, then uncancelled effects (Running Syntyche @adv-shared-special-timing).
 15. Calculate Disposition loss separately from statuses.
 16. Offer eligible injury trades.
 17. Apply remaining Disposition loss.
 18. Resist eligible statuses, stack what remains and resolve tier 6, including explicit creature exceptions.
-19. Resolve end-of-volley Specials (Adversaries @adv-shared-special-timing), then check removal, victory and mutual defeat.
+19. Resolve end-of-volley Specials (Running Syntyche @adv-shared-special-timing), then check removal, victory and mutual defeat.
 20. Before the next roll, allow concession proposals.
 
 Repeat steps 5–20 for each volley, and step 4 for each new exchange, until a side is defeated or concedes.
@@ -297,7 +297,7 @@ Disrupt can't generically cancel, replace, reveal or delay a committed scripted 
 
 Extra Feat can't duplicate primary Disposition effects, disguise a prohibited purchase, cancel an independent opposing action or achieve an objective outside the stakes.
 
-#strong[Adversary Specials.] Specials that trigger on a successful action follow Adversaries @adv-shared-special-timing.
+#strong[Adversary Specials.] Specials that trigger on a successful action follow Running Syntyche @adv-shared-special-timing.
 
 ==== Offensive Bonuses
 Additional Power, additional Disposition loss and additional status tiers are separate bonuses. Each applies only to the component it names; a bonus meant for more than one must say so. If an effect inflicts both Disposition loss and a status, the ability must name the component a bonus improves, or let you choose.
