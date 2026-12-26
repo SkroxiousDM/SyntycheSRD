@@ -91,4 +91,4 @@ Spot Trouble cancels a prepared encounter, not a resolved action or an ongoing c
 // PLAYTEST: 1-Power travel role options and hard-stretch tick total (optional modules pass 1, flag B3).
 ]
 // ART: Small figures carrying a boat over a rocky portage beneath a storm front.
-#art-fill(min: 6cm)[Small figures carrying a boat over a rocky portage beneath a storm front.]
+#art-fill(min: 6cm, file: "51-module_b-grind_and_travel.jpg")[Small figures carrying a boat over a rocky portage beneath a storm front.]
