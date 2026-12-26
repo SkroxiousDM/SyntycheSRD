@@ -145,7 +145,7 @@ Only a successful roll makes *Power*.
   [For a Critical Success], [+1],
 ))
 
-You spend Power on *Effects*, which are what your action accomplishes. Tarin buys *Advance*: 1 Power fills 1 clock segment. Power you don't spend becomes *Weal*, which the party shares (at most 6).
+You spend Power on *Effects*, which are what your action accomplishes. Tarin buys *Tick*: 1 Power fills 1 clock segment. Power you don't spend becomes *Weal*, which the party shares (at most 6).
 
 After a success you can spend Effort for +1 Power, within your Effort Level. It can't turn a failure into a success.
 
@@ -161,7 +161,7 @@ After a success you can spend Effort for +1 Power, within your Effort Level. It 
   A successful roll isn't the goal. The Effects you buy are what you achieve, and a complication can't cancel or empty them.
 ]
 
-Full rule: Core Rules @core-outcomes, @core-effects and @core-example-four-outcomes.
+Full rule: Core Rules @core-outcomes and @core-effects.
 
 === Unit 7: Handle Trouble
 
@@ -259,7 +259,7 @@ Before that loss applies, Tarin accepts _sprained shoulder −3_: he holds the g
 
 Neither side is at 0, so both pick three more actions. A side loses at 0, or when nobody can pursue its goal. A side may also offer to concede between volleys.
 
-Full rule: Core Rules @core-conflict-system, @core-accepting-injury and @core-scripted-conflict.
+Full rule: Core Rules @core-conflict-system and @core-accepting-injury.
 
 === Unit 11: Continuing
 
@@ -267,12 +267,14 @@ Suppose the PCs win with 4 of their 8 Disposition left. They lost half, so they 
 
 #figure(table(columns: (24%, 38%, 38%),
   table.header([Track], [After the gate], [It comes back when]),
-  [*Disposition*], [The fight is over], [Set fresh in a new conflict],
+  [*Disposition*], [The fight is over], [A new conflict starts],
   [*Pools*], [Spent points stay spent], [You rest],
   [*Statuses*], [_sprained shoulder −3_ stays], [Treatment and healing time],
 ))
 
-Ordinary treatment takes the shoulder to −2. One full day of safe rest then takes it to −1, and one more full night removes it.
+Ordinary treatment takes the shoulder to −2. One full day of safe rest then takes it to −1; one more full night removes it.
 
-Full rule: Core Rules @core-rest-recovery, @core-treatment-healing and @core-compromise.
+His Goal earns 1 *XP*. 6 XP buys an *Advance*.
+
+Full rule: Core Rules @core-rest-recovery, @core-treatment-healing, @core-compromise and @core-advancement.
 ]
