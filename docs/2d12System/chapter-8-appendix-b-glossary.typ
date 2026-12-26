@@ -13,7 +13,7 @@
 #set par(leading: 0.55em, spacing: 0.6em)
 
 == A
-#glossary-entry("Advance.", [A permanent improvement purchased with 6 XP. Options include raised or new skills, pools, Edge, bought-back Refresh, Effort Level, tags, Specialisations and abilities. See also Advancement; XP. Core Rules @core-spending-xp.])
+#glossary-entry("Advance.", [A permanent improvement purchased with 6 XP. Options include raised or new skills, pools, Edge, bought-back Refresh, Effort Level, tags, Specialisations, abilities and removing a Scar. See also Advancement; XP. Core Rules @core-spending-xp.])
 #glossary-entry("Advancement.", [Character development through XP and Advances. Some improvements open at your 3rd, 6th, 9th or 12th Advance; each still costs an Advance. Core Rules @core-advancement.])
 #glossary-entry("Adversary.", [Opposition represented by a simplified entry with action ratings, Grit, Guard, tags and listed features. Ordinary adversaries have no character pools or generic Effort. Woe funds only listed purchases; it grants no generic purchase of additional Power. See also Grit; Rank; Role; Special. Running Syntyche @adv-principles; Core Rules @core-doubles.])
 #glossary-entry("Affliction.", [A harmful condition with an ongoing or unusual cause, such as disease, poison, possession or a curse. Its source determines worsening, treatment and recovery rather than the ordinary injury-healing intervals. Core Rules @core-treatment-healing.])
@@ -192,7 +192,7 @@
 
 == S
 #glossary-entry("Scale.", [A Truth's reach: Scene, Site, Region or Campaign. Not strength or a modifier; a scene purchase cannot rewrite a larger-scale fact. Core Rules @core-scale.])
-#glossary-entry("Scar.", [A lasting mark from a harmful breaking point or explicit trigger. No Power or roll modifier, but can be compelled. Normally at most one per scene; the fourth retires the PC from ordinary adventuring. Core Rules @core-tier-6-scars.])
+#glossary-entry("Scar.", [A lasting mark from a harmful breaking point or explicit trigger. No Power or roll modifier, but can be compelled. Normally at most one per scene; the fourth retires the PC from ordinary adventuring. An Advance can remove one. Core Rules @core-tier-6-scars.])
 #glossary-entry("Scope.", [Who or what an effect reaches and when it applies. Limits modifiers and fictional restrictions; a broad name alone does not establish broad effects. Core Rules @core-effects.])
 #glossary-entry("Script.", [Three secretly committed actions and assigned actors, revealed one volley at a time. Paid changes normally retain the actor. Core Rules @core-scripting-volleys.])
 #glossary-entry("Self Belief.", [A personal principle or identity conviction with a commitment showing how the character intends to live by it under pressure. Core Rules @core-beliefs-goals-instincts.])

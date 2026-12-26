@@ -37,6 +37,7 @@ If you still have 6 XP, you can take another.
   [#strong[Pool]], [+3 to one pool's maximum.], [Any], [---],
   [#strong[Edge]], [+1 Edge in one pool, to a maximum of 3.], [Any], [---],
   [#strong[Identity tag]], [A new tag, or a rewrite that broadens a tag's useful scope.], [Any], [---],
+  [#strong[Scar]], [Remove one Scar. It no longer counts toward your fourth (@core-tier-6-scars). Any permanent harm stays (@core-permanent-harm).], [Any], [---],
   [#strong[Quick Recovery]], [Recover 1 more point on every recovery roll. The fourth rest's full recovery doesn't change (@core-rest-recovery). Once only.], [Any], [---],
   [#strong[Refresh]], [Buy back 1 Refresh you spent on an ability, to a maximum Refresh of 3.], [Any], [---],
   [#strong[Playbook ability]], [A special ability from your playbook.], [Any], [★: 1 Refresh],

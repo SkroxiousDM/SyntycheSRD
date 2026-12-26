@@ -6,6 +6,12 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — An Advance can remove a Scar (2026-12-26)
+
+- **Spending XP** (Core Rules §12.2): new *Scar* option, open from the 1st Advance at no extra cost. The removed Scar no longer counts toward the fourth; any permanent harm stays.
+- **Scars** (§6.3): an Advance or an explicit ability can remove a Scar. A milestone or an explicit ability can change one; an Advance no longer does.
+- The glossary and character sheet match.
+
 ### Removed — Core Rules §13 Example of Play (2026-12-26)
 
 - The Learn to Play primer already teaches the ledger roll and the warehouse gate conflict, so the separate examples in §13 are gone. Design Notes is now §13 (was §14).
