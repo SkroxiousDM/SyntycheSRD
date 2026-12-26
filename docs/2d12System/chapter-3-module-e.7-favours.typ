@@ -22,7 +22,7 @@ Before an undertaking, explain its likely strategic effect when the characters c
 
 Successful adventures may:
 - Accomplish an objective outright.
-- Advance or obstruct a project through the Advance effect.
+- Advance or obstruct a project through the Tick effect.
 - Establish a scoped Truth or strategic advantage (a Situational Condition) for a later faction action.
 
 Examples: Enemy Deployment Exposed; Crossing Secured; Troops Paid Before the Muster; Reformers Have Public Support; Southern Squadron Will Not Intervene.
@@ -37,7 +37,7 @@ Distinct consequences can follow one achievement, but never award duplicate prog
 
 #strong[One contribution.] If a PC endeavour does the work a faction's project action would do (the party sabotages the project itself), that endeavour replaces the faction's own roll for that project this turn. Never count both for the same work.
 
-A played conflict still uses its permitted actions: Advance or Discover needs an appropriate action or explicit exception. Attack or Feint Disposition loss isn't project progress, and victory grants the stated objective, not unrelated clocks (Core Rules @core-actions-effects, @core-defeat-mutual-defeat-concession).
+A played conflict still uses its permitted actions: Tick or Discover needs an appropriate action or explicit exception. Attack or Feint Disposition loss isn't project progress, and victory grants the stated objective, not unrelated clocks (Core Rules @core-actions-effects, @core-defeat-mutual-defeat-concession).
 
 === E.9 Commitments and Strain <mod-commitments-strain>
 
@@ -102,7 +102,7 @@ Apply all same-turn progress and disruption to a clock together before checking 
 
 If two clocks with contradictory result Truths complete in the same turn, neither result is established as written: the GM and players agree on a compromise Truth, and both factions are Strained.
 
-PCs can use Advance to remove progress when sabotage or delay directly supports that effect. Establish the affected project before the roll. A played scene replaces the equivalent off-screen work, not the whole faction's unrelated activity.
+PCs can use Tick to remove progress when sabotage or delay directly supports that effect. Establish the affected project before the roll. A played scene replaces the equivalent off-screen work, not the whole faction's unrelated activity.
 
 ==== Completion
 
