@@ -27,7 +27,7 @@ One person is the *Game Master* (GM). Everyone else plays a *player character* (
   [*Joining tonight*], [Learn to Play units 1–5 and 8, with Tarin (unit 2) or a character your GM supplies; units 6, 7 and 9 as they come up],
   [*A new GM*], [Learn to Play, then Core Rules @core-core-resolution, @core-tyche-points, @core-truths and @core-weal-woe, then @core-conflict-system and Running Syntyche],
   [*Building a character*], [Core Rules @core-character-creation, then Generic Descriptors, Playbooks and Focuses],
-  [*Looking up a rule*], [Quick Reference and Glossary],
+  [*Looking up a rule*], [Glossary, and the quick reference sheets in Printable Game Aids],
   [*Planning a campaign*], [Optional Modules, only those you will use],
 ))
 
