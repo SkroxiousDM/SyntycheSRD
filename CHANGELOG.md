@@ -6,10 +6,14 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Tavern picture facing the Introduction (2026-12-26)
+
+- Picture 03, the players around a table, now fills printed page 1, which was blank. The page count stays at 196. In the web edition it opens the Introduction page.
+
 ### Removed — Core Rules §13 Example of Play (2026-12-26)
 
 - The Learn to Play primer already teaches the ledger roll and the warehouse gate conflict, so the separate examples in §13 are gone. Design Notes is now §13 (was §14).
-- The primer no longer points to §13. Picture 03 stays in `art/` but isn't used.
+- The primer no longer points to §13.
 
 ### Changed — Clearer advancement rules; the *Advance* Effect is now *Tick* (2026-12-26)
 
