@@ -6,6 +6,12 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Optional Modules moved before the appendices (2026-12-26)
+
+- The Optional Modules chapter now follows Generic Focuses. It was Chapter III and is now Chapter VII.
+- Adversaries is now Chapter III, Generic Descriptors IV, Generic Playbooks V and Generic Focuses VI.
+- The introduction's chapter table and the README reading order use the new numbers. No rule wording changed.
+
 ### Added — Teaching-first primer, units 1–3 (2026-12-26)
 
 - `docs/design/Rules Audit/simplicity-flow/teaching-first-primer-units-1-3.typ` is a Pass 3 draft covering what play looks like, a proposed pregenerated Tarin, and what to agree before a roll.
