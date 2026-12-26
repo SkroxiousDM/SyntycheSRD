@@ -125,10 +125,10 @@ Tick an item when the primer teaches it and links to its full rule.
 
 ## 6. Rulings and open items
 
-Ruled on 2026-12-26, not yet in the rulebook:
+Ruled on 2026-12-26, and applied to the rulebook in PR #35:
 
-- **§10.15 step 11.** The "post-roll choices" step is removed. Invoke resolves with dice manipulation. Extra Power is bought during Power allocation, after Woe buyoff.
-- **Scenery Danger.** The GM triggers it at the reveal, for 1 Woe (§10.8). Diagram E shows it there.
+- **Order of resolution step 11 (now §10.6).** The "post-roll choices" step is removed. Invoke resolves with dice manipulation. Extra Power is bought during Power allocation, after Woe buyoff.
+- **Scenery Danger.** The GM triggers it at the reveal, for 1 Woe (§10.9). Diagram E shows it there.
 
 Still open. Decide these one at a time.
 
