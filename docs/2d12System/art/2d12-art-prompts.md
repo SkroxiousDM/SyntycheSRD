@@ -1,6 +1,6 @@
 # Syntyche art prompts
 
-Full AI art prompts for the 65 art pieces. Each prompt is the subject followed by the shared style block.
+Full AI art prompts for the 67 art pieces. Each prompt is the subject followed by the shared style block.
 
 ## Shared style block
 
@@ -466,3 +466,17 @@ A traveller at a crossroads, setting down an old mask and walking on. Black and 
 - **Prompt:**
 
 A set of balance scales, a lone sword outweighing a heap of small daggers. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 66. Focuses: Made a Bargain With Something Old
+
+- **Source file:** `chapter-6.8-weird-focuses.typ`
+- **Prompt:**
+
+A deal-maker clasping hands with something old and unseen. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
+
+### 67. Focuses: Is More Than Human
+
+- **Source file:** `chapter-6.8-weird-focuses.typ`
+- **Prompt:**
+
+A figure caught mid-change into a wolf-like beast under a full moon. Black and white ink line illustration, technical pen drawing, fine-liner cross-hatching and stippling, crisp solid black fills on pure white background, no colour, no grey wash, no gradients, detailed architectural linework with irregular hand-drawn stone texture, old fantasy RPG rulebook interior art, gothic engraving feel, dramatic low angle, large empty negative space, melancholic atmosphere.
