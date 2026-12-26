@@ -6,6 +6,14 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Teaching-first structure Pass 1 blueprint (2026-12-26)
+
+- Added `docs/design/Rules Audit/simplicity-flow/teaching-first-blueprint.md`: reading routes, a primer outline, supplied-character needs, diagram briefs, a coverage checklist and open items. Design note only; no rules, wording or structure changed.
+
+### Added — Teaching-first structure design note (2026-12-25)
+
+- Added `docs/design/Rules Audit/simplicity-flow/teaching-first-structure-notes.md`: a proposal for a visual primer, reading guidance, page-aware references and a task-based lookup in the Core Rules. Proposal only; no rules, wording or structure changed.
+
 ### Fixed — Print PDF too large to upload (2026-12-25)
 
 - The print edition grew to about 48 MB with the new art, and GitHub refused the upload, so the PDF in `pdf/` stopped updating after pictures 43–67 were added.
