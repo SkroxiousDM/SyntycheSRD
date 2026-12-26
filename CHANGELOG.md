@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Wider Savant study picture (2026-12-26)
+
+- Generic Playbooks §5.1: picture 04 is redrawn as a long study desk in lighter ink, and now fills the width of the page below the Special Abilities table.
+
 ### Changed — Two hidden pictures restored (2026-12-26)
 
 - The Focuses introduction picture and the Running Syntyche knife-feint picture now show; both were being dropped for lack of space.
