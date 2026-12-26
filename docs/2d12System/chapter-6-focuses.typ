@@ -47,9 +47,9 @@ Focus abilities use the same four fields (Trigger, Cost, Benefit, Limit) and fol
 - #strong[Difficulty reductions] apply only when a roll tests against a Difficulty, including an independent conflict test; they never modify totals in a versus test (Core Rules @core-scripting-volleys).
 - #strong[Crews, packs and allies] that act in a conflict are one participant in your side's script and rotation, with no Disposition track or injury trade of their own. Free Help waives only the pool-point cost.
 - #strong[Healing] treats existing statuses. Unless an ability explicitly states otherwise, it follows the ordinary treatment limits and does not erase Scars (Core Rules @core-treatment-healing). Healing does not restore Disposition or refresh an injury trade, and a Taken Out ally returns to an ongoing conflict only when an ability says so (Core Rules @core-being-taken-out).
-]
 // ART: A surgeon's kit unrolled on a field table beside a lantern.
-#art-fill(min: 6cm, file: "05-focuses-intro.jpg")[A surgeon's kit unrolled on a field table beside a lantern.]
+#art-fill(min: 3.5cm, file: "05-focuses-intro.jpg")[A surgeon's kit unrolled on a field table beside a lantern.]
+]
 #pagebreak()  
 == 2. Quick Reference <foc-quick-reference>
 #figure(
