@@ -6,6 +6,18 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Order of Resolution moved beside the interaction matrix (2026-12-26)
+
+- Core Rules §10.15, Order of Resolution, is now §10.6, straight after the interaction matrix in §10.5.
+- The former §§10.6–10.14 are now §§10.7–10.15. §§10.16–10.18 keep their numbers.
+- The conflict quick reference uses the new section numbers.
+- No step or rule wording changed.
+
+### Fixed — Running-dry status timing (2026-12-26)
+
+- Core Rules §6.1 and the Glossary: a running-dry status is taken straight away, then you finish the action or Resistance that caused the cost.
+- §6.1: the new status doesn't penalise the roll that caused it.
+
 ### Added — Teaching-first structure Pass 1 blueprint (2026-12-26)
 
 - Added `docs/design/Rules Audit/simplicity-flow/teaching-first-blueprint.md`: reading routes, a primer outline, supplied-character needs, diagram briefs, a coverage checklist and open items. Design note only; no rules, wording or structure changed.
