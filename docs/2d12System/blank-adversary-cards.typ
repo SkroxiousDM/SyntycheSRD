@@ -1,7 +1,7 @@
 // =====================================================================
 //  SYNTYCHE — BLANK ADVERSARY CARDS
 //  One A4 landscape page with four blank adversary cards.
-//  Fields follow Adversaries §2, The Card. The card itself lives in
+//  Fields follow Running Syntyche §2, The Card. The card itself lives in
 //  blank-adversary-card.typ; the core rulebook prints the same cards
 //  as Appendix C.
 //  Styled to match docs/2d12System/generic-character-sheet.typ.
@@ -58,7 +58,7 @@
 #grid(columns: (auto, 1fr, auto), align: (left + bottom, left + bottom, right + bottom), column-gutter: 8pt,
   text(font: display-font, size: 17pt, fill: ink, weight: 900, tracking: 0.02em)[Adversary Cards],
   pad(bottom: 2.5pt, text(font: display-font, size: 7.5pt, fill: blood, weight: 700, tracking: 0.25em)[SYNTYCHE]),
-  pad(bottom: 2.5pt, text(size: 7pt, style: "italic", fill: dust)[Fields follow Adversaries §2, The Card. Threat equals Grit.]))
+  pad(bottom: 2.5pt, text(size: 7pt, style: "italic", fill: dust)[Fields follow Running Syntyche §2, The Card. Threat equals Grit.]))
 #v(1pt)
 #block(width: 100%, spacing: 0pt,
   grid(columns: (1fr, auto, 1fr), align: horizon, column-gutter: 6pt,
