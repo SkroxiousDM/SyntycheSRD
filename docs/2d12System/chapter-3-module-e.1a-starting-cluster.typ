@@ -40,7 +40,7 @@ A personal exception replaces that relationship Condition for its subject and do
 // PLAYTEST: marker unified (M6)
 #strong[Pacing.] Average Power per World Turn for 2d12 + one Quality against Standard 15, with 0, 1 or 2 relevant asset tags. Any total below 15 fails and generates no Power; matching dice add 1 Power (Critical Success); opposition isn't counted. Turns to fill are expected values with overflow discarded; they are estimates, not deadlines. (Playtest Value)
 
-#table(columns: (14%, 38%, 24%, 24%),
+#table(columns: (19%, 37%, 22%, 22%),
   table.header([Quality], [Avg Power (0/1/2 tags)], [Turns: 12], [Turns: 16]),
   [0], [0.69 / 1.07 / 1.45], [18 / 12 / 9], [24 / 16 / 12],
   [+1], [0.88 / 1.33 / 1.79], [15 / 10 / 8], [19 / 13 / 10],
