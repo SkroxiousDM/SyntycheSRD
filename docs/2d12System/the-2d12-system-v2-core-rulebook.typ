@@ -146,14 +146,6 @@ Syntyche is my own answer to some of those questions, but I did not arrive at th
 #include "chapter-2-core-rules.typ"
 
 // =====================================================================
-//  CHAPTER — OPTIONAL MODULES
-// =====================================================================
-#include "chapter-3-optional-modules.typ"
-
-// ART: fills the end of the previous chapter when 4.5 cm or more is free
-#art-fill(file: "27-optional_modules-closing_fill.jpg")[A traveller's field kit spread across a map table: a half-filled clock dial, a faction seal, a bundle of letters and a lantern.]
-
-// =====================================================================
 //  CHAPTER — ADVERSARIES (GM)
 // =====================================================================
 #include "chapter-adversaries.typ"
@@ -180,6 +172,14 @@ Syntyche is my own answer to some of those questions, but I did not arrive at th
   
 // ART: fills the end of the previous chapter when 4.5 cm or more is free
 #art-fill(file: "31-generic_focuses-closing_fill.jpg")[Hands at work: a lockpick in a keyhole, a quill over a ledger, a rifle sight, chalk tracing a ward.]
+
+// =====================================================================
+//  CHAPTER — OPTIONAL MODULES
+// =====================================================================
+#include "chapter-3-optional-modules.typ"
+
+// ART: fills the end of the previous chapter when 4.5 cm or more is free
+#art-fill(file: "27-optional_modules-closing_fill.jpg")[A traveller's field kit spread across a map table: a half-filled clock dial, a faction seal, a bundle of letters and a lantern.]
 
 // =====================================================================
 //  APPENDIX — QUICK REFERENCE
