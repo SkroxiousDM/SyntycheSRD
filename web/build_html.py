@@ -118,7 +118,7 @@ def curl_apostrophes(text):
 
 CHAPTER_GROUP = re.compile(r'\bgroup:\s*"([^"]+)"')
 # Old page addresses that now forward to a renamed chapter.
-MOVED = {'adversaries': 'running-syntyche'}
+MOVED = {'adversaries': 'running-syntyche', 'quick-reference': 'core-rules'}
 
 
 def chapter_group(source_text):
