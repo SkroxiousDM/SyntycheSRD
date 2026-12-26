@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Art prompts for the last two Focuses (2026-12-25)
+
+- Prompts 66 and 67 in `docs/2d12System/art/2d12-art-prompts.md` cover Made a Bargain With Something Old and Is More Than Human. Every art placeholder in the core book now has a prompt.
+- No wording, rule or layout changed.
+
 ### Changed — Art placeholders beside short columns (2026-12-25)
 
 - Three gaps in the middle of a page now have a labelled art placeholder: beside Core Rules §10.16, under §12.4, and beside the end of Adversaries §5.
