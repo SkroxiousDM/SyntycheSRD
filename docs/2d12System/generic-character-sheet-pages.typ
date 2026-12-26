@@ -355,7 +355,7 @@
       box(width: 24pt, height: 15pt, stroke: 0.8pt + ink, fill: field-bg, ff("text", h: 15pt)))
     v(3pt)
     note[*End of session, +1 per yes:* hit your playbook trigger (2 with lethal stakes or a listed Danger) · accomplished your Goal (2 with lethal stakes or a listed Danger) · a Belief drove a meaningful decision (max 1) · your Instinct caused trouble or saved the day · you faced a compelled tag or Scar. \
-    *Advance (6 XP; you can save XP):* +1 to a skill or a new skill at +1 (pyramid) · +3 to a pool or +1 Edge (max 3) · new ability · new tag, or rewrite a tag · new Specialisation · buy back 1 Refresh (max 3) · Focus Tier 2 (3rd Advance on) or Tier 3 (6th on) · Effort Level 2 (3rd on) or Level 3 (9th on) · Quick Recovery (once).]
+    *Advance (6 XP; you can save XP):* +1 to a skill or a new skill at +1 (pyramid) · +3 to a pool or +1 Edge (max 3) · new ability · new tag, or rewrite a tag · new Specialisation · remove a Scar · buy back 1 Refresh (max 3) · Focus Tier 2 (3rd Advance on) or Tier 3 (6th on) · Effort Level 2 (3rd on) or Level 3 (9th on) · Quick Recovery (once).]
 
     sec([Knowledge & Contacts], sub: [Core Rules §3.3, §3.6])
     lbl[Knowledge Skills · unrated · permission, not a bonus]
