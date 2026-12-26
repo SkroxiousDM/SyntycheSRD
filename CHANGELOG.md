@@ -6,6 +6,12 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Fixed — Print PDF too large to upload (2026-12-25)
+
+- The print edition grew to about 48 MB with the new art, and GitHub refused the upload, so the PDF in `pdf/` stopped updating after pictures 43–67 were added.
+- `scripts/commit_signed.py` now sends files over 30 MB with git push, on a temporary branch that it deletes afterwards. GitHub still signs the commit on `main`.
+- No wording, rule, layout or picture changed.
+
 ### Changed — Hatching instead of grey wash in twelve pictures (2026-12-25)
 
 - Pictures 28, 31 and 36 in `docs/2d12System/art/` are redrawn with hatching and stippling in place of grey wash. The compositions are unchanged.
