@@ -169,7 +169,7 @@ This is pricing guidance, not an unrestricted spend menu. Write a Special's trig
 // PLAYTEST: marker unified (M6)
 #strong[Legacy calibration.] The retained budget uses #strong[P] = about 8 plus party size as a historical benchmark, not the current PC setup formula. Current rolled setup divides 2d12 + Disposition skill + highest pool Edge by 3, rounds down, then adds backers and flat modifiers at full value before the minimum of 1 and Superiority (Core Rules @core-setup[§]--@core-superiority[]). Recalibrate the expectations below against that procedure; this pass changes no Threat, Grit or budget numbers. Spend Threat (= Grit) against the retained benchmark only with that limitation in mind. (Playtest Value)
 
-#figure(table(columns: (15%, 20%, 15%, 50%),
+#figure(table(columns: (23%, 18%, 13%, 46%),
   table.header([Difficulty], [Threat budget], [Extra Woe], [Legacy expectation]),
   [Easy], [½ P], [none], [PCs win without spending Tychē. Openers and calibration.],
   [Standard], [P], [none], [PCs should win and take a Minor or Significant compromise.],
