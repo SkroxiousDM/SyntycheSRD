@@ -50,7 +50,9 @@ It needs:
 - at least one Edge in a pool used for Effort or Resistance;
 - one circle, one contact, Beliefs, a Goal and an Instinct.
 
-§13.2 already gives Tarin Stealth +2, *quick hands* and Effort Level 1, but not a full sheet. Completing Tarin would keep one character through units 2–7 and 10. That choice is open.
+The supplied character is Tarin, completed in `teaching-first-primer-units-1-3.typ`: a Light-Fingered Explorator who Always Has an Escape Plan, with Stealth +2 and Effort Level 1. He keeps one character through units 2–7 and 10.
+
+His ledger tag is *My Hands Have a Mind of Their Own*, from the Light-Fingered Descriptor. It replaces *quick hands*, which is on no tag list, in Core Rules §13.2 and the pilot spread.
 
 ## 4. Diagram briefs
 
@@ -91,7 +93,7 @@ Mark on the diagram that no more Power can be bought once Resistance begins (§2
 
 | Element | Written as | On the action | Full rule |
 |---|---|---|---|
-| Tag | *quick hands* | Power on a success; no roll modifier | §2.5, §3.4 |
+| Tag | *My Hands Have a Mind of Their Own* | Power on a success; no roll modifier | §2.5, §3.4 |
 | Personal status | *wounded −2* | Roll modifier within its scope | §5.1 |
 | Situational Condition | *smoke cover 2* | Roll modifier by rating | §5.2 |
 | Truth | unrated fact | Possible, certain or needs something first | §8 |
@@ -132,12 +134,11 @@ Ruled on 2026-12-26, and applied to the rulebook in PR #35:
 
 Still open. Decide these one at a time.
 
-1. **Supplied character.** Complete Tarin, or build a new one.
-2. **Primer length.**
-3. **Optional Modules.** Before or after character options.
-4. **Task lookup.** In the book, on a reference sheet, or both.
+1. **Primer length.**
+2. **Optional Modules.** Before or after character options.
+3. **Task lookup.** In the book, on a reference sheet, or both.
 
-Items 2–4 are the note's own open decisions. Diagrams C and E also overlap the queued conflict-flow and complication-aid work, so build each aid once and reuse it.
+Items 1–3 are the note's own open decisions. Diagrams C and E also overlap the queued conflict-flow and complication-aid work, so build each aid once and reuse it.
 
 ## 7. Next step
 
