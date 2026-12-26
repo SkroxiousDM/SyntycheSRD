@@ -59,4 +59,4 @@ If Module E is in use, use E.1A instead. Otherwise, build the starting factions 
 #strong[The incident is history.] It happened before play starts; it can't later cancel a PC's action, skip a conflict or complete a project. Once play begins, use C.5 or Module E. Campaign Truths still need a major arc.
 
 // ART: A web of string and pinned notes linking faces and places on a wall.
-#art-fill(min: 6cm)[A web of string and pinned notes linking faces and places on a wall.]
+#art-fill(min: 6cm, file: "52-module_c-entanglements.jpg")[A web of string and pinned notes linking faces and places on a wall.]
