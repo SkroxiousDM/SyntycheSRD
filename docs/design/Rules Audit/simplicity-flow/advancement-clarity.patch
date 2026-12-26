@@ -1,0 +1,748 @@
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index f2ea19e..d85a751 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -6,6 +6,23 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
+ 
+ ## [Unreleased]
+ 
++### Removed — Core Rules §13 Example of Play (2026-12-26)
++
++- The Learn to Play primer already teaches the ledger roll and the warehouse gate conflict, so the separate examples in §13 are gone. Design Notes is now §13 (was §14).
++- The primer no longer points to §13. Picture 03 stays in `art/` but isn't used.
++
++### Changed — Clearer advancement rules; the *Advance* Effect is now *Tick* (2026-12-26)
++
++- **Spending XP** (Core Rules §12.2) is now one table: what each option gives, which Advance opens it, and any extra cost. A Tarin example shows a full session's XP and one Advance.
++- **New skills:** an Advance can add a new skill at +1, following the pyramid.
++- **Goal XP:** accomplishing your Goal earns 1 XP, or 2 in a scene with lethal stakes or a listed Danger. It was always 2.
++- **Refresh:** the maximum is 3 and no longer rises with Advances. An Advance buys back 1 Refresh spent on a ★ ability, a veteran ability or an extra ability bought at creation, but not Refresh held by an attuned artifact.
++- **Unlocks:** the 3rd, 6th, 9th or 12th Advance can itself buy the option it opens. Saved XP doesn't count.
++- **Saving XP:** you can save any amount.
++- **Rename:** the clock Effect *Advance* is now *Tick* throughout. *Advance* now means only the 6 XP improvement.
++- The primer's last unit now mentions XP, and the character sheet, quick reference sheets and glossary match.
++- Review notes: `docs/design/Rules Audit/simplicity-flow/advancement-clarity-notes.md`.
++
+ ### Changed — Polymath dice on the cover and chapter openers (2026-12-26)
+ 
+ - The two dice on the front cover use the Polymath font, one black and one white, to match the dice in the primer.
+diff --git a/CONTRIBUTING.md b/CONTRIBUTING.md
+index b4592c6..a839552 100644
+--- a/CONTRIBUTING.md
++++ b/CONTRIBUTING.md
+@@ -12,7 +12,7 @@ The book is split into chapter and section files. Its top-level `.typ` file is o
+ 
+ | You want to change | Edit this |
+ |---|---|
+-| Core rules (§2.1–2.14) | `docs/2d12System/chapter-2.*.typ` (for example, `chapter-2.10-conflict-system.typ`) |
++| Core rules (§2.1–2.13) | `docs/2d12System/chapter-2.*.typ` (for example, `chapter-2.10-conflict-system.typ`) |
+ | An Optional Module | `docs/2d12System/chapter-3-module-<letter>-<name>.typ` (see [Optional Modules](#optional-modules)) |
+ | Generic Descriptors, Playbooks or Focuses | `docs/2d12System/chapter-4-descriptors.typ`, `chapter-5*.typ`, `chapter-6*.typ` |
+ | Running Syntyche (adversaries) | `docs/2d12System/chapter-adversaries*.typ` and `adversaries-common.typ` |
+diff --git a/docs/2d12System/art/2d12-art-prompts.md b/docs/2d12System/art/2d12-art-prompts.md
+index 3ec7543..97f26da 100644
+--- a/docs/2d12System/art/2d12-art-prompts.md
++++ b/docs/2d12System/art/2d12-art-prompts.md
+@@ -16,7 +16,7 @@ colour, watercolour, grey tones, soft shading, airbrush, photorealistic, 3D rend
+ |---|---|---|---|
+ | 1 | Core rules: Resolution | A climber on a fraying rope bridge, one odd-looking die tumbling into the gorge below. | `chapter-2.2-core-resolution.typ` |
+ | 2 | Core rules: Area and limits | A ring of torches marking the edge of a battlefield as two lines close in. | `chapter-2.10-area-and-limits.typ` |
+-| 3 | Core rules: Example of play | Players around a kitchen table mid-game: dice, tokens and a half-filled clock between them. | `chapter-2.13-example-of-play.typ` |
++| 3 | Core rules: Example of play (not in use) | Players around a kitchen table mid-game: dice, tokens and a half-filled clock between them. | None: the section was removed |
+ | 4 | Playbook: Savant | A cluttered study: open books, an astrolabe and notes pinned under a candle. | `chapter-5.5-savant.typ` |
+ | 5 | Focuses: intro | A surgeon's kit unrolled on a field table beside a lantern. | `chapter-6-focuses.typ` |
+ | 6 | Focuses: intro | A wall of portraits, each subject marked by a different craft: blade, quill, mask, map, ward. | `chapter-6-focuses.typ` |
+@@ -61,7 +61,7 @@ colour, watercolour, grey tones, soft shading, airbrush, photorealistic, 3D rend
+ | 45 | Core rules: Effects | A weary figure leaning on a staff, bandaged and mud-streaked, still walking. | `chapter-2.5-effects.typ` |
+ | 46 | Core rules: Supplementary Effects | A sword knocked from its owner's grip, caught in mid-air between two fighters. | `chapter-2.10-conflict-system.typ` |
+ | 47 | Core rules: Protected payments | A wounded guard holding a doorway alone while others escape behind. | `chapter-2.10-conflict-system.typ` |
+-| 48 | Core rules: Design notes | A cluttered workbench: dice, scraps of paper and a half-built clockwork. | `chapter-2.14-design-notes.typ` |
++| 48 | Core rules: Design notes | A cluttered workbench: dice, scraps of paper and a half-built clockwork. | `chapter-2.13-design-notes.typ` |
+ | 49 | Modules: Combining modules | Nine keys of different shapes hanging from one iron ring. | `chapter-3-optional-modules.typ` |
+ | 50 | Module A: Boons and artifacts | A longsword wreathed in flame, driven point-down into bare rock. | `chapter-3-module-a-boons-and-artifacts.typ` |
+ | 51 | Module B: The Grind and travel | Small figures carrying a boat over a rocky portage beneath a storm front. | `chapter-3-module-b-the-grind-and-travel.typ` |
+diff --git a/docs/2d12System/chapter-1-primer.typ b/docs/2d12System/chapter-1-primer.typ
+index 64054cc..81ccd77 100644
+--- a/docs/2d12System/chapter-1-primer.typ
++++ b/docs/2d12System/chapter-1-primer.typ
+@@ -145,7 +145,7 @@ Only a successful roll makes *Power*.
+   [For a Critical Success], [+1],
+ ))
+ 
+-You spend Power on *Effects*, which are what your action accomplishes. Tarin buys *Advance*: 1 Power fills 1 clock segment. Power you don't spend becomes *Weal*, which the party shares (at most 6).
++You spend Power on *Effects*, which are what your action accomplishes. Tarin buys *Tick*: 1 Power fills 1 clock segment. Power you don't spend becomes *Weal*, which the party shares (at most 6).
+ 
+ After a success you can spend Effort for +1 Power, within your Effort Level. It can't turn a failure into a success.
+ 
+@@ -161,7 +161,7 @@ After a success you can spend Effort for +1 Power, within your Effort Level. It
+   A successful roll isn't the goal. The Effects you buy are what you achieve, and a complication can't cancel or empty them.
+ ]
+ 
+-Full rule: Core Rules @core-outcomes, @core-effects and @core-example-four-outcomes.
++Full rule: Core Rules @core-outcomes and @core-effects.
+ 
+ === Unit 7: Handle Trouble
+ 
+@@ -259,7 +259,7 @@ Before that loss applies, Tarin accepts _sprained shoulder −3_: he holds the g
+ 
+ Neither side is at 0, so both pick three more actions. A side loses at 0, or when nobody can pursue its goal. A side may also offer to concede between volleys.
+ 
+-Full rule: Core Rules @core-conflict-system, @core-accepting-injury and @core-scripted-conflict.
++Full rule: Core Rules @core-conflict-system and @core-accepting-injury.
+ 
+ === Unit 11: Continuing
+ 
+@@ -267,12 +267,14 @@ Suppose the PCs win with 4 of their 8 Disposition left. They lost half, so they
+ 
+ #figure(table(columns: (24%, 38%, 38%),
+   table.header([Track], [After the gate], [It comes back when]),
+-  [*Disposition*], [The fight is over], [Set fresh in a new conflict],
++  [*Disposition*], [The fight is over], [A new conflict starts],
+   [*Pools*], [Spent points stay spent], [You rest],
+   [*Statuses*], [_sprained shoulder −3_ stays], [Treatment and healing time],
+ ))
+ 
+-Ordinary treatment takes the shoulder to −2. One full day of safe rest then takes it to −1, and one more full night removes it.
++Ordinary treatment takes the shoulder to −2. One full day of safe rest then takes it to −1; one more full night removes it.
+ 
+-Full rule: Core Rules @core-rest-recovery, @core-treatment-healing and @core-compromise.
++His Goal earns 1 *XP*. 6 XP buys an *Advance*.
++
++Full rule: Core Rules @core-rest-recovery, @core-treatment-healing, @core-compromise and @core-advancement.
+ ]
+diff --git a/docs/2d12System/chapter-2-core-rules.typ b/docs/2d12System/chapter-2-core-rules.typ
+index cb011b9..e83a7d6 100644
+--- a/docs/2d12System/chapter-2-core-rules.typ
++++ b/docs/2d12System/chapter-2-core-rules.typ
+@@ -28,7 +28,5 @@
+ 
+ #include "chapter-2.12-advancement.typ"
+ 
+-#include "chapter-2.13-example-of-play.typ"
+-
+-#include "chapter-2.14-design-notes.typ"
++#include "chapter-2.13-design-notes.typ"
+ 
+diff --git a/docs/2d12System/chapter-2.10-area-and-limits.typ b/docs/2d12System/chapter-2.10-area-and-limits.typ
+index 0ff7166..7c3c726 100644
+--- a/docs/2d12System/chapter-2.10-area-and-limits.typ
++++ b/docs/2d12System/chapter-2.10-area-and-limits.typ
+@@ -37,7 +37,7 @@ These limits apply to every scripted conflict. Specific rules override them only
+ - #strong[Compels.] Agree the consequence before accepting. A compel must respect the stakes and action timing, and can't change a script or cancel an independent action. If its terms settle the conflict, use Concession (@core-defeat-mutual-defeat-concession) rather than another roll. It can't erase a protected payment.
+ - #strong[Instincts.] Acting on an Instinct takes no time but grants no extra action, interrupt, free script change, actor reassignment or rotation bypass. A consequential response needs a permitted action or explicit ability; an Instinct can't rescue a trumped action, allow action while Taken Out or retroactively cancel a resolved effect.
+ - #strong[Truths and Conditions.] Creating a Truth or Situational Condition, or reducing a Condition, takes a permitted action or explicit exception (@core-actions-effects); changing a Truth means changing the fact (@core-changing-ending-truths); Weal and Woe spends grant no extra turn, free reassignment or retroactive cancellation. A Truth can set up a later scenery Maneuver but doesn't resolve it or its Danger (@core-scenery-maneuvers). A hazardous description doesn't grant both Disposition loss and a harmful status; explicit harm and area effects use their own procedures (@core-area-effects).
+-- #strong[Clocks and Disposition] are separate tracks. Don't convert loss, healing or clock segments between them without an explicit rule. Advance is available only to actions @core-actions-effects permits.
++- #strong[Clocks and Disposition] are separate tracks. Don't convert loss, healing or clock segments between them without an explicit rule. Tick is available only to actions @core-actions-effects permits.
+ - #strong[Complications,] from outcomes, the Risk die or a GM Woe spend (@core-woe), stay within the stakes and timing. They don't change committed scripts or cancel independent actions unless an explicit rule permits it. Respond to them under @core-doubles. A comparison-based complication can't add Disposition loss or a harmful status without explicit permission (@core-costs-failures-complications).
+ 
+ ==== Free, Immediate and Automatic Effects
+diff --git a/docs/2d12System/chapter-2.10-conflict-system.typ b/docs/2d12System/chapter-2.10-conflict-system.typ
+index 56fc5b6..a507c16 100644
+--- a/docs/2d12System/chapter-2.10-conflict-system.typ
++++ b/docs/2d12System/chapter-2.10-conflict-system.typ
+@@ -284,14 +284,14 @@ Fictional relevance is required, but doesn't unlock prohibited purchases or harm
+   [Enhance], [Defend or Maneuver], [Normal tier price (@core-effects)], [A helpful personal status; normal scope and stacking. Harmful statuses need an explicit harm permission.],
+   [Restore], [Defend], [Normal tier price (@core-effects)], [Normal scope, stacking and treatment limits. Maneuver has no default permission.],
+   [Discover], [Any successful action], [1 Power per question; repeatable], [Only answers that follow from this action, not unrelated or remote investigation.],
+-  [Advance], [Attack or Maneuver], [1 Power per segment; repeatable], [A separate established clock genuinely advanced by the action, not a duplicate Disposition track.],
++  [Tick], [Attack or Maneuver], [1 Power per segment; repeatable], [A separate established clock genuinely advanced by the action, not a duplicate Disposition track.],
+   [Disrupt], [Maneuver], [3 Power; once per Maneuver], [Cancel or delay an established prepared action outside the committed script, or remove 1 available GM Woe.],
+   [Extra Feat], [Any successful action], [Normal price (@core-effects); once per action unless expressly overridden], [One related secondary accomplishment within the action's scope, not another turn, roll or scripted action.],
+ ))
+ #columns(2, gutter: 6mm)[
+ #strong[Exceptions.] Other actions require explicit permission. An exception grants only its named purchase, trigger, cost, frequency and scope; a procedure replacing ordinary Maneuver effects retains that restriction. Each ability that grants an exception states its own limits.
+ 
+-#strong[Objective and script limits.] Advance can't automatically convert segments into Disposition loss or bypass a still-disputed objective. If clock completion would settle the conflict, establish that relationship before scripting.
++#strong[Objective and script limits.] Tick can't automatically convert segments into Disposition loss or bypass a still-disputed objective. If clock completion would settle the conflict, establish that relationship before scripting.
+ 
+ Disrupt can't generically cancel, replace, reveal or delay a committed scripted action; an ability or scenery procedure must expressly permit interference. Removing Woe can't reverse an existing spend or cancel an accepted payment.
+ 
+diff --git a/docs/2d12System/chapter-2.12-advancement.typ b/docs/2d12System/chapter-2.12-advancement.typ
+index 6cfb321..1613c27 100644
+--- a/docs/2d12System/chapter-2.12-advancement.typ
++++ b/docs/2d12System/chapter-2.12-advancement.typ
+@@ -9,7 +9,7 @@ A #strong[milestone] is the end of a story arc or the completion of a major Goal
+ 1 XP per "yes" unless noted:
+ 
+ - Did you hit your #strong[playbook XP trigger]? (1, or 2 in a scene with lethal stakes or a listed Danger, @core-dangers-conflicts)
+-- Did you #strong[accomplish your Goal]? (+2)
++- Did you #strong[accomplish your Goal]? (1, or 2 in a scene with lethal stakes or a listed Danger)
+ - Did one or more of your #strong[World, Other, or Self Beliefs] drive a meaningful decision?
+ - Did your #strong[Instinct] get you into trouble or save the day?
+ - Did you face consequences from a #strong[compelled tag or Scar]?
+@@ -18,25 +18,56 @@ The Belief question awards at most #strong[1 XP per session], not 1 XP per Belie
+ 
+ #strong[MVP vote:] the table votes on one standout moment each session; that player gets +1 Tychē Point at the next session (above Refresh, within the cap).
+ 
+-=== 12.2 Spending XP (every 6 XP = 1 Advance) <core-spending-xp>
+-- +1 to a skill (following the pyramid rule)
+-- +3 to one pool, or +1 Edge (max 3 Edge per pool)
+-- A new playbook special ability (★ costs 1 Refresh; veteran costs below)
+-- A new tag, or a rewrite that broadens an existing tag's useful scope
+-- A new Specialisation in a rated skill (@core-skill-pyramid)
+-- #strong[+1 Refresh] (buys back Refresh spent on abilities or artifacts), up to the #strong[Refresh cap] of 3 + 1 per 3 Advances
+-- A higher-tier Focus ability: Tier 2 after 3 Advances; Tier 3 after 6 Advances. Taking the ability costs an Advance; reaching the threshold does not grant it automatically (Generic Focuses @foc-what-focus-gives-you).
+-- #strong[+1 Effort Level] (to Level 2 after 3 Advances; Level 3 after 9 Advances)
+-- #strong[Quick Recovery] (once only): recover 1 additional point on every recovery roll. It doesn't change the fourth rest's full recovery (@core-rest-recovery).
++=== 12.2 Spending XP (6 XP = 1 Advance) <core-spending-xp>
++An #strong[Advance] is one permanent improvement. After you earn XP at the end of a session:
+ 
+-#strong[Focus choices.] Tier 1 is gained at creation. At Tiers 2 and 3, choose one of the tier's two options when buying that ability. Once eligible for the tier, its unchosen option can be taken later as a normal Advance. A ★ option also costs 1 Refresh.
+++ Spend 6 XP to take 1 Advance, or save your XP. There's no limit on how much you can save.
+++ Choose one option from the table that you qualify for, and pay any extra cost.
+++ Add 1 to your count of Advances taken.
+ 
+-#strong[Veteran abilities.] After 6 Advances, you may take an ability from another playbook as an Advance. It costs 1 Refresh plus any ★ cost, so a veteran ★ costs 2 Refresh (Generic Playbooks @pb-ability-notation).
++If you still have 6 XP, you can take another.
+ 
+-#strong[Capstones.] A capstone unlocks after 12 Advances if you have at least 4 abilities from that playbook. Take it as an Advance; it costs no Refresh, and a character can have only one.
++#strong[When an option opens.] "3rd" means that your 3rd Advance, or any later one, can buy it. Count Advances you have taken, not XP you have saved. Reaching the number doesn't give you the option; you still spend the Advance on it.
++]
++
++#figure(table(columns: (20%, 54%, 10%, 16%),
++  table.header([Option], [What you gain], [Opens at], [Extra cost]),
++  [#strong[Skill]], [+1 to a skill you have, or a new skill at +1. Follow the pyramid rule (@core-skill-pyramid).], [Any], [---],
++  [#strong[Specialisation]], [A new Specialisation in a rated skill (@core-skill-pyramid).], [Any], [---],
++  [#strong[Pool]], [+3 to one pool's maximum.], [Any], [---],
++  [#strong[Edge]], [+1 Edge in one pool, to a maximum of 3.], [Any], [---],
++  [#strong[Identity tag]], [A new tag, or a rewrite that broadens a tag's useful scope.], [Any], [---],
++  [#strong[Quick Recovery]], [Recover 1 more point on every recovery roll. The fourth rest's full recovery doesn't change (@core-rest-recovery). Once only.], [Any], [---],
++  [#strong[Refresh]], [Buy back 1 Refresh you spent on an ability, to a maximum Refresh of 3.], [Any], [---],
++  [#strong[Playbook ability]], [A special ability from your playbook.], [Any], [★: 1 Refresh],
++  [#strong[Focus ability, Tier 2]], [One of the tier's two options (Generic Focuses @foc-what-focus-gives-you).], [3rd], [★: 1 Refresh],
++  [#strong[Focus ability, Tier 3]], [One of the tier's two options.], [6th], [★: 1 Refresh],
++  [#strong[Effort Level 2]], [Raise your Effort Level from 1 to 2 (@core-bonus-dice-effort).], [3rd], [---],
++  [#strong[Effort Level 3]], [Raise your Effort Level from 2 to 3.], [9th], [---],
++  [#strong[Veteran ability]], [An ability from another playbook (Generic Playbooks @pb-ability-notation).], [6th], [1 Refresh (★: 2)],
++  [#strong[Capstone]], [Your playbook's ◆ ability. You need at least 4 abilities from that playbook. One per character.], [12th], [---],
++))
++
++#columns(2, gutter: 6mm)[
++#strong[New skills.] A new skill always starts at +1. New characters have one skill at +4, two at +3, three at +2 and four at +1, so your first skill Advance must add a new skill: raising any other would break the pyramid.
++
++#strong[Focus choices.] You can take a tier's other option later as another Advance.
+ 
+-#strong[Refresh limits.] Purchases can't take Refresh below 1 (@core-refresh) or above the Refresh cap.
++#strong[Refresh.] Refresh is never above 3, and a purchase can't take it below 1 (@core-refresh). You can buy back Refresh spent on ★ abilities, veteran abilities and the extra abilities you bought at creation. You can't buy back the Refresh an attuned artifact holds; it returns when the attunement ends.
++
++#sidebar("Tarin takes an Advance")[
++  Tarin has 3 XP saved. At the end of the session the table asks the five questions:
++
++  - Playbook trigger? No.
++  - Goal? Yes: he left with the copy of the ledger, and nothing lethal was at stake. 1 XP.
++  - A Belief? Yes: he opened a way out for a friend. 1 XP.
++  - His Instinct? Yes: he found the way out first, and it saved the day. 1 XP.
++  - A compelled tag? Yes: he pocketed the seal ring, and it caught up with him. 1 XP.
++
++  He now has 7 XP. He spends 6 on his 1st Advance and saves 1. He wants Lore +2, but that would leave four skills at +2 and only three at +1. He adds #emph[Craft +1] instead. With five skills at +1, his next Advance can raise Lore.
++]
+ 
++#colbreak(weak: true)
+ === 12.3 Reviewing Beliefs and Instincts <core-reviewing-beliefs-instincts>
+ Review the relevance of your Beliefs at session end. Ask:
+ 
+@@ -48,7 +79,6 @@ Ordinary revisions happen at milestones. Reaffirm, revise, or replace your Belie
+ 
+ - #strong[Reaffirm:] keep a conviction and commitment that still matter.
+ - #strong[Revise:] update a fulfilled or obsolete action clause while keeping the underlying conviction.
+-#colbreak()
+ - #strong[Replace:] write a new Belief when experience changes your outlook or the former commitment no longer belongs in the campaign.
+ - #strong[Relationships:] review an Other Belief when the relationship meaningfully changes; agree on shared premises with the other player as in @core-beliefs-goals-instincts.
+ 
+@@ -58,6 +88,7 @@ Keep one World, one Other and one Self Belief. Rewrite a Goal when it's accompli
+ 
+ === 12.4 Rewriting Identity Tags <core-rewriting-identity-tags>
+ At a milestone, you may rewrite an identity tag without spending an Advance when established events have changed the character. The replacement must have comparable opportunities to help and cause trouble; it cannot broaden the tag's useful scope or remove a meaningful limitation without an Advance. This does not add a tag or remove a Scar.
++#colbreak(weak: true)
+ // ART: A traveller at a crossroads, setting down an old mask and walking on.
+ #art-fill(min: 6cm, file: "64-core_rules-rewriting_identity_tags.jpg", height: 7.8cm)[A traveller at a crossroads, setting down an old mask and walking on.]
+ ]
+diff --git a/docs/2d12System/chapter-2.13-design-notes.typ b/docs/2d12System/chapter-2.13-design-notes.typ
+new file mode 100644
+index 0000000..716493b
+--- /dev/null
++++ b/docs/2d12System/chapter-2.13-design-notes.typ
+@@ -0,0 +1,41 @@
++#import "common.typ": *
++
++== 13. Design Notes --- What Was Kept, Changed, Cut <core-design-notes>
++#figure(
++  [#table(
++    columns: (14%, 37%, 28%, 21%),
++    align: (auto,auto,auto,auto,),
++    table.header([Source], [Kept], [Changed], [Cut],),
++    table.hline(),
++    [#strong[Fate];], [Skill pyramid, Tychē Points, invoke/compel, Refresh as cost of power], [Aspects are replaced by tags and Truths], [Fudge dice, stress boxes],
++    [#strong[Cypher];], [Pools, Edge, the sentence, Effort on rolls and on Power, Boons and artifacts (Module A)], [Four pools instead of three; Effort buys bonus dice instead of lowering difficulty], [d20 task levels, GM intrusions (replaced by compels and Woe)],
++    [#strong[:Otherscape];], [Tags as Power, compellable tags, statuses with tiers, effects, burning tags], [Single contextual tags instead of power/weakness; Power is Tag Power plus roll margin; tag cap +2], [Themebooks, Improve/Abandon tracks],
++    [#strong[Mouse Guard];], [Full conflict scripting, shared Disposition, outcome-first compromise, BIG, weapons as action bonuses, the Grind (Module B)], [Rolled Disposition divides the setup total by 3 before backers and flat modifiers; actions spend Power], [Nature, Persona],
++    [#strong[Blades];], [Playbooks, resistance, stress-as-currency, clocks, load-out], [Stress tracks are the four pools], [Action dice pools, Position/Effect grid, crew sheets],
++    [#strong[2d20];], [Momentum (here called #strong[Weal]), Woe, Truths, Module C, buy-offs, Escalation], [Weal from unspent Power; Truths are unrated facts, and numerical circumstances are Situational Conditions; complication range → Risk die (@core-risky-rolls)], [d20 roll-under],
++    [#strong[Shadowrun: Anarchy 2.0];], [Skill specialisations, unrated Knowledge Skills, narrative permissions, glitch examples as a consequence menu, circles versus named contacts, recovering signature assets, priced flashbacks], [A Specialisation adds one bonus die, not +2 to the rating; +2 skills count as professional knowledge; tags stand in for Keywords; flashbacks cost Tychē and stay obvious or reasonable (@core-prepared-advance)], [Risk Dice and Risk Reduction, Shadow Amp pricing, Essence, Edge extra actions, Dispositions and Cues, the Network skill, temporary equipment],
++  )]
++  , kind: table
++  )
++  
++=== 13.1 Known Risks <core-known-risks>
++- #strong[Currency load:] pools + Tychē + Weal + Woe is the upper limit for medium crunch. Keep spend menus short on the sheet.
++- #strong[Modifier range:] max is skill +4, helpful status up to +6, helpful Situational Condition up to +6, Tychē invoke +2. The two slots together range from −12 to +12 and are the largest swing. Playtest a ±3 cap on either slot, and whether 2 Power per rating prices broad Situational Conditions fairly.
++- #strong[Effort for Power] may make high-Edge characters very efficient. Watch Edge-3 pools where Effort is free; as a variant, consider a minimum cost of 1 (2.4 uses 0).
++- #strong[Resistance dice:] Edge adds Resistance dice instead of reducing the cost, and only a double 12 is free (@core-resistance-harm-recovery). Watch how often stacked penalties (two −1 Edge penalties on a 0-Edge pool) push Resistance to negative Edge, whether high-Edge pools drain faster than before, and whether the double-12 result (1--6%) is too rare to matter.
++- #strong[Four pools] means more pool points to track. The sheet should put all four in one row with Edge beside each.
++- #strong[Conflict length:] with scripting used for every big contest, the conflict test (@core-when-use-conflict) is what stops overuse.
++- #strong[Running dry:] running dry imposes a status at tier 1 + overrun, and Scars come from tier 6, not from an empty pool (@core-running-dry[§]--@core-tier-6-scars[]). Playtest the 2-points-per-tier depletion rate, the one-Scar-per-scene limit, and how often Resisting on an empty pool reaches tier 4 or higher.
++- #strong[Damage cycle:] watch whether the injury trade (@core-accepting-injury) is a hard choice or always taken, and whether it drags conflicts out. Test the healing intervals, the 3-segment #emph[Dying] clock, and whether the 1-tier treatment limit makes Restore-cost abilities (#emph[Field Medic], #emph[Field Surgeon]) too weak against lasting injuries.
++- #strong[Shared Disposition:] one track per side (@core-setup, @core-shared-disposition-participation). Watch whether a lone remaining participant acting repeatedly feels heroic or too forgiving, and whether larger parties get too many injury trades.
++- #strong[Old simulation figures:] earlier notes reported mirrored fights about 23.5% shorter with shared Disposition, and an older setup averaging about 6 Disposition (range 3--9) and 6 volleys. Those figures predate the divide-by-three setup; re-run them before predicting conflict length. A fixed track of 5 is a possible comparison, not a rule.
++- #strong[Attack and Feint +1] (@core-actions-effects): watch whether Defend keeps pace, whether Feint becomes the default action, and how the +1 stacks with #emph[Crowd Work] and #emph[Every Trick in the Book].
++- #strong[Superiority] (@core-superiority): watch whether preparation becomes routine, how often both sides claim it, and whether one advantage is being described several ways to claim more categories.
++- #strong[Specialisations and Knowledge] (@core-skill-pyramid): watch how often the Specialisation die applies, whether it changes the retained pair, whether it saves Effort or Woe, and how often the +2 cap makes it redundant. Narrow an overbroad Specialisation before changing the bonus. If players keep asking whether knowledge gives +1, clarify the wording rather than adding a modifier. Check that contacts create choices, that signature items matter without more routine bonus dice, and that consequences leave successful characters something to act on.
++- #strong[Specialists in scripted conflicts:] if a character has no legal specialist contribution under the action lists, treat it as an action-design question; don't let a Specialisation override the script.
++- #strong[Prepared in Advance] (@core-prepared-advance): watch Tychē use and overlap with the Furcifer's ★ #emph[Flashback].
++- #strong[Playtest flags in the text:] @core-roll status and Condition range; @core-personal-statuses stacking; @core-situational-conditions Condition accumulation; @core-resistance-harm-recovery negative Edge; @core-woe dangerous-circumstance Woe cap; @core-scenery-maneuvers Floor Collapse and Make a Hazard prices; @core-tier-6-scars one Scar per scene; @core-superiority PC/opposition symmetry and Superiority eligibility; @core-scripting-volleys Feint versus Maneuver; @core-compromise four-step compromise; @core-area-effects area effects. These notes don't settle them.
++
++#pagebreak(weak: true)
++// ART: A cluttered workbench: dice, scraps of paper and a half-built clockwork.
++#art-fill(min: 6cm, file: "48-core_rules-design_notes.jpg")[A cluttered workbench: dice, scraps of paper and a half-built clockwork.]
+diff --git a/docs/2d12System/chapter-2.3-character-creation.typ b/docs/2d12System/chapter-2.3-character-creation.typ
+index 598e639..ccb631a 100644
+--- a/docs/2d12System/chapter-2.3-character-creation.typ
++++ b/docs/2d12System/chapter-2.3-character-creation.typ
+@@ -62,7 +62,7 @@ Ten rated skills from a list of 20:
+   [+1 Average], [4],
+ ))
+ 
+-The playbook's anchor skill must sit at +3 or +4. The pyramid rule (each tier must have at least as many skills as the tier above it) still applies when you advance.
++The playbook's anchor skill must sit at +3 or +4. The pyramid rule (each tier must have at least as many skills as the tier above it) still applies when you advance. An Advance can also add a new skill at +1 (@core-spending-xp).
+ 
+ #strong[Generic skill list by default pool:]
+ 
+diff --git a/docs/2d12System/chapter-2.4-tyche-points.typ b/docs/2d12System/chapter-2.4-tyche-points.typ
+index f6c8987..03d066e 100644
+--- a/docs/2d12System/chapter-2.4-tyche-points.typ
++++ b/docs/2d12System/chapter-2.4-tyche-points.typ
+@@ -35,12 +35,12 @@ All three Belief categories use the same compel procedure. Acting in line with a
+ Acting against a Belief is not refusing a compel and carries no automatic penalty (@core-reviewing-beliefs-instincts). An Other Belief never grants control over another PC.
+ 
+ === 4.1 Refresh <core-refresh>
+-- #strong[Base Refresh is 3.] At the start of each session, your Tychē Points reset to your Refresh (if you have more, keep them, up to the cap).
++- #strong[Refresh starts at 3 and is never higher.] At the start of each session, your Tychē Points reset to your Refresh (if you have more, keep them, up to the cap).
+ - #strong[Tychē ceiling.] You can hold at most #strong[Refresh + 3] Tychē Points. Any you would gain above the cap are lost.
+ - #strong[Spending Refresh.] Creation extras and ★ abilities cost Refresh (@core-starting-resources).
+ - An #strong[attuned artifact] (Module A) costs 1 Refresh while attuned, not merely while carried.
+ - #strong[Minimum Refresh is 1.] Purchases can't take Refresh below 1. Your current Tychē Points can still drop to 0.
+-- The advancement option "+1 Refresh" (@core-advancement) lets you buy Refresh back, up to the Refresh cap (@core-spending-xp).
++- #strong[Buying Refresh back.] An Advance can buy back 1 Refresh you spent on an ability (@core-spending-xp).
+ 
+ Refresh happens only at the start of a session, not at a new scene, exchange, Inquiry phase or downtime stay. It restores Tychē Points only; pools, injuries, injury trades and Disposition use their own procedures.
+ 
+diff --git a/docs/2d12System/chapter-2.5-effects.typ b/docs/2d12System/chapter-2.5-effects.typ
+index 8e0c7f5..28ebb4e 100644
+--- a/docs/2d12System/chapter-2.5-effects.typ
++++ b/docs/2d12System/chapter-2.5-effects.typ
+@@ -15,7 +15,7 @@
+     [#strong[Enhance];], [1 per tier], [Give an ally a helpful personal status (#emph[inspired +2];)],
+     [#strong[Restore];], [1 per tier], [Reduce a harmful status on yourself or an ally. Lasting injuries have limits (@core-treatment-healing)],
+     [#strong[Discover];], [1], [Ask the GM one question; you get a true, useful answer],
+-    [#strong[Advance];], [1 per segment], [Tick a #strong[progress clock] (@core-progress-clocks)],
++    [#strong[Tick];], [1 per segment], [Fill in a #strong[progress clock] (@core-progress-clocks)],
+     [#strong[Disrupt];], [3], [Cancel or delay an enemy's prepared action, or take 1 point off the GM's Woe. In conflicts, see @core-actions-effects],
+     [#strong[Extra Feat];], [1], [Achieve a second, related goal with the same action. In conflicts, once per action (@core-actions-effects)],
+   )]
+diff --git a/docs/2d12System/chapter-2.7-progress-clocks.typ b/docs/2d12System/chapter-2.7-progress-clocks.typ
+index d9774db..b4c9b12 100644
+--- a/docs/2d12System/chapter-2.7-progress-clocks.typ
++++ b/docs/2d12System/chapter-2.7-progress-clocks.typ
+@@ -3,7 +3,7 @@
+ == 7. Progress Clocks <core-progress-clocks>
+ #columns(2, gutter: 6mm)[
+ - #strong[Sizes:] 4 (simple), 6 (complex), 8 (daunting), 12 (epic). Specific rules may prescribe other sizes, such as the 16-segment Region Truth clock (Module C.6) or the 3-segment #emph[Dying] clock (@core-dying-stabilisation).
+-- #strong[Player clocks] tick with the #strong[Advance] effect (1 Power = 1 segment).
++- #strong[Player clocks] fill with the #strong[Tick] effect (1 Power = 1 segment).
+ - #strong[Danger clocks] tick when the GM spends Woe (1 Woe = 1 segment) or when an established failure consequence or explicit procedure advances them.
+ - #strong[Racing clocks:] two clocks run together (e.g. #emph[Crack the vault 8] vs. #emph[Guards arrive 6];).
+ #colbreak()    
+diff --git a/docs/2d12System/chapter-3-module-a-boons-and-artifacts.typ b/docs/2d12System/chapter-3-module-a-boons-and-artifacts.typ
+index c177fd5..480c769 100644
+--- a/docs/2d12System/chapter-3-module-a-boons-and-artifacts.typ
++++ b/docs/2d12System/chapter-3-module-a-boons-and-artifacts.typ
+@@ -18,7 +18,7 @@ Boons are frequent, disposable power-ups that encourage players to use them rath
+     [3], [Flashbang / thunderstone], [3], [Attack (#emph[dazed]), Weaken],
+     [4], [Truth serum / mind-read charm], [2], [Discover ×2],
+     [5], [Adrenal shot], [3], [Enhance (#emph[surging]), restore 3 Sōma],
+-    [6], [Lockbreaker], [3], [Advance (any lock or security clock)],
++    [6], [Lockbreaker], [3], [Tick (any lock or security clock)],
+     [7], [Ward token], [3], [Negate one incoming status of tier 3 or less],
+     [8], [Phase key], [4], [Create Truth (#emph[Passage Through the Wall]) for one scene, Create (#emph[Unseen Entry])],
+     [9], [Courage draught], [2], [Restore (#emph[fear]), restore 2 Pneuma],
+diff --git a/docs/2d12System/chapter-3-module-b-the-grind-and-travel.typ b/docs/2d12System/chapter-3-module-b-the-grind-and-travel.typ
+index ba1da37..33b5aed 100644
+--- a/docs/2d12System/chapter-3-module-b-the-grind-and-travel.typ
++++ b/docs/2d12System/chapter-3-module-b-the-grind-and-travel.typ
+@@ -70,7 +70,7 @@ A journey is a #strong[Journey clock] (6 for a short trip, 8 for a hard trip, 12
+     align: (auto,auto,auto,),
+     table.header([Role], [Skill], [On success, spend Power on],),
+     table.hline(),
+-    [#strong[Guide];], [Survival or Drive/Pilot], [#strong[Make Time] --- Advance the Journey clock],
++    [#strong[Guide];], [Survival or Drive/Pilot], [#strong[Make Time] --- Tick the Journey clock],
+     [#strong[Scout];], [Notice or Stealth], [#strong[Spot Trouble] --- Discover, or cancel one encounter the GM has prepared],
+     [#strong[Quarter-master];], [Survival or Craft], [#strong[Forage / Ration] --- clear #emph[Hungry] for the party, or +1 Supplies],
+     [#strong[Lookout];], [Notice or Will], [#strong[Keep Watch] --- the party isn't surprised; Restore #emph[Shaken]],
+@@ -83,7 +83,7 @@ A journey is a #strong[Journey clock] (6 for a short trip, 8 for a hard trip, 12
+ - #strong[Encounters:] the GM spends Woe (1 for a minor encounter, 3 for a major one), or uses the Scout's failed roll.
+ - #strong[Portages and hard stretches:] a special leg (Endure or Athletics roll for every PC); failure ticks the Grind clock twice.
+ #colbreak()
+-#strong[Journeys and conflicts.] Advance buys 1 Journey segment per Power (Core Rules @core-progress-clocks). Journey progress and Disposition don't affect each other. A travel encounter uses the conflict test (Core Rules @core-when-use-conflict): one obstacle may need a single roll, while a sustained chase may be a conflict. Travel roles don't become conflict actions.
++#strong[Journeys and conflicts.] Tick buys 1 Journey segment per Power (Core Rules @core-progress-clocks). Journey progress and Disposition don't affect each other. A travel encounter uses the conflict test (Core Rules @core-when-use-conflict): one obstacle may need a single roll, while a sustained chase may be a conflict. Travel roles don't become conflict actions.
+ 
+ Spot Trouble cancels a prepared encounter, not a resolved action or an ongoing conflict. Moving from travel into a chase doesn't reset a conflict already under way (Core Rules @core-setup).
+ 
+diff --git a/docs/2d12System/chapter-3-module-c-truth-driven-sandbox.typ b/docs/2d12System/chapter-3-module-c-truth-driven-sandbox.typ
+index 7a05d54..2e95a99 100644
+--- a/docs/2d12System/chapter-3-module-c-truth-driven-sandbox.typ
++++ b/docs/2d12System/chapter-3-module-c-truth-driven-sandbox.typ
+@@ -85,7 +85,7 @@ Without Module E, between sessions (or each in-world week), the GM takes a #stro
+ + Resolve it with the core outcomes (Core Rules @core-outcomes), using the Complication die. Each #strong[asset tag] that materially supports the project supplies #strong[+1 Power], maximum +2, and adds nothing to the roll. A Success with Complication or Failure with Complication gives a concrete setback appropriate to the action, resolved narratively; Woe buyoff, mitigation and Resistance don't apply off-screen.
+ + Power ticks the faction's #strong[project clock] (sized by the change it makes, below).
+ + When a clock fills, the faction #strong[creates, removes, or changes the appropriate Site or Region Truth] (e.g. #emph[The Guild controls the river] replaces #emph[The river is free];). Campaign Truths still require a major arc, not an ordinary completed clock.
+-+ PCs who hear about it can respond; PC actions can tick faction clocks forward or back using Advance.
+++ PCs who hear about it can respond; PC actions can move faction clocks forward or back using Tick.
+ 
+ A faction project changes a Site Truth with a 12-segment clock and a Region Truth with a 16-segment clock. A Campaign Truth changes only through a major arc (C.6). As a guide, a +2 faction fills a Site Truth clock in about 12 World Turns with no relevant asset tag, 8 with one and 6 with two.
+ 
+@@ -96,7 +96,7 @@ A faction project changes a Site Truth with a 12-segment clock and a Region Trut
+ 
+ Create costs 2 Power for a scene Truth or 2 per Situational Condition rating (Core Rules @core-effects); 2 Weal buys a scene Truth, never a rating (Core Rules @core-weal-woe). A Scene Truth can't stand in for a Site or Region change.
+ 
+-#strong[In a conflict,] Discover, Advance and other off-menu Effects need a permitted action or explicit exception (Core Rules @core-actions-effects). Winning achieves the conflict's stated intent, not every related project clock. A Truth can set up a scenery feature, but using it takes a scenery Maneuver (Core Rules @core-scenery-maneuvers). Preparation counts toward Superiority only under Core Rules @core-superiority.
++#strong[In a conflict,] Discover, Tick and other off-menu Effects need a permitted action or explicit exception (Core Rules @core-actions-effects). Winning achieves the conflict's stated intent, not every related project clock. A Truth can set up a scenery feature, but using it takes a scenery Maneuver (Core Rules @core-scenery-maneuvers). Preparation counts toward Superiority only under Core Rules @core-superiority.
+ 
+ #include "chapter-3-module-c.7-entanglements.typ"
+ ]
+\ No newline at end of file
+diff --git a/docs/2d12System/chapter-3-module-d-downtime.typ b/docs/2d12System/chapter-3-module-d-downtime.typ
+index 27c43e2..2e68f89 100644
+--- a/docs/2d12System/chapter-3-module-d-downtime.typ
++++ b/docs/2d12System/chapter-3-module-d-downtime.typ
+@@ -49,7 +49,7 @@ Downtime is the stretch between expeditions when the party is safe enough to rec
+ - Spend Power as usual. The result benefits all participants.
+ - Participants need not pay equally. Non-participants pay nothing.
+ 
+-#figure( [#table( columns: (25%, 20%, 21%, 34%), align: (auto,auto,auto,auto,), table.header([Endeavour], [Tag], [Skill], [Typical Effects],), table.hline(), [#strong[Recuperate];], [Light], [Medicine, Empathy, Craft], [Restore; restore a burned tag; mark an injury #emph[treated] (−1 tier)], [#strong[Prepare];], [Strenuous], [Survival, Persuade, Drive/Pilot], [Create a Truth (#emph[Passage Arranged];) or Situational Condition (#emph[Provisioned];); Discover], [#strong[Make and Mend];], [Strenuous], [Craft, Tech], [Advance a project clock; Create; restore a depleted artifact], [#strong[Investigate];], [Light], [Investigate, Lore, Notice], [Discover; confirm a rumour (C.4)], [#strong[Develop];], [Light], [Varies], [Advance a Scar or loss-adaptation clock (D.5)], [#strong[Connect];], [Light], [Persuade, Empathy, Intimidate], [Create a contact Truth (D.7); subtle Boon (A.1); Advance a faction clock only if the affected project is established (E.10)], [#strong[Sustain];], [Strenuous], [Craft, Persuade, Lore], [Remove Upkeep segments], )] , kind: table )
++#figure( [#table( columns: (25%, 20%, 21%, 34%), align: (auto,auto,auto,auto,), table.header([Endeavour], [Tag], [Skill], [Typical Effects],), table.hline(), [#strong[Recuperate];], [Light], [Medicine, Empathy, Craft], [Restore; restore a burned tag; mark an injury #emph[treated] (−1 tier)], [#strong[Prepare];], [Strenuous], [Survival, Persuade, Drive/Pilot], [Create a Truth (#emph[Passage Arranged];) or Situational Condition (#emph[Provisioned];); Discover], [#strong[Make and Mend];], [Strenuous], [Craft, Tech], [Tick a project clock; Create; restore a depleted artifact], [#strong[Investigate];], [Light], [Investigate, Lore, Notice], [Discover; confirm a rumour (C.4)], [#strong[Develop];], [Light], [Varies], [Tick a Scar or loss-adaptation clock (D.5)], [#strong[Connect];], [Light], [Persuade, Empathy, Intimidate], [Create a contact Truth (D.7); subtle Boon (A.1); Tick a faction clock only if the affected project is established (E.10)], [#strong[Sustain];], [Strenuous], [Craft, Persuade, Lore], [Remove Upkeep segments], )] , kind: table )
+ 
+ For an unlisted activity, the GM names a skill, a Light or Strenuous tag and the nearest Effects.
+ 
+@@ -57,7 +57,7 @@ For an unlisted activity, the GM names a skill, a Light or Strenuous tag and the
+ - #strong[Prepare] can supply Superiority (Core Rules @core-superiority) only against #strong[named opposition declared beforehand], only one category per stay, and only if the preparation is concrete. The cap of 3 per conflict still applies, and one preparation can't be renamed into several categories.
+ #colbreak()
+ === D.5 Projects <mod-projects>
+-  A #strong[project] is any goal too big for one endeavour. Use an #strong[8- or 12-segment clock] (16 for a Region Truth, C.6) (Core Rules @core-progress-clocks), ticked by Advance. Each roll toward it costs 1 Check.
++  A #strong[project] is any goal too big for one endeavour. Use an #strong[8- or 12-segment clock] (16 for a Region Truth, C.6) (Core Rules @core-progress-clocks), filled with Tick. Each roll toward it costs 1 Check.
+ 
+ #figure( [#table( columns: (62%, 10%, 28%), align: (auto,auto,auto,), table.header([Project], [Size], [Notes],), table.hline(), [Crafting a notable item, restoring a workshop], [8], [Needs access and materials], [Restoring a depleted artifact (A.2)], [8], [Needs fitting tools], [Adapting to permanent harm (Core Rules @core-permanent-harm): prosthesis, retraining, workaround], [8], [Does not remove a Scar], [Changing a Scar (Core Rules @core-tier-6-scars)], [12], [Completing the clock counts as the milestone], [Changing a site (C.6)], [12], [A Site Truth], [Changing a region (C.6)], [16], [A Region Truth], )] , kind: table )
+ #colbreak()
+@@ -96,4 +96,4 @@ Weal, Woe and scene-scale Create can't buy reputation (E.11). A relationship Con
+ - #strong[World update.] Take the World Turn here, after endeavours resolve, so the stay's results (Standing changes, evidence Truths, completed favours) are part of E.10 step 1. Without Module E, tick only clocks tied to established plans or deadlines. The GM may spend Stay Woe to tick danger clocks, but never to advance a faction project (E.10).
+ - #strong[Close.] Discard leftover Checks and Stay Woe. Record unfinished projects, write a Goal, prepare to depart.
+ 
+-#strong[Example.] The party spends an ordinary week (2 free Checks each) at a river outpost. Ysolde has a tier-3 injury; Brannock needs a new tool kit. The event is d12 = 9: the outpost is short-handed (#emph[short-handed 2], hindering Recuperate and Make). They choose Ordinary upkeep (1 tick). Ysolde spends 1 Check on Recuperate (Light): routine care, no roll, and the injury is marked #emph[treated] (tier 3 to tier 2). She does nothing Strenuous, so her healing interval continues (Core Rules @core-treatment-healing). Brannock and an uninjured companion pool 2 Checks for a shared Make and Mend push on an 8-segment kit project. Brannock rolls Craft with #emph[short-handed 2] hindering the roll (−2), the companion Helps within the normal bonus-dice cap, and 3 Power Advances 3 segments. Ysolde does not join that Strenuous endeavour. At the close the project clock keeps its progress, and each player writes a Goal. ]
+\ No newline at end of file
++#strong[Example.] The party spends an ordinary week (2 free Checks each) at a river outpost. Ysolde has a tier-3 injury; Brannock needs a new tool kit. The event is d12 = 9: the outpost is short-handed (#emph[short-handed 2], hindering Recuperate and Make). They choose Ordinary upkeep (1 tick). Ysolde spends 1 Check on Recuperate (Light): routine care, no roll, and the injury is marked #emph[treated] (tier 3 to tier 2). She does nothing Strenuous, so her healing interval continues (Core Rules @core-treatment-healing). Brannock and an uninjured companion pool 2 Checks for a shared Make and Mend push on an 8-segment kit project. Brannock rolls Craft with #emph[short-handed 2] hindering the roll (−2), the companion Helps within the normal bonus-dice cap, and 3 Power Ticks 3 segments. Ysolde does not join that Strenuous endeavour. At the close the project clock keeps its progress, and each player writes a Goal. ]
+\ No newline at end of file
+diff --git a/docs/2d12System/chapter-3-module-e-factions.typ b/docs/2d12System/chapter-3-module-e-factions.typ
+index ea9436e..eaf07be 100644
+--- a/docs/2d12System/chapter-3-module-e-factions.typ
++++ b/docs/2d12System/chapter-3-module-e-factions.typ
+@@ -168,7 +168,7 @@ For a single request check, establish burden before applying relationship Condit
+ 
+ PCs roll normal Skills. Pools pay for Effort and Resistance; do not add a pool as an attribute. Persuade, Deceive, and Intimidate reflect different methods and consequences. Evidence, compensation, leverage, and timing can change the request's feasibility or the relevant Truths and Conditions.
+ 
+-For that single request check, use normal core outcomes, including the Complication die, Power and currencies (Core Rules @core-outcomes). #strong[The help is a bought Effect.] Before rolling, agree which Effect expresses it and its price: usually Create (a Truth such as #emph[Passage Arranged] for 2 Power, or a Situational Condition at 2 per rating), Discover for information (1 per answer), or Advance for a clock (1 per segment). Agree too what a smaller purchase would secure, if anything.
++For that single request check, use normal core outcomes, including the Complication die, Power and currencies (Core Rules @core-outcomes). #strong[The help is a bought Effect.] Before rolling, agree which Effect expresses it and its price: usually Create (a Truth such as #emph[Passage Arranged] for 2 Power, or a Situational Condition at 2 per rating), Discover for information (1 per answer), or Tick for a clock (1 per segment). Agree too what a smaller purchase would secure, if anything.
+ 
+ On a Success, spend Power on that Effect; the help is secured only when the Power covers its price. #strong[A Success with Complication attaches a string.] The string is the complication and follows Core Rules @core-doubles. The faction names it before any response: an obligation recorded as a favour owed (E.7), a delay that matters, or −1 Standing. Woe buyoff, Power mitigation and Resistance work as usual, and reducing a string to none means it doesn't happen; a reduced string is a smaller version (a shorter delay, a narrower favour). Failure does not secure the help. Resolve the failure outcome (Core Rules @core-outcomes). A failed request cannot be repeated unchanged: introduce materially new terms or circumstances.
+ 
+diff --git a/docs/2d12System/chapter-3-module-e.1a-starting-cluster.typ b/docs/2d12System/chapter-3-module-e.1a-starting-cluster.typ
+index c53a001..268b01d 100644
+--- a/docs/2d12System/chapter-3-module-e.1a-starting-cluster.typ
++++ b/docs/2d12System/chapter-3-module-e.1a-starting-cluster.typ
+@@ -32,7 +32,7 @@ A personal exception replaces that relationship Condition for its subject and do
+ 5. #strong[Incident.] One active faction has already made a hostile or dishonest move, and the others feel the effects. Treat it as a #strong[completed project]: its clock is full and can't be unticked (E.10). Record the result as scoped Truths or Situational Conditions with their removal conditions (E.8, E.10). If it was an exceptional commitment, mark Strain on its primary Quality (E.9). The PCs may see the incident but can't prevent it.
+ 6. #strong[Reaction.] Each active faction declares its first-turn action: project action, primary Quality, intended outcome and any exceptional commitment (E.10). A faction with a credible method may obstruct another faction's #emph[uncompleted] project instead (E.10). The incident's result can only be reversed by a new undertaking.
+ 7. #strong[Future.] For every active project, write its intended outcome and the scoped Truth it creates if the PCs do nothing (E.8). Use the pacing table to say roughly when. Make at least one visible to the players, and bad enough that they will want to act.
+-8. #strong[Involvement.] For each PC with a line into the cluster, write one hook as an undertaking with a foreseeable strategic effect (E.8): which project it advances or obstructs through the Advance effect, and the likely change in Standing (E.3). Leave discoverable signs of secret projects (E.10). A played scene replaces the equivalent off-screen work, not the faction's other activity (E.10).
++8. #strong[Involvement.] For each PC with a line into the cluster, write one hook as an undertaking with a foreseeable strategic effect (E.8): which project it advances or obstructs through the Tick effect, and the likely change in Standing (E.3). Leave discoverable signs of secret projects (E.10). A played scene replaces the equivalent off-screen work, not the faction's other activity (E.10).
+ 9. #strong[First turn.] Take the first World Turn only after play begins. Don't ask for a faction roll to confirm what the party already accomplished (E.8). Off-screen actions use no Weal, pools, Tychē or Woe (E.10).
+ 
+ #strong[The incident is history.] It happened before play starts; it can't later cancel a PC's action, skip a contested scene or complete another project. Once play begins, use the core rules for PC struggles and E.10 for faction actions. Campaign Truths still need a major arc.
+diff --git a/docs/2d12System/chapter-3-module-e.7-favours.typ b/docs/2d12System/chapter-3-module-e.7-favours.typ
+index d64b564..b0a6e1a 100644
+--- a/docs/2d12System/chapter-3-module-e.7-favours.typ
++++ b/docs/2d12System/chapter-3-module-e.7-favours.typ
+@@ -22,7 +22,7 @@ Before an undertaking, explain its likely strategic effect when the characters c
+ 
+ Successful adventures may:
+ - Accomplish an objective outright.
+-- Advance or obstruct a project through the Advance effect.
++- Advance or obstruct a project through the Tick effect.
+ - Establish a scoped Truth or strategic advantage (a Situational Condition) for a later faction action.
+ 
+ Examples: Enemy Deployment Exposed; Crossing Secured; Troops Paid Before the Muster; Reformers Have Public Support; Southern Squadron Will Not Intervene.
+@@ -37,7 +37,7 @@ Distinct consequences can follow one achievement, but never award duplicate prog
+ 
+ #strong[One contribution.] If a PC endeavour does the work a faction's project action would do (the party sabotages the project itself), that endeavour replaces the faction's own roll for that project this turn. Never count both for the same work.
+ 
+-A played conflict still uses its permitted actions: Advance or Discover needs an appropriate action or explicit exception. Attack or Feint Disposition loss isn't project progress, and victory grants the stated objective, not unrelated clocks (Core Rules @core-actions-effects, @core-defeat-mutual-defeat-concession).
++A played conflict still uses its permitted actions: Tick or Discover needs an appropriate action or explicit exception. Attack or Feint Disposition loss isn't project progress, and victory grants the stated objective, not unrelated clocks (Core Rules @core-actions-effects, @core-defeat-mutual-defeat-concession).
+ 
+ === E.9 Commitments and Strain <mod-commitments-strain>
+ 
+@@ -102,7 +102,7 @@ Apply all same-turn progress and disruption to a clock together before checking
+ 
+ If two clocks with contradictory result Truths complete in the same turn, neither result is established as written: the GM and players agree on a compromise Truth, and both factions are Strained.
+ 
+-PCs can use Advance to remove progress when sabotage or delay directly supports that effect. Establish the affected project before the roll. A played scene replaces the equivalent off-screen work, not the whole faction's unrelated activity.
++PCs can use Tick to remove progress when sabotage or delay directly supports that effect. Establish the affected project before the roll. A played scene replaces the equivalent off-screen work, not the whole faction's unrelated activity.
+ 
+ ==== Completion
+ 
+diff --git a/docs/2d12System/chapter-3-module-g-spellcraft.typ b/docs/2d12System/chapter-3-module-g-spellcraft.typ
+index 07a8d13..a6bec39 100644
+--- a/docs/2d12System/chapter-3-module-g-spellcraft.typ
++++ b/docs/2d12System/chapter-3-module-g-spellcraft.typ
+@@ -54,7 +54,7 @@ Name a spell #strong[Element-Art Conduit]: a #emph[Fire-Warding Circle], a #emph
+   [*Conjuring*], [Create; Attack], [Call the Element into being; hurl what you called],
+   [*Banishing*], [Weaken; Restore; Disrupt], [Drive it out, dispel it, break its hold],
+   [*Divining*], [Discover], [Read, find, foresee, question],
+-  [*Dominating*], [Create; Weaken; Advance], [Command, move, shape or silence what's there],
++  [*Dominating*], [Create; Weaken; Tick], [Command, move, shape or silence what's there],
+   [*Infusing*], [Enhance; Attack], [Pour its qualities into someone: strength or curse],
+   [*Warding*], [Enhance; Create; Weaken], [Shield against it, bar it, hold it back],
+ ))
+diff --git a/docs/2d12System/chapter-5-playbooks.typ b/docs/2d12System/chapter-5-playbooks.typ
+index 1b2e54d..8f5d813 100644
+--- a/docs/2d12System/chapter-5-playbooks.typ
++++ b/docs/2d12System/chapter-5-playbooks.typ
+@@ -31,7 +31,7 @@
+ === 1.2 Ability Notation <pb-ability-notation>
+ - #strong[★ Major] --- costs #strong[1 extra Refresh] whenever you take it, so a ★ creation extra or veteran ability costs #strong[2 Refresh] in total.
+ - #strong[◆ Capstone] --- the playbook's final ability (Core Rules @core-spending-xp).
+-- #strong[Veteran abilities:] abilities from another playbook, available after 6 Advances (Core Rules @core-spending-xp).
++- #strong[Veteran abilities:] abilities from another playbook, available from your 6th Advance (Core Rules @core-spending-xp).
+ 
+ #strong[Reading an ability.] Every ability uses four fields:
+ - #strong[Trigger:] when it applies, including any declaration timing. A passive ability names the circumstance it applies in; it needs no activation.
+diff --git a/docs/2d12System/chapter-5.4-furcifer.typ b/docs/2d12System/chapter-5.4-furcifer.typ
+index cead201..9878937 100644
+--- a/docs/2d12System/chapter-5.4-furcifer.typ
++++ b/docs/2d12System/chapter-5.4-furcifer.typ
+@@ -146,7 +146,7 @@ Both work in any conflict type where the opening helps the approach, such as a p
+     table.hline(),
+     [Fantasy], [#strong[Twin daggers] (1) --- #emph[+1 Attack];, #emph[+1 Feint];], [#strong[Shortbow & black-fletched arrows] (1) --- #emph[+1 Attack] (range), #emph[silent shots];],
+     // PLAYTEST: lockpicks advance security clocks only on a success.
+-    [Modern], [#strong[Suppressed pistol] (1) --- #emph[+1 Attack];, #emph[quiet];], [#strong[Lockpicks & bypass kit] (1) --- #emph[opens what's closed];, Advance security clocks +1 on a successful roll],
++    [Modern], [#strong[Suppressed pistol] (1) --- #emph[+1 Attack];, #emph[quiet];], [#strong[Lockpicks & bypass kit] (1) --- #emph[opens what's closed];, Tick security clocks +1 on a successful roll],
+     [Sci-Fi], [#strong[Needle pistol] (1) --- #emph[+1 Attack];, #emph[silent];, #emph[toxin-loaded];], [#strong[Holo-cloak] (1) --- #emph[+1 Feint];, #emph[bends light] (Stealth tag)],
+   )]
+   , kind: table
+diff --git a/docs/2d12System/chapter-5.8-adept.typ b/docs/2d12System/chapter-5.8-adept.typ
+index 1db1b0d..36195b3 100644
+--- a/docs/2d12System/chapter-5.8-adept.typ
++++ b/docs/2d12System/chapter-5.8-adept.typ
+@@ -93,7 +93,7 @@ The six options support a disciplined practitioner, experimental tinkerer, devot
+     [5], [#strong[Ritual];], [#ability(
+       trigger: [You have time, materials and a safe place for a working.],
+       cost: [The time, materials and safe place, plus the normal working cost #strong[once] for the whole ritual.],
+-      benefit: [Run the working as a #strong[progress clock] instead of a single roll (4 segments for Dramatic or lower, 8 for Spectacular, 12 for World-shaking). A ritual doesn't create a Site or Region Truth by itself. For a lasting change, spend ritual Power on Advance to tick that Truth's clock (12 segments for a Site, 16 for a Region; Module C.6).],
++      benefit: [Run the working as a #strong[progress clock] instead of a single roll (4 segments for Dramatic or lower, 8 for Spectacular, 12 for World-shaking). A ritual doesn't create a Site or Region Truth by itself. For a lasting change, spend ritual Power on Tick to fill that Truth's clock (12 segments for a Site, 16 for a Region; Module C.6).],
+       limit: [Only with time, materials and a safe place. Every ritual roll risks Backlash (@pb-adept-core-feature).],
+     )],
+     [6], [#strong[Bound Servant];], [#ability(
+diff --git a/docs/2d12System/chapter-6-focuses.typ b/docs/2d12System/chapter-6-focuses.typ
+index dcc82c7..e2c6d77 100644
+--- a/docs/2d12System/chapter-6-focuses.typ
++++ b/docs/2d12System/chapter-6-focuses.typ
+@@ -18,8 +18,8 @@
+     [#strong[Tags];], [2 fixed double-sided tags (each can supply Power or be compelled for Tychē Points)],
+     [#strong[PC link];], [A prompt that connects you to another player character],
+     [#strong[Tier 1 ability];], [Fixed; gained at creation for free],
+-    [#strong[Tier 2 ability];], [#strong[Choose 1 of 2];; after 3 Advances, costs an Advance],
+-    [#strong[Tier 3 ability];], [#strong[Choose 1 of 2];; after 6 Advances, costs an Advance],
++    [#strong[Tier 2 ability];], [#strong[Choose 1 of 2];; from your 3rd Advance; costs an Advance],
++    [#strong[Tier 3 ability];], [#strong[Choose 1 of 2];; from your 6th Advance; costs an Advance],
+   )]
+   , kind: table
+   )
+diff --git a/docs/2d12System/chapter-6.4-stealth-and-precision-focuses.typ b/docs/2d12System/chapter-6.4-stealth-and-precision-focuses.typ
+index 33a7e96..9b91835 100644
+--- a/docs/2d12System/chapter-6.4-stealth-and-precision-focuses.typ
++++ b/docs/2d12System/chapter-6.4-stealth-and-precision-focuses.typ
+@@ -117,7 +117,7 @@ Compel: You give ground or separate from allies to avoid a close confrontation.]
+     )],
+     [3b], [#strong[★ Sniper's Patience];], [#ability(
+       trigger: [You spend a scene setting up a shot (4-segment clock).],
+-      cost: [The setup scene. Fill the clock with preparation rolls (Notice, Stealth, Shoot) at 1 Power per segment (Advance). On a failed preparation roll, the GM's move can advance a danger: the target moves, a guard notices.],
++      cost: [The setup scene. Fill the clock with preparation rolls (Notice, Stealth, Shoot) at 1 Power per segment (Tick). On a failed preparation roll, the GM's move can advance a danger: the target moves, a guard notices.],
+       benefit: [Once the clock is full, your shot gets #strong[+2 bonus dice] for free and #strong[+2 Power] on a success.],
+       limit: [That shot only.],
+     )],
+diff --git a/docs/2d12System/chapter-6.6-social-focuses.typ b/docs/2d12System/chapter-6.6-social-focuses.typ
+index 3293231..73f788e 100644
+--- a/docs/2d12System/chapter-6.6-social-focuses.typ
++++ b/docs/2d12System/chapter-6.6-social-focuses.typ
+@@ -49,7 +49,7 @@ Compel: You keep talking after words have stopped helping.]
+     [3a], [#strong[★ The Long Con];], [#ability(
+       trigger: [You work a con against a target.],
+       cost: [No additional cost.],
+-      benefit: [Start a #strong[long con clock] (8) against them. On each success against them, spend Power on the #strong[Advance] effect to fill it (1 Power per segment; Core Rules @core-effects). When it fills, they give up something substantial: land, title, a secret, or their master.],
++      benefit: [Start a #strong[long con clock] (8) against them. On each success against them, spend Power on the #strong[Tick] effect to fill it (1 Power per segment; Core Rules @core-effects). When it fills, they give up something substantial: land, title, a secret, or their master.],
+       limit: [One target per clock.],
+     )],
+     [3b], [#strong[Golden Tongue];], [#ability(
+diff --git a/docs/2d12System/chapter-8-appendix-b-glossary.typ b/docs/2d12System/chapter-8-appendix-b-glossary.typ
+index 2b38315..09f0e96 100644
+--- a/docs/2d12System/chapter-8-appendix-b-glossary.typ
++++ b/docs/2d12System/chapter-8-appendix-b-glossary.typ
+@@ -13,9 +13,8 @@
+ #set par(leading: 0.55em, spacing: 0.6em)
+ 
+ == A
+-#glossary-entry("Advance (character advancement).", [A permanent improvement purchased with 6 XP. Options include skills, pools, Edge, Refresh, Effort Level, tags, Specialisations and abilities. See also Advancement; XP. Core Rules @core-spending-xp.])
+-#glossary-entry("Advance (Effect).", [Spend 1 Power per segment on an established progress clock. A procedure may also permit removing progress through sabotage. It cannot substitute a duplicate clock for Disposition or bypass a disputed objective without an established relationship. Core Rules @core-actions-effects; Module E.10.])
+-#glossary-entry("Advancement.", [Character development through XP and Advances. Meeting an improvement's eligibility threshold makes it available; it does not grant it automatically. Core Rules @core-advancement.])
++#glossary-entry("Advance.", [A permanent improvement purchased with 6 XP. Options include raised or new skills, pools, Edge, bought-back Refresh, Effort Level, tags, Specialisations and abilities. See also Advancement; XP. Core Rules @core-spending-xp.])
++#glossary-entry("Advancement.", [Character development through XP and Advances. Some improvements open at your 3rd, 6th, 9th or 12th Advance; each still costs an Advance. Core Rules @core-advancement.])
+ #glossary-entry("Adversary.", [Opposition represented by a simplified entry with action ratings, Grit, Guard, tags and listed features. Ordinary adversaries have no character pools or generic Effort. Woe funds only listed purchases; it grants no generic purchase of additional Power. See also Grit; Rank; Role; Special. Running Syntyche @adv-principles; Core Rules @core-doubles.])
+ #glossary-entry("Affliction.", [A harmful condition with an ongoing or unusual cause, such as disease, poison, possession or a curse. Its source determines worsening, treatment and recovery rather than the ordinary injury-healing intervals. Core Rules @core-treatment-healing.])
+ #glossary-entry("Anchor skill.", [A playbook's defining skill, which must occupy a +3 or +4 position in the starting skill pyramid. Core Rules @core-skill-pyramid.])
+@@ -41,7 +40,7 @@
+ 
+ == C
+ #glossary-entry("Campaign Truth.", [A foundational setting or campaign fact, normally agreed at session zero. Changing one requires a major arc, not a scene-scale Create purchase. See also Scale; Truth. Core Rules @core-scale.])
+-#glossary-entry("Capstone (◆).", [A playbook's final ability. Available after 12 Advances and at least four abilities from that playbook; costs an Advance but no Refresh. A character may have only one. Core Rules @core-spending-xp.])
++#glossary-entry("Capstone (◆).", [A playbook's final ability. Available from your 12th Advance with at least four abilities from that playbook; costs an Advance but no Refresh. A character may have only one. Core Rules @core-spending-xp.])
+ #glossary-entry("Case clock.", [In Module F, the six-segment #emph[They Know We Know] clock tracking opposition response to noise or delay, including a Probe complication that costs time or makes noise. Completion prompts decisive action, not disappearance of required clues. Module F.5.])
+ #glossary-entry("Check.", [In Modules B and D, permission for a Players' Turn activity or downtime endeavour. Earned through the specified tag- or Scar-based expedition penalty, or granted by the module's free allowance. A Check permits an attempt, not automatic success. Modules B.4 and D.2.])
+ #glossary-entry("Clean Success.", [A successful action with the Complication die lower than the other retained die. Generates normal success Power and no comparison-based complication. Independent triggers still apply. Core Rules @core-outcomes.])
+@@ -104,7 +103,7 @@
+ #glossary-entry("Feint.", [A misdirection action using Attack's Disposition-loss calculation. Independent against Defend, trumped by Attack, versus Feint or Maneuver. Core Rules @core-actions-effects.])
+ #glossary-entry("Floating clue.", [In Module F, a clue placed at an appropriate source the group investigates, rather than fixed to one easily missed location. Module F.6.])
+ #glossary-entry("Focus.", [The character sentence's verb phrase: two fixed tags, a PC connection and tiered abilities describing a distinctive pursuit or capability. Generic Focuses @foc-what-focus-gives-you.])
+-#glossary-entry("Focus tier.", [One of three ability levels. Tier 1 is free at creation; Tier 2 is eligible after three Advances and Tier 3 after six. Higher-tier abilities require purchase. Generic Focuses @foc-what-focus-gives-you.])
++#glossary-entry("Focus tier.", [One of three ability levels. Tier 1 is free at creation; Tier 2 opens at your 3rd Advance and Tier 3 at your 6th. Higher-tier abilities require purchase. Generic Focuses @foc-what-focus-gives-you.])
+ #glossary-entry("Fracture.", [Module E's four-segment crisis clock at permanent Cohesion 0. Completion transforms or breaks the organization; people and assets do not vanish. Module E.12.])
+ #glossary-entry("Free.", [Waives only the specified cost, not timing, permission, action requirements, caps, risk or other limits. Generic Playbooks @pb-ability-notation.])
+ 
+@@ -170,7 +169,7 @@
+ #glossary-entry("Power mitigation.", [Spend eligible surplus action Power to reduce a complication one severity band per Power: major → moderate → minor → none. Reserve required Effect Power first. Woe buyoff closes once mitigation begins; eligible Resistance follows it. Scripted actions have additional reservation and timing requirements. Core Rules @core-doubles; @core-costs-failures-complications.])
+ #glossary-entry("Prepared in Advance.", [An optional once-per-session Tychē spend for plausible earlier preparation. It cannot contradict events, undo consequences or supply a special flashback ability's broader permissions. Core Rules @core-prepared-advance.])
+ #glossary-entry("Probe.", [In Module F, a skill test investigating beyond a core clue. Each Power spent on Discover buys one Insight; failure does not remove the clue. Module F.2.])
+-#glossary-entry("Progress clock.", [A segmented track of work or approaching developments. Advance normally buys one segment per Power; each procedure defines triggers and completion. Core Rules @core-progress-clocks.])
++#glossary-entry("Progress clock.", [A segmented track of work or approaching developments. Tick normally buys one segment per Power; each procedure defines triggers and completion. Core Rules @core-progress-clocks.])
+ #glossary-entry("Project.", [Work too large for one action or endeavour, tracked by a clock. Completion grants its established result, not unrelated benefits. Modules D.5 and E.10.])
+ #glossary-entry("Protected payment.", [A consequence accepted for a benefit, including injury trades, running-dry statuses and agreed concession costs. General Resistance, prevention, reduction, immunity and redirection cannot negate it. Later treatment follows its own rules. Core Rules @core-costs-failures-complications.])
+ #glossary-entry("Psychē.", [Intellect, perception, memory and cunning; commonly Resists confusion, illusion, deception and disturbing knowledge. Core Rules @core-pools-edge.])
+@@ -181,7 +180,7 @@
+ #glossary-entry("Rating.", [A Situational Condition's value, or another specifically named feature's value. A Condition rating is not a status tier and does not itself cause a Scar or Take Out. Core Rules @core-situational-conditions.])
+ #glossary-entry("Recovery roll.", [Rest-generated points distributed among pools or permitted depletion recovery. Edge does not apply; recovery does not automatically heal injuries, erase Scars or restore Disposition. Core Rules @core-rest-recovery.])
+ #glossary-entry("Red herring.", [In Module F, true but misleading information with a source and reason, not a narrator's false statement presented as fact. Module F.6.])
+-#glossary-entry("Refresh.", [The session-start Tychē baseline, normally 3. Abilities and attuned artifacts can reduce it; purchases cannot lower it below 1. Core Rules @core-refresh.])
++#glossary-entry("Refresh.", [The session-start Tychē baseline: 3 at most. Abilities and attuned artifacts can reduce it; purchases cannot lower it below 1. Core Rules @core-refresh.])
+ #glossary-entry("Relationship Condition.", [Module E's Situational Condition for recognized faction dealings where relationship affects access, cooperation or credibility. Uses the normal Condition slot, not a separate bonus. Module E.3.])
+ #glossary-entry("Resistance; Resist.", [Reduce an incoming harmful status by 2 tiers or an imposed narrative complication by one severity band, including minor to none—not both from the same Resistance. Normally roll 2 + Edge d12, read the highest and pay its pool cost; the roll determines cost, not whether reduction occurs. Each distinct complication may be Resisted once, after any Power mitigation. Negative Edge has its own procedure. Does not normally affect Disposition loss or protected payments. Core Rules @core-resistance-harm-recovery; @core-doubles.])
+ #glossary-entry("Restore.", [Spend 1 Power per tier to reduce a harmful status. Lasting injuries retain treatment limits unless an explicit healing exception applies. Core Rules @core-effects; @core-treatment-healing.])
+@@ -202,7 +201,7 @@
+ #glossary-entry("Signature item.", [A defining creation choice counting against load when carried. Loss has an established recovery or replacement route, not repurchase of the character option. Generic Playbooks @pb-load.])
+ #glossary-entry("Situational Condition.", [An external circumstance rated 1–6. Apply the highest relevant helpful and harmful ratings separately from personal statuses. See also Rating; Stacking; Truth. Core Rules @core-situational-conditions.])
+ #glossary-entry("Skill.", [A rated capability added to action rolls. Starting PCs have ten rated skills from +1 to +4; untrained skills are +0. Core Rules @core-skill-pyramid.])
+-#glossary-entry("Skill pyramid.", [Each rating level contains at least as many skills as the level above, during advancement as well as creation. Core Rules @core-skill-pyramid.])
++#glossary-entry("Skill pyramid.", [Each rating level contains at least as many skills as the level above, during advancement as well as creation. An Advance can add a new skill at +1. Core Rules @core-skill-pyramid.])
+ #glossary-entry("Social circle.", [Associates recorded as a contact Truth, identifying who might help, not a separate Network skill or loyalty resource. Core Rules @core-starting-resources.])
+ #glossary-entry("Success with Complication.", [A successful action with the Complication die higher than the other retained die. Generates normal success Power and triggers a complication within the established danger. The complication cannot cancel or empty a purchased Effect. Core Rules @core-outcomes.])
+ #glossary-entry("Sōma.", [Strength, endurance and toughness; commonly Resists wounds, poison, exhaustion and cold. Core Rules @core-pools-edge.])
+@@ -227,6 +226,7 @@
+ #glossary-entry("Taken Out.", [Unable to continue an activity or pursue the side's objective through status, effect, withdrawal or circumstance. Not automatically unconscious, injured or dying; subtracts no shared Disposition. Core Rules @core-being-taken-out.])
+ #glossary-entry("Tell.", [An observable sign hinting at an adversary's best action or tactic, without automatically revealing its whole script. Running Syntyche @adv-principles.])
+ #glossary-entry("Threat.", [Adversary encounter-budget cost, equal to Grit; not an additional health track. Running Syntyche @adv-card.])
++#glossary-entry("Tick.", [An Effect: spend 1 Power per segment on an established progress clock. A procedure may also permit removing progress through sabotage. It cannot substitute a duplicate clock for Disposition or bypass a disputed objective without an established relationship. Core Rules @core-actions-effects; Module E.10.])
+ #glossary-entry("Tier.", [A personal status's magnitude, 1–6. Boons and Focus abilities use distinct tier systems. Not a Truth's scale or Condition's rating. Core Rules @core-personal-statuses; Module A.1; Generic Focuses @foc-what-focus-gives-you.])
+ #glossary-entry("Ties map.", [Module C's collaborative session-zero map connecting PCs to people, groups, objects, places and troubles. Relationships establish fiction, not automatic bonuses. Module C.7.])
+ #glossary-entry("Treated.", [Marks a lasting injury after its ordinary one-tier treatment reduction. Further ordinary treatment waits until a healing interval actually removes a tier. Core Rules @core-treatment-healing.])
+@@ -238,7 +238,7 @@
+ == U–Z
+ #glossary-entry("Upkeep.", [Module D's haven-cost clock. Lodging and provisioning add ticks; completion creates its debt and Stay Woe consequences. Module D.3.])
+ #glossary-entry("Versus test.", [Compare opposing final totals; higher wins. The winner generates applicable Tag Power + 1 Power, plus 1 per full 3 points of margin. Each actor's final retained faces determine their success or failure outcome; Critical Success adds +1 Power. An exact tie grants neither Power, normal action Effects nor comparison-based outcomes. Independent complications still resolve. Automatic successes use their separate procedure. Core Rules @core-scripting-volleys.])
+-#glossary-entry("Veteran ability.", [An ability from another playbook, available after six Advances. Costs an Advance and 1 Refresh, plus any ★ cost. Core Rules @core-spending-xp.])
++#glossary-entry("Veteran ability.", [An ability from another playbook, available from your 6th Advance. Costs an Advance and 1 Refresh, plus any ★ cost. Core Rules @core-spending-xp.])
+ #glossary-entry("Volley.", [One paired reveal and resolution within an exchange, following the interaction between the assigned actions. Core Rules @core-scripting-volleys.])
+ #glossary-entry("Weaken.", [Reduce a status, address a harmful Situational Condition or Suppress a tag at its listed price. In conflicts, requires explicit ability permission. Core Rules @core-effects; @core-actions-effects.])
+ #glossary-entry("Weal.", [Party reserve from unspent Power, maximum 6. Buys listed benefits such as dice, questions and scene Truths; lose 1 at each scene's end. Core Rules @core-weal.])
+@@ -247,7 +247,7 @@
+ #glossary-entry("Woe.", [GM reserve for listed opposition benefits, complications, hazards and abilities. Normally starts at 2 per PC each session. Failure alone generates no automatic Woe, including failed independent actions; neither do versus losses, ties or trumped actions. Complication buyoffs grant Woe at original severity. Accepting, mitigating or Resisting a complication grants no replacement Woe. Core Rules @core-woe; @core-costs-failures-complications.])
+ #glossary-entry("World Belief.", [A conviction about an important campaign problem, institution, faction or conflict, with a personal reason and commitment to act. Core Rules @core-beliefs-goals-instincts.])
+ #glossary-entry("World Turn.", [Faction activity between adventures or at an agreed cadence. Module E replaces C's simpler procedure; with Module D, one World Turn per stay. Module E.10.])
+-#glossary-entry("XP.", [Experience earned through session-end questions, including Goals, meaningful Belief-driven decisions and playbook triggers. Every 6 XP purchases one Advance. Core Rules @core-earning-xp; @core-spending-xp.])
++#glossary-entry("XP.", [Experience earned through session-end questions, including Goals, meaningful Belief-driven decisions and playbook triggers. Every 6 XP purchases one Advance; unspent XP is saved. Core Rules @core-earning-xp; @core-spending-xp.])
+ // ART: An open book on a lectern, its ribbon trailing into shadow.
+ #art-fill(min: 6cm, file: "62-glossary-open_book.jpg")[An open book on a lectern, its ribbon trailing into shadow.]
+ ]
+diff --git a/docs/2d12System/generic-character-sheet-pages.typ b/docs/2d12System/generic-character-sheet-pages.typ
+index 21c0d53..5dde43d 100644
+--- a/docs/2d12System/generic-character-sheet-pages.typ
++++ b/docs/2d12System/generic-character-sheet-pages.typ
+@@ -275,7 +275,7 @@
+       text(size: 6.8pt)[
+         *Spend 1:* Invoke (reroll all, or +2 after rolling) · Declare a minor fact · Resist harder (cost 0). \
+         *Earn:* accept a meaningful compel on any tag, Belief or Instinct, or compel yourself (+1; refuse = pay 1) · MVP vote (+1 next session). A reroll never refunds a paid cost. \
+-        #text(fill: dust)[Refresh base 3, minimum 1. Hold at most Refresh + 3.]
++        #text(fill: dust)[Refresh maximum 3, minimum 1. Hold at most Refresh + 3.]
+       ])
+   })
+ 
+@@ -333,7 +333,7 @@
+         align(center, box(width: 22pt, wbox(h: 12pt)))))
+     }
+     v(3pt)
+-    note[*At creation:* 1 free ability (plus your Tier 1 Focus ability); up to 2 more for 1 Refresh each. *★ Major* costs 1 Refresh whenever taken. *Veteran* (6 Advances): another playbook's ability, +1 Refresh. *◆ Capstone:* 12 Advances and 4+ abilities from this playbook; no Refresh; one per character.]
++    note[*At creation:* 1 free ability (plus your Tier 1 Focus ability); up to 2 more for 1 Refresh each. *★ Major* costs 1 Refresh whenever taken. *Veteran* (6th Advance on): another playbook's ability, +1 Refresh. *◆ Capstone:* 12th Advance on, with 4+ abilities from this playbook; no Refresh; one per character.]
+     v(2pt)
+     wline(label: [XP trigger])
+ 
+@@ -354,8 +354,8 @@
+       text(weight: 700, size: 7.5pt)[Advances],
+       box(width: 24pt, height: 15pt, stroke: 0.8pt + ink, fill: field-bg, ff("text", h: 15pt)))
+     v(3pt)
+-    note[*End of session, +1 per yes:* hit your playbook trigger (2 with lethal stakes or a listed Danger) · accomplished your Goal (+2) · a Belief drove a meaningful decision (max 1) · your Instinct caused trouble or saved the day · you faced a compelled tag or Scar. \
+-    *Advance:* +1 skill (pyramid) · +3 to a pool or +1 Edge (max 3) · new ability · new tag, or rewrite a tag · new Specialisation · +1 Refresh (max 3 + 1 per 3 Advances) · next Focus tier (3 Advances per tier) · +1 Effort Level (Level 2 at 3 Advances, Level 3 at 9) · Quick Recovery (once).]
++    note[*End of session, +1 per yes:* hit your playbook trigger (2 with lethal stakes or a listed Danger) · accomplished your Goal (2 with lethal stakes or a listed Danger) · a Belief drove a meaningful decision (max 1) · your Instinct caused trouble or saved the day · you faced a compelled tag or Scar. \
++    *Advance (6 XP; you can save XP):* +1 to a skill or a new skill at +1 (pyramid) · +3 to a pool or +1 Edge (max 3) · new ability · new tag, or rewrite a tag · new Specialisation · buy back 1 Refresh (max 3) · Focus Tier 2 (3rd Advance on) or Tier 3 (6th on) · Effort Level 2 (3rd on) or Level 3 (9th on) · Quick Recovery (once).]
+ 
+     sec([Knowledge & Contacts], sub: [Core Rules §3.3, §3.6])
+     lbl[Knowledge Skills · unrated · permission, not a bonus]
+diff --git a/docs/2d12System/qr-sheet-conflicts.typ b/docs/2d12System/qr-sheet-conflicts.typ
+index a6636f6..5276768 100644
+--- a/docs/2d12System/qr-sheet-conflicts.typ
++++ b/docs/2d12System/qr-sheet-conflicts.typ
+@@ -89,7 +89,7 @@ Buy Impede, Gain Position and Disarm at most once each per Maneuver. Impede and
+   [Enhance], [Defend or Maneuver], [Normal tier price.],
+   [Restore], [Defend], [Normal tier price.],
+   [Discover], [Any successful action], [1 per question.],
+-  [Advance], [Attack or Maneuver], [1 per segment of a separate clock.],
++  [Tick], [Attack or Maneuver], [1 per segment of a separate clock.],
+   [Disrupt], [Maneuver], [3; once per Maneuver. Can't stop a scripted action.],
+   [Extra Feat], [Any successful action], [1; once per action.],
+   [Weaken], [Explicit ability only], [As the ability states.],
+diff --git a/docs/2d12System/qr-sheet-core-resolution.typ b/docs/2d12System/qr-sheet-core-resolution.typ
+index 2e33681..03adc2d 100644
+--- a/docs/2d12System/qr-sheet-core-resolution.typ
++++ b/docs/2d12System/qr-sheet-core-resolution.typ
+@@ -112,7 +112,7 @@ Compare the retained faces, without Skill or modifiers.
+   [Enhance], [1 per tier], [Give an ally a helpful status.],
+   [Restore], [1 per tier], [Reduce a harmful status; lasting injuries have limits.],
+   [Discover], [1], [Ask the GM one question; get a true, useful answer.],
+-  [Advance], [1 per segment], [Tick a progress clock.],
++  [Tick], [1 per segment], [Fill in a progress clock.],
+   [Disrupt], [3], [Cancel or delay an enemy's prepared action, or remove 1 Woe.],
+   [Extra Feat], [1], [A second, related goal with the same action.],
+ )
