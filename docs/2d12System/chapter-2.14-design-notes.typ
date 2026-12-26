@@ -37,4 +37,4 @@
 - #strong[Playtest flags in the text:] @core-roll status and Condition range; @core-personal-statuses stacking; @core-situational-conditions Condition accumulation; @core-resistance-harm-recovery negative Edge; @core-woe dangerous-circumstance Woe cap; @core-scenery-maneuvers Floor Collapse and Make a Hazard prices; @core-tier-6-scars one Scar per scene; @core-superiority PC/opposition symmetry and Superiority eligibility; @core-scripting-volleys Feint versus Maneuver; @core-compromise four-step compromise; @core-area-effects area effects. These notes don't settle them.
 
 // ART: A cluttered workbench: dice, scraps of paper and a half-built clockwork.
-#art-fill(min: 6cm)[A cluttered workbench: dice, scraps of paper and a half-built clockwork.]
+#art-fill(min: 6cm, file: "48-core_rules-design_notes.jpg")[A cluttered workbench: dice, scraps of paper and a half-built clockwork.]
