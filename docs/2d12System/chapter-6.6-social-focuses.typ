@@ -49,7 +49,7 @@ Compel: You keep talking after words have stopped helping.]
     [3a], [#strong[★ The Long Con];], [#ability(
       trigger: [You work a con against a target.],
       cost: [No additional cost.],
-      benefit: [Start a #strong[long con clock] (8) against them. On each success against them, spend Power on the #strong[Advance] effect to fill it (1 Power per segment; Core Rules @core-effects). When it fills, they give up something substantial: land, title, a secret, or their master.],
+      benefit: [Start a #strong[long con clock] (8) against them. On each success against them, spend Power on the #strong[Tick] effect to fill it (1 Power per segment; Core Rules @core-effects). When it fills, they give up something substantial: land, title, a secret, or their master.],
       limit: [One target per clock.],
     )],
     [3b], [#strong[Golden Tongue];], [#ability(
