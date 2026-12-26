@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Teaching-first primer, units 1–3 (2026-12-26)
+
+- `docs/design/Rules Audit/simplicity-flow/teaching-first-primer-units-1-3.typ` is a Pass 3 draft covering what play looks like, a proposed pregenerated Tarin, and what to agree before a roll.
+- It is a design draft, not rules text. The core book is unchanged.
+
 ### Fixed — Tarin's tag in the ledger example (2026-12-26)
 
 - Core Rules §13.2 and the teaching-first pilot spread use *My Hands Have a Mind of Their Own* from the Light-Fingered Descriptor, in place of *quick hands*, which is on no tag list.
