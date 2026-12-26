@@ -15,7 +15,7 @@ The book is split into chapter and section files. Its top-level `.typ` file is o
 | Core rules (§2.1–2.14) | `docs/2d12System/chapter-2.*.typ` (for example, `chapter-2.10-conflict-system.typ`) |
 | An Optional Module | `docs/2d12System/chapter-3-module-<letter>-<name>.typ` (see [Optional Modules](#optional-modules)) |
 | Generic Descriptors, Playbooks or Focuses | `docs/2d12System/chapter-4-descriptors.typ`, `chapter-5*.typ`, `chapter-6*.typ` |
-| Adversaries | `docs/2d12System/chapter-adversaries*.typ` and `adversaries-common.typ` |
+| Running Syntyche (adversaries) | `docs/2d12System/chapter-adversaries*.typ` and `adversaries-common.typ` |
 | Appendix C, Printable Game Aids (character sheet, player quick reference sheets, blank adversary cards) | `docs/2d12System/chapter-9-appendix-c-printable-game-aids.typ`; the sheets themselves are `generic-character-sheet-pages.typ`, `qr-sheet-*.typ` and `blank-adversary-card.typ` |
 | The core Quick Reference or Glossary | `docs/2d12System/chapter-7-appendix-a-quick-reference.typ`, `chapter-8-appendix-b-glossary.typ` |
 | Shared core helpers | `docs/2d12System/common.typ` |
