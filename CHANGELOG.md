@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Polymath dice in the web edition (2026-12-26)
+
+- The web edition shows the primer Unit 4 rolls with the same Polymath dice as the book. Screen readers hear each die's label and number.
+- The web build publishes the font files and licence with the pages, and runs again when they change.
+
 ### Changed — Running Syntyche and contents groupings (2026-12-26)
 
 - The Adversaries chapter is now titled Running Syntyche. References to the chapter use the new name; "adversaries" still means the creatures and opposition. Section numbers and rules are unchanged.
@@ -15,7 +20,7 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ### Added — Dice pictures in primer Unit 4 (2026-12-26)
 
-- Unit 4 shows its example rolls as pentagon dice: a black Complication die, white action and bonus dice, and a grey discarded die. The web edition gives their labels and numbers as text.
+- Unit 4 shows its example rolls as pentagon dice: a black Complication die, white action and bonus dice, and a grey discarded die.
 - The dice use the Polymath font by Jesse Ross, added in `fonts/polymath/` under the SIL Open Font License 1.1. The credits page names it.
 - The print build workflow loads the font.
 
