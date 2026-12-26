@@ -25,7 +25,7 @@ One person is the *Game Master* (GM). Everyone else plays a *player character* (
   table.header([If you are], [Read]),
   [*A new player*], [Learn to Play, below, then Core Rules @core-character-creation to make a character],
   [*Joining tonight*], [Learn to Play units 1–5 and 8, with Tarin (unit 2) or a character your GM supplies; units 6, 7 and 9 as they come up],
-  [*A new GM*], [Learn to Play, then Core Rules @core-core-resolution, @core-tyche-points, @core-truths and @core-weal-woe, then @core-conflict-system and Adversaries],
+  [*A new GM*], [Learn to Play, then Core Rules @core-core-resolution, @core-tyche-points, @core-truths and @core-weal-woe, then @core-conflict-system and Running Syntyche],
   [*Building a character*], [Core Rules @core-character-creation, then Generic Descriptors, Playbooks and Focuses],
   [*Looking up a rule*], [Quick Reference and Glossary],
   [*Planning a campaign*], [Optional Modules, only those you will use],
@@ -43,12 +43,16 @@ This core rulebook holds the complete, setting-neutral rules of Syntyche: the en
   table.header([Ch.], [Chapter], [Contents]),
   [I], [Introduction], [How play works, reading routes, a primer, notation, terminology, settings],
   [II], [Core Rules], [The 2d12 roll, character creation, Tychē Points, Effects, Resistance and recovery, clocks, Truths, Weal and Woe, the conflict system, playbooks, advancement],
-  [III], [Adversaries], [GM rules for adversaries and opposition],
+  [III], [Running Syntyche], [GM rules for adversaries and opposition],
+  table.cell(colspan: 3)[*Character Options* · Chapters IV–VI],
   [IV], [Generic Descriptors], [Descriptor rules and 24 setting-neutral Descriptors, six per pool],
   [V], [Generic Playbooks], [Playbook and equipment rules; Bellator, Furcifer, Savant, Interlocutor, Explorator, Adept],
   [VI], [Generic Focuses], [Focus rules and 24 setting-neutral Focuses],
   [VII], [Optional Modules], [Module A Boons & Artifacts · Module B The Grind & Travel · Module C Truth-Driven Sandbox · Module D Downtime · Module E Factions · Module F Inquiry & Revelation · Module G Spellcraft · Module H True Names · Module I The Oracle],
+  table.cell(colspan: 3)[*References* · Appendices],
   [App.], [Quick Reference], [The roll, Difficulty, outcomes, bonus dice, recovery and the four currencies at a glance],
+  [App.], [Glossary], [Game terms in alphabetical order],
+  [App.], [Printable Game Aids], [Character sheet, player quick reference sheets and blank adversary cards],
 ))
 
 When a rule here mentions another chapter, it uses that chapter's name and section number. For example, *Core Rules §4.1* means Chapter II, section 4.1. A bare reference such as *§6* points to a section in the same chapter. Setting books use the same chapter names when they refer back to this book.
