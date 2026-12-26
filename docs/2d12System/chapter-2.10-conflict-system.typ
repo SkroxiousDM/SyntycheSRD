@@ -173,7 +173,46 @@ Winning prevents the opposing action's normal effect, even if all Power funds pe
 On an exact tie, neither action generates Power, produces its normal effect or receives a comparison-based benefit, complication or critical. Costs already paid remain spent. Independent complications, including a triggered Risk die, still resolve under @core-costs-failures-complications.
 ]
 
-=== 10.6 Actions and Effects <core-actions-effects>
+=== 10.6 Order of Resolution <core-order-resolution>
+#columns(2, gutter: 6mm)[
+#strong[Setup]
+1. Establish objectives, stakes, participants and exits.
+2. Calculate starting Disposition and Superiority.
+3. Determine both adjusted totals and resolve any setup defeat (@core-superiority).
+
+#strong[Each exchange]
+4. Script the exchange and assign actors.
+
+#strong[Each volley]
+5. Reveal the next volley.
+6. Determine the interaction.
+7. Pay pre-roll costs; resolve running dry.
+8. Roll the action dice, and the Risk die if the action is Risky. A trumped action makes no roll.
+9. Resolve permitted dice manipulation, one ability at a time (@core-dice-manipulation).
+10. Classify the outcome from the final retained faces and determine Power (@core-outcomes).
+11. Make permitted post-roll choices and pay their costs.
+12. Name each complication and its severity, including one the GM buys with Woe (@core-woe); offer Woe buyoff (@core-doubles).
+13. Allocate Power: reserve permitted Effects first, then spend any surplus on mitigation (@core-doubles).
+14. Resist eligible narrative complications, once each (@core-doubles).
+15. Calculate Disposition loss separately from statuses.
+16. Offer eligible injury trades.
+17. Apply remaining Disposition loss.
+18. Resist eligible statuses, stack what remains and resolve tier 6, including explicit creature exceptions.
+19. Complete any independent opposing action.
+20. Check removal, victory and mutual defeat.
+21. Before the next roll, allow concession proposals.
+
+Repeat steps 5–21 for each volley, and step 4 for each new exchange, until a side is defeated or concedes.
+
+#strong[Ending]
+22. Resolve permitted creature finishing procedures before compromise.
+23. Settle compromise or concession.
+24. Recover each layer only through its own procedure (@core-rest-recovery).
+
+Specific rules override general rules only on the subject addressed.
+]
+
+=== 10.7 Actions and Effects <core-actions-effects>
 Describe how the action pursues your side's objective.
 #figure(table(columns: (12%, 22%, 22%, 22%, 22%),
   table.header([Action], [Purpose], [Fight], [Argument], [Chase]),
@@ -264,7 +303,7 @@ Additional Power, additional Disposition loss and additional status tiers are se
 
 Attack bonuses don't apply to Feint or finishing procedures unless stated.
 
-=== 10.7 Costs, Failures and Complications <core-costs-failures-complications>
+=== 10.8 Costs, Failures and Complications <core-costs-failures-complications>
 Use normal Effort, Weal, Woe, Tychē Points, tags, Situational Conditions and Truths subject to these restrictions and the limits in @core-conflict-limits-reference.
 
 ==== Ordinary Failure
