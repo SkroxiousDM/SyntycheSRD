@@ -34,8 +34,8 @@ Target: 18 pages, inside the note's 16–20 range. The page counts are estimates
 | 7 | Handle trouble | 2 | Buy off, mitigate or Resist, in order | §13.2 case 3 | §2.6, §6 | GM-bought and NPC complications |
 | 8 | Fictional elements | 1.5 | Choose tag, status, Situational Condition or Truth | One scene, four labels | §5.1, §5.2, §8 | Stacking tracks |
 | 9 | Resources | 1.5 | Name each resource's owner, use and timing | Resource map | §3.6, §4, §6.1, §9 | Escalation |
-| 10 | A conflict | 2.5 | State stakes, set Disposition, script, resolve one exchange | §13.1 warehouse gate | §10.1–10.7, §10.15 | Area effects, scenery, creature exceptions |
-| 11 | Continuing | 1 | Record what persists and what recovers | §13.1 "Afterward" | §6.5–6.8, §10.11–10.13 | Permanent harm detail |
+| 10 | A conflict | 2.5 | State stakes, set Disposition, script, resolve one exchange | §13.1 warehouse gate | §10.1–10.8 | Area effects, scenery, creature exceptions |
+| 11 | Continuing | 1 | Record what persists and what recovers | §13.1 "Afterward" | §6.5–6.8, §10.12–10.14 | Permanent harm detail |
 | 12 | What next | 0.5 | Pick a reading route | Route table | — | — |
 
 ## 3. Supplied character
@@ -120,7 +120,7 @@ Tick an item when the primer teaches it and links to its full rule.
 - [ ] Running dry (§6.1)
 - [ ] When to use a conflict (§10.1)
 - [ ] Disposition, scripting and interactions (§10.2, §10.5)
-- [ ] Defeat, concession and compromise (§10.12, §10.13)
+- [ ] Defeat, concession and compromise (§10.13, §10.14)
 - [ ] What persists and recovers (§6.5, §6.6)
 
 ## 6. Rulings and open items
