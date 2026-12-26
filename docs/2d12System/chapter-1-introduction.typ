@@ -3,6 +3,8 @@
 //  CHAPTER I — INTRODUCTION
 // =====================================================================
 #counter(page).update(1)
+// ART: Players around a kitchen table mid-game: dice, tokens and a half-filled clock between them.
+#art-fill(file: "03-core_rules-example_of_play.jpg")[Players around a kitchen table mid-game: dice, tokens and a half-filled clock between them.]
 #chapter("Introduction",
   [Syntyche (SIN-tih-kee) is a setting-neutral engine for tabletop roleplaying. This chapter shows how play works and where to read next, then explains what this book contains and how its rules are named.],
   epigraph: [Roll 2d12 + Skill + Modifiers vs. Difficulty.])
