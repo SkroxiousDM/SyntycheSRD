@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Seven pictures reshaped to fit their pages (2026-12-26)
+
+- Pictures 02, 05, 19, 25, 27, 29 and 31 are extended to fill the space they sit in: the battlefield column and creature sketchbook are taller, the surgeon's kit and investigator's wall are wider, and the six faces, the hands at work and the field kit fill more of their pages.
+- The creature sketchbook (picture 19) has fewer, larger notes.
+
 ### Changed — Wider Savant study picture (2026-12-26)
 
 - Generic Playbooks §5.1: picture 04 is redrawn as a long study desk in lighter ink, and now fills the width of the page below the Special Abilities table.
