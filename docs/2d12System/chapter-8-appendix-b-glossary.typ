@@ -13,9 +13,8 @@
 #set par(leading: 0.55em, spacing: 0.6em)
 
 == A
-#glossary-entry("Advance (character advancement).", [A permanent improvement purchased with 6 XP. Options include skills, pools, Edge, Refresh, Effort Level, tags, Specialisations and abilities. See also Advancement; XP. Core Rules @core-spending-xp.])
-#glossary-entry("Advance (Effect).", [Spend 1 Power per segment on an established progress clock. A procedure may also permit removing progress through sabotage. It cannot substitute a duplicate clock for Disposition or bypass a disputed objective without an established relationship. Core Rules @core-actions-effects; Module E.10.])
-#glossary-entry("Advancement.", [Character development through XP and Advances. Meeting an improvement's eligibility threshold makes it available; it does not grant it automatically. Core Rules @core-advancement.])
+#glossary-entry("Advance.", [A permanent improvement purchased with 6 XP. Options include raised or new skills, pools, Edge, bought-back Refresh, Effort Level, tags, Specialisations and abilities. See also Advancement; XP. Core Rules @core-spending-xp.])
+#glossary-entry("Advancement.", [Character development through XP and Advances. Some improvements open at your 3rd, 6th, 9th or 12th Advance; each still costs an Advance. Core Rules @core-advancement.])
 #glossary-entry("Adversary.", [Opposition represented by a simplified entry with action ratings, Grit, Guard, tags and listed features. Ordinary adversaries have no character pools or generic Effort. Woe funds only listed purchases; it grants no generic purchase of additional Power. See also Grit; Rank; Role; Special. Running Syntyche @adv-principles; Core Rules @core-doubles.])
 #glossary-entry("Affliction.", [A harmful condition with an ongoing or unusual cause, such as disease, poison, possession or a curse. Its source determines worsening, treatment and recovery rather than the ordinary injury-healing intervals. Core Rules @core-treatment-healing.])
 #glossary-entry("Anchor skill.", [A playbook's defining skill, which must occupy a +3 or +4 position in the starting skill pyramid. Core Rules @core-skill-pyramid.])
@@ -41,7 +40,7 @@
 
 == C
 #glossary-entry("Campaign Truth.", [A foundational setting or campaign fact, normally agreed at session zero. Changing one requires a major arc, not a scene-scale Create purchase. See also Scale; Truth. Core Rules @core-scale.])
-#glossary-entry("Capstone (◆).", [A playbook's final ability. Available after 12 Advances and at least four abilities from that playbook; costs an Advance but no Refresh. A character may have only one. Core Rules @core-spending-xp.])
+#glossary-entry("Capstone (◆).", [A playbook's final ability. Available from your 12th Advance with at least four abilities from that playbook; costs an Advance but no Refresh. A character may have only one. Core Rules @core-spending-xp.])
 #glossary-entry("Case clock.", [In Module F, the six-segment #emph[They Know We Know] clock tracking opposition response to noise or delay, including a Probe complication that costs time or makes noise. Completion prompts decisive action, not disappearance of required clues. Module F.5.])
 #glossary-entry("Check.", [In Modules B and D, permission for a Players' Turn activity or downtime endeavour. Earned through the specified tag- or Scar-based expedition penalty, or granted by the module's free allowance. A Check permits an attempt, not automatic success. Modules B.4 and D.2.])
 #glossary-entry("Clean Success.", [A successful action with the Complication die lower than the other retained die. Generates normal success Power and no comparison-based complication. Independent triggers still apply. Core Rules @core-outcomes.])
@@ -104,7 +103,7 @@
 #glossary-entry("Feint.", [A misdirection action using Attack's Disposition-loss calculation. Independent against Defend, trumped by Attack, versus Feint or Maneuver. Core Rules @core-actions-effects.])
 #glossary-entry("Floating clue.", [In Module F, a clue placed at an appropriate source the group investigates, rather than fixed to one easily missed location. Module F.6.])
 #glossary-entry("Focus.", [The character sentence's verb phrase: two fixed tags, a PC connection and tiered abilities describing a distinctive pursuit or capability. Generic Focuses @foc-what-focus-gives-you.])
-#glossary-entry("Focus tier.", [One of three ability levels. Tier 1 is free at creation; Tier 2 is eligible after three Advances and Tier 3 after six. Higher-tier abilities require purchase. Generic Focuses @foc-what-focus-gives-you.])
+#glossary-entry("Focus tier.", [One of three ability levels. Tier 1 is free at creation; Tier 2 opens at your 3rd Advance and Tier 3 at your 6th. Higher-tier abilities require purchase. Generic Focuses @foc-what-focus-gives-you.])
 #glossary-entry("Fracture.", [Module E's four-segment crisis clock at permanent Cohesion 0. Completion transforms or breaks the organization; people and assets do not vanish. Module E.12.])
 #glossary-entry("Free.", [Waives only the specified cost, not timing, permission, action requirements, caps, risk or other limits. Generic Playbooks @pb-ability-notation.])
 
@@ -170,7 +169,7 @@
 #glossary-entry("Power mitigation.", [Spend eligible surplus action Power to reduce a complication one severity band per Power: major → moderate → minor → none. Reserve required Effect Power first. Woe buyoff closes once mitigation begins; eligible Resistance follows it. Scripted actions have additional reservation and timing requirements. Core Rules @core-doubles; @core-costs-failures-complications.])
 #glossary-entry("Prepared in Advance.", [An optional once-per-session Tychē spend for plausible earlier preparation. It cannot contradict events, undo consequences or supply a special flashback ability's broader permissions. Core Rules @core-prepared-advance.])
 #glossary-entry("Probe.", [In Module F, a skill test investigating beyond a core clue. Each Power spent on Discover buys one Insight; failure does not remove the clue. Module F.2.])
-#glossary-entry("Progress clock.", [A segmented track of work or approaching developments. Advance normally buys one segment per Power; each procedure defines triggers and completion. Core Rules @core-progress-clocks.])
+#glossary-entry("Progress clock.", [A segmented track of work or approaching developments. Tick normally buys one segment per Power; each procedure defines triggers and completion. Core Rules @core-progress-clocks.])
 #glossary-entry("Project.", [Work too large for one action or endeavour, tracked by a clock. Completion grants its established result, not unrelated benefits. Modules D.5 and E.10.])
 #glossary-entry("Protected payment.", [A consequence accepted for a benefit, including injury trades, running-dry statuses and agreed concession costs. General Resistance, prevention, reduction, immunity and redirection cannot negate it. Later treatment follows its own rules. Core Rules @core-costs-failures-complications.])
 #glossary-entry("Psychē.", [Intellect, perception, memory and cunning; commonly Resists confusion, illusion, deception and disturbing knowledge. Core Rules @core-pools-edge.])
@@ -181,7 +180,7 @@
 #glossary-entry("Rating.", [A Situational Condition's value, or another specifically named feature's value. A Condition rating is not a status tier and does not itself cause a Scar or Take Out. Core Rules @core-situational-conditions.])
 #glossary-entry("Recovery roll.", [Rest-generated points distributed among pools or permitted depletion recovery. Edge does not apply; recovery does not automatically heal injuries, erase Scars or restore Disposition. Core Rules @core-rest-recovery.])
 #glossary-entry("Red herring.", [In Module F, true but misleading information with a source and reason, not a narrator's false statement presented as fact. Module F.6.])
-#glossary-entry("Refresh.", [The session-start Tychē baseline, normally 3. Abilities and attuned artifacts can reduce it; purchases cannot lower it below 1. Core Rules @core-refresh.])
+#glossary-entry("Refresh.", [The session-start Tychē baseline: 3 at most. Abilities and attuned artifacts can reduce it; purchases cannot lower it below 1. Core Rules @core-refresh.])
 #glossary-entry("Relationship Condition.", [Module E's Situational Condition for recognized faction dealings where relationship affects access, cooperation or credibility. Uses the normal Condition slot, not a separate bonus. Module E.3.])
 #glossary-entry("Resistance; Resist.", [Reduce an incoming harmful status by 2 tiers or an imposed narrative complication by one severity band, including minor to none—not both from the same Resistance. Normally roll 2 + Edge d12, read the highest and pay its pool cost; the roll determines cost, not whether reduction occurs. Each distinct complication may be Resisted once, after any Power mitigation. Negative Edge has its own procedure. Does not normally affect Disposition loss or protected payments. Core Rules @core-resistance-harm-recovery; @core-doubles.])
 #glossary-entry("Restore.", [Spend 1 Power per tier to reduce a harmful status. Lasting injuries retain treatment limits unless an explicit healing exception applies. Core Rules @core-effects; @core-treatment-healing.])
@@ -202,7 +201,7 @@
 #glossary-entry("Signature item.", [A defining creation choice counting against load when carried. Loss has an established recovery or replacement route, not repurchase of the character option. Generic Playbooks @pb-load.])
 #glossary-entry("Situational Condition.", [An external circumstance rated 1–6. Apply the highest relevant helpful and harmful ratings separately from personal statuses. See also Rating; Stacking; Truth. Core Rules @core-situational-conditions.])
 #glossary-entry("Skill.", [A rated capability added to action rolls. Starting PCs have ten rated skills from +1 to +4; untrained skills are +0. Core Rules @core-skill-pyramid.])
-#glossary-entry("Skill pyramid.", [Each rating level contains at least as many skills as the level above, during advancement as well as creation. Core Rules @core-skill-pyramid.])
+#glossary-entry("Skill pyramid.", [Each rating level contains at least as many skills as the level above, during advancement as well as creation. An Advance can add a new skill at +1. Core Rules @core-skill-pyramid.])
 #glossary-entry("Social circle.", [Associates recorded as a contact Truth, identifying who might help, not a separate Network skill or loyalty resource. Core Rules @core-starting-resources.])
 #glossary-entry("Success with Complication.", [A successful action with the Complication die higher than the other retained die. Generates normal success Power and triggers a complication within the established danger. The complication cannot cancel or empty a purchased Effect. Core Rules @core-outcomes.])
 #glossary-entry("Sōma.", [Strength, endurance and toughness; commonly Resists wounds, poison, exhaustion and cold. Core Rules @core-pools-edge.])
@@ -227,6 +226,7 @@
 #glossary-entry("Taken Out.", [Unable to continue an activity or pursue the side's objective through status, effect, withdrawal or circumstance. Not automatically unconscious, injured or dying; subtracts no shared Disposition. Core Rules @core-being-taken-out.])
 #glossary-entry("Tell.", [An observable sign hinting at an adversary's best action or tactic, without automatically revealing its whole script. Running Syntyche @adv-principles.])
 #glossary-entry("Threat.", [Adversary encounter-budget cost, equal to Grit; not an additional health track. Running Syntyche @adv-card.])
+#glossary-entry("Tick.", [An Effect: spend 1 Power per segment on an established progress clock. A procedure may also permit removing progress through sabotage. It cannot substitute a duplicate clock for Disposition or bypass a disputed objective without an established relationship. Core Rules @core-actions-effects; Module E.10.])
 #glossary-entry("Tier.", [A personal status's magnitude, 1–6. Boons and Focus abilities use distinct tier systems. Not a Truth's scale or Condition's rating. Core Rules @core-personal-statuses; Module A.1; Generic Focuses @foc-what-focus-gives-you.])
 #glossary-entry("Ties map.", [Module C's collaborative session-zero map connecting PCs to people, groups, objects, places and troubles. Relationships establish fiction, not automatic bonuses. Module C.7.])
 #glossary-entry("Treated.", [Marks a lasting injury after its ordinary one-tier treatment reduction. Further ordinary treatment waits until a healing interval actually removes a tier. Core Rules @core-treatment-healing.])
@@ -238,7 +238,7 @@
 == U–Z
 #glossary-entry("Upkeep.", [Module D's haven-cost clock. Lodging and provisioning add ticks; completion creates its debt and Stay Woe consequences. Module D.3.])
 #glossary-entry("Versus test.", [Compare opposing final totals; higher wins. The winner generates applicable Tag Power + 1 Power, plus 1 per full 3 points of margin. Each actor's final retained faces determine their success or failure outcome; Critical Success adds +1 Power. An exact tie grants neither Power, normal action Effects nor comparison-based outcomes. Independent complications still resolve. Automatic successes use their separate procedure. Core Rules @core-scripting-volleys.])
-#glossary-entry("Veteran ability.", [An ability from another playbook, available after six Advances. Costs an Advance and 1 Refresh, plus any ★ cost. Core Rules @core-spending-xp.])
+#glossary-entry("Veteran ability.", [An ability from another playbook, available from your 6th Advance. Costs an Advance and 1 Refresh, plus any ★ cost. Core Rules @core-spending-xp.])
 #glossary-entry("Volley.", [One paired reveal and resolution within an exchange, following the interaction between the assigned actions. Core Rules @core-scripting-volleys.])
 #glossary-entry("Weaken.", [Reduce a status, address a harmful Situational Condition or Suppress a tag at its listed price. In conflicts, requires explicit ability permission. Core Rules @core-effects; @core-actions-effects.])
 #glossary-entry("Weal.", [Party reserve from unspent Power, maximum 6. Buys listed benefits such as dice, questions and scene Truths; lose 1 at each scene's end. Core Rules @core-weal.])
@@ -247,7 +247,7 @@
 #glossary-entry("Woe.", [GM reserve for listed opposition benefits, complications, hazards and abilities. Normally starts at 2 per PC each session. Failure alone generates no automatic Woe, including failed independent actions; neither do versus losses, ties or trumped actions. Complication buyoffs grant Woe at original severity. Accepting, mitigating or Resisting a complication grants no replacement Woe. Core Rules @core-woe; @core-costs-failures-complications.])
 #glossary-entry("World Belief.", [A conviction about an important campaign problem, institution, faction or conflict, with a personal reason and commitment to act. Core Rules @core-beliefs-goals-instincts.])
 #glossary-entry("World Turn.", [Faction activity between adventures or at an agreed cadence. Module E replaces C's simpler procedure; with Module D, one World Turn per stay. Module E.10.])
-#glossary-entry("XP.", [Experience earned through session-end questions, including Goals, meaningful Belief-driven decisions and playbook triggers. Every 6 XP purchases one Advance. Core Rules @core-earning-xp; @core-spending-xp.])
+#glossary-entry("XP.", [Experience earned through session-end questions, including Goals, meaningful Belief-driven decisions and playbook triggers. Every 6 XP purchases one Advance; unspent XP is saved. Core Rules @core-earning-xp; @core-spending-xp.])
 // ART: An open book on a lectern, its ribbon trailing into shadow.
 #art-fill(min: 6cm, file: "62-glossary-open_book.jpg")[An open book on a lectern, its ribbon trailing into shadow.]
 ]
