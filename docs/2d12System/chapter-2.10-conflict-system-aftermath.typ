@@ -19,7 +19,7 @@ Each feature supports one scenery action per conflict unless its nature clearly 
   [Make a Hazard], [Fuel, fluid or a breakable container], [2], [Create a dangerous Truth in the area, naming its exposure and consequence (@core-dangers-conflicts).], [You are also exposed to it.],
 ))
 #columns(2, gutter: 6mm)[
-The GM may trigger the listed Danger for 1 Woe. Danger statuses are Resistable normally.
+The GM may trigger the listed Danger for 1 Woe at the reveal (@core-order-resolution). Danger statuses are Resistable normally.
 
 A fall is lethal only with established lethal stakes. Describe results consistently: a collapsing floor or spreading fire affects everyone within its established scope. Dangerous circumstances generate Woe under the scene cap (@core-woe).
 
