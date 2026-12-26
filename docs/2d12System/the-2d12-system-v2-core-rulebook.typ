@@ -197,17 +197,12 @@ Syntyche is my own answer to some of those questions, but I did not arrive at th
 #art-fill(file: "27-optional_modules-closing_fill.jpg")[A traveller's field kit spread across a map table: a half-filled clock dial, a faction seal, a bundle of letters and a lantern.]
 
 // =====================================================================
-//  APPENDIX — QUICK REFERENCE
-// =====================================================================
-#include "chapter-7-appendix-a-quick-reference.typ"
-
-// =====================================================================
-//  APPENDIX B — GLOSSARY
+//  APPENDIX A — GLOSSARY
 // =====================================================================
 #include "chapter-8-appendix-b-glossary.typ"
 
 // =====================================================================
-//  APPENDIX C — BLANK ADVERSARY CARDS
+//  APPENDIX B — BLANK ADVERSARY CARDS
 // =====================================================================
 #include "chapter-9-appendix-c-printable-game-aids.typ"
 
