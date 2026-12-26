@@ -1,7 +1,7 @@
 #import "common.typ": *
 
 #columns(2, gutter: 6mm)[
-=== 10.8 Scenery Maneuvers <core-scenery-maneuvers>
+=== 10.9 Scenery Maneuvers <core-scenery-maneuvers>
 A Maneuver may exploit an established feature: a Scene Truth, Situational Condition or established fact. If it isn't established, create or discover it first.
 
 Name the feature when scripting. If it is unavailable at resolution, the Maneuver produces no scenery effect; #colbreak()don't substitute another feature for free.
@@ -27,7 +27,7 @@ A fall is lethal only with established lethal stakes. Describe results consisten
 
 In other types, scenery might be a witness, document, crowd, access point, market stall or bridge. Adapt the nearest effect only when its requirements and consequences remain meaningful.
 
-=== 10.9 Shared Disposition and Participation <core-shared-disposition-participation>
+=== 10.10 Shared Disposition and Participation <core-shared-disposition-participation>
 Each side has one shared total. Don't divide it among participants; there are no individual shares or spill-over. Ordinary Disposition loss removes no particular participant.
 
 A participant stops acting when a status, explicit effect, withdrawal or established circumstance prevents contribution to the objective.
@@ -50,7 +50,7 @@ Defend and other Disposition-recovery effects restore only up to the starting va
 
 Removing a participant, backer, companion or group subtracts no contribution or Grit from current or starting Disposition. Removal may still defeat the side if nobody remains able to pursue its objective.
 
-=== 10.10 Conflict Gear and Assets <core-conflict-gear-assets>
+=== 10.11 Conflict Gear and Assets <core-conflict-gear-assets>
 Equipment normally provides an action tag: when its use explains how it applies, it supplies 1 Tag Power to the named action, counting toward the normal +2 cap. It adds nothing to the roll. It may also have one explicitly written distinctive quality. Don't invent qualities during resolution.
 #figure(table(columns: (70%, 30%),
   table.header([Asset], [Typical tag]),
@@ -84,7 +84,7 @@ Declare active equipment before scripting each exchange.
 
 Switching doesn't refresh a once-per-conflict quality, erase a continuing drawback or restore a lost asset.
 
-=== 10.11 Accepting Injury <core-accepting-injury>
+=== 10.12 Accepting Injury <core-accepting-injury>
 Once per character per conflict, accept a lasting injury to cancel some loss from a successful Attack or Feint.
 
 Declare before applying loss. Only one participant may trade against each Attack or Feint.
@@ -106,7 +106,7 @@ An accepted injury is a protected payment (@core-costs-failures-complications); 
 
 The trade cancels incoming loss, not loss already suffered, and doesn't raise starting Disposition. It refreshes only in a genuinely new conflict.
 
-=== 10.12 Defeat, Mutual Defeat and Concession <core-defeat-mutual-defeat-concession>
+=== 10.13 Defeat, Mutual Defeat and Concession <core-defeat-mutual-defeat-concession>
 Apply the action-completion rule in @core-scripting-volleys before determining the outcome.
 
 ==== Defeat and Finishing Procedures
@@ -130,7 +130,7 @@ If accepted, apply the terms without another roll. Don't also apply compromise u
 
 If rejected, continue. Conceding grants no automatic Tychē Point.
 
-=== 10.13 Compromise <core-compromise>
+=== 10.14 Compromise <core-compromise>
 Compare the winner's remaining Disposition with the original adjusted starting value recorded at setup (@core-setup):
 #figure(table(columns: (65%, 35%),
   table.header([Starting Disposition lost], [Compromise]),
@@ -178,7 +178,7 @@ Imposed compromise statuses can be Resisted normally (@core-resistance-harm-reco
 ==== Binding Results
 Victory, concessions, promises and consequences stand. Genuinely new events may change them; don't ignore or immediately reroll them because someone dislikes the result.
 
-=== 10.14 NPCs and Harm <core-npcs-harm>
+=== 10.15 NPCs and Harm <core-npcs-harm>
 Ordinary NPCs and minion groups can't trade injury. A named rival built as a full PC may; others require an explicit trait.
 
 Ordinary NPCs have no pools (@core-running-dry) and reduce imposed harm only through listed Armour, traits or abilities. Apply at most one reduction per imposed status application, never to ordinary Disposition loss or a protected payment (@core-costs-failures-complications).
@@ -189,42 +189,6 @@ NPC defeat uses @core-defeat-mutual-defeat-concession. Capture, escape, injury a
 
 Creature-specific rules remain in force, including breaking points that replace the tier-6 procedure (@core-tier-6-scars). Immunity may stop an unsuitable status without stopping Disposition loss in a contest the creature can lose.
 #colbreak()
-=== 10.15 Order of Resolution <core-order-resolution>
-#strong[Setup]
-1. Establish objectives, stakes, participants and exits.
-2. Calculate starting Disposition and Superiority.
-3. Determine both adjusted totals and resolve any setup defeat (@core-superiority).
-
-#strong[Each exchange]
-4. Script the exchange and assign actors.
-
-#strong[Each volley]
-5. Reveal the next volley.
-6. Determine the interaction.
-7. Pay pre-roll costs; resolve running dry.
-8. Roll the action dice, and the Risk die if the action is Risky. A trumped action makes no roll.
-9. Resolve permitted dice manipulation, one ability at a time (@core-dice-manipulation).
-10. Classify the outcome from the final retained faces and determine Power (@core-outcomes).
-11. Make permitted post-roll choices and pay their costs.
-12. Name each complication and its severity, including one the GM buys with Woe (@core-woe); offer Woe buyoff (@core-doubles).
-13. Allocate Power: reserve permitted Effects first, then spend any surplus on mitigation (@core-doubles).
-14. Resist eligible narrative complications, once each (@core-doubles).
-15. Calculate Disposition loss separately from statuses.
-16. Offer eligible injury trades.
-17. Apply remaining Disposition loss.
-18. Resist eligible statuses, stack what remains and resolve tier 6, including explicit creature exceptions.
-19. Complete any independent opposing action.
-20. Check removal, victory and mutual defeat.
-21. Before the next roll, allow concession proposals.
-
-Repeat steps 5–21 for each volley, and step 4 for each new exchange, until a side is defeated or concedes.
-
-#strong[Ending]
-22. Resolve permitted creature finishing procedures before compromise.
-23. Settle compromise or concession.
-24. Recover each layer only through its own procedure (@core-rest-recovery).
-
-Specific rules override general rules only on the subject addressed.
 === 10.16 Keeping It Fast <core-keeping-it-fast>
 - Use full conflicts only when several tactical decisions matter.
 - Record objectives and starting Disposition visibly.
