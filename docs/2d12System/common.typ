@@ -128,13 +128,15 @@
 
 // a rolled die with its label, set in Polymath (fonts/polymath/). Uppercase
 // gives the pentagon d12. Bold is the black Complication die, regular the other
-// dice; a discarded die is grey.
-#let die(n, label, comp: false, keep: true) = box(width: 1.45cm, align(center, {
-  text(font: "Polymath", size: 30pt, weight: if comp { "bold" } else { "regular" },
+// dice; a discarded die is grey. `small` drops the label, for narrow tables.
+#let die(n, label, comp: false, keep: true, small: false) = box(width: if small { 0.8cm } else { 1.45cm }, align(center, {
+  text(font: "Polymath", size: if small { 22pt } else { 30pt }, weight: if comp { "bold" } else { "regular" },
     fill: if keep { black } else { rgb("#888888") }, fallback: false, hyphenate: false,
     n + "_ON_D12")
-  linebreak()
-  text(size: 7.5pt, hyphenate: false, label)
+  if not small {
+    linebreak()
+    text(size: 7.5pt, hyphenate: false, label)
+  }
 }))
 
 // ---------------------------------------------------------------- page frame

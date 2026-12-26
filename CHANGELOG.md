@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Dice pictures in primer Unit 6 (2026-12-26)
+
+- Unit 6 shows Tarin's four rolls as small Polymath dice, black for the Complication die, with the total in its own column. The rolls and results are unchanged.
+- In the web edition the small dice show no labels, but screen readers still hear each die's label and number.
+
 ### Changed — Seven pictures reshaped to fit their pages (2026-12-26)
 
 - Pictures 02, 05, 19, 25, 27, 29 and 31 are extended to fill the space they sit in: the battlefield column and creature sketchbook are taller, the surgeon's kit and investigator's wall are wider, and the six faces, the hands at work and the field kit fill more of their pages.

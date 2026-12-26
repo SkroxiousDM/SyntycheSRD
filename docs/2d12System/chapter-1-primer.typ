@@ -149,12 +149,12 @@ You spend Power on *Effects*, which are what your action accomplishes. Tarin buy
 
 After a success you can spend Effort for +1 Power, within your Effort Level. It can't turn a failure into a success.
 
-#figure(table(columns: (28%, 18%, 54%),
-  table.header([Dice and total], [Power], [Result]),
-  [4 and 12, total 18], [3], [*Enough.* The clock fills. He has the copy.],
-  [3 and 11, total 16], [2], [*Short.* 2 of 3 segments: only part of the ledger.],
-  [9 and 7, total 18], [3], [*Complication.* He has the copy, and the clerk returns early.],
-  [3 and 8, total 13], [0], [*Failure with a Benefit.* No copy, but the clerk's key ring hangs by the door.],
+#figure(table(columns: (27%, 15%, 18%, 40%), align: horizon,
+  table.header([Dice], [Total], [Power], [Result]),
+  [#die("4", "Complication", comp: true, small: true)#die("12", "Action", small: true)], [18], [3], [*Enough.* The clock fills. He has the copy.],
+  [#die("3", "Complication", comp: true, small: true)#die("11", "Action", small: true)], [16], [2], [*Short.* 2 of 3 segments: only part of the ledger.],
+  [#die("9", "Complication", comp: true, small: true)#die("7", "Action", small: true)], [18], [3], [*Complication.* He has the copy, and the clerk returns early.],
+  [#die("3", "Complication", comp: true, small: true)#die("8", "Action", small: true)], [13], [0], [*Failure with a Benefit.* No copy, but the clerk's key ring hangs by the door.],
 ))
 
 #sidebar("A purchased Effect stays")[

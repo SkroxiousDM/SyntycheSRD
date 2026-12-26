@@ -110,6 +110,12 @@ class BuildHtmlTests(unittest.TestCase):
         self.assertIn('aria-hidden="true">4_ON_D12<', page)
         self.assertNotIn('WEBDIE', page)
 
+    def test_small_die_keeps_its_label_for_screen_readers(self):
+        page = render_dice('<td>WEBDIE:comp-small:4:Complication;</td>')
+        self.assertIn('class="rb-die rb-die-comp rb-die-small"', page)
+        self.assertIn('<span class="rb-die-label">Complication <span class="rb-die-value">4</span></span>', page)
+        self.assertNotIn('WEBDIE', page)
+
     def test_redirect_page_keeps_the_anchor(self):
         page = redirect_page('adversaries', 'running-syntyche')
         self.assertIn('permalink: "/rules/core/adversaries/"', page)

@@ -280,7 +280,7 @@ def resolve_refs(body, homes, own_slug, chapter_homes=None):
 # The Polymath dice font is published with the pages that show dice.
 FONTS = REPO / 'fonts' / 'polymath'
 FONT_FILES = ('Polymath.otf', 'Polymath-Bold.otf', 'LICENSE.txt')
-WEB_DIE = re.compile(r'WEBDIE:(comp|plain|out):(\d+):([A-Za-z]+);')
+WEB_DIE = re.compile(r'WEBDIE:(comp|plain|out)(-small)?:(\d+):([A-Za-z]+);')
 DIE_STYLE = """<style>
 @font-face { font-family: "Polymath"; font-weight: 400; font-display: block; src: url("../fonts/Polymath.otf") format("opentype"); }
 @font-face { font-family: "Polymath"; font-weight: 700; font-display: block; src: url("../fonts/Polymath-Bold.otf") format("opentype"); }
@@ -288,8 +288,10 @@ DIE_STYLE = """<style>
 .rb-die-face { display: block; font: 400 3rem/1.1 "Polymath"; font-variant-ligatures: normal; letter-spacing: normal; text-transform: none; color: #111; }
 .rb-die-comp .rb-die-face { font-weight: 700; }
 .rb-die-out .rb-die-face { color: #888; }
+.rb-die-small { min-width: 0; }
+.rb-die-small .rb-die-face { font-size: 2.2rem; }
 .rb-die-label { display: block; font-size: .8em; }
-.rb-die-value { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.rb-die-value, .rb-die-small .rb-die-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 </style>
 """
 
@@ -298,13 +300,14 @@ def render_dice(body):
     """Turn die markers into Polymath dice.
 
     Uppercase gives the pentagon d12. The face is hidden from screen readers,
-    which read the label and the number instead.
+    which read the label and the number instead. A small die shows no label,
+    but screen readers still read it.
     """
     def die(match):
-        kind, number, label = match.groups()
-        return ('<span class="rb-die rb-die-%s"><span class="rb-die-face" aria-hidden="true">%s_ON_D12</span>'
+        kind, small, number, label = match.groups()
+        return ('<span class="rb-die rb-die-%s%s"><span class="rb-die-face" aria-hidden="true">%s_ON_D12</span>'
                 '<span class="rb-die-label">%s <span class="rb-die-value">%s</span></span></span>'
-                % (kind, number, label, number))
+                % (kind, ' rb-die-small' if small else '', number, label, number))
     return WEB_DIE.sub(die, body)
 
 

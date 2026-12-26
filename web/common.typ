@@ -71,9 +71,9 @@
 #let d12-face(..args) = []
 #let horizontalrule = line()
 // print draws a die; here it leaves a marker that build_html.py turns into one
-#let die(n, label, comp: false, keep: true) = {
+#let die(n, label, comp: false, keep: true, small: false) = {
   let kind = if not keep { "out" } else if comp { "comp" } else { "plain" }
-  "WEBDIE:" + kind + ":" + n + ":" + label + ";"
+  "WEBDIE:" + kind + (if small { "-small" } else { "" }) + ":" + n + ":" + label + ";"
 }
 
 // ---------------------------------------------------------------- helpers
