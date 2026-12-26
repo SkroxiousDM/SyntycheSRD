@@ -37,7 +37,7 @@
   }
   #place(top + center, dy: 1.6cm, text(font: display-font, size: 9pt, fill: brass, tracking: 0.5em, weight: 700, upper(book-tagline)))
   #place(top + center, dy: 4.2cm, grid(columns: 2, column-gutter: 0.9cm,
-    d12-face(r: 3cm, fill: blood, num: "12"), d12-face(r: 3cm, fill: azure, num: "12")))
+    d12-face(r: 3cm), d12-face(r: 3cm, black-die: false)))
   #place(top + center, dy: 13.6cm, block(width: 92%, {
     set align(center)
     text(font: display-font, size: 46pt, weight: 900, fill: on-dark, tracking: 0.02em, book-title)

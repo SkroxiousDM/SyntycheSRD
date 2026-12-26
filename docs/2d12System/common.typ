@@ -33,7 +33,6 @@
 #let brass    = if print-mode { rgb("#7a7a7a") } else { rgb("#8d99a6") }   // rules and ornaments (pewter)
 #let dust     = if print-mode { rgb("#555555") } else { rgb("#68707a") }   // muted text
 #let moon     = if print-mode { rgb("#ffffff") } else { rgb("#eef1f4") }   // light text on dark pages
-#let azure    = if print-mode { rgb("#6b6b6b") } else { rgb("#5183ad") }   // second cover die
 // Dark-surface pair: the cover, chapter dividers and sidebars are dark with
 // light text on screen. In print they are white with dark text.
 #let dark-bg  = if print-mode { rgb("#ffffff") } else { ink }
@@ -119,11 +118,14 @@
     { diamond(size: 4pt, fill: color); h(3pt); diamond(size: 7pt, fill: color); h(3pt); diamond(size: 4pt, fill: color) },
     line(length: 100%, stroke: 0.5pt + color)))
 
-// a d12 face: a regular pentagon with a number in it
-#let d12-face(r: 2cm, fill: blood, num: "12", stroke: 1.2pt + brass) = box(width: 2*r, height: 2*r, {
-  let pts = range(5).map(i => { let ang = -90deg + i * 72deg; (r + r * calc.cos(ang), r * 1.1 + r * calc.sin(ang)) })
-  place(polygon(fill: fill, stroke: stroke, ..pts))
-  place(center + horizon, dy: 0.12 * r, text(font: display-font, size: r * 0.62, weight: 700, fill: moon, number-type: "lining", num))
+// a large d12 face, set in Polymath (fonts/polymath/): bold is the black die,
+// regular the white one. `r` is the pentagon's radius. The white pentagon behind
+// the glyph keeps both dice readable on the dark pages of the colour layout.
+#let d12-face(r: 2cm, black-die: true, num: "12") = box(width: 2*r, height: 2*r, {
+  let pts = range(5).map(i => { let ang = -90deg + i * 72deg; (r + 0.92 * r * calc.cos(ang), r * 1.1 + 0.92 * r * calc.sin(ang)) })
+  place(polygon(fill: white, ..pts))
+  place(top + center, dy: 0.1 * r, text(font: "Polymath", size: 2.6 * r, weight: if black-die { "bold" } else { "regular" },
+    fill: black, fallback: false, hyphenate: false, top-edge: "bounds", bottom-edge: "bounds", num + "_ON_D12"))
 })
 
 // a rolled die with its label, set in Polymath (fonts/polymath/). Uppercase
@@ -205,7 +207,7 @@
   page(fill: dark-bg, header: none, footer: none, margin: (x: 2.2cm, top: 2.6cm, bottom: 0cm))[
     #set text(fill: on-dark)
     #if print-mode { place(bottom + left, line(length: 100%, stroke: 1.2pt + ink)) } else { place(bottom + left, dx: -2.2cm, rect(width: 21.59cm, height: 0.9cm, fill: blood)) }
-    #place(top + right, dx: 0.9cm, dy: -1.4cm, d12-face(r: 1.3cm, fill: ash, stroke: 0.8pt + brass))
+    #place(top + right, dx: 0.9cm, dy: -1.4cm, d12-face(r: 1.3cm))
     #v(1.4cm)
     #if label-text != none {
       align(center, text(font: display-font, size: 11pt, fill: brass, tracking: 0.35em, weight: 700, upper(label-text)))
