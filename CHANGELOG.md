@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Teaching-first primer, units 7–9 (2026-12-26)
+
+- `docs/design/Rules Audit/simplicity-flow/teaching-first-primer-units-7-9.typ` is a Pass 3 draft covering complications, fictional elements and resources.
+- It is a design draft, not rules text. The core book is unchanged.
+
 ### Changed — Optional Modules moved before the appendices (2026-12-26)
 
 - The Optional Modules chapter now follows Generic Focuses. It was Chapter III and is now Chapter VII.
