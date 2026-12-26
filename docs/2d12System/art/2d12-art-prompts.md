@@ -39,7 +39,7 @@ colour, watercolour, grey tones, soft shading, airbrush, photorealistic, 3D rend
 | 23 | Adversaries: Part 4 | A pack of lean hunters circling a lone traveller in the snow. | `chapter-adversaries-part-4.typ` |
 | 24 | Module D: Downtime | A messenger arriving at a frontier inn, a sealed letter held high. | `chapter-3-module-d-downtime.typ` |
 | 25 | Module F: Inquiry | An investigator's wall of pinned notes and string converging on one name. | `chapter-3-module-f-inquiry-and-revelation.typ` |
-| 26 | Appendix A: Quick reference | A GM screen seen from behind: dice, tokens and a half-filled clock. | `chapter-7-appendix-a-quick-reference.typ` |
+| 26 | Not placed (appendix removed) | A GM screen seen from behind: dice, tokens and a half-filled clock. | — |
 | 27 | Optional Modules: closing fill | A traveller's field kit spread across a map table: a half-filled clock dial, a faction seal, a bundle of letters and a lantern. | `the-2d12-system-v2-core-rulebook.typ` |
 | 28 | Adversaries: closing fill | A hulking adversary silhouetted in a ruined doorway while the party braces below, weapons drawn. | `the-2d12-system-v2-core-rulebook.typ` |
 | 29 | Generic Descriptors: closing fill | A row of six faces, each a different temperament: burly, sly, haunted, serene, suspicious, weathered. | `the-2d12-system-v2-core-rulebook.typ` |
