@@ -20,6 +20,7 @@ All links between pages are relative, so the site's baseurl doesn't matter.
 import argparse
 import datetime
 import html
+import itertools
 import re
 import shutil
 import subprocess
@@ -113,6 +114,46 @@ def curl_apostrophes(text):
     is what the PDF shows. Escaped `\\'` stays straight, as in the PDF.
     """
     return re.sub(r"(?<=[\w\])])'", '’', text)
+
+
+CHAPTER_GROUP = re.compile(r'\bgroup:\s*"([^"]+)"')
+# Old page addresses that now forward to a renamed chapter.
+MOVED = {'adversaries': 'running-syntyche'}
+
+
+def chapter_group(source_text):
+    """Return the contents-page group named in a chapter() call, or None."""
+    call = re.search(r'#chapter\((?:.|\n)*?\)\s*(?:\n|$)', source_text)
+    found = call and CHAPTER_GROUP.search(call.group(0))
+    return found.group(1) if found else None
+
+
+def contents_list(chapters):
+    """Write the contents list, nesting neighbouring chapters that share a group."""
+    parts = ['<ol class="rb-chapters">\n']
+    for group, members in itertools.groupby(chapters, key=lambda chapter: chapter.get('group')):
+        if group:
+            parts.append('<li class="rb-group">\n<p class="rb-group-title">%s</p>\n<ol style="list-style: none; padding: 0">\n' % html.escape(group))
+        for chapter in members:
+            parts.append('<li>\n<p><span class="rb-chapter-label">%s</span> <a href="%s/">%s</a></p>\n' % (
+                chapter['label'], chapter['slug'], html.escape(chapter['title'])))
+            if chapter['sections']:
+                parts.append('<ul>\n' + ''.join('<li><a href="%s/#%s">%s</a></li>\n' % (chapter['slug'], anchor, html.escape(text))
+                                               for anchor, text in chapter['sections']) + '</ul>\n')
+            parts.append('</li>\n')
+        if group:
+            parts.append('</ol>\n</li>\n')
+    parts.append('</ol>\n')
+    return ''.join(parts)
+
+
+def redirect_page(old, new):
+    """A page at the old address that forwards to the new one, keeping the #anchor."""
+    target = '../%s/' % new
+    return (front_matter(title='Page moved', permalink=SITE_PATH + old + '/')
+            + '<p>This page has moved to <a href="%s">its new address</a>.</p>\n' % target
+            + '<script>location.replace("%s" + location.hash);</script>\n' % target
+            + '<noscript><meta http-equiv="refresh" content="0; url=%s"></noscript>\n' % target)
 
 
 CHAPTER_LABEL = re.compile(r'ref-label:\s*"([\w-]+)"')
@@ -290,7 +331,8 @@ def build(out, commit):
             else:
                 label = 'Appendix'
             chapters.append({'source': include, 'title': title, 'label': label, 'slug': slug(title), 'body': body,
-                             'sections': headings(body)})
+                             'sections': headings(body),
+                             'group': chapter_group((work / include).read_text(encoding='utf-8'))})
         closing, closing_lines = '', closing_art(root_text)
         if closing_lines:
             (work / '_web_closing.typ').write_text('#import "common.typ": *\n%s\n' % '\n'.join(closing_lines), encoding='utf-8')
@@ -339,6 +381,12 @@ def build(out, commit):
             (out / chapter['slug']).mkdir()
             (out / chapter['slug'] / 'index.html').write_text(page, encoding='utf-8')
 
+        for old, new in MOVED.items():
+            if new not in slugs:
+                raise SystemExit('Redirect target has no page: ' + new)
+            (out / old).mkdir()
+            (out / old / 'index.html').write_text(redirect_page(old, new), encoding='utf-8')
+
         for src in sorted(art):
             target = out / src
             target.parent.mkdir(parents=True, exist_ok=True)
@@ -358,15 +406,7 @@ def build(out, commit):
         contents += ('<p>© 2026 SkroxiousDM. The text and art are licensed under '
                      '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. '
                      'Other creators’ work is not covered by that licence.</p>\n')
-        contents += '<ol class="rb-chapters">\n'
-        for chapter in chapters:
-            contents += '<li>\n<p><span class="rb-chapter-label">%s</span> <a href="%s/">%s</a></p>\n' % (
-                chapter['label'], chapter['slug'], html.escape(chapter['title']))
-            if chapter['sections']:
-                contents += '<ul>\n' + ''.join('<li><a href="%s/#%s">%s</a></li>\n' % (chapter['slug'], anchor, html.escape(text))
-                                              for anchor, text in chapter['sections']) + '</ul>\n'
-            contents += '</li>\n'
-        contents += '</ol>\n'
+        contents += contents_list(chapters)
         if closing:
             contents += raw(closing.replace('<img src="art/', '<img loading="lazy" src="art/'))
         source_link = REPO_URL if not commit else '%s/tree/%s' % (REPO_URL, commit)
