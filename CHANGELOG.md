@@ -6,9 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
-### Added — Art prompts for the last two Focuses (2026-12-25)
+### Changed — Shorter art prompts file, with the last two Focuses added (2026-12-25)
 
 - Prompts 66 and 67 in `docs/2d12System/art/2d12-art-prompts.md` cover Made a Bargain With Something Old and Is More Than Human. Every art placeholder in the core book now has a prompt.
+- The prompts file now lists all 67 subjects in one table, with the shared style text once at the top. No subject changed.
 - No wording, rule or layout changed.
 
 ### Changed — Art placeholders beside short columns (2026-12-25)
