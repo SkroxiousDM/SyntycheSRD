@@ -112,7 +112,7 @@ Compare the retained faces, without Skill or modifiers.
   [Enhance], [1 per tier], [Give an ally a helpful status.],
   [Restore], [1 per tier], [Reduce a harmful status; lasting injuries have limits.],
   [Discover], [1], [Ask the GM one question; get a true, useful answer.],
-  [Advance], [1 per segment], [Tick a progress clock.],
+  [Tick], [1 per segment], [Fill in a progress clock.],
   [Disrupt], [3], [Cancel or delay an enemy's prepared action, or remove 1 Woe.],
   [Extra Feat], [1], [A second, related goal with the same action.],
 )
