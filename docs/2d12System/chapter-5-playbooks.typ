@@ -3,7 +3,7 @@
 // =====================================================================
 //  CHAPTER — GENERIC PLAYBOOKS
 // =====================================================================
-#chapter("Generic Playbooks", [The six genre-neutral playbooks: Bellator, Furcifer, Savant, Interlocutor, Explorator and Adept. Each has eight special abilities, a capstone and starting equipment for three genres. Setting books can reskin these six or add new ones.], epigraph: [The noun of the character sentence.], ref-label: "chapter-playbooks")
+#chapter("Generic Playbooks", [The six genre-neutral playbooks: Bellator, Furcifer, Savant, Interlocutor, Explorator and Adept. Each has eight special abilities, a capstone and starting equipment for three genres. Setting books can reskin these six or add new ones.], epigraph: [The noun of the character sentence.], ref-label: "chapter-playbooks", group: "Character Options")
 #columns(2, gutter: 2mm)[
 #colbreak(weak: true)
 == 1. Playbook Rules <pb-playbook-rules>
