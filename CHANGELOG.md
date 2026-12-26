@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Teaching-first pilot spread (2026-12-26)
+
+- `docs/design/Rules Audit/simplicity-flow/teaching-first-pilot-spreads.typ` is a one-spread Pass 2 prototype for reading the dice and outcome, and turning success into results.
+- It is a design prototype, not rules text. The core book is unchanged.
+
 ### Changed — Volley order in scripted conflicts (2026-12-26)
 
 - The order of resolution drops its separate post-roll choices step. Invoke resolves with dice manipulation, and extra Power is bought after Woe buyoff.
