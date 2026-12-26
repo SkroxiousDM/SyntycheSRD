@@ -6,6 +6,19 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Running Syntyche and contents groupings (2026-12-26)
+
+- The Adversaries chapter is now titled Running Syntyche. References to the chapter use the new name; "adversaries" still means the creatures and opposition. Section numbers and rules are unchanged.
+- The book and web contents group Generic Descriptors, Playbooks and Focuses under Character Options, and the appendices under References. Chapter I's chapter table does the same.
+- The web address `/rules/core/adversaries/` now forwards to `/rules/core/running-syntyche/`.
+- The README, CONTRIBUTING and the encounter playtest template use the new name.
+
+### Added — Dice pictures in primer Unit 4 (2026-12-26)
+
+- Unit 4 shows its example rolls as pentagon dice: a black Complication die, white action and bonus dice, and a grey discarded die. The web edition gives their labels and numbers as text.
+- The dice use the Polymath font by Jesse Ross, added in `fonts/polymath/` under the SIL Open Font License 1.1. The credits page names it.
+- The print build workflow loads the font.
+
 ### Changed — Chapter I teaches play first (2026-12-26)
 
 - `docs/2d12System/chapter-1-primer.typ` adds Learn to Play, a teaching-first primer in Units 1–11, inside Chapter I. The reading routes take the place of unit 12.
