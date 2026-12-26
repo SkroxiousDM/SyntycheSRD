@@ -28,7 +28,5 @@
 
 #include "chapter-2.12-advancement.typ"
 
-#include "chapter-2.13-example-of-play.typ"
-
-#include "chapter-2.14-design-notes.typ"
+#include "chapter-2.13-design-notes.typ"
 

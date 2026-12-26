@@ -85,7 +85,7 @@ Without Module E, between sessions (or each in-world week), the GM takes a #stro
 + Resolve it with the core outcomes (Core Rules @core-outcomes), using the Complication die. Each #strong[asset tag] that materially supports the project supplies #strong[+1 Power], maximum +2, and adds nothing to the roll. A Success with Complication or Failure with Complication gives a concrete setback appropriate to the action, resolved narratively; Woe buyoff, mitigation and Resistance don't apply off-screen.
 + Power ticks the faction's #strong[project clock] (sized by the change it makes, below).
 + When a clock fills, the faction #strong[creates, removes, or changes the appropriate Site or Region Truth] (e.g. #emph[The Guild controls the river] replaces #emph[The river is free];). Campaign Truths still require a major arc, not an ordinary completed clock.
-+ PCs who hear about it can respond; PC actions can tick faction clocks forward or back using Advance.
++ PCs who hear about it can respond; PC actions can move faction clocks forward or back using Tick.
 
 A faction project changes a Site Truth with a 12-segment clock and a Region Truth with a 16-segment clock. A Campaign Truth changes only through a major arc (C.6). As a guide, a +2 faction fills a Site Truth clock in about 12 World Turns with no relevant asset tag, 8 with one and 6 with two.
 
@@ -96,7 +96,7 @@ A faction project changes a Site Truth with a 12-segment clock and a Region Trut
 
 Create costs 2 Power for a scene Truth or 2 per Situational Condition rating (Core Rules @core-effects); 2 Weal buys a scene Truth, never a rating (Core Rules @core-weal-woe). A Scene Truth can't stand in for a Site or Region change.
 
-#strong[In a conflict,] Discover, Advance and other off-menu Effects need a permitted action or explicit exception (Core Rules @core-actions-effects). Winning achieves the conflict's stated intent, not every related project clock. A Truth can set up a scenery feature, but using it takes a scenery Maneuver (Core Rules @core-scenery-maneuvers). Preparation counts toward Superiority only under Core Rules @core-superiority.
+#strong[In a conflict,] Discover, Tick and other off-menu Effects need a permitted action or explicit exception (Core Rules @core-actions-effects). Winning achieves the conflict's stated intent, not every related project clock. A Truth can set up a scenery feature, but using it takes a scenery Maneuver (Core Rules @core-scenery-maneuvers). Preparation counts toward Superiority only under Core Rules @core-superiority.
 
 #include "chapter-3-module-c.7-entanglements.typ"
 ]

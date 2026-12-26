@@ -31,7 +31,7 @@
 === 1.2 Ability Notation <pb-ability-notation>
 - #strong[★ Major] --- costs #strong[1 extra Refresh] whenever you take it, so a ★ creation extra or veteran ability costs #strong[2 Refresh] in total.
 - #strong[◆ Capstone] --- the playbook's final ability (Core Rules @core-spending-xp).
-- #strong[Veteran abilities:] abilities from another playbook, available after 6 Advances (Core Rules @core-spending-xp).
+- #strong[Veteran abilities:] abilities from another playbook, available from your 6th Advance (Core Rules @core-spending-xp).
 
 #strong[Reading an ability.] Every ability uses four fields:
 - #strong[Trigger:] when it applies, including any declaration timing. A passive ability names the circumstance it applies in; it needs no activation.

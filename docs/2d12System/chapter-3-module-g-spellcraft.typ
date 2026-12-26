@@ -54,7 +54,7 @@ Name a spell #strong[Element-Art Conduit]: a #emph[Fire-Warding Circle], a #emph
   [*Conjuring*], [Create; Attack], [Call the Element into being; hurl what you called],
   [*Banishing*], [Weaken; Restore; Disrupt], [Drive it out, dispel it, break its hold],
   [*Divining*], [Discover], [Read, find, foresee, question],
-  [*Dominating*], [Create; Weaken; Advance], [Command, move, shape or silence what's there],
+  [*Dominating*], [Create; Weaken; Tick], [Command, move, shape or silence what's there],
   [*Infusing*], [Enhance; Attack], [Pour its qualities into someone: strength or curse],
   [*Warding*], [Enhance; Create; Weaken], [Shield against it, bar it, hold it back],
 ))

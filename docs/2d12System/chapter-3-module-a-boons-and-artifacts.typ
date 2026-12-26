@@ -18,7 +18,7 @@ Boons are frequent, disposable power-ups that encourage players to use them rath
     [3], [Flashbang / thunderstone], [3], [Attack (#emph[dazed]), Weaken],
     [4], [Truth serum / mind-read charm], [2], [Discover ×2],
     [5], [Adrenal shot], [3], [Enhance (#emph[surging]), restore 3 Sōma],
-    [6], [Lockbreaker], [3], [Advance (any lock or security clock)],
+    [6], [Lockbreaker], [3], [Tick (any lock or security clock)],
     [7], [Ward token], [3], [Negate one incoming status of tier 3 or less],
     [8], [Phase key], [4], [Create Truth (#emph[Passage Through the Wall]) for one scene, Create (#emph[Unseen Entry])],
     [9], [Courage draught], [2], [Restore (#emph[fear]), restore 2 Pneuma],

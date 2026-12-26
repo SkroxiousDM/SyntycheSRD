@@ -18,8 +18,8 @@
     [#strong[Tags];], [2 fixed double-sided tags (each can supply Power or be compelled for Tychē Points)],
     [#strong[PC link];], [A prompt that connects you to another player character],
     [#strong[Tier 1 ability];], [Fixed; gained at creation for free],
-    [#strong[Tier 2 ability];], [#strong[Choose 1 of 2];; after 3 Advances, costs an Advance],
-    [#strong[Tier 3 ability];], [#strong[Choose 1 of 2];; after 6 Advances, costs an Advance],
+    [#strong[Tier 2 ability];], [#strong[Choose 1 of 2];; from your 3rd Advance; costs an Advance],
+    [#strong[Tier 3 ability];], [#strong[Choose 1 of 2];; from your 6th Advance; costs an Advance],
   )]
   , kind: table
   )

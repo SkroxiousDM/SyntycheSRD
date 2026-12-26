@@ -93,7 +93,7 @@ The six options support a disciplined practitioner, experimental tinkerer, devot
     [5], [#strong[Ritual];], [#ability(
       trigger: [You have time, materials and a safe place for a working.],
       cost: [The time, materials and safe place, plus the normal working cost #strong[once] for the whole ritual.],
-      benefit: [Run the working as a #strong[progress clock] instead of a single roll (4 segments for Dramatic or lower, 8 for Spectacular, 12 for World-shaking). A ritual doesn't create a Site or Region Truth by itself. For a lasting change, spend ritual Power on Advance to tick that Truth's clock (12 segments for a Site, 16 for a Region; Module C.6).],
+      benefit: [Run the working as a #strong[progress clock] instead of a single roll (4 segments for Dramatic or lower, 8 for Spectacular, 12 for World-shaking). A ritual doesn't create a Site or Region Truth by itself. For a lasting change, spend ritual Power on Tick to fill that Truth's clock (12 segments for a Site, 16 for a Region; Module C.6).],
       limit: [Only with time, materials and a safe place. Every ritual roll risks Backlash (@pb-adept-core-feature).],
     )],
     [6], [#strong[Bound Servant];], [#ability(

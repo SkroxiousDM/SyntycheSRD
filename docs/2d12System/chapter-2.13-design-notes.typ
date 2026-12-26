@@ -1,6 +1,6 @@
 #import "common.typ": *
 
-== 14. Design Notes --- What Was Kept, Changed, Cut <core-design-notes>
+== 13. Design Notes --- What Was Kept, Changed, Cut <core-design-notes>
 #figure(
   [#table(
     columns: (14%, 37%, 28%, 21%),
@@ -18,7 +18,7 @@
   , kind: table
   )
   
-=== 14.1 Known Risks <core-known-risks>
+=== 13.1 Known Risks <core-known-risks>
 - #strong[Currency load:] pools + Tychē + Weal + Woe is the upper limit for medium crunch. Keep spend menus short on the sheet.
 - #strong[Modifier range:] max is skill +4, helpful status up to +6, helpful Situational Condition up to +6, Tychē invoke +2. The two slots together range from −12 to +12 and are the largest swing. Playtest a ±3 cap on either slot, and whether 2 Power per rating prices broad Situational Conditions fairly.
 - #strong[Effort for Power] may make high-Edge characters very efficient. Watch Edge-3 pools where Effort is free; as a variant, consider a minimum cost of 1 (2.4 uses 0).
@@ -36,5 +36,6 @@
 - #strong[Prepared in Advance] (@core-prepared-advance): watch Tychē use and overlap with the Furcifer's ★ #emph[Flashback].
 - #strong[Playtest flags in the text:] @core-roll status and Condition range; @core-personal-statuses stacking; @core-situational-conditions Condition accumulation; @core-resistance-harm-recovery negative Edge; @core-woe dangerous-circumstance Woe cap; @core-scenery-maneuvers Floor Collapse and Make a Hazard prices; @core-tier-6-scars one Scar per scene; @core-superiority PC/opposition symmetry and Superiority eligibility; @core-scripting-volleys Feint versus Maneuver; @core-compromise four-step compromise; @core-area-effects area effects. These notes don't settle them.
 
+#pagebreak(weak: true)
 // ART: A cluttered workbench: dice, scraps of paper and a half-built clockwork.
 #art-fill(min: 6cm, file: "48-core_rules-design_notes.jpg")[A cluttered workbench: dice, scraps of paper and a half-built clockwork.]

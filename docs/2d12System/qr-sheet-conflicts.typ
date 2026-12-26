@@ -89,7 +89,7 @@ Buy Impede, Gain Position and Disarm at most once each per Maneuver. Impede and 
   [Enhance], [Defend or Maneuver], [Normal tier price.],
   [Restore], [Defend], [Normal tier price.],
   [Discover], [Any successful action], [1 per question.],
-  [Advance], [Attack or Maneuver], [1 per segment of a separate clock.],
+  [Tick], [Attack or Maneuver], [1 per segment of a separate clock.],
   [Disrupt], [Maneuver], [3; once per Maneuver. Can't stop a scripted action.],
   [Extra Feat], [Any successful action], [1; once per action.],
   [Weaken], [Explicit ability only], [As the ability states.],

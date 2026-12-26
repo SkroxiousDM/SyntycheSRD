@@ -35,12 +35,12 @@ All three Belief categories use the same compel procedure. Acting in line with a
 Acting against a Belief is not refusing a compel and carries no automatic penalty (@core-reviewing-beliefs-instincts). An Other Belief never grants control over another PC.
 
 === 4.1 Refresh <core-refresh>
-- #strong[Base Refresh is 3.] At the start of each session, your Tychē Points reset to your Refresh (if you have more, keep them, up to the cap).
+- #strong[Refresh starts at 3 and is never higher.] At the start of each session, your Tychē Points reset to your Refresh (if you have more, keep them, up to the cap).
 - #strong[Tychē ceiling.] You can hold at most #strong[Refresh + 3] Tychē Points. Any you would gain above the cap are lost.
 - #strong[Spending Refresh.] Creation extras and ★ abilities cost Refresh (@core-starting-resources).
 - An #strong[attuned artifact] (Module A) costs 1 Refresh while attuned, not merely while carried.
 - #strong[Minimum Refresh is 1.] Purchases can't take Refresh below 1. Your current Tychē Points can still drop to 0.
-- The advancement option "+1 Refresh" (@core-advancement) lets you buy Refresh back, up to the Refresh cap (@core-spending-xp).
+- #strong[Buying Refresh back.] An Advance can buy back 1 Refresh you spent on an ability (@core-spending-xp).
 
 Refresh happens only at the start of a session, not at a new scene, exchange, Inquiry phase or downtime stay. It restores Tychē Points only; pools, injuries, injury trades and Disposition use their own procedures.
 

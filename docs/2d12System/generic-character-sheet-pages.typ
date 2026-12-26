@@ -275,7 +275,7 @@
       text(size: 6.8pt)[
         *Spend 1:* Invoke (reroll all, or +2 after rolling) · Declare a minor fact · Resist harder (cost 0). \
         *Earn:* accept a meaningful compel on any tag, Belief or Instinct, or compel yourself (+1; refuse = pay 1) · MVP vote (+1 next session). A reroll never refunds a paid cost. \
-        #text(fill: dust)[Refresh base 3, minimum 1. Hold at most Refresh + 3.]
+        #text(fill: dust)[Refresh maximum 3, minimum 1. Hold at most Refresh + 3.]
       ])
   })
 
@@ -333,7 +333,7 @@
         align(center, box(width: 22pt, wbox(h: 12pt)))))
     }
     v(3pt)
-    note[*At creation:* 1 free ability (plus your Tier 1 Focus ability); up to 2 more for 1 Refresh each. *★ Major* costs 1 Refresh whenever taken. *Veteran* (6 Advances): another playbook's ability, +1 Refresh. *◆ Capstone:* 12 Advances and 4+ abilities from this playbook; no Refresh; one per character.]
+    note[*At creation:* 1 free ability (plus your Tier 1 Focus ability); up to 2 more for 1 Refresh each. *★ Major* costs 1 Refresh whenever taken. *Veteran* (6th Advance on): another playbook's ability, +1 Refresh. *◆ Capstone:* 12th Advance on, with 4+ abilities from this playbook; no Refresh; one per character.]
     v(2pt)
     wline(label: [XP trigger])
 
@@ -354,8 +354,8 @@
       text(weight: 700, size: 7.5pt)[Advances],
       box(width: 24pt, height: 15pt, stroke: 0.8pt + ink, fill: field-bg, ff("text", h: 15pt)))
     v(3pt)
-    note[*End of session, +1 per yes:* hit your playbook trigger (2 with lethal stakes or a listed Danger) · accomplished your Goal (+2) · a Belief drove a meaningful decision (max 1) · your Instinct caused trouble or saved the day · you faced a compelled tag or Scar. \
-    *Advance:* +1 skill (pyramid) · +3 to a pool or +1 Edge (max 3) · new ability · new tag, or rewrite a tag · new Specialisation · +1 Refresh (max 3 + 1 per 3 Advances) · next Focus tier (3 Advances per tier) · +1 Effort Level (Level 2 at 3 Advances, Level 3 at 9) · Quick Recovery (once).]
+    note[*End of session, +1 per yes:* hit your playbook trigger (2 with lethal stakes or a listed Danger) · accomplished your Goal (2 with lethal stakes or a listed Danger) · a Belief drove a meaningful decision (max 1) · your Instinct caused trouble or saved the day · you faced a compelled tag or Scar. \
+    *Advance (6 XP; you can save XP):* +1 to a skill or a new skill at +1 (pyramid) · +3 to a pool or +1 Edge (max 3) · new ability · new tag, or rewrite a tag · new Specialisation · buy back 1 Refresh (max 3) · Focus Tier 2 (3rd Advance on) or Tier 3 (6th on) · Effort Level 2 (3rd on) or Level 3 (9th on) · Quick Recovery (once).]
 
     sec([Knowledge & Contacts], sub: [Core Rules §3.3, §3.6])
     lbl[Knowledge Skills · unrated · permission, not a bonus]
