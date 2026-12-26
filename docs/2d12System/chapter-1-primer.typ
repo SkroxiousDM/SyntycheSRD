@@ -105,10 +105,10 @@ Full rule: Core Rules @core-roll, @core-difficulty-ladder and @core-effects.
 
 Roll two d12s. One is your *Complication die*; make it a different colour. Always keep *the Complication die*, whatever it shows, and *the highest other die*. Discard the rest. Add the two kept dice, your skill and any modifiers. Meet or beat the Difficulty to succeed.
 
-#figure(table(columns: (24%, 46%, 30%),
+#figure(table(columns: (17%, 61%, 22%), align: horizon,
   table.header([Roll], [Dice], [Total]),
-  [Two dice], [Complication *4*, other *12*], [4 + 12 + 2 = *18*],
-  [With a bonus die], [Complication *4*, action 5 (discarded), bonus *11*], [4 + 11 + 2 = *17*],
+  [Two dice], [#die("4", "Complication", comp: true)#die("12", "Action")], [4 + 12 + 2 = *18*],
+  [With a bonus die], [#die("4", "Complication", comp: true)#die("5", "Discarded", keep: false)#die("11", "Bonus")], [4 + 11 + 2 = *17*],
 ))
 
 You can add at most two bonus dice. You can't keep a lower die to make the kept pair match.
