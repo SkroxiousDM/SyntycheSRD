@@ -6,6 +6,12 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Removed — Quick Reference appendix (2026-12-26)
+
+- The Quick Reference appendix is gone. The one-page Core Resolution and Scripted Conflicts sheets remain in Printable Game Aids. Glossary is now Appendix A and Printable Game Aids Appendix B.
+- The web address `/rules/core/quick-reference/` forwards to the Core Rules page.
+- The torch-ring battlefield art now shows after the conflict rules.
+
 ### Changed — Print layout review (2026-12-26)
 
 - Chapter I no longer has the chapter table or the playbook name table, and About This Book follows the primer without a page break. The chapter ends on page 6 and the print edition is 204 pages.
