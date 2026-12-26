@@ -154,7 +154,7 @@ Choose Disposition or status repair, not both. Neither repairs the other layer, 
 // Starts a new column, because the text above fills this one. Remove the break if the text grows.
 #colbreak(weak: true)
 // ART: A towering stone guardian fitting its own broken arm back into place.
-#art-fill(min: 6cm)[A towering stone guardian fitting its own broken arm back into place.]
+#art-fill(min: 6cm, file: "54-adversaries-guardian_self_repair.jpg")[A towering stone guardian fitting its own broken arm back into place.]
 ]
 
 #include "chapter-adversaries-part-3.typ"
