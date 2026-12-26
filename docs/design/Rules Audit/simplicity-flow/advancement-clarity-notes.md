@@ -8,6 +8,7 @@ Date: 2026-12-26. Status: approved 2026-12-26.
 |---|---|
 | New skills | An Advance gives +1 to a skill, or a new skill at +1, following the pyramid. |
 | Goal XP | 1 XP, or 2 in a scene with lethal stakes or a listed Danger. |
+| Compel XP | A compelled tag, Scar, Belief or Instinct counts, for at most 1 XP per session. A compelled Belief or Instinct can also earn XP from its own question. |
 | Refresh | Maximum 3, minimum 1. An Advance buys back 1 Refresh spent on a ★ ability, a veteran ability or an extra ability bought at creation. |
 | Attuned artifacts | Their Refresh can't be bought back; it returns when the attunement ends. |
 | Unlocks | The 3rd, 6th, 9th or 12th Advance can itself buy the option it opens. |
@@ -18,8 +19,7 @@ Date: 2026-12-26. Status: approved 2026-12-26.
 
 ## Open flags
 
-1. **Compelled Beliefs.** The XP question covers a compelled tag or Scar, not a compelled Belief or Instinct.
-2. **Setting books.** Testament of Dust still uses *Advance* for the clock Effect. It is in the private settings repository and needs its own pass.
+1. **Setting books.** Testament of Dust still uses *Advance* for the clock Effect. It is in the private settings repository and needs its own pass.
 
 ## Lost with §13
 
