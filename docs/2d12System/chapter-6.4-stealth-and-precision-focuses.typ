@@ -117,7 +117,7 @@ Compel: You give ground or separate from allies to avoid a close confrontation.]
     )],
     [3b], [#strong[★ Sniper's Patience];], [#ability(
       trigger: [You spend a scene setting up a shot (4-segment clock).],
-      cost: [The setup scene. Fill the clock with preparation rolls (Notice, Stealth, Shoot) at 1 Power per segment (Advance). On a failed preparation roll, the GM's move can advance a danger: the target moves, a guard notices.],
+      cost: [The setup scene. Fill the clock with preparation rolls (Notice, Stealth, Shoot) at 1 Power per segment (Tick). On a failed preparation roll, the GM's move can advance a danger: the target moves, a guard notices.],
       benefit: [Once the clock is full, your shot gets #strong[+2 bonus dice] for free and #strong[+2 Power] on a success.],
       limit: [That shot only.],
     )],
