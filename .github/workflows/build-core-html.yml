@@ -1,11 +1,9 @@
 name: Build core rulebook web edition
-# Converts the Typst core rulebook to HTML (Pandoc) and opens or updates a
-# pull request in SkroxiousDM/SkroxiousDM that replaces rules/core/.
+# Converts the Typst core rulebook to HTML (Pandoc), wraps it in the Jekyll
+# site in web/site/ and publishes it at https://syntyche.skroxiousdm.com/.
 #
-# Needs the repository secret SITE_PUSH_TOKEN: a fine-grained personal access
-# token limited to SkroxiousDM/SkroxiousDM with Contents and Pull requests
-# set to Read and write. Without it the HTML is still built and uploaded as
-# an artifact, but no pull request is opened.
+# Needs Settings > Pages > Source set to GitHub Actions, and the custom domain
+# set there. See web/README.md.
 on:
   push:
     branches: [main]
@@ -18,13 +16,10 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: core-html-site-pr
+  group: core-html-pages
   cancel-in-progress: false
 env:
   PANDOC_VERSION: '3.7.0.2'
-  SITE_REPO: SkroxiousDM/SkroxiousDM
-  SITE_DIR: rules/core
-  SITE_BRANCH: rulebook-html/update
 jobs:
   build:
     runs-on: ubuntu-24.04
@@ -55,56 +50,20 @@ jobs:
             build-core-html.log
           if-no-files-found: warn
           retention-days: 7
-      - name: Check for the site token
-        id: token
-        env:
-          SITE_PUSH_TOKEN: ${{ secrets.SITE_PUSH_TOKEN }}
-        run: |
-          if [ -n "$SITE_PUSH_TOKEN" ]; then
-            echo 'present=true' >> "$GITHUB_OUTPUT"
-          else
-            echo 'present=false' >> "$GITHUB_OUTPUT"
-            echo '::warning::SITE_PUSH_TOKEN is not set, so no site pull request was opened. The HTML is in the workflow artifact.'
-          fi
-      - name: Check out the site
-        if: steps.token.outputs.present == 'true'
-        uses: actions/checkout@v4
-        with:
-          repository: ${{ env.SITE_REPO }}
-          ref: main
-          token: ${{ secrets.SITE_PUSH_TOKEN }}
-          path: site
-      - name: Open or update the site pull request
-        id: pr
-        if: steps.token.outputs.present == 'true'
-        env:
-          GH_TOKEN: ${{ secrets.SITE_PUSH_TOKEN }}
+      - name: Assemble the site
         run: |
           set -euo pipefail
-          short="${GITHUB_SHA::7}"
-          mkdir -p "site/$SITE_DIR"
-          rsync -a --delete build/core-html/ "site/$SITE_DIR/"
-          cd site
-          git add -A -- "$SITE_DIR"
-          if git diff --cached --quiet; then
-            echo 'The web edition on the site main branch is already current.'
-            echo 'result=unchanged' >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          # GitHub signs these commits, which the site's main branch requires.
-          python3 "$GITHUB_WORKSPACE/web/push_signed.py" --repo "$SITE_REPO" --branch "$SITE_BRANCH" \
-            --message "rules: update core rulebook web edition from SyntycheSRD@${short}"
-          body="Regenerated \`$SITE_DIR/\` from [SyntycheSRD@${short}](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/commit/${GITHUB_SHA}) by the [web edition workflow run](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}).
-
-          The site's own build check runs on this pull request. Merge it to publish the update to the Rules page."
-          existing="$(gh pr list --repo "$SITE_REPO" --head "$SITE_BRANCH" --state open --json number --jq '.[0].number // empty')"
-          if [ -n "$existing" ]; then
-            gh pr edit "$existing" --repo "$SITE_REPO" --title "Update core rulebook web edition (${short})" --body "$body"
-            echo "result=updated #$existing" >> "$GITHUB_OUTPUT"
-          else
-            gh pr create --repo "$SITE_REPO" --base main --head "$SITE_BRANCH" --title "Update core rulebook web edition (${short})" --body "$body"
-            echo 'result=opened' >> "$GITHUB_OUTPUT"
-          fi
+          cp -r web/site build/site
+          cp -r build/core-html/. build/site/
+      - name: Build the site with Jekyll
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: build/site
+          destination: build/_site
+      - name: Upload the Pages site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: build/_site
       - name: Write build summary
         if: always()
         run: |
@@ -114,5 +73,18 @@ jobs:
             echo '```'
             cat build-core-html.log 2>/dev/null || echo 'Build did not finish.'
             echo '```'
-            echo "Site pull request: ${{ steps.pr.outputs.result || 'not attempted' }}"
           } >> "$GITHUB_STEP_SUMMARY"
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
