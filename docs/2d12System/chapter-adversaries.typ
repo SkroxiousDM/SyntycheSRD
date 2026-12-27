@@ -87,6 +87,19 @@ Use +4 as a starting-PC benchmark: a top skill, since tags supply Power rather t
 ))
 Each Woe die you add moves the odds back toward the adversary. These are roll benchmarks, not encounter-win predictions; versus totals, the Complication die, critical outcomes and ability-created matches follow Core Rules @core-outcomes and @core-scripting-volleys. The listed benchmarks aren't current encounter-balance validation.
 
+==== Paramount limits <adv-paramount-limits>
+A Paramount adversary can be beaten, but not every victory is open from the start. These limits apply in every conflict type, to anyone who opposes it.
+
+// PLAYTEST: Paramount outcome limits.
+- #strong[A win can drive it off, but can't kill or capture it.] Permanently destroying a construct or spirit counts as killing it.
+- #strong[A win can gain concessions from it, but can't make it give up what its card says it Wants.]
+
+#strong[Getting past a limit.] The PCs must know one of its weaknesses and have a real means to use it. Knowing that the Drowned King fears his true name isn't enough; they also need the name.
+
+#strong[Set the goal at setup.] The PCs can't raise their goal during the conflict. If they set out to drive it off, killing or capturing it takes a new conflict. If they set out to kill or capture it, learning the weakness during the fight counts.
+
+Tell the players about a limit before they commit to a goal it blocks.
+
 === Step 3 — Role
 The Role names the Best action and gives one trait. Assign Fair to two other actions and Weak to the last. A Beast or simple machine has no Feint: it gets Best, Fair, Fair.
 
@@ -106,7 +119,7 @@ With two relevant power tags, Heavy Hitter or Savage Bite brings the total to +3
 Write as many power tags as the adversary needs and the card can hold. Rank sets the number of weakness tags.
 - #strong[Power tags] say what the adversary is good at and why: faster than you can see, old-world steel, a hundred donors. They add nothing to the roll. A relevant power tag adds +1 Tag Power to an action (@adv-principles) and +1 to starting Disposition (@adv-setup).
 - #strong[Weakness tags] are levers PCs can find with Discover: proud beyond reason, fears fire, fixed in place.
-- #strong[Suppressing a power tag] (Weaken 1, Called Shot, or Disarm 3 when the tag is a weapon, shield or other asset it can disable): until the scene ends, the tag adds no Tag Power. If it added to starting Disposition, the side also loses 1 current Disposition. Starting Disposition, the recovery cap and the compromise reference don't change. If the tag powers a Special, the Special is off until the scene ends.
+- #strong[Suppressing a power tag.] Weaken 1 or Called Shot suppresses it until the scene ends. Disarm 3 suppresses it for the rest of the conflict, when the tag is a weapon, shield or other asset it can disable; it never works on worn armour. While suppressed, the tag adds no Tag Power. If it added to starting Disposition, the side also loses 1 current Disposition. Starting Disposition, the recovery cap and the compromise reference don't change. If the tag powers a Special, the Special is off while the tag is suppressed.
 - #strong[A Discovered weakness] supplies #strong[+1 Power] to a PC action whose approach exploits it, #strong[outside] the +2 Tag Power cap. It applies on the same outcomes as Tag Power (Core Rules @core-outcomes): any success, never a Failure or a lost versus roll. Each exploited weakness adds +1. It adds nothing to the roll, and it holds while the PCs know it and the fiction hasn't changed.
 - #strong[Compelling a weakness] costs 1 Weal or 1 Tychē. The adversary acts on it and the GM gains 1 Woe.
 
