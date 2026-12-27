@@ -1,5 +1,5 @@
 #import "common.typ": *
-#chapter("Running Syntyche", [Build opposition on an index card, budget the fight, script it, and run it through the conflict system. Terse reference for the GM.], epigraph: [Every adversary has one thing it is clearly best at. Show the table the Tell.])
+#chapter("Running Syntyche", [Build opposition on an index card, gauge the fight, script it, and run it through the conflict system. Terse reference for the GM.], epigraph: [Every adversary has one thing it is clearly best at. Show the table the Tell.])
 
 #import "adversaries-common.typ": statblock
 
@@ -198,7 +198,7 @@ This is pricing guidance, not an unrestricted spend menu. Write a Special's trig
 
 == 5. Encounter Difficulty <adv-encounter-budget>
 #columns(2, gutter: 6mm)[
-// PLAYTEST: bands and expected start; not yet simulated.
+// PLAYTEST: bands and expected start; simplified simulation only.
 Compare the adversary side's starting Disposition for this conflict (@adv-setup) with the party's expected start. Do this before Superiority. (Playtest Value)
 
 #strong[The party's expected start.] Add 13 + the leader's Disposition skill + the highest Edge in that skill's pool. Divide by 3 and round down. Then add the expected backers and any flat modifiers. With a leader at skill +4 and Edge 2, and everyone else backing:
