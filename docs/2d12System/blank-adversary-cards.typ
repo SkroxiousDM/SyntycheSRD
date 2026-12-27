@@ -43,7 +43,7 @@
     grid(columns: (1fr, auto, 1fr), align: (left, center, right),
       upper[Syntyche],
       text(font: symbol-font, size: 0.85em, fill: brass)[◆],
-      upper[Blank Adversary Cards · 2026-12-11])
+      upper[Blank Adversary Cards · 2026-12-27])
   },
   footer-descent: 30%)
 
@@ -58,7 +58,7 @@
 #grid(columns: (auto, 1fr, auto), align: (left + bottom, left + bottom, right + bottom), column-gutter: 8pt,
   text(font: display-font, size: 17pt, fill: ink, weight: 900, tracking: 0.02em)[Adversary Cards],
   pad(bottom: 2.5pt, text(font: display-font, size: 7.5pt, fill: blood, weight: 700, tracking: 0.25em)[SYNTYCHE]),
-  pad(bottom: 2.5pt, text(size: 7pt, style: "italic", fill: dust)[Fields follow Running Syntyche §2, The Card. Threat equals Grit.]))
+  pad(bottom: 2.5pt, text(size: 7pt, style: "italic", fill: dust)[Fields follow Running Syntyche §2, The Card.]))
 #v(1pt)
 #block(width: 100%, spacing: 0pt,
   grid(columns: (1fr, auto, 1fr), align: horizon, column-gutter: 6pt,
