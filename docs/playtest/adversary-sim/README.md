@@ -59,7 +59,7 @@ Player win rate, Direct style, lowest to highest across party sizes and line-ups
 
 | Foes' start vs expected | Target | 1 tag per foe action | 2 tags |
 |---|---|---|---|
-| 3 lower (Easy) | 90% or more | 95–99% | 91–97% |
+| 3 lower (Easy) | 90% or more | 97–99% | 92–97% |
 | Even (Standard) | 65–85% | 86–97% | 77–91% |
 | 2 higher (Standard) | 65–85% | 73–85% | 55–76% |
 | 4 higher (Hard) | 35–60% | 50–73% | 37–62% |
