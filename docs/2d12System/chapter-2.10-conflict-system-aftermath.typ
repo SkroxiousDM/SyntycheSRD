@@ -114,6 +114,8 @@ The winner achieves its intent within the established stakes, subject to comprom
 
 Defeat doesn't automatically inflict injury. Where a creature or setting requires a finishing procedure (such as a setting book's killing strike), victory earns the chance to attempt it: finish the deciding volley, resolve the procedure as its entry describes, then settle compromise.
 
+A Paramount adversary limits what a victory over it can do (Running Syntyche @adv-building-adversary, Paramount limits).
+
 ==== Mutual Defeat
 If both sides are defeated in the same volley, or both start at 0 after Superiority, neither wins outright.
 
