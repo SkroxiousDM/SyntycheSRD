@@ -36,10 +36,8 @@
   let head(t) = text(font: pal.display-font, size: 8pt, fill: pal.moon, weight: 700, tracking: 0.08em, t)
   // name band
   block(width: 100%, spacing: 0pt, fill: pal.ink, inset: (x: 6pt, y: 4pt),
-    grid(columns: (auto, 1fr, auto, 34pt), column-gutter: 5pt,
-      align: (left + bottom, left + bottom, right + bottom, center + horizon),
-      head[NAME], line(length: 100%, stroke: 0.5pt + pal.moon.darken(15%)), head[THREAT],
-      box(width: 34pt, height: 16pt, fill: pal.field-bg, stroke: 0.6pt + pal.brass, radius: 1pt)))
+    grid(columns: (auto, 1fr), column-gutter: 5pt, align: left + bottom, rows: 16pt,
+      head[NAME], line(length: 100%, stroke: 0.5pt + pal.moon.darken(15%))))
   pad(x: 6pt, top: 4pt, bottom: 5pt, {
     // Kind · Rank · Role
     grid(columns: (1fr, 1fr, 1fr), column-gutter: 6pt,
@@ -47,15 +45,17 @@
         pad(bottom: 1pt, text(size: 6.8pt, style: "italic", fill: pal.dust, l)),
         line(length: 100%, stroke: 0.5pt + pal.ash))))
     v(5pt)
-    grid(columns: (1fr,) * 4, column-gutter: 4pt,
-      ..([Grit], [Guard], [Shrugs / Bodies], [Armour]).map(l => _wbox(pal, l)))
+    grid(columns: (0.65fr, 1.3fr, 1.35fr, 1.85fr, 0.95fr), column-gutter: 4pt,
+      ..([Grit], [Cornered], [Desperate], [Shrugs / Bodies], [Armour]).map(l => _wbox(pal, l)))
     v(4pt)
     grid(columns: (1fr,) * 5, column-gutter: 4pt,
       ..([Attack], [Defend], [Feint], [Maneuver], [Other]).map(l => _wbox(pal, l)))
     v(3pt)
     _ornament-rule(pal)
+    // Strong in gets the wider half: Great and Paramount cards may list two.
+    grid(columns: (1.5fr, 1fr), column-gutter: 6pt, _wline(pal, [Strong in]), _wline(pal, [Poor in]))
     for l in ([Harm], [Power], [Weakness], [Kind traits], [Role trait],
-              [Specials], none, none, [Tell], [Wants], none) { _wline(pal, l) }
+              [Specials], none, [Tell], [Wants], none) { _wline(pal, l) }
   })
 })
 
