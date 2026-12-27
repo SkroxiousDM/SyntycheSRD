@@ -1,5 +1,7 @@
 # Reinforcements, Disposition recovery and compromise references
 
+> Superseded in part (2026-12-27): a reinforcement now adds 1 to current Disposition, not its Grit. The starting value and recovery cap rules still apply. See [Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44).
+
 Date: 2026-11-07. Branch: `draft/conflict-system-rewrite`.
 
 Status: approved ruling integrated in active Core Rules §§10.9 and 10.13 by the accompanying source change. The conflicting reinforcement paragraph in `boss-phases-fixed-thresholds-draft.md` is reconciled; the remaining boss-phase proposal is not approved or implemented by this ruling.

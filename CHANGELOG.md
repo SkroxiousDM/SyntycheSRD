@@ -6,6 +6,86 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Fixed — Adversary read-through (2026-12-27)
+
+- **Running Syntyche** (§9.2) and **Glossary:** a sitting-out escort counts as cleared, including for Cornered.
+- **Example Exchange** (§9.9): says why the Hound Pack counts one tag.
+- **Chapter intro:** replaced the old budget wording.
+- **Simulation:** a lone Gate Warden no longer uses Hold the Line on itself.
+
+### Added — Adversary rules simulation (2026-12-27)
+
+- **Playtest tools:** `docs/playtest/adversary-sim/` holds the seeded simulation of the new adversary rules, with its assumptions, results and limits. All numbers are PLAYTEST.
+
+### Changed — Adversary guidance after simulation (2026-12-27)
+
+- **Running Syntyche:** an adversary normally adds two power tags to an action, and any Paramount counts as at least Deadly. PLAYTEST.
+
+### Changed — Design notes and leftovers (2026-12-27)
+
+Part 4 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
+
+- **Design Notes** (Core Rules §13): added risks for the new adversary and armour rules, and moved the test method here from Running Syntyche §5.
+- **Threat:** removed the last mention in boss designation; web stat blocks now label the number Grit.
+- **Reinforcement ruling:** the old design record is marked partly superseded.
+
+### Changed — GM quick checklist (2026-12-27)
+
+Part 4 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
+
+- **Quick Checklist** (Running Syntyche §10): replaced the budget and reinforcement Grit wording, added Cornered on cleared escorts, and added lines for boss shares and Paramount limits.
+
+### Changed — Character sheet armour and load (2026-12-27)
+
+Part 4 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
+
+- **Character sheet:** heavy armour shows −1 Mētis Edge for Effort and Resistance, and the load line shows that it stacks with *Heavy load*.
+
+### Changed — Blank adversary card (2026-12-27)
+
+Part 4 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)).
+
+- **Blank card:** added *Cornered* and *Desperate* boxes and a *Strong in* / *Poor in* line; removed Threat and Guard.
+- **Printable Game Aids:** removed the note that Threat equals Grit.
+
+### Changed — Player conflict sheet and glossary (2026-12-27)
+
+Part 4 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
+
+- **Player conflict sheet:** Guard removed; Disarm includes shields and never works on worn armour.
+- **Glossary:** updated Adversary, Disarm, Disposition, Grit and Phased boss; removed Guard and Threat; added Cornered, Escort and Paramount limits.
+
+### Changed — Limits and armour (2026-12-27)
+
+Part 3 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
+
+- **Guard** (Core Rules §2, §10; Running Syntyche §6.8): removed from the rules text. Independent actions use Standard 15.
+- **Paramount limits** (Running Syntyche §3; pointer in Core Rules §10.13): a win can drive a Paramount adversary off and gain concessions, but can't kill or capture it, or make it give up its Wants, unless the PCs know a weakness and have a means to use it.
+- **Heavy armour** (Generic Playbooks §2.1, §2.3): gives −1 Mētis Edge for Effort and Resistance, and now stacks with *Heavy load*.
+- **Disarm** (Core Rules §10; Running Syntyche §3): lasts for the rest of the conflict, including against power tags, and can't disable worn armour.
+
+### Changed — Bosses and escorts (2026-12-27)
+
+Part 2 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
+
+- **Bosses** (Running Syntyche §9.1, §9.2): Established adversaries can now be Phased Bosses. A boss side divides its Disposition into shares, with its own turn, recovery, area and reinforcement rules. Any exit strikes that participant's share.
+- **Cornered** (§9): the Half phase is renamed. It also triggers when every escort is cleared.
+- **Reinforcements** (Core Rules §9, §10.10; Running Syntyche §6.5): each adds 1 to current Disposition and costs 1, 2 or 3 Woe by Rank. Hired Guns, House Guard Bands and the Hound Pack now cost 1 Woe.
+- **Exceptions for boss sides** noted in Core Rules §6.4, §10.10 and §10.17.
+- **Example Exchange** (§9.9): rewritten with the Bounty Veteran as a boss in a Deadly fight.
+
+### Changed — Building adversaries: new starting Disposition, tags and difficulty (2026-12-26)
+
+Part 1 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
+
+- **The card** (Running Syntyche §2): Guard and Threat are gone. *Strong in* and *Poor in* name the conflict types where the adversary's Disposition value is 2 × Grit, or half Grit rounded up. Any other type uses Grit.
+- **Rank** (§3): ratings follow one formula, and every minion group uses the same card numbers. Great and Paramount adversaries can be strong in two types. Armour comes from gear, to a maximum of 2. Rank no longer limits power tags.
+- **Tags** (§1, §3): each relevant power tag gives +1 Tag Power, to a maximum of +2 per action, and +1 starting Disposition. Suppressing a tag removes both. Role and Special Power counts towards the maximum, except Heavy Hitter and Savage Bite (§4), which don't stack with each other.
+- **Setup** (§6.1): a side starts at its highest participant value, +1 per other participant and +1 per relevant power tag on that participant. Grit is no longer added up.
+- **Encounter Difficulty** (§5, was Encounter Budget): compare the side's starting Disposition with the party's expected start. This replaces the Threat budget.
+- **Minion Bodies** (§6.6): Bodies don't change Grit or starting ratings.
+- **Templates** (§8): all eight cards updated, and set slightly closer together so they still fit one page.
+
 ### Changed — Compelled Beliefs and Instincts earn XP (2026-12-26)
 
 - **Earning XP** (Core Rules §12.1): the compel question now covers a compelled tag, Scar, Belief or Instinct. It awards at most 1 XP per session. A compelled Belief or Instinct can also earn XP from its own question. The character sheet matches.

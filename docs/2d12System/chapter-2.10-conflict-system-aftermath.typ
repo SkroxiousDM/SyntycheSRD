@@ -28,7 +28,7 @@ A fall is lethal only with established lethal stakes. Describe results consisten
 In other types, scenery might be a witness, document, crowd, access point, market stall or bridge. Adapt the nearest effect only when its requirements and consequences remain meaningful.
 
 === 10.10 Shared Disposition and Participation <core-shared-disposition-participation>
-Each side has one shared total. Don't divide it among participants; there are no individual shares or spill-over. Ordinary Disposition loss removes no particular participant.
+Each side has one shared total. Don't divide it among participants; there are no individual shares or spill-over. Ordinary Disposition loss removes no particular participant. Boss sides differ (@adv-bosses-escorts).
 
 A participant stops acting when a status, explicit effect, withdrawal or established circumstance prevents contribution to the objective.
 
@@ -44,11 +44,11 @@ An independently acting companion occupies a place in continuous rotation, uses 
 A group represented by one rules entry is one participant for rotation and area-effect Disposition bonuses, not one per fictional body. Apply specific Bodies or mass-combat rules only where provided.
 
 ==== Reinforcements and Recovery
-Starting Disposition stays fixed for the conflict (@core-setup). Reinforcements add their listed Grit to current shared Disposition, even above the starting value. They don't change starting Disposition or the normal recovery cap, grant additional scripted actions, permit free actor reassignment or recalculate setup.
+Starting Disposition stays fixed for the conflict (@core-setup). A reinforcement adds 1 to current shared Disposition, even above the starting value. It doesn't change starting Disposition or the normal recovery cap, grant additional scripted actions, permit free actor reassignment or recalculate setup.
 
 Defend and other Disposition-recovery effects restore only up to the starting value unless explicitly stated otherwise. At or above the cap, recovery restores nothing and doesn't reduce the current total.
 
-Removing a participant, backer, companion or group subtracts no contribution or Grit from current or starting Disposition. Removal may still defeat the side if nobody remains able to pursue its objective.
+Removing a participant, backer, companion or group subtracts nothing from current or starting Disposition, except on a boss side. Removal may still defeat the side if nobody remains able to pursue its objective.
 
 === 10.11 Conflict Gear and Assets <core-conflict-gear-assets>
 Equipment normally provides an action tag: when its use explains how it applies, it supplies 1 Tag Power to the named action, counting toward the normal +2 cap. It adds nothing to the roll. It may also have one explicitly written distinctive quality. Don't invent qualities during resolution.
@@ -113,6 +113,8 @@ Apply the action-completion rule in @core-scripting-volleys before determining t
 The winner achieves its intent within the established stakes, subject to compromise. Don't rerun the same contest; a new conflict needs a materially different objective or changed circumstances.
 
 Defeat doesn't automatically inflict injury. Where a creature or setting requires a finishing procedure (such as a setting book's killing strike), victory earns the chance to attempt it: finish the deciding volley, resolve the procedure as its entry describes, then settle compromise.
+
+A Paramount adversary limits what a victory over it can do (Running Syntyche @adv-building-adversary, Paramount limits).
 
 ==== Mutual Defeat
 If both sides are defeated in the same volley, or both start at 0 after Superiority, neither wins outright.

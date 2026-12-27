@@ -162,7 +162,7 @@ In short: Feint beats Defend and loses to Attack; two Attacks, two Defends or tw
 // PLAYTEST: Feint versus Maneuver is now a versus test (was independent). Check that Maneuver doesn't become the safe answer to every Feint.
 
 ==== Independent Tests
-Roll against Standard 15, adjusted by explicit difficulty modifiers such as adversary Guard; statuses and Situational Conditions modify the roll (@core-roll), and Truths decide what is possible (@core-truths). Tags add nothing to the roll. Classify each action's outcome and Power separately under @core-outcomes, and don't compare the actors' totals. A failed action generates no Power. Complete both independent actions before checking defeat or mutual defeat.
+Roll against Standard 15, adjusted by explicit difficulty modifiers; statuses and Situational Conditions modify the roll (@core-roll), and Truths decide what is possible (@core-truths). Tags add nothing to the roll. Classify each action's outcome and Power separately under @core-outcomes, and don't compare the actors' totals. A failed action generates no Power. Complete both independent actions before checking defeat or mutual defeat.
   #colbreak() 
 ==== Versus Tests
 Both actors roll, retaining their Complication die and highest other action die (@core-roll). Compare final totals. The higher total wins and generates its Tag Power + 1 Power, plus 1 for every full 3 points of margin. The loser generates no Power, including Tag Power.
@@ -249,7 +249,7 @@ Spend Power on these effects:
   table.header([Effect], [Cost], [Result]),
   [Impede], [1], [The opposing side's next acting participant takes −3 on their action roll.],
   [Gain Position], [1], [Your side's next acting participant gains one bonus die on their action roll.],
-  [Disarm], [3], [Disable a specific weapon, asset or key tag for the rest of the conflict.],
+  [Disarm], [3], [Disable a specific weapon, shield, asset or key tag for the rest of the conflict. It can't disable worn armour.],
   [Create a Truth], [2], [Establish a justified scene Truth (@core-establishing-recording), applying explicit discounts and the normal minimum cost.],
   [Create a Situational Condition], [2 per rating], [Establish a rated external advantage or problem (@core-situational-conditions), applying explicit discounts and the normal minimum cost.],
 ))

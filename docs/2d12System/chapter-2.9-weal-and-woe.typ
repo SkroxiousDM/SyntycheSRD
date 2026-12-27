@@ -49,7 +49,7 @@
     [NPC bonus die], [1 per die],
     [Activate an NPC/monster special ability], [1--3],
     [Create a Truth], [2],
-    [Reinforcements], [1 per minion, 3 for a significant NPC],
+    [Reinforcements], [1 minion group or Minor, 2 Established, 3 Great or Paramount],
     [Change one unrevealed action in the NPC side's script (@core-scripting-volleys)], [3],
     [Cancel an NPC's complication (@core-doubles)], [1 / 2 / 3 by original severity],
     [Make a roll Risky 1, or raise its Risk by 1 (@core-risky-rolls)], [1],

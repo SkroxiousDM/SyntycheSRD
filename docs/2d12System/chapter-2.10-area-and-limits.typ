@@ -11,7 +11,7 @@ An area effect affects everyone within its established area whom the effect can 
 + Apply the committed Power + 1 to the opposing side's shared Disposition once.
 + Add 1 Disposition loss for each additional opposing participant affected beyond the first.
 
-Loss goes to the shared total, never to individuals. A group with one rules entry counts as one participant (@core-shared-disposition-participation).
+Loss goes to the shared total, never to individuals. A group with one rules entry counts as one participant (@core-shared-disposition-participation). Boss sides differ (@adv-bosses-escorts).
 
 #emph[Example:] an area Attack commits 3 Power to Disposition loss and affects three opposing participants. It removes 6 shared Disposition: 3 Power + 1 for the normal Attack, +2 for the two additional participants.
 
