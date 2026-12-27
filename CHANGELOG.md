@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Split the Core Resolution source (2026-12-27)
+- **Core Rules §2.6–2.8:** Complications and Responses, Risky Rolls and Dice Manipulation moved unchanged from `chapter-2.2-core-resolution.typ` to the new `chapter-2.2-core-resolution-complications.typ`.
+- The new file is included inside the parent's two-column block. PDF text and the web edition are unchanged (#45).
+- **Playtest engine README:** the §2.6 source reference now names the new file.
+
 ### Changed — Split the Glossary source (2026-12-27)
 - **Appendix A, Glossary:** entries I–Z moved unchanged from `chapter-8-appendix-b-glossary.typ` to the new `chapter-8-appendix-b-glossary-i-z.typ`. The parent keeps the introduction, entries A–H and the closing art.
 - The new file is included inside the parent's two-column block and carries its own copy of the `glossary-entry` helper. PDF text and the web edition are unchanged (#45).
