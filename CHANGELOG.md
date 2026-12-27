@@ -6,6 +6,12 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Web edition moves to syntyche.skroxiousdm.com (2026-12-27)
+
+- **Web edition:** the core rulebook is now published from this repository with GitHub Pages at `https://syntyche.skroxiousdm.com/`. It used to go to `skroxiousdm.com/rules/core/` through a pull request in the site repository. The rules text is unchanged.
+- `web/site/` holds the page layout, stylesheet and fonts, copied from the SkroxiousDM site. The menu now links only to the contents page, the PDF, this repository and the SkroxiousDM site.
+- `build-core-html.yml` builds and deploys the site, so it no longer needs the `SITE_PUSH_TOKEN` secret. Removed `web/push_signed.py` and its tests.
+
 ### Changed — Dice pictures in primer Unit 5 (2026-12-27)
 
 - **Chapter I, Unit 5 (Read the Outcome):** the outcome table shows its six example rolls as small Polymath dice, black for the Complication die, to match Unit 6. The rolls and outcomes are unchanged.
