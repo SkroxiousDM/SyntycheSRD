@@ -124,9 +124,9 @@ The two kept dice answer two questions.
 
 #figure(table(columns: (24%, 38%, 38%),
   table.header([Die], [Total meets 15], [Total below 15]),
-  [*Lower*], [*Clean Success* \ 4 and 12: you succeed.], [*Failure with a Benefit* \ 3 and 8: you fail, but get an opening.],
-  [*Higher*], [*Success with Complication* \ 9 and 7: you succeed, and something goes wrong.], [*Failure with Complication* \ 8 and 3: you fail and suffer a complication.],
-  [*Matching*], [*Critical Success* \ 8 and 8: 1 extra Power and a flourish.], [*Critical Failure* \ 5 and 5: a major complication.],
+  [*Lower*], [*Clean Success* \ #die("4", "Complication", comp: true, small: true)#die("12", "Action", small: true) \ You succeed.], [*Failure with a Benefit* \ #die("3", "Complication", comp: true, small: true)#die("8", "Action", small: true) \ You fail, but get an opening.],
+  [*Higher*], [*Success with Complication* \ #die("9", "Complication", comp: true, small: true)#die("7", "Action", small: true) \ You succeed, and something goes wrong.], [*Failure with Complication* \ #die("8", "Complication", comp: true, small: true)#die("3", "Action", small: true) \ You fail and suffer a complication.],
+  [*Matching*], [*Critical Success* \ #die("8", "Complication", comp: true, small: true)#die("8", "Action", small: true) \ 1 extra Power and a flourish.], [*Critical Failure* \ #die("5", "Complication", comp: true, small: true)#die("5", "Action", small: true) \ A major complication.],
 ))
 
 The GM may also call a roll Risky, which adds a separate die (@core-risky-rolls). That rule is optional.
