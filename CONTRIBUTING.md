@@ -65,7 +65,7 @@ When a PR merges, GitHub Actions on `main` rebuilds the PDFs with Typst 0.15.0 a
 | Build core rulebook print edition | `pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf` |
 | Build generic character sheet | `pdf/generic-character-sheet.pdf` |
 | Build player quick reference sheets | `pdf/qr-sheet-core-resolution.pdf` and `pdf/qr-sheet-conflicts.pdf` |
-| Build core rulebook web edition | HTML of the core rulebook, sent as a PR to `rules/core/` in [SkroxiousDM/SkroxiousDM](https://github.com/SkroxiousDM/SkroxiousDM) |
+| Build core rulebook web edition | HTML of the core rulebook, published at [syntyche.skroxiousdm.com](https://syntyche.skroxiousdm.com/) |
 
 Each PDF workflow commits its PDF straight to `main` as `docs: update … PDF [skip ci]`. It uses `scripts/commit_signed.py`, so GitHub signs the commit. Those bot commits are expected; don't revert them or copy them into your branch. If a build fails, its log and the PDF are kept as a workflow artifact for a short time. Fix the source in a new PR.
 
