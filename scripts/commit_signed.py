@@ -5,8 +5,7 @@ The PDF workflows run this instead of git commit and git push, because commits
 pushed with git from a workflow aren't signed. GitHub signs commits a workflow
 makes through its API, as long as no author or committer is named.
 
-Files are uploaded one at a time through the Git database API, which accepts
-larger files than the request web/push_signed.py uses. That API still refuses
+Files are uploaded one at a time through the Git database API. It refuses
 files of about 48 MB, so files over API_LIMIT go up with git push instead, on a
 temporary branch that is deleted at the end. GitHub blocks files over 100 MB
 either way.

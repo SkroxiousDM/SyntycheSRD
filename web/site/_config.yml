@@ -1,0 +1,11 @@
+title: Syntyche
+description: The Syntyche core rulebook, web edition.
+url: "https://syntyche.skroxiousdm.com"
+baseurl: ""
+lang: en-CA
+markdown: kramdown
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

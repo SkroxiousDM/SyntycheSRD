@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en-CA' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} | {{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/css/rpg.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+      <nav aria-label="Main navigation">
+        <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Contents</a>
+        <a href="https://github.com/SkroxiousDM/SyntycheSRD/blob/main/pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf">PDF</a>
+        <a href="https://github.com/SkroxiousDM/SyntycheSRD">Source</a>
+        <a href="https://skroxiousdm.com/">SkroxiousDM</a>
+      </nav>
+    </div>
+  </header>
+  <div class="chapter-header">
+    <p class="eyebrow">A 2d12 roleplaying system</p>
+    <h1>{{ page.title | escape }}</h1>
+    <div class="ornament" aria-hidden="true"><span></span></div>
+    {% if page.subtitle %}<p class="subtitle">{{ page.subtitle | escape }}</p>{% endif %}
+  </div>
+  <main id="content" class="manuscript" tabindex="-1">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 SkroxiousDM. Rulebook text and art licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Other creators’ work is not covered by that licence.</p>
+  </footer>
+</body>
+</html>

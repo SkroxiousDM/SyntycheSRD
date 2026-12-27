@@ -1,6 +1,6 @@
 # Core rulebook web edition
 
-This folder turns the Typst core rulebook into web pages for the [SkroxiousDM site](https://skroxiousdm.com/rules/core/). The PDF is still the reference layout. The web edition carries the same text and tables in the site's own style.
+This folder turns the Typst core rulebook into web pages at [syntyche.skroxiousdm.com](https://syntyche.skroxiousdm.com/). The PDF is still the reference layout. The web edition carries the same text and tables in the site's own style.
 
 ## How it works
 
@@ -11,25 +11,29 @@ This folder turns the Typst core rulebook into web pages for the [SkroxiousDM si
 
 ```
 build/core-html/
-├── index.html                  contents page    -> /rules/core/
-├── core-rules/index.html       one per chapter  -> /rules/core/core-rules/
+├── index.html                  contents page    -> /
+├── core-rules/index.html       one per chapter  -> /core-rules/
 └── art/playbooks/generic/      images the pages use
 ```
 
-The workflow `.github/workflows/build-core-html.yml` runs this on every change to the core source or this folder on `main`. It copies the output into `rules/core/` in `SkroxiousDM/SkroxiousDM` and opens a pull request there, or updates the open one on the `rulebook-html/update` branch. Merge it to publish.
+The workflow `.github/workflows/build-core-html.yml` runs this on every change to the core source or this folder on `main`. It adds the output to the Jekyll site in `site/`, builds it and publishes it with GitHub Pages. There is no pull request to merge.
 
-The site's `main` branch only accepts signed commits, so `push_signed.py` sends the update through GitHub's API and GitHub signs it. The commits show the token's owner as their author. If a commit comes back unsigned, or the files don't match, the run fails and the open pull request stays as it was.
+`site/` holds what every page shares:
 
-## One-time setup: the site token
+| Path | Holds |
+|---|---|
+| `site/_config.yml` | Site title, address and default layout |
+| `site/_layouts/default.html` | Header, menu and footer |
+| `site/assets/css/rpg.css` | Styles, first copied from the SkroxiousDM site. The two copies are separate, so a style change there doesn't appear here |
+| `site/assets/fonts/` | Cinzel and EB Garamond with their licences |
 
-The workflow needs permission to push a branch and open a pull request in the site repository.
+## One-time setup: Pages and the domain
 
-1. On GitHub, go to Settings > Developer settings > Personal access tokens > Fine-grained tokens and create a token.
-2. Under Repository access, choose Only select repositories and pick `SkroxiousDM/SkroxiousDM`.
-3. Under Repository permissions, set Contents and Pull requests to Read and write.
-4. In this repository, go to Settings > Secrets and variables > Actions, and add it as a repository secret named `SITE_PUSH_TOKEN`.
+1. At the domain registrar, add a CNAME record for `syntyche` that points to `skroxiousdm.github.io`.
+2. In this repository, go to Settings > Pages. Set Source to GitHub Actions.
+3. On the same page, set Custom domain to `syntyche.skroxiousdm.com`. Turn on Enforce HTTPS when the certificate is ready.
 
-Without the secret the workflow still builds the HTML and attaches it to the run as an artifact, but it doesn't open a pull request. Tokens expire, so renew it when the workflow warns.
+The old addresses under `skroxiousdm.com/rules/core/` forward here. Those forwarding pages are in `SkroxiousDM/SkroxiousDM`. If a chapter's address changes, add the old one to `MOVED` in `build_html.py`.
 
 ## Build it yourself
 
@@ -61,6 +65,6 @@ python3 -m unittest discover -s web -p 'test_*.py'
 
 ## When you change `common.typ`
 
-A helper that exists in `docs/2d12System/common.typ` but not in `web/common.typ` makes the web build fail. When you add or rename a helper, or change its arguments, add a matching version here that keeps the words and drops the print layout. To give it its own style on the site, wrap it in `web-box("name", …)`. That becomes `<div class="rb-name">`; then add the CSS for `.rb-name` in the site's `assets/css/rpg.css`.
+A helper that exists in `docs/2d12System/common.typ` but not in `web/common.typ` makes the web build fail. When you add or rename a helper, or change its arguments, add a matching version here that keeps the words and drops the print layout. To give it its own style on the site, wrap it in `web-box("name", …)`. That becomes `<div class="rb-name">`; then add the CSS for `.rb-name` in `site/assets/css/rpg.css`.
 
 Pandoc applies a `#set enum(start: N)` rule to later lists as well as its own block. `build_html.py` rewrites `#set enum(numbering: "1.", start: N)` followed by a `+` item as an explicit `N.` item, so keep that form for lists that continue after a table.

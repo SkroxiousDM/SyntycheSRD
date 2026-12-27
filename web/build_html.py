@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the web edition of the core rulebook for the SkroxiousDM Jekyll site.
+"""Build the web edition of the core rulebook for syntyche.skroxiousdm.com.
 
 Typst -> Pandoc -> one HTML page per chapter, with Jekyll front matter.
 
@@ -14,8 +14,8 @@ The script:
   4. writes <out>/index.html (contents), <out>/<chapter>/index.html and
      copies the art the pages use to <out>/art/.
 
-The output is meant for rules/core/ in the SkroxiousDM site repository.
-All links between pages are relative, so the site's baseurl doesn't matter.
+The output goes at the top of the Jekyll site in web/site/, which the
+build-core-html.yml workflow publishes. All links between pages are relative.
 """
 import argparse
 import datetime
@@ -32,7 +32,7 @@ REPO = Path(__file__).resolve().parents[1]
 WEB = REPO / 'web'
 SOURCE = REPO / 'docs' / '2d12System'
 ROOT_FILE = 'the-2d12-system-v2-core-rulebook.typ'
-SITE_PATH = '/rules/core/'
+SITE_PATH = '/'
 PDF_URL = 'https://github.com/SkroxiousDM/SyntycheSRD/blob/main/pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf'
 REPO_URL = 'https://github.com/SkroxiousDM/SyntycheSRD'
 TESTED_PANDOC = '3.7.0.2'
