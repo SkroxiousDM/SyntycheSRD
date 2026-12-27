@@ -90,7 +90,7 @@ Symbols (★ ◆ ◈ →) use DejaVu Sans. Missing fonts fall back to Libertinus
 
 ## Web Edition
 
-The core rulebook is also published as web pages at [skroxiousdm.com/rules/core/](https://skroxiousdm.com/rules/core/). When core source changes reach `main`, the *Build core rulebook web edition* workflow converts it with Pandoc and opens a pull request in [SkroxiousDM/SkroxiousDM](https://github.com/SkroxiousDM/SkroxiousDM). Merging that pull request publishes the update. See [`web/README.md`](web/README.md).
+The core rulebook is also published as web pages at [syntyche.skroxiousdm.com](https://syntyche.skroxiousdm.com/). When core source changes reach `main`, the *Build core rulebook web edition* workflow converts it with Pandoc and publishes it with GitHub Pages. See [`web/README.md`](web/README.md).
 
 ## Contributing
 
