@@ -6,6 +6,17 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Bosses and escorts (2026-12-27)
+
+Part 2 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
+
+- **Bosses** (Running Syntyche §9.1, §9.2): Established adversaries can now be Phased Bosses. A boss side divides its Disposition into shares, with its own turn, recovery, area and reinforcement rules. Any exit strikes that participant's share.
+- **Cornered** (§9): the Half phase is renamed. It also triggers when every escort is cleared.
+- **Reinforcements** (Core Rules §9, §10.10; Running Syntyche §6.5): each adds 1 to current Disposition and costs 1, 2 or 3 Woe by Rank. Hired Guns, House Guard Bands and the Hound Pack now cost 1 Woe.
+- **Exceptions for boss sides** noted in Core Rules §6.4, §10.10 and §10.17.
+- **Example Exchange** (§9.9): rewritten with the Bounty Veteran as a boss in a Deadly fight.
+- **Still to come:** Paramount limits, other mentions of Guard and Threat, the glossary, checklist, blank card, quick reference sheets and design notes.
+
 ### Changed — Building adversaries: new starting Disposition, tags and difficulty (2026-12-26)
 
 Part 1 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
