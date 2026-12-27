@@ -20,14 +20,14 @@ jobs:
         shell: bash
     steps:
       - name: Check out source branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}
           fetch-depth: 0
       - name: Prepare output directory
         run: mkdir -p build/quick-reference-sheets pdf
       - name: Install Typst
-        uses: typst-community/setup-typst@v4
+        uses: typst-community/setup-typst@v5
         with:
           typst-version: '0.15.0'
       - name: Fetch sheet fonts
@@ -71,7 +71,7 @@ jobs:
             --message 'docs: update quick reference sheet PDFs [skip ci]'
       - name: Upload PDFs and diagnostic logs
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: quick-reference-sheets-${{ github.run_number }}
           path: |

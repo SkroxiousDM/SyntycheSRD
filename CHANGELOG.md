@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — PDF workflows use Node.js 24 actions (2026-12-27)
+
+- `build-core-print.yml`, `build-generic-character-sheet.yml` and `build-quick-reference-sheets.yml` use `checkout` v7, `upload-artifact` v7 and `setup-typst` v5, because v4 of each ran on the deprecated Node.js 20. The PDFs are unchanged.
+
 ### Changed — Web edition workflow runs on Node.js 24 (2026-12-27)
 
 - `build-core-html.yml` uses newer versions of four GitHub actions, because the old ones ran on the deprecated Node.js 20: `checkout` v7, `upload-artifact` v7, `upload-pages-artifact` v5 and `deploy-pages` v5. The web edition is unchanged.

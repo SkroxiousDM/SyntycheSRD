@@ -20,14 +20,14 @@ jobs:
         shell: bash
     steps:
       - name: Check out source branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}
           fetch-depth: 0
       - name: Prepare output directory
         run: mkdir -p build/core-beliefs pdf
       - name: Install Typst
-        uses: typst-community/setup-typst@v4
+        uses: typst-community/setup-typst@v5
         with:
           typst-version: '0.15.0'
       - name: Install ImageMagick
@@ -75,7 +75,7 @@ jobs:
             --message 'docs: update core rulebook print PDFs [skip ci]'
       - name: Upload PDF and diagnostic logs
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: core-rulebook-print-${{ github.run_number }}
           path: |
