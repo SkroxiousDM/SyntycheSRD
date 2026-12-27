@@ -61,7 +61,7 @@ After its successful assigned Maneuver, including Success with Complication, spe
 
 An opposing Lockdown in the same volley doesn't by itself invalidate the declared route or prevent departure. All other requirements remain. Bolt otherwise can't cancel, interrupt or protect against the opposing action.
 
-Remove the bearer from participation without subtracting Grit or Disposition, except on a boss side, where the bearer's share is struck (@adv-bosses-escorts). Update rotation normally; no replacement actor, reassignment or extra action. Continue if allies can pursue the objective; otherwise resolve defeat. Departure doesn't cancel defeat at 0.
+Remove the bearer from participation without subtracting Threat or Disposition, except on a boss side, where the bearer's share is struck (@adv-bosses-escorts). Update rotation normally; no replacement actor, reassignment or extra action. Continue if allies can pursue the objective; otherwise resolve defeat. Departure doesn't cancel defeat at 0.
 
 Bolt can't activate or spend Woe to bypass an unresolved objective specifically contesting the bearer's escape, pursuit or capture; use outcome or accepted concession. No teleportation, passage through effective restraint or blocked routes, ally movement, automatic safety from later pursuit, protected-payment cancellation or reopening settlement. No separate use limit; departure grants no permission to return.
 
