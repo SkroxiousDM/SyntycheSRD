@@ -29,7 +29,7 @@ jobs:
         shell: bash
     steps:
       - name: Check out rulebook source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Install Pandoc
         run: |
           set -euo pipefail
@@ -42,7 +42,7 @@ jobs:
         run: python3 web/build_html.py --out build/core-html --commit "$GITHUB_SHA" | tee build-core-html.log
       - name: Upload the web edition
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: core-rulebook-html-${{ github.run_number }}
           path: |
@@ -61,7 +61,7 @@ jobs:
           source: build/site
           destination: build/_site
       - name: Upload the Pages site
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
         with:
           path: build/_site
       - name: Write build summary
@@ -87,4 +87,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
