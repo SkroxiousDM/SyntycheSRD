@@ -108,7 +108,7 @@ Rules question or ruling made at table:
 
 Keep ordinary Disposition loss separate from statuses and pools. Note whether a successful Attack or Feint committed at least 1 Power before applying its once-per-action base loss. For area tests, record the single combined shared-Disposition loss separately from any explicitly granted statuses to individual targets.
 
-Rules reference: [Core actions and effects](../2d12System/chapter-2.10-conflict-system.typ).
+Rules reference: [Core actions and effects](../2d12System/chapter-2.10-conflict-system-actions.typ).
 
 ## Outcome and debrief
 
