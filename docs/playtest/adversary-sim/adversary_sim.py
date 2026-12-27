@@ -214,7 +214,7 @@ class Fight:
             if fa.has('repair') and not fa.repair and s.fd<s.fstart and s.pay(1): fa.repair=True; repair=fa
         if floss:
             for q in s.foes:
-                if not q.cleared and q.has('interpose') and not q.hold: q.hold=True; floss-=1; break
+                if not q.cleared and q.has('interpose') and not q.hold and sum(not z.cleared for z in s.foes)>1: q.hold=True; floss-=1; break
             s.foe_loss(floss)
         s.pc_loss(ploss,ptrade); s.pc_loss(extra_ploss,False)
         if prest: s.pd=min(s.pstart,s.pd+prest) if s.pd<s.pstart else s.pd
