@@ -6,6 +6,14 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Blank adversary card (2026-12-27)
+
+Part 4 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)).
+
+- **Blank card:** added *Cornered* and *Desperate* boxes and a *Strong in* / *Poor in* line; removed Threat and Guard.
+- **Printable Game Aids:** removed the note that Threat equals Grit.
+- **Still to come:** the character sheet, checklist and design notes.
+
 ### Changed — Player conflict sheet and glossary (2026-12-27)
 
 Part 4 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
