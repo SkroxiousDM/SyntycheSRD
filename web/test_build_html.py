@@ -118,7 +118,7 @@ class BuildHtmlTests(unittest.TestCase):
 
     def test_redirect_page_keeps_the_anchor(self):
         page = redirect_page('adversaries', 'running-syntyche')
-        self.assertIn('permalink: "/rules/core/adversaries/"', page)
+        self.assertIn('permalink: "/adversaries/"', page)
         self.assertIn('location.replace("../running-syntyche/" + location.hash)', page)
 
     def test_chapter_plan_skips_pdf_only_parts(self):
