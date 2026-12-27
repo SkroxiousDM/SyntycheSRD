@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Web edition workflow runs on Node.js 24 (2026-12-27)
+
+- `build-core-html.yml` uses newer versions of four GitHub actions, because the old ones ran on the deprecated Node.js 20: `checkout` v7, `upload-artifact` v7, `upload-pages-artifact` v5 and `deploy-pages` v5. The web edition is unchanged.
+
 ### Changed — Web edition moves to syntyche.skroxiousdm.com (2026-12-27)
 
 - **Web edition:** the core rulebook is now published from this repository with GitHub Pages at `https://syntyche.skroxiousdm.com/`. It used to go to `skroxiousdm.com/rules/core/` through a pull request in the site repository. The rules text is unchanged.
