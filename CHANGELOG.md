@@ -6,6 +6,19 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Building adversaries: new starting Disposition, tags and difficulty (2026-12-26)
+
+Part 1 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
+
+- **The card** (Running Syntyche §2): Guard and Threat are gone. *Strong in* and *Poor in* name the conflict types where the adversary's Disposition value is 2 × Grit, or half Grit rounded up. Any other type uses Grit.
+- **Rank** (§3): ratings follow one formula, and every minion group uses the same card numbers. Great and Paramount adversaries can be strong in two types. Armour comes from gear, to a maximum of 2. Rank no longer limits power tags.
+- **Tags** (§1, §3): each relevant power tag gives +1 Tag Power, to a maximum of +2 per action, and +1 starting Disposition. Suppressing a tag removes both. Role and Special Power counts towards the maximum, except Heavy Hitter and Savage Bite (§4), which don't stack with each other.
+- **Setup** (§6.1): a side starts at its highest participant value, +1 per other participant and +1 per relevant power tag on that participant. Grit is no longer added up.
+- **Encounter Difficulty** (§5, was Encounter Budget): compare the side's starting Disposition with the party's expected start. This replaces the Threat budget.
+- **Minion Bodies** (§6.6): Bodies don't change Grit or starting ratings.
+- **Templates** (§8): all eight cards updated, and set slightly closer together so they still fit one page.
+- **Still to come:** bosses and escorts, reinforcements, Paramount limits, other mentions of Guard and Threat, the §9.8 example, the glossary, the blank card and the quick reference sheets.
+
 ### Changed — Compelled Beliefs and Instincts earn XP (2026-12-26)
 
 - **Earning XP** (Core Rules §12.1): the compel question now covers a compelled tag, Scar, Belief or Instinct. It awards at most 1 XP per session. A compelled Belief or Instinct can also earn XP from its own question. The character sheet matches.
