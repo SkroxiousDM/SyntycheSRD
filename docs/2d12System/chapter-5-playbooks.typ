@@ -80,7 +80,7 @@ Before a mission, choose your #strong[load];. During play, declare items from yo
     table.hline(),
     [#strong[Light];], [3], [You blend in; nothing obvious marks you as armed or burdened],
     [#strong[Normal];], [5], [You look ready for trouble],
-    [#strong[Heavy];], [7], [You're #emph[encumbered];: Mētis Effort costs +1 and Stealth Difficulty is one step higher],
+    [#strong[Heavy];], [7], [You're #emph[encumbered];: Mētis Effort costs +1 (+2 in all with heavy armour) and Stealth Difficulty is one step higher],
   )]
   , kind: table
   )
@@ -106,14 +106,16 @@ Declare active conflict equipment before scripting each exchange. Switching gear
     table.header([Item], [Load], [Effect],),
     table.hline(),
     [#strong[Light armour];], [1], [#emph[Armour 1];: when you Resist physical harm, reduce it by 1 extra tier],
-    // PLAYTEST: heavy armour and Heavy load Mētis Effort penalties don't stack.
-    [#strong[Heavy armour];], [2], [#emph[Armour 2];: reduce by 2 extra tiers; Mētis Effort +1 while worn (doesn't stack with Heavy load)],
+    // PLAYTEST: heavy armour gives −1 Mētis Edge; it stacks with Heavy load.
+    [#strong[Heavy armour];], [2], [#emph[Armour 2];: reduce by 2 extra tiers; #emph[−1 Mētis Edge] for Effort and Resistance while worn (stacks with #emph[Heavy load])],
     [#strong[Shield / riot shield / energy barrier];], [1], [#emph[+1 Defend] in Fight conflicts; counts as cover outside conflicts],
   )]
   , kind: table
   )
 
 Armour that absorbs a tier-4+ hit is #emph[damaged] (−1 Armour) until repaired during downtime. Armour never reduces Disposition loss or a protected payment (Core Rules @core-resistance-harm-recovery, @core-costs-failures-complications).
+
+Heavy armour's Edge penalty doesn't lower starting Disposition. With #emph[Heavy load] as well, Mētis Effort costs 2 more: a character with Mētis Edge 1 pays 4. Disarm can't disable worn armour.
 
 === 2.4 Common Gear (any playbook) <pb-common-gear>
 #figure(
