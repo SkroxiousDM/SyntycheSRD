@@ -12,7 +12,7 @@ When preparing an adversary, the GM may mark an Established, Great or Paramount 
 
 Minion groups and Minor adversaries require an explicit eligibility exception. A full-PC rival requires an explicit phase-capable entry; fictional importance alone doesn't qualify it. Other adversaries retain their own ratings, Role traits and Specials but gain no phase benefit unless expressly included. Don't split a coordinated side merely to obtain more phase systems; separate sides need genuinely distinct objectives and independent participation.
 
-Designation switches on shares and escorts (@adv-bosses-escorts) as well as phases. It adds no Grit, starting Disposition, Threat, Woe, turn, script change, reinforcement or unlisted Special, and grants no immunity to defeat or finishing procedures. Encounter cost and phase bonuses are (Playtest Value).
+Designation switches on shares and escorts (@adv-bosses-escorts) as well as phases. It adds no Grit, starting Disposition, Woe, turn, script change, reinforcement or unlisted Special, and grants no immunity to defeat or finishing procedures. Encounter cost and phase bonuses are (Playtest Value).
 
 === 9.2 Bosses and Escorts <adv-bosses-escorts>
 // PLAYTEST: shares, escorts and boss turns; not yet simulated.
