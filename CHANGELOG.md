@@ -6,6 +6,14 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Player conflict sheet and glossary (2026-12-27)
+
+Part 4 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
+
+- **Player conflict sheet:** Guard removed; Disarm includes shields and never works on worn armour.
+- **Glossary:** updated Adversary, Disarm, Disposition, Grit and Phased boss; removed Guard and Threat; added Cornered, Escort and Paramount limits.
+- **Still to come:** the character sheet, blank card, checklist and design notes.
+
 ### Changed — Limits and armour (2026-12-27)
 
 Part 3 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
