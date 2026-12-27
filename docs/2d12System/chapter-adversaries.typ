@@ -125,7 +125,7 @@ Pick Specials from the Kind menu up to the Rank limit. Price a new one:
 
 This is pricing guidance, not an unrestricted spend menu. Write a Special's trigger, action requirement, targets and component explicitly. Free waives only its listed cost; it grants no extra turn or rotation bypass. Additional Power, Disposition loss and status tiers are distinct, and a bonus doesn't apply to both loss and harm unless stated. Cancelling a trick doesn't cancel a protected payment (Core Rules @core-scripting-volleys[§]--@core-costs-failures-complications[]).
 
-#strong[Area Rule] #emph[(Playtest Value)]#strong[.] Use Core Rules @core-area-effects. Establish the area and everyone it can reach; there is no automatic ally/enemy selection. An area Attack or Feint removes its committed Power + 1 from shared Disposition once, plus 1 per additional opposing participant affected. No individual shares or spill-over. A group represented by one rules entry counts as one participant, not one per Body. Explicit statuses apply at full purchased or listed tier to every affected character, with separate Resistance or NPC reduction. An ordinary conflict Attack gains no status merely for being an area effect. Apply both layers only when an explicit rule grants both. At most one participant may accept an injury trade against the combined loss of a single area Attack or Feint.
+#strong[Area Rule] #emph[(Playtest Value)]#strong[.] Use Core Rules @core-area-effects. Establish the area and everyone it can reach; there is no automatic ally/enemy selection. An area Attack or Feint removes its committed Power + 1 from shared Disposition once, plus 1 per additional opposing participant affected. No individual shares or spill-over, except on a boss side: take the loss from the escorts the area reached, then other escorts, then the boss (@adv-bosses-escorts). A group represented by one rules entry counts as one participant, not one per Body. Explicit statuses apply at full purchased or listed tier to every affected character, with separate Resistance or NPC reduction. An ordinary conflict Attack gains no status merely for being an area effect. Apply both layers only when an explicit rule grants both. At most one participant may accept an injury trade against the combined loss of a single area Attack or Feint.
 // ART: A field naturalist's sketchbook of strange creatures, each with notes on its weak points.
 #art-fill(min: 6cm, file: "19-adversaries-area_rule.jpg")[A field naturalist's sketchbook of strange creatures, each with notes on its weak points.]
 ]
@@ -142,7 +142,7 @@ This is pricing guidance, not an unrestricted spend menu. Write a Special's trig
   table.header([Special], [Woe], [Effect]),
   [Volley], [2], [Group or Shooter. An area Attack.],
   [Dirty Trick], [1], [Once per bearer per exchange after a successful assigned action, Impede the opposing next scripted action in a later volley (@adv-dirty-trick).],
-  [Call for Help], [2 per copy], [Action-free named-reserve call. Use the caller-specific package, shared call window and arrival procedure (@adv-reinforcements[§§], @adv-caller-specific-reserve-packages[]).],
+  [Call for Help], [1 per copy], [Action-free named-reserve call. Use the caller-specific package, shared call window and arrival procedure (@adv-reinforcements[§§], @adv-caller-specific-reserve-packages[]).],
   [Covering Move], [1], [Once per bearer per exchange after a successful Maneuver, grant Gain Position to the next friendly scripted action in a later volley. Can't activate while pending or already declared (@adv-covering-move).],
   [Last Stand], [2], [Defeat-triggered. At an eligible defeat at 0 shared Disposition, postpone defeat for one final volley for both sides (@adv-last-stand). Once per side per conflict; no personal extra action.],
   [Fanatic], [0], [Ignores Morale.],
@@ -160,7 +160,7 @@ This is pricing guidance, not an unrestricted spend menu. Write a Special's trig
   [Savage Bite], [1], [+1 Power on a successful Attack, outside the +2 cap. It doesn't stack with Heavy Hitter.],
   [Thick Hide], [0], [Armour 1.],
   [Venom / Infection], [2], [After a successful Attack during a conflict, pay 2 Woe to record one deferred #emph[poisoned −2] application against the target. Resolve it when the conflict ends under @adv-deferred-special-injuries, regardless of the outcome; compromise doesn't cause another application. Outside conflicts, inflict #emph[poisoned −2] on the hit instead, paying the same listed cost. Once inflicted, the poisoned status rises by 1 tier per scene until treated; a pending record doesn't progress. During a conflict, at most one recorded application per named Special per target across all sources (@adv-deferred-special-injuries).],
-  [Howl], [2], [Action-free call to one shared reserve Hound Pack; exchange-end arrival, delayed by blocked routes without further payment (@adv-howl).],
+  [Howl], [1], [Action-free call to one shared reserve Hound Pack; exchange-end arrival, delayed by blocked routes without further payment (@adv-howl).],
   [Bolt], [2], [After a successful Maneuver, withdraw at volley end after Self-Repair. Can't bypass contested escape, pursuit or capture (@adv-bolt).],
 ))
 
