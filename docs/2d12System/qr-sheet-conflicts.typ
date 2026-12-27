@@ -59,7 +59,7 @@ Each side secretly scripts *three actions in order* and assigns an eligible part
 )
 *Trumps:* your action rolls as an independent test; the other is trumped. Feint beats Defend and loses to Attack. Two Attacks, two Defends or two Maneuvers are independent; every other pair is versus.
 
-- *Independent:* roll against Standard 15, adjusted by explicit modifiers such as Guard. Classify each action separately. Finish both before checking defeat.
+- *Independent:* roll against Standard 15, adjusted by explicit modifiers. Classify each action separately. Finish both before checking defeat.
 - *Versus:* both roll; the higher total wins and generates Tag Power + 1, +1 per full 3 points of margin. The loser generates no Power. Each side's own retained faces set its outcome; the winner's Critical Success adds +1 Power. Winning prevents the opposing action's normal effect.
 - *Exact tie:* neither side generates Power or produces its normal effect. Paid costs stay spent.
 - *Trumped:* no roll, no Power, no normal effect. Paid costs stay spent; no replacement action.
@@ -79,7 +79,7 @@ All of an action's Power is one budget. Before mitigating a complication, fund a
   [Defend], [1 per point], [Restore your side's Disposition, up to its starting value.],
   [Maneuver: Impede], [1], [The opposing side's next acting participant takes −3 on their action roll.],
   [Maneuver: Gain Position], [1], [Your side's next acting participant gains one bonus die.],
-  [Maneuver: Disarm], [3], [Disable a named weapon, asset or key tag for the conflict.],
+  [Maneuver: Disarm], [3], [Disable a named weapon, shield, asset or key tag for the conflict. Never worn armour.],
   [Maneuver: Create], [2; 2 per rating], [A scene Truth, or a Situational Condition.],
 )
 Buy Impede, Gain Position and Disarm at most once each per Maneuver. Impede and Gain Position apply to the next scripted action, even in the next exchange, and expire unused if it makes no roll. Only one Gain Position can be pending per side (Playtest Value); its die counts toward the +2 cap.
