@@ -5,7 +5,7 @@
 #import "qr-sheet-conflicts.typ": qr-conflicts
 
 #chapter("Printable Game Aids",
-  [A two-page character sheet, two one-page player quick reference sheets and four blank adversary cards. Copy the pages you need. The adversary card fields follow Running Syntyche @adv-card; Threat always equals Grit.],
+  [A two-page character sheet, two one-page player quick reference sheets and four blank adversary cards. Copy the pages you need. The adversary card fields follow Running Syntyche @adv-card.],
   numbered: false, label-text: "Appendix B", group: "References")
 
 // In the print edition each aid starts on a right-hand page, so a two-page aid
