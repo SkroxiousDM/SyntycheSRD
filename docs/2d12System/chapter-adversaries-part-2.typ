@@ -5,14 +5,14 @@
 #columns(2, gutter: 6mm)[
 === 6.1 Setup <adv-setup>
 + State intent, stakes and exits for both sides (Core Rules @core-setup). State whether death is possible before any roll.
-+ Before calculating starting Disposition, record any eligible phased-boss designation and fixed Start/Cornered Special assignments (@adv-eligibility-fixed-designation). Designate at most one phased boss per side; designation adds no Grit or Woe.
++ Before calculating starting Disposition, record any eligible phased-boss designation and fixed Start/Cornered Special assignments (@adv-eligibility-fixed-designation). Designate at most one phased boss per side; designation adds no Threat or Woe.
 + Work out the side's starting Disposition:
-  + Find each participant's value for this conflict type: 2 × Grit if it's strong in it, half Grit rounded up if it's poor in it, or Grit for any other type. Use the highest value on the side.
+  + Find each participant's value for this conflict type: 2 × Threat if it's strong in it, half Threat rounded up if it's poor in it, or Threat for any other type. Use the highest value on the side.
   + Add 1 for each other participant. A minion group is one participant.
   + Add 1 for each power tag relevant to this conflict on the participant whose value you used. If two are level, the GM chooses which one to use.
   + Apply Ambush (+2 when eligible) and other flat setup modifiers, then a minimum of 1, then opposing Superiority.
 
-  Work out both sides' adjusted totals before you resolve setup. If only one is 0, its opponent wins at no cost within the stakes. If both are 0, resolve a mutual defeat. Neither result starts scripting or activates phases. Record the adjusted starting Disposition for the recovery cap and compromise. Don't add a setting bonus that the listed Grit already includes.
+  Work out both sides' adjusted totals before you resolve setup. If only one is 0, its opponent wins at no cost within the stakes. If both are 0, resolve a mutual defeat. Neither result starts scripting or activates phases. Record the adjusted starting Disposition for the recovery cap and compromise. Don't add a setting bonus that the listed Threat already includes.
 + Use the current session Woe pool. At session start, initialize it to 2 Woe per PC. Add this encounter's Difficulty extras and eligible introduction Woe once; count campaign introduction Woe only once. Don't refill merely because a conflict begins.
 + Commit one three-action script for the side, assigning an eligible participant to each action. A minion group is one participant, not one actor per Body.
 
@@ -31,7 +31,7 @@ Each exchange is three volleys. Commit three actions and their actors before the
 === 6.3 Action Results <adv-action-results>
 Adversary actions follow Core Rules @core-scripting-volleys[§]--@core-costs-failures-complications[]: Attack, Defend, Feint and Maneuver, versus tests, outcomes, supplementary Effects and automatic success. Only these points are specific to adversaries:
 
-- #strong[Grit isn't personal.] Defend restores shared Disposition only. It doesn't restore a personal Grit track, heal statuses or return a Taken Out participant.
+- #strong[Threat isn't personal.] Defend restores shared Disposition only. It doesn't restore a personal Threat track, heal statuses or return a Taken Out participant.
 - #strong[Woe.] Failed independent actions, versus losses, ties and trumped actions generate no automatic failure Woe for either side. Explicit Woe triggers still apply (@adv-woe-economy).
 - #strong[Resolution order.] Check eligible Last Stand before final settlement (@adv-last-stand). For a phased boss, check thresholds only after removal and victory are determined and the conflict continues without pending defeat (@adv-phase-checks-benefit-timing). Use @adv-shared-special-timing for shared timing and @adv-fail-safe[§§]--@adv-deferred-special-injuries[] for Special aftermath timing.
 
@@ -66,7 +66,7 @@ At an eligible exchange end, resolve arrivals after defeat determination and eli
 At conflict end, clear unresolved arrival records without refund or restoration to that conflict's reserve. Dispatched characters remain in the fiction. A later arrival is a new fictional event consistent with settlement, not retroactive reinforcement or automatic reopening. Don't reset reserves to resume the same contest as a fresh conflict. Establish any genuinely new conflict's reserve availability through its setup.
 
 === 6.6 Minion Bodies <adv-minion-bodies>
-Minion groups have Bodies (3--6) instead of Shrugs. Bodies don't change a group's Grit or its starting ratings: a group of 3 and a group of 6 use the same card. Each successful Attack outside a conflict drops 1 Body. Extra Power spent on Extra Feat drops another. At half Bodies or fewer, ratings drop by 1. At zero, the group is gone. Morale usually ends it sooner. Ordinary conflict Disposition loss removes no Bodies and doesn't deplete an individual Grit share. A group represented by one entry is one participant for rotation and area-effect loss bonuses.
+Minion groups have Bodies (3--6) instead of Shrugs. Bodies don't change a group's Threat or its starting ratings: a group of 3 and a group of 6 use the same card. Each successful Attack outside a conflict drops 1 Body. Extra Power spent on Extra Feat drops another. At half Bodies or fewer, ratings drop by 1. At zero, the group is gone. Morale usually ends it sooner. Ordinary conflict Disposition loss removes no Bodies and doesn't deplete an individual Threat share. A group represented by one entry is one participant for rotation and area-effect loss bonuses.
 
 === 6.7 When Adversaries Win Or Lose <adv-when-adversaries-win-lose>
 - #strong[Defeat.] A side loses at 0 Disposition or when nobody can continue pursuing its objective. Complete independent actions before checking victory. An eligible Last Stand may postpone defeat at 0 for one final volley (@adv-last-stand); finish that extension before finishing procedures or settlement. Defeat isn't automatic death or injury; outcomes stay within intent and stakes. Removal subtracts no Disposition, except on a boss side (@adv-bosses-escorts). If both sides are defeated in the same volley, or both start at 0 after Superiority, use mutual defeat, not a winner's compromise (Core Rules @core-superiority, @core-defeat-mutual-defeat-concession). Simultaneous setup defeat scripts no exchanges and doesn't itself inflict injury, drain pools, Take Out an individual or satisfy a finishing requirement.
@@ -80,7 +80,7 @@ Minion groups have Bodies (3--6) instead of Shrugs. Bodies don't change a group'
 - #strong[Harm to adversaries.] Attack Power inflicts statuses as normal. Apply at most one eligible NPC reduction per application. Tier 6 applies the status's established scope and breaking-point procedure; explicit creature replacements apply only where stated. Apply any explicit creature-specific status ceiling from the setting. Don't introduce Disposition loss outside conflicts.
 
 === 6.9 Other Conflict Types <adv-other-conflict-types>
-The same card runs any type in Core Rules @core-conflict-types. Swap Attack, Defend, Feint and Maneuver for that type's skills and keep the ratings, Grit and Woe costs. Rename Specials to fit: Covering Move becomes support for an ally's argument, Lockdown a sealed network in a Hack. A reskin still needs a plausible approach and can't widen intent, stakes or effect permissions.
+The same card runs any type in Core Rules @core-conflict-types. Swap Attack, Defend, Feint and Maneuver for that type's skills and keep the ratings, Threat and Woe costs. Rename Specials to fit: Covering Move becomes support for an ally's argument, Lockdown a sealed network in a Hack. A reskin still needs a plausible approach and can't widen intent, stakes or effect permissions.
 #include "chapter-adversaries-part-2-special-rulings.typ"
 
 // Starts a new column, because the text above fills this one. Remove the break if the text grows.
