@@ -101,8 +101,8 @@ Command applies only while the Marshal remains able to participate; removal ends
 Eight generic cards, including the named Hired Gun reserve card. Reskin freely. Ratings follow the Rank table.
 
 #statblock("RAIDER BAND", "Human · Minion group (4 Bodies) · Shooter", "3")[
-Grit 3 · Guard +0 · Bodies 4 · Armour 0 \
-Attack +2 · Defend +0 · Feint −2 · Maneuver +0 · Other +0 \
+Strong in: Fight 6 · Poor in: Argument 2 · Bodies 4 · Armour 0 \
+Attack +2 · Defend +1 · Feint −1 · Maneuver +1 · Other +1 \
 Harm: wounded (carbines) \
 Power: plenty of bullets, know the ground · Weakness: break and run \
 Kind: Morale. Role: Dead Aim. \
@@ -112,8 +112,8 @@ Wants: the strongbox, no heroics.
 ]
 
 #statblock("HOUND PACK", "Beast · Minion group (5 Bodies) · Skirmisher", "3")[
-Grit 3 · Guard +0 · Bodies 5 · Armour 0 \
-Attack +0 · Defend +0 · Feint — · Maneuver +2 · Other +0 (Notice +2) \
+Strong in: Chase 6 · Poor in: Battle 2 · Bodies 5 · Armour 0 \
+Attack +1 · Defend +1 · Feint — · Maneuver +2 · Other +1 (Notice +2) \
 Harm: wounded (bites) \
 Power: noses for blood, run as a pack · Weakness: fears fire \
 Kind: no Feint, Morale (scatter if the handler falls). Role: Hit and Run. \
@@ -123,8 +123,8 @@ Wants: drive the prey toward the den.
 ]
 
 #statblock("KNIFE IN THE DARK", "Human · Minor · Trickster", "3")[
-Grit 3 · Guard +0 · Shrugs 0 · Armour 0 \
-Attack +1 · Defend −1 · Feint +3 · Maneuver +1 · Other +1 (Stealth +3) \
+Strong in: Infiltration 6 · Poor in: Fight 2 · Shrugs 0 · Armour 0 \
+Attack +1 · Defend −1 · Feint +2 · Maneuver +1 · Other +1 (Stealth +2) \
 Harm: wounded (paired knives) \
 Power: one with the shadows, a knife for every hand · Weakness: the oath before my life \
 Kind: Morale. Role: Ambush. \
@@ -134,7 +134,7 @@ Wants: no witnesses.
 ]
 
 #statblock("BOUNTY VETERAN", "Human · Established · Brute", "5")[
-Grit 5 · Guard +1 · Shrugs 1 · Armour 1 (oilskin and mail) \
+Strong in: Fight 10 · Poor in: Negotiation 3 · Shrugs 1 · Armour 1 (oilskin and mail) \
 Attack +4 · Defend +2 · Feint +0 · Maneuver +2 · Other +2 \
 Harm: wounded (silver-and-wood shotgun), +1 tier from Heavy Hitter outside conflicts \
 Power: silver-and-wood shot, twenty years of hunts, a veteran hunter's reputation · Weakness: greedy for the bounty \
@@ -145,8 +145,8 @@ Wants: the bounty, and the credit.
 ]
 
 #statblock("HIRED GUN", "Human · Minor · Shooter", "3")[
-Grit 3 · Guard +0 · Shrugs 0 · Armour 0 \
-Attack +3 · Defend +1 · Feint −1 · Maneuver +1 · Other +1 \
+Strong in: Fight 6 · Poor in: Negotiation 2 · Shrugs 0 · Armour 0 \
+Attack +2 · Defend +1 · Feint −1 · Maneuver +1 · Other +1 \
 Harm: wounded (carbine) \
 Power: steady aim, reliable carbine · Weakness: not paid to die \
 Kind: Morale; can be bargained with. Role: Dead Aim. \
@@ -161,7 +161,7 @@ Wants: collect their pay and leave alive.
 // apply common group counting and injury-trade limits.
 
 #statblock("HEDGE ADEPT", "Human · Established · Controller", "5")[
-Grit 5 · Guard +1 · Shrugs 1 · Armour 0 \
+Strong in: Spirit Duel 10 · Poor in: Fight 3 · Shrugs 1 · Armour 0 \
 Attack +0 · Defend +2 · Feint +2 · Maneuver +4 · Other +2 (Lore +4) \
 Harm: wounded or shaken (rite) \
 Power: binding rites, a ledger of debts, hands that never shake · Weakness: proud beyond reason \
@@ -172,7 +172,7 @@ Wants: finish the rite before dawn.
 ]
 
 #statblock("GATE WARDEN", "Guardian · Established · Bulwark", "5")[
-Grit 5 · Guard +1 · Shrugs 1 · Armour 1 \
+Strong in: Infiltration 10 · Poor in: Hack / Netwar 3 · Shrugs 1 · Armour 1 \
 Attack +2 · Defend +4 · Feint +0 · Maneuver +2 · Other +2 (Tech +4) \
 Harm: wounded (shock-baton) \
 Power: old-world steel, knows every corridor, obeys the bloodline · Weakness: answers to the old codes \
@@ -183,7 +183,7 @@ Wants: guests kept safe, intruders out.
 ]
   
 #statblock("THE IRON MARSHAL", "Human · Great · Leader · Boss", "8")[
-Grit 8 · Guard +2 · Shrugs 2 · Armour 1 (house mail) \
+Strong in: Battle 16, Fight 16 · Poor in: Argument 4 · Shrugs 2 · Armour 1 (house mail) \
 Attack +3 · Defend +6 · Feint +1 · Maneuver +3 · Other +3 \
 Harm: wounded (old-world sabre) \
 Power: remembers the founding, a hundred sworn swords, the house is armed, never loses a flank · Weakness: proud beyond reason, believes the old stories \
