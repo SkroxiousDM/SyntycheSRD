@@ -45,8 +45,8 @@
         pad(bottom: 1pt, text(size: 6.8pt, style: "italic", fill: pal.dust, l)),
         line(length: 100%, stroke: 0.5pt + pal.ash))))
     v(5pt)
-    grid(columns: (0.65fr, 1.3fr, 1.35fr, 1.85fr, 0.95fr), column-gutter: 4pt,
-      ..([Grit], [Cornered], [Desperate], [Shrugs / Bodies], [Armour]).map(l => _wbox(pal, l)))
+    grid(columns: (0.85fr, 1.25fr, 1.3fr, 1.75fr, 0.95fr), column-gutter: 4pt,
+      ..([Threat], [Cornered], [Desperate], [Shrugs / Bodies], [Armour]).map(l => _wbox(pal, l)))
     v(4pt)
     grid(columns: (1fr,) * 5, column-gutter: 4pt,
       ..([Attack], [Defend], [Feint], [Maneuver], [Other]).map(l => _wbox(pal, l)))
