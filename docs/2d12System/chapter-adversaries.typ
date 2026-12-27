@@ -6,7 +6,7 @@
 == 1. Principles <adv-principles>
 #columns(2, gutter: 6mm)[
 - #strong[No pools.] Ordinary adversaries don't track Sōma, Mētis, Psychē or Pneuma. #strong[Grit] sets what they can bring to their side's starting Disposition. #strong[Shrugs] are free Resists. Rivals built as full PCs use their PC resources and applicable exceptions.
-- #strong[Tags give Power.] Ratings don't include tags. On a success or a won versus roll, each relevant power tag adds +1 Tag Power, to a maximum of +2 per action, as it does for PCs (Core Rules @core-outcomes). Power from a Role trait or a Special counts towards the same maximum, except Heavy Hitter (@adv-building-adversary, Step 3) and Savage Bite (@adv-kind-packages). A failure or lost versus roll gives none. PCs can Discover, Suppress and compel an adversary's tags.
+- #strong[Tags give Power.] Ratings don't include tags. On a success or a won versus roll, each relevant power tag adds +1 Tag Power, to a maximum of +2 per action, as it does for PCs (Core Rules @core-outcomes). Normally count two for an adversary's action, provided both tags fit the approach. Power from a Role trait or a Special counts towards the same maximum, except Heavy Hitter (@adv-building-adversary, Step 3) and Savage Bite (@adv-kind-packages). A failure or lost versus roll gives none. PCs can Discover, Suppress and compel an adversary's tags.
 #colbreak()
 - #strong[Woe is fuel.] Ordinary adversaries buy bonus dice (1 Woe each, max +2 including free dice) and fire Specials with Woe. They never use Effort and can't overrun Woe costs.
 - #strong[One best action.] Every card has one clearly best action and a #strong[Tell] that hints at it. Give the players something to script around.
@@ -214,7 +214,7 @@ Compare the adversary side's starting Disposition for this conflict (@adv-setup)
   [Hard], [3 to 5 higher], [+2], [The PCs need to play well. One bad Disposition roll can lose it.],
   [Deadly], [6 or more higher], [+4], [Signpost it. Flight, bargaining or burning Tychē are real outcomes.],
 ))
-These bands are a starting point, not a promise. They don't count action ratings, so treat a Great or Paramount adversary as harder than its band suggests.
+These bands are a starting point, not a promise. They don't count action ratings, so treat a Great adversary as harder than its band suggests, and any Paramount as at least Deadly. Extra Woe still follows the starting total.
 
 #emph[Example:] four PCs expect to start at 9. The Bounty Veteran and Hired Gun start a Fight at 13, which is 4 higher, so it's Hard. In a Negotiation, the Veteran is poor: 3, +1 for the Hired Gun, and +1 for #emph[a veteran hunter's reputation] gives 5. That's 4 lower, so it's Easy. Talking is the better plan, if the PCs think of it.
 
