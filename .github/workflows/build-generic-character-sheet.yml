@@ -2,8 +2,8 @@ name: Build generic character sheet
 on:
   push:
     branches: [main]
-    paths-ignore:
-      - 'pdf/**'
+    paths:
+      - 'docs/2d12System/**'
   workflow_dispatch:
 permissions:
   contents: write
