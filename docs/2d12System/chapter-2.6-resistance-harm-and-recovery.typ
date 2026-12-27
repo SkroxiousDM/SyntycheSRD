@@ -175,7 +175,7 @@ When a harmful status reaches #strong[tier 6], whether in one hit or through sta
 === 6.4 Being Taken Out <core-being-taken-out>
 #strong[Ways out.] You are #strong[Taken Out] of a conflict when a harmful status reaches tier 6 within its scope (@core-tier-6-scars), when an effect says so, when you voluntarily withdraw, or when an established circumstance prevents you from pursuing your side's objective (@core-shared-disposition-participation). Ordinary Disposition loss never takes an individual out. Once you are out, you can't start another action, spend Effort or activate an ability unless its rules let you act while Taken Out.
 
-#strong[Disposition stays with the side.] Being Taken Out doesn't directly change your side's shared Disposition. Your side loses your skills, abilities and help, and if none of its participants can continue pursuing its objective, it loses after independent actions finish (@core-shared-disposition-participation, @core-defeat-mutual-defeat-concession).
+#strong[Disposition stays with the side.] Being Taken Out doesn't directly change your side's shared Disposition. Your side loses your skills, abilities and help, and if none of its participants can continue pursuing its objective, it loses after independent actions finish (@core-shared-disposition-participation, @core-defeat-mutual-defeat-concession). Boss sides differ (@adv-bosses-escorts).
 
 #strong[Out isn't down.] Being Taken Out doesn't, on its own, make you unconscious, injured or dying. Describe it to fit the fiction: pinned down, disarmed, driven back, cut off, or too frightened to go on. Injury needs a status, death needs established lethal stakes (@core-dying-stabilisation), and permanent harm needs an established consequence (@core-permanent-harm).
 
