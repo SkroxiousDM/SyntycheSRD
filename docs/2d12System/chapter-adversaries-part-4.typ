@@ -134,19 +134,21 @@ Before any reveal, the party commits Attack, Defend, Defend, assigned to three e
 == 10. Quick Checklist <adv-quick-checklist>
   #columns(2, gutter: 2mm)[
 - Intent, stakes and exits set before any roll.
-- Budget calibration flagged; mix at least two Roles.
+- Difficulty band checked by comparing starting Disposition; mix at least two Roles.
 - Flat setup modifiers counted before Superiority; both adjusted totals checked for setup defeat; original starts recorded.
 - Any phased boss and fixed Special assignments recorded before setup; fixed thresholds recorded before scripting and available non-Defend Desperate category recorded before setup.
+- Boss side: shares set after Superiority; the boss holds at least half, escorts up to 2 each; any exit strikes the share.
+- Paramount foe: state its limits before the PCs commit to a goal; the goal stays fixed.
 - Three actions and eligible actors committed before reveal; continuous rotation tracked.
 - One Tell per adversary, shown before its Best action.
 - Woe tracked; costs paid without overrun.
 - Ordinary Disposition loss kept separate from statuses, pools and Bodies.
-- Independent actions finished before victory; only continuing conflicts with an eligible boss check phases; benefits begin next volley.
+- Independent actions finished before victory; only continuing conflicts with an eligible boss check phases, including Cornered when every escort is cleared; benefits begin next volley.
 #colbreak()
 - Last Stand: eligible unlocked bearer, 2 Woe, one final volley per side per conflict; pending defeat can't be recovered.
 - Final outcome, eligible Fail-safe activation, finishing procedure, deferred applications, then injury credit and settlement.
 - Fail-safe: active eligible Guardian, 3 Woe, established PC blast reach; no mutual-defeat or concession trigger.
 - Deferred Specials: one recorded application per named Special per target per conflict across all sources; each record resolved individually after every outcome; imposed injuries remain Resistable.
-- Finishing procedures before compromise; reinforcement Grit changes current Disposition, not original start or recovery cap.
+- Finishing procedures before compromise; a reinforcement adds +1 to current Disposition only, not the original start or recovery cap.
 - Concessions negotiated before the next roll; compromise settled as one package.
 ]
