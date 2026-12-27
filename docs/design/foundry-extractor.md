@@ -1,0 +1,27 @@
+# Foundry extractor review notes
+
+`foundry/syntyche-2d12/tools/extract.py` reads the generic Playbooks and Focuses from `docs/2d12System/` and writes JSON for the Syntyche system for Foundry VTT v14. The Typst source stays authoritative. To change the JSON, change the Typst and run the script again.
+
+## Settled
+
+- System id `syntyche-2d12`, in its own top-level folder. Version 1 is core rules only; Optional Modules become separate Foundry modules.
+- The book's wording is kept exactly.
+- `// PLAYTEST:` comments are kept with the ability that follows them, in `gmNotes`, for the GM only.
+- Focus 19, Lives Off the Land, requires Module B, so it stays out of the core pack and ships with the Module B add-on. The script writes it to `focuses-module-b.json`.
+
+## How the script treats the source
+
+- Bold and italics become HTML. Straight quotation marks stay straight.
+- Soft hyphens, which only control line breaks in print, are removed. They were in Cartographer, Discoverer and Regeneration, and would break search in Foundry.
+- `@label` references become `{{ref:label}}` tokens. The report lists the section each one points to.
+- Text the script doesn't recognise is reported as a problem, and the script exits with status 1.
+- Furcifer's shared rules, the Adept's Domain feature and the notes on Focuses 19, 23 and 24 have their own fields.
+
+## Not extracted
+
+Starting equipment, BIG examples and relationships. One PLAYTEST comment sits in Furcifer's equipment table and is listed in the report. Descriptors and adversaries aren't read by this script.
+
+## Open
+
+- How abilities that name an Optional Module should appear in the core pack. The JSON lists the modules each one names, but not whether the ability still works without them.
+- Whether references become links to the web edition or plain section numbers.

@@ -1,0 +1,89 @@
+Extraction report
+
+Playbooks: 6
+  abilities: 54
+  major (★): 12
+  capstone (◆): 6
+  tags: 36
+  GM notes: 9
+Focuses: 24
+  abilities: 120
+  major (★): 24
+  capstone (◆): 0
+  tags: 48
+  GM notes: 22
+
+Focuses left out of the core pack:
+- 19 Lives Off the Land: ships with Module B
+
+Problems: 0
+
+Notes for review: 32
+- Bellator, Berserker: names Module B
+- Savant, Field Medic: names Module B
+- Explorator, Pathfinder: names Module B
+- Explorator, Forager: names Module B
+- Explorator, Weather Sense: names Module B
+- Explorator, One With the Wild: names Module B
+- Adept, Ritual: names Module C
+- Adept, Unleash: names Module B
+- Focus 3 Masters a Weapon, Weapon Saint: names Module A
+- Focus 9 Builds Impossible Things, Masterwork: names Module A
+- Focus 10 Heals the Broken, Remedy: names Module B
+- Focus 12 Remembers What Was Forgotten, Relic Hunter: names Module A
+- Focus 12 Remembers What Was Forgotten, Rewrite History: names Module C
+- Focus 15 Knows Everyone Worth Knowing, Favour Bank: names Module B, E
+- Focus 15 Knows Everyone Worth Knowing, Gossip Network: names Module C
+- Focus 15 Knows Everyone Worth Knowing, Power Broker: names Module C
+- Focus 16 Carries the Weight of a Crown, Holdings: names Module B, C, D
+- Focus 18 Charts the Unknown: soft hyphens removed from "Cartographer"
+- Focus 18 Charts the Unknown, Shortcut: names Module B
+- Focus 18 Charts the Unknown: soft hyphens removed from "Discoverer"
+- Focus 18 Charts the Unknown, Discoverer: names Module C
+- Focus 18 Charts the Unknown, Lands Unknown: names Module C
+- Focus 19 Lives Off the Land, Forager's Eye: names Module B
+- Focus 19 Lives Off the Land, Shelter Builder: names Module B
+- Focus 19 Lives Off the Land, Hardened: names Module B
+- Focus 19 Lives Off the Land, Living Larder: names Module B
+- Focus 19 Lives Off the Land: extra line kept as a note: Requires Module B. This Focus uses the Grind, hardships, and Supplies throughout and is unavailable when that module is not used.
+- Focus 20 Was Born Behind the Wheel, Legendary Ride: names Module A
+- Focus 23 Made a Bargain With Something Old: extra line kept as a note: Define the patron and the bargain's key terms at creation. These tags provide leverage and complications; they do not introduce unspecified powers or retroactively invent contractual protections.
+- Focus 24 Is More Than Human: soft hyphens removed from "Regeneration"
+- Focus 24 Is More Than Human, Apex Form: names Module B
+- Focus 24 Is More Than Human: extra line kept as a note: Define the trait and unusual nature at creation. Both helpful uses and complications must follow from those established features; the tags grant no capabilities beyond the Focus and its abilities.
+
+Not extracted: 13
+- Bellator: Starting Equipment
+- Bellator: BIG Examples
+- Furcifer: Starting Equipment
+- Furcifer: Starting Equipment: PLAYTEST: lockpicks advance security clocks only on a success.
+- Furcifer: BIG Examples
+- Savant: Starting Equipment
+- Savant: BIG Examples
+- Interlocutor: Starting Equipment
+- Interlocutor: BIG Examples
+- Explorator: Starting Equipment
+- Explorator: BIG Examples
+- Adept: Starting Equipment
+- Adept: BIG Examples
+
+References: 19
+- core-actions-effects = §10.7: Furcifer, Shared Opening: Unaware or Impeded; Adept, Core Feature --- Domain (free)
+- core-advancement = §12: Focus 21 Hunts the Things in the Dark, Nemesis
+- core-area-effects = §10.17: Furcifer, Shared Limits; Adept, Unleash
+- core-dice-manipulation = §2.8: Savant, I Planned for This; Focus 3 Masters a Weapon, Perfect Strike
+- core-doubles = §2.6: Interlocutor, Smooth Recovery
+- core-dying-stabilisation = §6.7: Focus 10 Heals the Broken, Miracle Worker
+- core-effects = §5: Savant, Analyze; Interlocutor, Silver Tongue; Focus 13 Talks Their Way Out of Anything, The Long Con
+- core-rest-recovery = §6.5: Focus 2 Leads From the Front, Unbreakable Line
+- core-roll = §2.1: Savant, Briefing
+- core-scale = §8.2: Interlocutor, Network; Focus 8 Always Has an Escape Plan, Contingency
+- core-scripting-volleys = §10.5: Adept, Core Feature --- Domain (free)
+- core-shared-disposition-participation = §10.10: Adept, Bound Servant
+- core-situational-conditions = §5.2: Savant, Briefing
+- core-treatment-healing = §6.6: Focus 2 Leads From the Front, Unbreakable Line
+- core-tyche-points = §4: Focus 22 Walks Between Worlds, Ally Beyond
+- foc-ability-limits = §1.3: Focus 2 Leads From the Front, Lead by Example; Focus 2 Leads From the Front, Warband; Focus 7 Opens Every Lock, Bypass; Focus 7 Opens Every Lock, Master Key; Focus 12 Remembers What Was Forgotten, Living Archive; Focus 14 Wears a Hundred Masks, Mimic; Focus 16 Carries the Weight of a Crown, Command the Field; Focus 17 Runs With the Pack, The Pack; Focus 17 Runs With the Pack, Trusted Mount; Focus 21 Hunts the Things in the Dark, Nemesis
+- pb-ability-notation = §1.2: Bellator, Legend of the Field; Interlocutor, Word Is Law; Explorator, Ambusher; Explorator, At the Helm; Focus 1 Never Leaves Anyone Behind, Shield Bearer
+- pb-adept-core-feature = §8.2: Adept, Ritual; Focus 23 Made a Bargain With Something Old, Patron's Gift
+- pb-load = §2.1: Focus 4 Fights Dirty, Improvised Arsenal

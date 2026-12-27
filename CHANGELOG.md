@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Foundry VTT data extractor (2026-12-27)
+
+- `foundry/syntyche-2d12/tools/extract.py` reads the six generic Playbooks and 24 Focuses from the Typst source and writes JSON for a planned Foundry VTT system. The JSON and a review report are in `foundry/syntyche-2d12/src/packs/`. Focus 19, Lives Off the Land, requires Module B, so it has its own file to ship with that module's add-on. The rules text is unchanged.
+- Review notes and open questions are in `docs/design/foundry-extractor.md`.
+
 ### Changed — PDF workflows only run for rulebook changes (2026-12-27)
 
 - The print edition, character sheet and quick reference workflows now run on `main` only when files in `docs/2d12System/` change. They can still be run by hand from the Actions tab.

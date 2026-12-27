@@ -1,0 +1,1177 @@
+[
+  {
+    "id": "pb-bellator",
+    "name": "Bellator",
+    "source": "chapter-5.3-bellator.typ",
+    "description": "Muscle, grit, and a willingness to stand in front of trouble. Soldiers, brawlers, bouncers, gladiators, mercenaries, security officers.",
+    "pools": {
+      "soma": 12,
+      "metis": 10,
+      "psyche": 6,
+      "pneuma": 8
+    },
+    "edge": "Sōma 2, plus 1 in Mētis or Pneuma",
+    "anchorSkill": "Fight or Brawl",
+    "suggestedSkills": "+4 Fight · +3 Athletics, Endure · +2 Brawl, Intimidate, Shoot · +1 Notice, Will, Survival, Medicine",
+    "xpTrigger": "Address a challenge with force or threats",
+    "suggestedSkillRatings": {
+      "Fight": 4,
+      "Athletics": 3,
+      "Endure": 3,
+      "Brawl": 2,
+      "Intimidate": 2,
+      "Shoot": 2,
+      "Notice": 1,
+      "Will": 1,
+      "Survival": 1,
+      "Medicine": 1
+    },
+    "tagIntro": "The six options support a protector, veteran, enforcer, powerhouse, tactician or controlled brawler; choose any two.",
+    "tags": [
+      {
+        "name": "I Stand Between Them and Trouble",
+        "power": "Intercept danger, hold a defensive position, or cover someone’s withdrawal.",
+        "compel": "Protecting someone leaves you exposed or prevents you from withdrawing."
+      },
+      {
+        "name": "I Have Held This Line Before",
+        "power": "Read a battlefield, recognise familiar tactics, or steady inexperienced fighters.",
+        "compel": "You mistake a new threat for an old one or repeat a costly doctrine."
+      },
+      {
+        "name": "My Reputation Throws the First Punch",
+        "power": "Intimidate opposition, discourage violence, or establish credibility among fighters.",
+        "compel": "Someone challenges your reputation, or your presence turns a tense meeting into a confrontation."
+      },
+      {
+        "name": "Put Your Weight Behind It",
+        "power": "Overpower resistance, break an obstruction, or commit your strength to a decisive effort.",
+        "compel": "Your force damages something valuable or leaves you overcommitted."
+      },
+      {
+        "name": "A Fight Is a Problem of Position",
+        "power": "Exploit terrain, control an approach, or recognise an opening in an enemy formation.",
+        "compel": "You refuse to yield useful ground or prioritise position over someone’s immediate need."
+      },
+      {
+        "name": "I Know What My Fists Can Do",
+        "power": "Judge physical threats, apply measured force, or remain composed at close quarters.",
+        "compel": "You accept a physical challenge to settle something that needed a different answer."
+      }
+    ],
+    "sharedRules": [],
+    "coreFeature": null,
+    "abilities": [
+      {
+        "id": "pb-bellator-brutal",
+        "name": "Brutal",
+        "tier": "1",
+        "major": false,
+        "capstone": false,
+        "trigger": "You spend Power on a successful Fight or Brawl Attack.",
+        "cost": "No additional cost beyond the Power spent on the Attack.",
+        "benefit": "Choose one: remove <strong>1 additional Disposition</strong> with ordinary Attack loss, or raise a harmful status the Attack inflicts by <strong>1 tier for free</strong>.",
+        "limit": "Once per roll. It adds no status to an ordinary conflict Attack and doesn't improve a creature-specific finishing procedure.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-bellator-bodyguard",
+        "name": "Bodyguard",
+        "tier": "2",
+        "major": false,
+        "capstone": false,
+        "trigger": "An ally within reach would suffer an imposed consequence you can plausibly intercept. Declare this before their Resistance.",
+        "cost": "Take the consequence instead of your ally. If you Resist, pay your own Resistance cost.",
+        "benefit": "Use your own reduction. If you Resist, your Edge counts as 1 higher for that Resistance.",
+        "limit": "You can't take shared Disposition loss, a protected payment or an area effect that already hits you both.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-bellator-cleave",
+        "name": "Cleave",
+        "tier": "3",
+        "major": false,
+        "capstone": false,
+        "trigger": "You attack a group or minions.",
+        "cost": "No additional cost for the Extra Feat.",
+        "benefit": "Gain <strong>one free Extra Feat</strong> (hit a second target, break their line, and so on).",
+        "limit": "One free Extra Feat per roll.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-bellator-menacing",
+        "name": "Menacing",
+        "tier": "4",
+        "major": false,
+        "capstone": false,
+        "trigger": "You use Intimidate Effort or Resistance, or you succeed on Intimidate against minions.",
+        "cost": "Pay the normal cost for Effort or Resistance. After succeeding against minions, spend 1 Weal for the second benefit.",
+        "benefit": "You may use <strong>Sōma</strong> for Intimidate Effort and Resistance. After succeeding against minions, you may make them flee, surrender or freeze.",
+        "limit": "Flee, surrender or freeze applies only to minions and needs a successful Intimidate action. The response lasts until a meaningful change in circumstances ends it; establish that ending condition when it takes effect. Fleeing or surrendered minions don't resume opposition merely because a new exchange or scene begins. Surrender is submission to the immediate demand, not loyalty or unlimited obedience. Freezing is hesitation under threat, not paralysis.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-bellator-pain-tolerance",
+        "name": "Pain Tolerance",
+        "tier": "5",
+        "major": false,
+        "capstone": false,
+        "trigger": "A harmful physical status would apply a penalty to your roll.",
+        "cost": "No additional cost.",
+        "benefit": "Ignore the penalty from a status of tier 1–2; at tier 3+, reduce it by 1.",
+        "limit": "Only the penalty changes: the tier, stacking, recovery, Taken Out, <em>Dying</em> and Scars work normally.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-bellator-berserker",
+        "name": "Berserker",
+        "tier": "6",
+        "major": false,
+        "capstone": false,
+        "trigger": "You enter a fury.",
+        "cost": "At scene end, lose 2 Sōma (paid in full) or take <em>Weary</em> (Module B; without it, <em>exhausted −2</em> until a night's rest). Either is an accepted payment.",
+        "benefit": "<strong>+1 bonus die</strong> (free) on Fight, Brawl and Athletics rolls for the rest of the scene.",
+        "limit": "Once per scene. While the fury lasts, you can't script Defend or retreat. The bonus die counts toward the normal bonus-dice cap.",
+        "modules": [
+          "B"
+        ],
+        "gmNotes": [
+          "PLAYTEST: Weary fallback (exhausted −2) for games without Module B."
+        ]
+      },
+      {
+        "id": "pb-bellator-juggernaut",
+        "name": "Juggernaut",
+        "tier": "7",
+        "major": true,
+        "capstone": false,
+        "trigger": "You Resist physical harm with Sōma.",
+        "cost": "No additional cost.",
+        "benefit": "Reduce the incoming harmful status by <strong>3 tiers</strong> instead of 2.",
+        "limit": "Only physical harm Resisted with Sōma. All other Resistance rules work normally.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-bellator-unstoppable",
+        "name": "Unstoppable",
+        "tier": "8",
+        "major": true,
+        "capstone": false,
+        "trigger": "A harmful physical status on you reaches <strong>tier 6</strong>.",
+        "cost": "Record the status and any Scar normally. This ability adds no resource cost.",
+        "benefit": "Delay being Taken Out by that status until the scene ends. You keep acting, with its normal roll penalty. At scene end you're Taken Out unless treatment or an ability has lowered it below tier 6.",
+        "limit": "Once per scene. This doesn't postpone <em>Dying</em> or death, restore a lost limb, protect you from other statuses or prevent a shared-Disposition defeat.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-bellator-legend-of-the-field",
+        "name": "Legend of the Field",
+        "tier": "◆",
+        "major": false,
+        "capstone": true,
+        "trigger": "Your reputation applies as a Campaign Truth; a Fight conflict begins; or the GM brings in reinforcements while you remain an active participant in the conflict.",
+        "cost": "No activation cost. The GM pays +1 Woe for reinforcements while you remain an active participant in the conflict.",
+        "benefit": "Your reputation is a <strong>Campaign Truth</strong> (<em>\"Everyone knows [name]\"</em>). In Fight conflicts, enemy starting Disposition is <strong>−2</strong>.",
+        "limit": "The Disposition reduction is a flat modifier ({{ref:pb-ability-notation}}). The reinforcement surcharge ends when you cease to be an active participant in the conflict.",
+        "modules": [],
+        "gmNotes": []
+      }
+    ]
+  },
+  {
+    "id": "pb-furcifer",
+    "name": "Furcifer",
+    "source": "chapter-5.4-furcifer.typ",
+    "description": "Quiet, precise, and always three exits ahead. Thieves, spies, scouts, assassins, infiltrators, saboteurs.",
+    "pools": {
+      "soma": 8,
+      "metis": 12,
+      "psyche": 8,
+      "pneuma": 8
+    },
+    "edge": "Mētis 2, plus 1 in Psychē or Sōma",
+    "anchorSkill": "Stealth",
+    "suggestedSkills": "+4 Stealth · +3 Notice, Craft · +2 Athletics, Deceive, Shoot · +1 Fight, Tech, Investigate, Drive/Pilot",
+    "xpTrigger": "Address a challenge with stealth or precision",
+    "suggestedSkillRatings": {
+      "Stealth": 4,
+      "Notice": 3,
+      "Craft": 3,
+      "Athletics": 2,
+      "Deceive": 2,
+      "Shoot": 2,
+      "Fight": 1,
+      "Tech": 1,
+      "Investigate": 1,
+      "Drive/Pilot": 1
+    },
+    "tagIntro": "The six options support an infiltrator, patient opportunist, technical thief, criminal insider, impostor or saboteur; choose any two.",
+    "tags": [
+      {
+        "name": "I Belong Where No One Looks",
+        "power": "Find overlooked routes, blend into the background, or work without attracting attention.",
+        "compel": "Remaining unnoticed keeps you from intervening when someone needs visible support."
+      },
+      {
+        "name": "I Wait Until They Look Away",
+        "power": "Time a theft, ambush, or delicate action around a distraction.",
+        "compel": "You let an opportunity pass while waiting for a safer opening."
+      },
+      {
+        "name": "My Hands Know What to Do",
+        "power": "Pick a pocket, manipulate a mechanism, or perform delicate work by touch.",
+        "compel": "You start handling something before checking its safeguards or asking permission."
+      },
+      {
+        "name": "The Underworld Knows Me",
+        "power": "Navigate criminal customs, recognise illicit dealings, or negotiate with people outside the law.",
+        "compel": "An old associate recognises you, expects assistance, or remembers unfinished business."
+      },
+      {
+        "name": "A Different Face for Every Door",
+        "power": "Adopt a convincing role, misdirect suspicion, or enter under false pretences.",
+        "compel": "Maintaining a role creates an obligation, or two of your stories collide."
+      },
+      {
+        "name": "Nothing I Break Looks Broken",
+        "power": "Conceal tampering, disable something discreetly, or disguise deliberate interference as ordinary failure.",
+        "compel": "Someone unknowingly relies on what you sabotaged, or secrecy prevents you from warning them."
+      }
+    ],
+    "sharedRules": [
+      {
+        "name": "Shared Opening: Unaware or Impeded",
+        "text": "<p>Opportunist and Deadly Precision need an <strong>opening</strong>: an individual opponent who is unaware of you, or whose action this volley has a pending Impede (Core Rules {{ref:core-actions-effects}}), and your approach must actually use it. Hiding your intent isn't the same as being unnoticed, though an opponent busy with your visible allies may not know you're there. An ongoing harmful status isn't Impede.</p><p>Check once, after actions and approaches are revealed and before anything rolls; the opening then lasts through the volley. A trumped action never qualifies through Impede. Meeting both triggers counts once.</p><p>Outside scripted conflicts, check unawareness just before the roll. Whether your action reveals you depends on what actually happens in the fiction.</p>"
+      },
+      {
+        "name": "Shared Limits",
+        "text": "<p>Both abilities can apply to the same action, and Opportunist's +1 Power can pay Deadly Precision's discounted price. Where two status prices apply, use the lowest; they don't combine.</p><p>Against an area, each ability gives its benefit once: Opportunist +1 Power, Deadly Precision +1 Disposition loss or one discounted status against one qualifying target. A shared area-status purchase uses the normal price (Core Rules {{ref:core-area-effects}}).</p><p>Both work in any conflict type where the opening helps the approach, such as a precision Attack in an Argument. Neither unlocks a status purchase or improves a creature-specific finishing procedure, and a helpless target doesn't authorise an otherwise unavailable Attack.</p>"
+      }
+    ],
+    "coreFeature": null,
+    "abilities": [
+      {
+        "id": "pb-furcifer-ghost",
+        "name": "Ghost",
+        "tier": "1",
+        "major": false,
+        "capstone": false,
+        "trigger": "You use Effort on a Stealth roll, or you're spotted.",
+        "cost": "Your first Effort on each Stealth roll costs 0 pool points. Declaring you were never seen costs 1 Weal.",
+        "benefit": "Free first Effort on each Stealth roll. When spotted, declare you were never seen; you're in a nearby hidden position.",
+        "limit": "The never-seen declaration is once per scene. Declare it before the consequences of being spotted resolve; it doesn't undo anything already resolved.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-furcifer-opportunist",
+        "name": "Opportunist",
+        "tier": "2",
+        "major": false,
+        "capstone": false,
+        "trigger": "Your permitted action against an individual opponent has an opening and succeeds, including an independent Success with Complication or an automatic success.",
+        "cost": "No additional cost.",
+        "benefit": "Gain <strong>+1 Power</strong>.",
+        "limit": "Once per action. Not on a losing, tied or trumped action. Spend it only on Effects that action permits.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-furcifer-light-fingers",
+        "name": "Light Fingers",
+        "tier": "3",
+        "major": false,
+        "capstone": false,
+        "trigger": "You succeed on a theft, plant or sabotage roll (Stealth or Craft).",
+        "cost": "No additional cost.",
+        "benefit": "Gain a <strong>free Extra Feat</strong>.",
+        "limit": "No additional limit.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-furcifer-infiltrator",
+        "name": "Infiltrator",
+        "tier": "4",
+        "major": false,
+        "capstone": false,
+        "trigger": "A harmful Situational Condition would hinder your sneaking, climbing or bypassing security.",
+        "cost": "No additional cost.",
+        "benefit": "Ignore that Condition's penalty for this roll.",
+        "limit": "Once per roll, one Condition.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-furcifer-quick-reflexes",
+        "name": "Quick Reflexes",
+        "tier": "5",
+        "major": false,
+        "capstone": false,
+        "trigger": "Violence breaks out outside a scripted conflict, or you change one of your unrevealed scripted actions in a conflict.",
+        "cost": "Acting first: no cost. Changing a scripted action: <strong>1 Weal</strong> instead of 2.",
+        "benefit": "Outside scripted conflicts, you always act first when violence breaks out. In conflicts, you change an unrevealed scripted action for the reduced cost.",
+        "limit": "Changes use the normal timing.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-furcifer-escape-artist",
+        "name": "Escape Artist",
+        "tier": "6",
+        "major": false,
+        "capstone": false,
+        "trigger": "You Resist capture, restraint, falls or traps with Mētis.",
+        "cost": "The normal Resistance cost, reduced as below.",
+        "benefit": "The cost is <strong>0 on a Resistance result of 5+</strong>.",
+        "limit": "Only those sources, and only with Mētis.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-furcifer-flashback",
+        "name": "Flashback",
+        "tier": "7",
+        "major": true,
+        "capstone": false,
+        "trigger": "You declare a flashback to something you prepared earlier.",
+        "cost": "Weal by plausibility: 0 (obvious), 1 (reasonable), 2 (a stretch), 3 (wild).",
+        "benefit": "Roll as normal; on a success, it happened.",
+        "limit": "Once per mission. It can't reverse paid costs or outcomes.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-furcifer-deadly-precision",
+        "name": "Deadly Precision",
+        "tier": "8",
+        "major": true,
+        "capstone": false,
+        "trigger": "Your Attack against an individual opponent has an opening.",
+        "cost": "No additional cost. Pay the discounted Power for a purchased status.",
+        "benefit": "Choose one: remove <strong>1 additional Disposition</strong> when you commit Power to ordinary Attack loss, or, if the Attack may inflict a harmful status, buy one status against that target for <strong>half its tier in Power, rounded up</strong> (tiers 1–2 cost 1, 3–4 cost 2, 5–6 cost 3).",
+        "limit": "Once per action. The discount applies to the purchased tier, before Resistance and stacking, and changes only the price. It doesn't apply to Feint, hazards, backlash or other purchases.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-furcifer-nobody-sees-me-coming",
+        "name": "Nobody Sees Me Coming",
+        "tier": "◆",
+        "major": false,
+        "capstone": true,
+        "trigger": "You declare you're already somewhere you could plausibly have reached.",
+        "cost": "No additional cost.",
+        "benefit": "Your first roll there gets <strong>+2 bonus dice for free</strong>, and the GM can't spend Woe to reveal you during that roll.",
+        "limit": "Once per session.",
+        "modules": [],
+        "gmNotes": []
+      }
+    ]
+  },
+  {
+    "id": "pb-savant",
+    "name": "Savant",
+    "source": "chapter-5.5-savant.typ",
+    "description": "Knowledge is a weapon, a shield, and a cure. Scholars, detectives, scientists, physicians, archivists, engineers.",
+    "pools": {
+      "soma": 7,
+      "metis": 8,
+      "psyche": 13,
+      "pneuma": 8
+    },
+    "edge": "Psychē 2, plus 1 in Pneuma or Mētis",
+    "anchorSkill": "Lore or Investigate",
+    "suggestedSkills": "+4 Lore · +3 Investigate, Medicine · +2 Notice, Tech, Empathy · +1 Persuade, Will, Craft, Arcana",
+    "xpTrigger": "Address a challenge with knowledge or insight",
+    "suggestedSkillRatings": {
+      "Lore": 4,
+      "Investigate": 3,
+      "Medicine": 3,
+      "Notice": 2,
+      "Tech": 2,
+      "Empathy": 2,
+      "Persuade": 1,
+      "Will": 1,
+      "Craft": 1,
+      "Arcana": 1
+    },
+    "tagIntro": "The six options support a polymath, investigator, physician, engineer, established expert or boundary-breaking researcher; choose any two.",
+    "tags": [
+      {
+        "name": "I Have Read About This",
+        "power": "Recall relevant knowledge, recognise an obscure reference, or connect ideas across subjects.",
+        "compel": "You trust a written account despite evidence that it is incomplete or wrong."
+      },
+      {
+        "name": "The Evidence Must Agree",
+        "power": "Compare clues, expose contradictions, or test a proposed explanation.",
+        "compel": "You delay an urgent decision because one detail remains unresolved."
+      },
+      {
+        "name": "Every Patient Teaches Me",
+        "power": "Diagnose a condition, recognise a familiar symptom, or adapt treatment from experience.",
+        "compel": "An unusual case draws you into further examination when withdrawal would be safer."
+      },
+      {
+        "name": "I Think in Working Parts",
+        "power": "Understand mechanisms, diagnose failures, or organise a complicated process.",
+        "compel": "You treat a human problem like a mechanism and overlook feelings or loyalties."
+      },
+      {
+        "name": "My Name Opens Learned Doors",
+        "power": "Secure a scholarly audience, establish professional credibility, or request access to research.",
+        "compel": "Your standing brings scrutiny, professional obligations, or pressure to defend your work."
+      },
+      {
+        "name": "No Knowledge Should Be Forbidden",
+        "power": "Investigate taboo subjects, challenge accepted doctrine, or interpret suppressed research.",
+        "compel": "You cross an ethical, legal, or personal boundary to obtain an answer."
+      }
+    ],
+    "sharedRules": [],
+    "coreFeature": null,
+    "abilities": [
+      {
+        "id": "pb-savant-encyclopedic",
+        "name": "Encyclopedic",
+        "tier": "1",
+        "major": false,
+        "capstone": false,
+        "trigger": "You ask a Discover question about a subject covered by your Lore.",
+        "cost": "No additional cost.",
+        "benefit": "Ask it <strong>without rolling</strong>.",
+        "limit": "Once per scene, one question.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-savant-analyze",
+        "name": "Analyze",
+        "tier": "2",
+        "major": false,
+        "capstone": false,
+        "trigger": "You buy Discover while studying a foe or obstacle, or you Create a Truth or Situational Condition that exploits a revealed weakness.",
+        "cost": "The normal Discover cost. That Create costs <strong>1 Power less</strong> (Core Rules {{ref:core-effects}}), minimum 1: a Truth costs 1, a rating-1 Condition 1, a rating-2 Condition 3.",
+        "benefit": "Each Discover also reveals <strong>one weakness tag</strong> of the target.",
+        "limit": "The Truth or Condition is leverage, not automatic victory.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-savant-field-medic",
+        "name": "Field Medic",
+        "tier": "3",
+        "major": false,
+        "capstone": false,
+        "trigger": "You treat an injury or temporary physical condition with Medicine.",
+        "cost": "Restore costs 1 Power per two tiers, rounded up.",
+        "benefit": "Use the reduced Restore price. Once per scene, if your treatment successfully lowers a lasting injury, the patient also recovers 2 points in one pool of their choice. With Module B, you can treat <em>Sick</em> at Standard instead of Hard Difficulty.",
+        "limit": "The Restore discount does not lift the ordinary one-tier treatment limit. Apply any explicit stated-tier healing exception normally. The additional pool recovery is once per scene for this Field Medic user, across all patients, and never raises a pool above its maximum. It does not restore Disposition, refresh an injury trade, or erase a Scar.",
+        "modules": [
+          "B"
+        ],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-savant-steady-mind",
+        "name": "Steady Mind",
+        "tier": "4",
+        "major": false,
+        "capstone": false,
+        "trigger": "You Resist confusion, illusion, deception or forbidden knowledge with Psychē.",
+        "cost": "No additional cost.",
+        "benefit": "Reduce the status by <strong>3 tiers</strong>.",
+        "limit": "Only those sources, and only with Psychē.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-savant-decipher",
+        "name": "Decipher",
+        "tier": "5",
+        "major": false,
+        "capstone": false,
+        "trigger": "You succeed on a deciphering roll (codes, unknown languages, ancient devices).",
+        "cost": "No additional cost.",
+        "benefit": "The roll advances its clock <strong>1 extra segment</strong>.",
+        "limit": "Clock progress only, not Power or Disposition loss.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-savant-briefing",
+        "name": "Briefing",
+        "tier": "6",
+        "major": false,
+        "capstone": false,
+        "trigger": "You explain a plan to your allies before they act on it.",
+        "cost": "<strong>1 Power less</strong> than a normal Situational Condition (Core Rules {{ref:core-situational-conditions}}): rating 1 costs 1 Power, rating 2 costs 3, and so on. Power comes from a roll to prepare the plan.",
+        "benefit": "Create the Situational Condition <em>briefed</em> (Core Rules {{ref:core-situational-conditions}}): <em>briefed</em> — Situational Condition X — helps allies' actions that follow the plan — ends when the scene ends or the plan is abandoned.",
+        "limit": "Once per scene. Uses the helpful Condition slot, so it doesn't add to a higher helpful Condition (Core Rules {{ref:core-roll}}).",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-savant-connect-the-dots",
+        "name": "Connect the Dots",
+        "tier": "7",
+        "major": true,
+        "capstone": false,
+        "trigger": "You propose a hidden Truth based on clues you've found.",
+        "cost": "No additional cost.",
+        "benefit": "The GM either makes it true or tells you <strong>one true hidden Truth</strong> about the situation instead.",
+        "limit": "Once per session.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-savant-i-planned-for-this",
+        "name": "I Planned for This",
+        "tier": "8",
+        "major": true,
+        "capstone": false,
+        "trigger": "Any ally rolls. Use it after the roll, before Power is spent or consequences apply.",
+        "cost": "<strong>2 Psychē</strong>.",
+        "benefit": "They reroll the action roll, leaving any Risk die unchanged, and keep the better complete roll (Core Rules {{ref:core-dice-manipulation}}).",
+        "limit": "Once per scene. This replaces that roll; it isn't an extra action.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-savant-master-of-the-field",
+        "name": "Master of the Field",
+        "tier": "◆",
+        "major": false,
+        "capstone": true,
+        "trigger": "You roll in your chosen field against a Difficulty, or ask about what will happen in it.",
+        "cost": "No additional cost.",
+        "benefit": "Rolls in that field against a Difficulty, including independent conflict tests, are <strong>one Difficulty step lower</strong>. Ask a Discover question about <strong>what will happen</strong> in that field <strong>without rolling or spending Power</strong>. The GM answers truthfully.",
+        "limit": "Choose one field, about as wide as a single skill (medicine, occult, engineering, history); the GM can refuse a field that would cover most of your rolls. Versus tests are unchanged. The question is once per session.",
+        "modules": [],
+        "gmNotes": [
+          "PLAYTEST: Balance B6, field limited to about one skill's width."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pb-interlocutor",
+    "name": "Interlocutor",
+    "source": "chapter-5.6-interlocutor.typ",
+    "description": "Words open doors that swords can't. Diplomats, con artists, nobles, negotiators, preachers, captains.",
+    "pools": {
+      "soma": 7,
+      "metis": 9,
+      "psyche": 9,
+      "pneuma": 11
+    },
+    "edge": "Pneuma 2, plus 1 in Psychē or Mētis",
+    "anchorSkill": "Persuade",
+    "suggestedSkills": "+4 Persuade · +3 Empathy, Deceive · +2 Will, Notice, Intimidate · +1 Lore, Fight, Stealth, Investigate",
+    "xpTrigger": "Address a challenge with charm, lies, or bargaining",
+    "suggestedSkillRatings": {
+      "Persuade": 4,
+      "Empathy": 3,
+      "Deceive": 3,
+      "Will": 2,
+      "Notice": 2,
+      "Intimidate": 2,
+      "Lore": 1,
+      "Fight": 1,
+      "Stealth": 1,
+      "Investigate": 1
+    },
+    "tagIntro": "The six options support a negotiator, confidence artist, orator, connected operator, confidant or representative; choose any two.",
+    "tags": [
+      {
+        "name": "There Is Always a Deal to Make",
+        "power": "Identify shared interests, construct an exchange, or bring opposing parties to terms.",
+        "compel": "You offer a concession that should not have been yours to trade."
+      },
+      {
+        "name": "I Tell Them the Story They Need",
+        "power": "Build a persuasive account around someone’s hopes, fears, or expectations.",
+        "compel": "Your story creates a promise or false belief you must now sustain."
+      },
+      {
+        "name": "People Need Something to Believe In",
+        "power": "Inspire a crowd, give a cause meaning, or restore shared resolve.",
+        "compel": "Your audience demands that you embody the ideals you proclaimed."
+      },
+      {
+        "name": "I Know Which Names Matter",
+        "power": "Navigate social hierarchies, arrange an introduction, or identify who actually holds influence.",
+        "compel": "Invoking a name signals an allegiance or brings an influential person’s expectations down on you."
+      },
+      {
+        "name": "I Listen Until They Tell Me",
+        "power": "Earn trust, draw out concerns, or discover what someone is reluctant to say.",
+        "compel": "You become responsible for a confidence or remain engaged with someone who is deliberately wasting time."
+      },
+      {
+        "name": "Someone Has to Speak for Us",
+        "power": "Present a united position, articulate shared needs, or stand firm under public pressure.",
+        "compel": "You speak beyond your mandate or become personally accountable for the group’s position."
+      }
+    ],
+    "sharedRules": [],
+    "coreFeature": null,
+    "abilities": [
+      {
+        "id": "pb-interlocutor-silver-tongue",
+        "name": "Silver Tongue",
+        "tier": "1",
+        "major": false,
+        "capstone": false,
+        "trigger": "You Persuade or Deceive and Create a Situational Condition about a target's attitude (<em>convinced</em>, <em>trusts us</em>, <em>fooled</em>).",
+        "cost": "That Create costs <strong>1 Power less</strong> (Core Rules {{ref:core-effects}}), minimum 1.",
+        "benefit": "Create the attitude Condition at the reduced cost.",
+        "limit": "In a conflict, the Condition gives leverage, not the disputed objective. It doesn't decide what another PC believes.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-interlocutor-read-the-room",
+        "name": "Read the Room",
+        "tier": "2",
+        "major": false,
+        "capstone": false,
+        "trigger": "You buy Discover to learn an NPC's Belief, Goal, or Instinct.",
+        "cost": "The normal Discover cost.",
+        "benefit": "Learn one of those motivations. Before the scene ends, gain +1 Power on one later successful action against that NPC that exploits what you learned.",
+        "limit": "You can hold only one unused Read the Room benefit at a time; a new one replaces the old one. An action can gain this bonus only once. Declare its use after determining success and before allocating Power. It does not change the NPC's motivation or permit otherwise unavailable Effects.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-interlocutor-network",
+        "name": "Network",
+        "tier": "3",
+        "major": false,
+        "capstone": false,
+        "trigger": "You declare a <strong>contact</strong> in the current location.",
+        "cost": "No additional cost.",
+        "benefit": "The contact becomes a <strong>Site Truth</strong> (Core Rules {{ref:core-scale}}): <em>Contact: Harbourmaster Elsa</em> — Truth/Site — that settlement or place, where you can find and call on them — ends when the contact no longer matters there or is lost.",
+        "limit": "Once per session. The GM gives them a quirk or something they want in return.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-interlocutor-smooth-recovery",
+        "name": "Smooth Recovery",
+        "tier": "4",
+        "major": false,
+        "capstone": false,
+        "trigger": "You fail a Persuade, Deceive or Empathy test against a Difficulty. Use it before Power or consequences apply.",
+        "cost": "No additional cost.",
+        "benefit": "Turn it into a <strong>Success with Complication</strong> with <strong>1 Power</strong>, whatever the margin. The complication follows the normal rules (Core Rules {{ref:core-doubles}}); if the failure was a Critical Failure, the complication stays major.",
+        "limit": "Once per scene. Independent tests only, not losing, tied or trumped versus tests. Independent complications, such as a Risk die, still apply.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-interlocutor-many-faces",
+        "name": "Many Faces",
+        "tier": "5",
+        "major": false,
+        "capstone": false,
+        "trigger": "You have a moment to prepare.",
+        "cost": "<strong>1 Power</strong>.",
+        "benefit": "Create the Truth <em>I belong here</em>. While it lasts, ignore one harmful Situational Condition on mingling or entry.",
+        "limit": "It lasts the scene. It doesn't settle a contested conflict objective.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-interlocutor-command",
+        "name": "Command",
+        "tier": "6",
+        "major": false,
+        "capstone": false,
+        "trigger": "Your side scripts an exchange and you can act and communicate; or an ally succeeds with Defend and commits at least 1 Power to Disposition recovery.",
+        "cost": "No additional cost.",
+        "benefit": "Name one volley and its actor: that actor may act out of rotation, even in consecutive volleys. Commit it with the script. Separately, add <strong>+1 recovery</strong> to the ally's Defend (up to starting Disposition).",
+        "limit": "Each benefit applies <strong>once per exchange</strong> for your side, however many Command users it has. The named volley still holds if you're later Taken Out, but can't make an unavailable actor act; record the turn normally, then resume rotation.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-interlocutor-inspire",
+        "name": "Inspire",
+        "tier": "7",
+        "major": true,
+        "capstone": false,
+        "trigger": "You spend Tychē Points on an ally's roll, or create an Enhance effect for an ally.",
+        "cost": "Your own Tychē Points. Enhance costs <strong>1 Power per 2 tiers</strong>.",
+        "benefit": "You can spend <strong>your Tychē Points on allies' rolls</strong>. Enhance effects you create for allies use the reduced price.",
+        "limit": "No additional limit.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-interlocutor-crowd-work",
+        "name": "Crowd Work",
+        "tier": "8",
+        "major": true,
+        "capstone": false,
+        "trigger": "You succeed on an Attack or Feint in an Argument or Negotiation conflict against a side with at least two participants.",
+        "cost": "No additional cost.",
+        "benefit": "When you commit at least 1 Power to ordinary Disposition loss, remove 1 additional Disposition.",
+        "limit": "Once per action, regardless of the number of opposing participants. It grants no additional targeting, status, or area effect.",
+        "modules": [],
+        "gmNotes": [
+          "PLAYTEST: Balance B2, ★ kept; widened from crowds or councils to any side of two or more."
+        ]
+      },
+      {
+        "id": "pb-interlocutor-word-is-law",
+        "name": "Word Is Law",
+        "tier": "◆",
+        "major": false,
+        "capstone": true,
+        "trigger": "You make a reasonable request of a non-villain NPC, or an Argument or Negotiation conflict begins.",
+        "cost": "No additional cost.",
+        "benefit": "The NPC agrees <strong>without a roll</strong>. In Argument and Negotiation conflicts, your side starts with <strong>+3 Disposition</strong>.",
+        "limit": "The request is once per session. The Disposition bonus is a flat modifier ({{ref:pb-ability-notation}}).",
+        "modules": [],
+        "gmNotes": [
+          "PLAYTEST: Word Is Law starting bonus lowered from +4 to +3."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pb-explorator",
+    "name": "Explorator",
+    "source": "chapter-5.7-explorator.typ",
+    "description": "At home where the map ends. Rangers, hunters, pilots, guides, explorers, scouts, voyageurs.",
+    "pools": {
+      "soma": 11,
+      "metis": 11,
+      "psyche": 7,
+      "pneuma": 7
+    },
+    "edge": "Sōma 1, Mētis 1, plus 1 in any pool",
+    "anchorSkill": "Survival",
+    "suggestedSkills": "+4 Survival · +3 Notice, Shoot · +2 Athletics, Endure, Drive/Pilot · +1 Stealth, Medicine, Lore, Fight",
+    "xpTrigger": "Address a challenge with endurance, travel, or knowledge of the land",
+    "suggestedSkillRatings": {
+      "Survival": 4,
+      "Notice": 3,
+      "Shoot": 3,
+      "Athletics": 2,
+      "Endure": 2,
+      "Drive/Pilot": 2,
+      "Stealth": 1,
+      "Medicine": 1,
+      "Lore": 1,
+      "Fight": 1
+    },
+    "tagIntro": "The six options support a tracker, guide, respectful forager, endurance traveller, hunter or pilot; choose any two. In <em>I Know My Craft by Feel</em>, craft means your established vehicle or vessel, not every form of transportation.",
+    "tags": [
+      {
+        "name": "The Land Leaves Signs",
+        "power": "Follow a trail, interpret disturbed terrain, or recognise changes in local conditions.",
+        "compel": "You pursue an intriguing sign away from the planned route or assume someone follows familiar patterns."
+      },
+      {
+        "name": "I Bring People Through",
+        "power": "Choose a workable route, pace a journey, or help companions negotiate difficult ground.",
+        "compel": "You accept responsibility for travellers whose needs threaten the expedition."
+      },
+      {
+        "name": "I Take Only What the Land Can Spare",
+        "power": "Gather sustainably, recognise depleted ground, or work within a landscape’s seasonal limits.",
+        "compel": "You refuse a convenient resource because taking it would damage the place or its inhabitants."
+      },
+      {
+        "name": "I Can Outlast the Journey",
+        "power": "Maintain a demanding pace, withstand exposure, or keep moving through hardship.",
+        "compel": "You push beyond a companion’s limits or refuse to admit that you need rest."
+      },
+      {
+        "name": "I Stay Until the Quarry Comes",
+        "power": "Prepare a hide, predict an animal’s movements, or maintain patient observation.",
+        "compel": "You remain committed to a hunt or ambush after circumstances demand that you leave."
+      },
+      {
+        "name": "I Know My Craft by Feel",
+        "power": "Read a vehicle’s response, handle difficult conditions, or detect a developing mechanical problem.",
+        "compel": "You trust familiar handling over an unfamiliar warning or refuse to relinquish control."
+      }
+    ],
+    "sharedRules": [],
+    "coreFeature": null,
+    "abilities": [
+      {
+        "id": "pb-explorator-pathfinder",
+        "name": "Pathfinder",
+        "tier": "1",
+        "major": false,
+        "capstone": false,
+        "trigger": "As Guide (Module B), you spend Power on Make Time; without Module B, you advance a travel or pursuit clock. Also, a harmful terrain Situational Condition applies during a leg.",
+        "cost": "No additional cost.",
+        "benefit": "Each Power spent on Make Time advances the Journey clock <strong>1 extra segment</strong> without Module B, add 1 extra segment to any travel or pursuit clock you advance. Ignore that terrain Condition's penalty.",
+        "limit": "One terrain Condition per leg; without Module B, each travel or pursuit clock counts as one leg.",
+        "modules": [
+          "B"
+        ],
+        "gmNotes": [
+          "PLAYTEST: Pathfinder and Forager core fallbacks when Module B is not used."
+        ]
+      },
+      {
+        "id": "pb-explorator-forager",
+        "name": "Forager",
+        "tier": "2",
+        "major": false,
+        "capstone": false,
+        "trigger": "As Quartermaster (Module B), you succeed; without Module B, you succeed on a foraging roll.",
+        "cost": "No additional cost.",
+        "benefit": "With Module B, clear <em>Hungry &amp; Thirsty</em> for the whole party and gain <strong>+1 Supplies</strong> for free. Without it, clear a hunger or thirst status for the whole party.",
+        "limit": "No additional limit.",
+        "modules": [
+          "B"
+        ],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-explorator-tracker",
+        "name": "Tracker",
+        "tier": "3",
+        "major": false,
+        "capstone": false,
+        "trigger": "You buy Discover while tracking or reading signs.",
+        "cost": "The normal Discover cost.",
+        "benefit": "Each Discover gives <strong>two answers</strong>.",
+        "limit": "No additional limit.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-explorator-hunters-eye",
+        "name": "Hunter's Eye",
+        "tier": "4",
+        "major": false,
+        "capstone": false,
+        "trigger": "You roll Shoot.",
+        "cost": "No additional cost.",
+        "benefit": "Ignore one harmful Situational Condition from cover, distance or weather. At long range, gain <strong>+1 Power</strong> on a success.",
+        "limit": "One ignored Condition per roll. The Power applies only at long range, on a success.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-explorator-ambusher",
+        "name": "Ambusher",
+        "tier": "5",
+        "major": false,
+        "capstone": false,
+        "trigger": "A Fight conflict begins in wild terrain and you had time to prepare.",
+        "cost": "No additional cost.",
+        "benefit": "Your side starts with <strong>+2 Disposition</strong>, and your first-volley Attack resolves as independent whatever the opponent does.",
+        "limit": "The Disposition bonus is a flat modifier ({{ref:pb-ability-notation}}). Only your first-volley Attack resolves as independent.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-explorator-at-the-helm",
+        "name": "At the Helm",
+        "tier": "6",
+        "major": false,
+        "capstone": false,
+        "trigger": "You roll Drive/Pilot with your own vehicle or boat, or a Chase conflict begins.",
+        "cost": "No additional cost.",
+        "benefit": "Those rolls may use Survival. Your vehicle gains one tag (<em>swift</em>, <em>rugged</em>, <em>nimble</em>). In Chase conflicts, your side gets <strong>+2 starting Disposition</strong>.",
+        "limit": "Your own vehicle or boat only. The Disposition bonus is a flat modifier ({{ref:pb-ability-notation}}).",
+        "modules": [],
+        "gmNotes": [
+          "PLAYTEST: At the Helm Chase bonus lowered from +3 to +2 to match Ambusher."
+        ]
+      },
+      {
+        "id": "pb-explorator-animal-companion",
+        "name": "Animal Companion",
+        "tier": "7",
+        "major": true,
+        "capstone": false,
+        "trigger": "You call on your companion (hound, hawk, horse; a drone in sci-fi), which has 3 tags.",
+        "cost": "No additional cost.",
+        "benefit": "Your companion scouts, carries messages or objects it can handle, and performs tasks appropriate to its form. It can act independently using your Survival when its form permits the task. Once per scene, it can also Help one of your rolls without paying the normal pool-point cost.",
+        "limit": "Free Help still requires relevant assistance and shares the consequences. Help follows normal timing and does not count as the companion's turn or grant a replacement turn. Acting in a conflict uses one place in your side's script and rotation; the companion has no separate Disposition or injury trade. It takes statuses normally, and tier 6 makes it unavailable until downtime.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-explorator-weather-sense",
+        "name": "Weather Sense",
+        "tier": "8",
+        "major": true,
+        "capstone": false,
+        "trigger": "You declare the next scene's weather or terrain, or the party is about to plan the next scene.",
+        "cost": "No additional cost.",
+        "benefit": "Declare the <strong>weather or terrain</strong> for the next scene as a Truth (<em>Thick Fog</em>, <em>Rising River</em>, <em>Clear Skies</em>); if it also helps or hinders rolls, you also set its helpful or harmful Situational Condition, rating 1 to 4. You also always know the next scene's weather and terrain before the party plans it, including whether a travel leg is a hard stretch (Module B).",
+        "limit": "The declaration is once per session, and its Condition is at most rating 4. The forecast always applies.",
+        "modules": [
+          "B"
+        ],
+        "gmNotes": [
+          "PLAYTEST: Balance B3, ★ kept; always-on forecast added to the once-per-session Truth."
+        ]
+      },
+      {
+        "id": "pb-explorator-one-with-the-wild",
+        "name": "One With the Wild",
+        "tier": "◆",
+        "major": false,
+        "capstone": true,
+        "trigger": "You're in wilderness, or your party flees through wilderness. Declare the escape before the next exchange is scripted.",
+        "cost": "No additional cost.",
+        "benefit": "In wilderness, the party's Grind clock (Module B) is <strong>2 segments larger</strong> and you can't be surprised. While fleeing, declare that you're losing the pursuit: if you can lead and everyone escaping can travel or be carried, the pursuit ends with no roll; you reach safety and the pursuers lose your trail.",
+        "limit": "The escape is once per session. It doesn't defeat the pursuers, recover anything left behind or undo injuries and paid costs, and the chase can't resume without a new discovery or changed circumstances.",
+        "modules": [
+          "B"
+        ],
+        "gmNotes": []
+      }
+    ]
+  },
+  {
+    "id": "pb-adept",
+    "name": "Adept",
+    "source": "chapter-5.8-adept.typ",
+    "description": "Power from beyond the ordinary: magic, psionics, faith, or impossible technology. Mages, psychics, priests, hackers, gadgeteers.",
+    "pools": {
+      "soma": 7,
+      "metis": 8,
+      "psyche": 9,
+      "pneuma": 12
+    },
+    "edge": "Pneuma 2 (Arcana Adepts) or Psychē 2 (Tech Adepts), plus 1 in any other pool",
+    "anchorSkill": "Arcana (magic, faith, psionics) or Tech (hacking, gadgets)",
+    "suggestedSkills": "+4 Arcana · +3 Lore, Will · +2 Notice, Medicine, Persuade · +1 Investigate, Empathy, Deceive, Tech",
+    "xpTrigger": "Address a challenge with your powers or gadgets",
+    "suggestedSkillRatings": {
+      "Arcana": 4,
+      "Lore": 3,
+      "Will": 3,
+      "Notice": 2,
+      "Medicine": 2,
+      "Persuade": 2,
+      "Investigate": 1,
+      "Empathy": 1,
+      "Deceive": 1,
+      "Tech": 1
+    },
+    "tagIntro": "The six options support a disciplined practitioner, experimental tinkerer, devoted servant, sensitive, keeper of pacts or instinctive prodigy; choose any two. These tags describe how you practise; they do not independently grant new powers, senses, contacts or Domains.",
+    "tags": [
+      {
+        "name": "I Follow the Forms",
+        "power": "Apply established rituals, precise protocols, or carefully practised techniques.",
+        "compel": "You insist on the proper procedure when improvisation or haste is necessary."
+      },
+      {
+        "name": "I Learn by Taking It Apart",
+        "power": "Understand unfamiliar workings, adapt a device, or identify how an extraordinary effect operates.",
+        "compel": "Your investigation disrupts something useful or releases what its safeguards contained."
+      },
+      {
+        "name": "My Calling Is Greater Than Me",
+        "power": "Draw resolve from your faith, purpose, or commitment to a larger cause.",
+        "compel": "That calling demands a sacrifice or conflicts with the party’s immediate interests."
+      },
+      {
+        "name": "I Notice What Others Tune Out",
+        "power": "Interpret subtle signs, unusual patterns, or disturbances that fall within your established expertise.",
+        "compel": "A signal captures your attention at a dangerous moment, or ordinary noise overwhelms your concentration."
+      },
+      {
+        "name": "The Old Agreements Still Matter",
+        "power": "Interpret established bargains, observe binding customs, or negotiate with beings and institutions that honour them.",
+        "compel": "An old obligation limits your choices or requires you to recognise an inconvenient claim."
+      },
+      {
+        "name": "I Trust My Gift Before the Rules",
+        "power": "Improvise with your established abilities or recognise an intuitive solution.",
+        "compel": "You bypass a safeguard or struggle to explain a method that others must trust."
+      }
+    ],
+    "sharedRules": [],
+    "coreFeature": {
+      "name": "Core Feature — Domain (free)",
+      "intro": "Every Adept has a <strong>Domain</strong>: a broad tag describing what they can do (<em>fire</em>, <em>healing</em>, <em>telekinesis</em>, <em>shadows</em>, <em>machines</em>, <em>networks</em>, <em>the dead</em>, <em>weather</em>).",
+      "trigger": "You attempt a <strong>working</strong>: an effect within your Domain.",
+      "cost": "<strong>1 point</strong> from Pneuma (Arcana) or Psychē (Tech), plus any Effort.",
+      "benefit": "Attempt any effect in your Domain with your anchor skill, at the Difficulty the GM sets by scope (below). Your Domain counts as a relevant tag on workings, supplying Tag Power (inside the +2 cap).",
+      "limit": "<strong>Backlash:</strong> whenever a working produces a complication, including a Critical Failure or an independent Risk-die complication, it also causes a backlash. The GM picks a fitting status for you (<em>burned −2</em>, <em>drained −2</em>, <em>glitched −2</em>) or a wild effect, in addition to that complication. Backlash still applies in conflicts. In a scripted conflict, see below.",
+      "columns": [
+        "Scope",
+        "Difficulty",
+        "Example (Domain: fire)"
+      ],
+      "rows": [
+        [
+          "Minor, personal",
+          "Easy 12",
+          "Light a candle, warm your hands"
+        ],
+        [
+          "Significant",
+          "Standard 15",
+          "Hurl a firebolt, melt a lock"
+        ],
+        [
+          "Dramatic",
+          "Hard 18",
+          "Wall of flame across a street"
+        ],
+        [
+          "Spectacular",
+          "Formidable 21",
+          "Set a ship ablaze"
+        ],
+        [
+          "World-shaking",
+          "Heroic 24 (usually a Ritual)",
+          "Call down a firestorm"
+        ]
+      ],
+      "conflictRule": "<strong>In a scripted conflict,</strong> Domain scope decides only whether a working fits and what it can affect. The working uses a permitted scripted action and resolves normally (independent or versus); scope doesn't change the Difficulty or add a roll. It adds no status to an ordinary Attack (Core Rules {{ref:core-scripting-volleys|§}}–{{ref:core-actions-effects|}})."
+    },
+    "abilities": [
+      {
+        "id": "pb-adept-focused-channel",
+        "name": "Focused Channel",
+        "tier": "1",
+        "major": false,
+        "capstone": false,
+        "trigger": "You make a working inside your Domain without using Effort on that roll.",
+        "cost": "The working costs <strong>0 pool points</strong>.",
+        "benefit": "Waive the working cost.",
+        "limit": "This waives only the 1-point working cost; Backlash still applies.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-adept-ward",
+        "name": "Ward",
+        "tier": "2",
+        "major": false,
+        "capstone": false,
+        "trigger": "You create a protective status with Enhance, or a <em>warded</em> ally Resists supernatural or tech-based harm.",
+        "cost": "The normal Enhance cost.",
+        "benefit": "You can create the protective Personal status <em>warded +X</em>. It adds nothing to rolls. When a <em>warded</em> ally Resists supernatural or tech-based harm, they reduce it by <strong>+1 tier</strong>, and <em>warded +X</em> drops by 1. The ward ends at 0.",
+        "limit": "Protection only: <em>warded +X</em> is never a roll modifier. Only supernatural or tech-based harm, and only while <em>warded</em>.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-adept-sense-the-unseen",
+        "name": "Sense the Unseen",
+        "tier": "3",
+        "major": false,
+        "capstone": false,
+        "trigger": "You ask about <strong>hidden supernatural or technological forces</strong> nearby, or such forces are used near you.",
+        "cost": "No additional cost.",
+        "benefit": "Ask a free Discover question about those forces. You always notice when such forces are used near you.",
+        "limit": "The free question is once per scene.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-adept-overchannel",
+        "name": "Overchannel",
+        "tier": "4",
+        "major": false,
+        "capstone": false,
+        "trigger": "You use Effort for Power on a working.",
+        "cost": "The normal Effort cost, and take <em>strained −1</em> as an accepted payment.",
+        "benefit": "Gain <strong>+2 Power</strong> instead of +1.",
+        "limit": "Once per roll. Once recorded, <em>strained −1</em> recovers normally.",
+        "modules": [],
+        "gmNotes": [
+          "PLAYTEST: Overchannel limited to once per roll."
+        ]
+      },
+      {
+        "id": "pb-adept-ritual",
+        "name": "Ritual",
+        "tier": "5",
+        "major": false,
+        "capstone": false,
+        "trigger": "You have time, materials and a safe place for a working.",
+        "cost": "The time, materials and safe place, plus the normal working cost <strong>once</strong> for the whole ritual.",
+        "benefit": "Run the working as a <strong>progress clock</strong> instead of a single roll (4 segments for Dramatic or lower, 8 for Spectacular, 12 for World-shaking). A ritual doesn't create a Site or Region Truth by itself. For a lasting change, spend ritual Power on Tick to fill that Truth's clock (12 segments for a Site, 16 for a Region; Module C.6).",
+        "limit": "Only with time, materials and a safe place. Every ritual roll risks Backlash ({{ref:pb-adept-core-feature}}).",
+        "modules": [
+          "C"
+        ],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-adept-bound-servant",
+        "name": "Bound Servant",
+        "tier": "6",
+        "major": false,
+        "capstone": false,
+        "trigger": "You send your servant (a minor spirit, construct or drone with two tags) to scout, carry messages or handle simple tasks.",
+        "cost": "No additional cost.",
+        "benefit": "It scouts (one free Discover per scene in places it can reach), carries messages or handles simple tasks.",
+        "limit": "One free Discover per scene. It can't fight: it's an asset, not a conflict participant (Core Rules {{ref:core-shared-disposition-participation}}).",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-adept-second-domain",
+        "name": "Second Domain",
+        "tier": "7",
+        "major": true,
+        "capstone": false,
+        "trigger": "You make a working.",
+        "cost": "No additional cost.",
+        "benefit": "Gain a second Domain. Workings in it use the same rules.",
+        "limit": "No additional limit.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "pb-adept-unleash",
+        "name": "Unleash",
+        "tier": "8",
+        "major": true,
+        "capstone": false,
+        "trigger": "You make a working.",
+        "cost": "Afterwards, take <em>Weary</em> (Module B; without it, <em>exhausted −2</em> until a night's rest) or lose 3 points (paid in full) from your casting pool. Either is an accepted payment.",
+        "benefit": "The working hits <strong>every target</strong> in an area or group, using <strong>Area Effects</strong> (Core Rules {{ref:core-area-effects}}). Explicit statuses apply at full tier to each target, and conflict Disposition loss follows the same procedure.",
+        "limit": "Once per scene.",
+        "modules": [
+          "B"
+        ],
+        "gmNotes": [
+          "PLAYTEST: Weary fallback (exhausted −2) for games without Module B."
+        ]
+      },
+      {
+        "id": "pb-adept-ascendant",
+        "name": "Ascendant",
+        "tier": "◆",
+        "major": false,
+        "capstone": true,
+        "trigger": "You make a World-shaking working. In a conflict, declare it before the roll for your normal action.",
+        "cost": "No cost for the first use after downtime. Each later use before your next downtime, even in a later session, gives a <strong>Pneuma or Psychē Scar</strong>.",
+        "benefit": "The working succeeds automatically with <strong>5 Power</strong>, no ritual required.",
+        "limit": "Once per session. Downtime resets the free use. A trumped action stays trumped. In a versus test it wins unless the other side also succeeds automatically, which makes a tie. No action dice means no comparison-based complication, so no Backlash from one.",
+        "modules": [],
+        "gmNotes": []
+      }
+    ]
+  }
+]
