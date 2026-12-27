@@ -15,20 +15,20 @@ Minion groups and Minor adversaries require an explicit eligibility exception. A
 Designation switches on shares and escorts (@adv-bosses-escorts) as well as phases. It adds no Grit, starting Disposition, Woe, turn, script change, reinforcement or unlisted Special, and grants no immunity to defeat or finishing procedures. Encounter cost and phase bonuses are (Playtest Value).
 
 === 9.2 Bosses and Escorts <adv-bosses-escorts>
-// PLAYTEST: shares, escorts and boss turns; not yet simulated.
+// PLAYTEST: shares, escorts and boss turns; simplified simulation only.
 A side with a Phased Boss divides its Disposition into #strong[shares]. Its other participants are #strong[escorts]. A minion group is one escort. PCs, and adversary sides without a boss, keep one shared total.
 
 #strong[Split.] Set shares after Superiority.
 - Escorts share what's left after the boss takes at least half the total, rounded up.
 - No escort holds more than 2. The boss holds everything else.
 - When points don't divide evenly, give each escort 1 first, then hand out second points.
-- An escort with no share sits out. It still counts toward the starting total.
+- An escort with no share sits out and counts as cleared. It still counts toward the starting total.
 
 #strong[Loss.] Loss comes off escorts first, then the boss. An escort at 0 is #strong[cleared] and leaves the rotation.
 
 #strong[Taken Out and exits.] When a boss or escort is Taken Out, strike its remaining share from the side's Disposition. This applies to any exit, including withdrawal and Bolt. A Taken Out escort counts as cleared, and Defend and Self-Repair can't bring it back. If another rule returns a boss or escort, struck points don't come back unless that rule says so.
 
-#strong[Boss turns.] The boss can always act once per exchange, even if rotation would say otherwise. While an escort stands (neither cleared nor sitting out), it can't act in two volleys in a row. Alone, it acts every volley.
+#strong[Boss turns.] The boss can always act once per exchange, even if rotation would say otherwise. While an escort stands, it can't act in two volleys in a row. Alone, it acts every volley.
 
 #strong[Scripted actions.] A cleared escort's scripted action passes to another participant eligible under rotation. If there's none, the action is lost. A participant Taken Out by a status still loses its action.
 
@@ -119,7 +119,7 @@ Party of three. Opposition: the Bounty Veteran (Phased Boss), a Knife in the Dar
 
 Before any reveal, the party commits Attack, Defend, Defend, assigned to three eligible PCs in rotation. The opposition commits Pack Maneuver, Knife Feint, Veteran Attack.
 
-- Volley 1: Attack versus Maneuver is versus. The Pack spends 1 Woe on a bonus die (9 left) and wins by 2, generating 2 Power. It buys Impede (1) and Gain Position (1). Hit and Run also removes 1 shared PC Disposition. Telegraph the Knife's next action with the guttering lamp.
+- Volley 1: Attack versus Maneuver is versus. The Pack spends 1 Woe on a bonus die (9 left) and wins by 2, generating 2 Power. Only #emph[run as a pack] fits this Maneuver, so the Pack counts one tag. It buys Impede (1) and Gain Position (1). Hit and Run also removes 1 shared PC Disposition. Telegraph the Knife's next action with the guttering lamp.
 - Volley 2: the Knife's Feint resolves independently; the party's Defend is trumped and makes no roll. The pending Impede expires unused. Gain Position gives the Knife one bonus die. Its successful Feint removes committed Power + 1. Telegraph the Veteran thumbing back both hammers.
 - Volley 3: the Veteran's Attack opposes the last PC's Defend. On his first successful Attack this exchange, Heavy Hitter grants +1 Power.
 #colbreak(weak: true)
