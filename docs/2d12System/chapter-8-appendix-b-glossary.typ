@@ -92,7 +92,7 @@
 #glossary-entry("Ending condition.", [The duration or event ending an effect. An early-removal condition does not extend its stated duration. See also Scope. Core Rules @core-effects.])
 #glossary-entry("Enhance.", [Spend 1 Power per tier for a helpful personal status. Normally available on Defend or Maneuver in conflicts. Core Rules @core-effects; @core-actions-effects.])
 #glossary-entry("Escalation.", [A special item or action tag generating Woe on its listed trigger. It supplies no Power and does not count toward the tag cap. Core Rules @core-escalation.])
-#glossary-entry("Escort.", [Any participant on a boss side other than the boss. A minion group counts as one escort. An escort holds its own share of Disposition and is cleared when that share reaches 0. Running Syntyche @adv-bosses-escorts.])
+#glossary-entry("Escort.", [Any participant on a boss side other than the boss. A minion group counts as one escort. An escort holds its own share of Disposition and is cleared when that share reaches 0, or if it starts with none. Running Syntyche @adv-bosses-escorts.])
 #glossary-entry("Exchange.", [Three volleys of a scripted conflict. If it continues, both sides commit a new exchange. Core Rules @core-scripting-volleys.])
 #glossary-entry("Extra Feat.", [Spend 1 Power for a related secondary accomplishment within the action's scope. No extra turn or roll, duplicate primary Disposition effect, or disguised prohibited purchase. Core Rules @core-actions-effects.])
 
