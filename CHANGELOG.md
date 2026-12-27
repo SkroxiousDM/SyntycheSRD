@@ -6,6 +6,14 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Design notes and leftovers (2026-12-27)
+
+Part 4 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
+
+- **Design Notes** (Core Rules §13): added risks for the new adversary and armour rules, and moved the test method here from Running Syntyche §5.
+- **Threat:** removed the last mention in boss designation; web stat blocks now label the number Grit.
+- **Reinforcement ruling:** the old design record is marked partly superseded.
+
 ### Changed — GM quick checklist (2026-12-27)
 
 Part 4 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
