@@ -59,8 +59,8 @@ colour, watercolour, grey tones, soft shading, airbrush, photorealistic, 3D rend
 | 43 | Core rules: Character creation | A traveller packing by lamplight, gear laid out on a rough blanket. | `chapter-2.3-character-creation.typ` |
 | 44 | Core rules: Tychē Points | A ferryman waiting at a dark landing, a coin already in his palm. | `chapter-2.4-tyche-points.typ` |
 | 45 | Core rules: Effects | A weary figure leaning on a staff, bandaged and mud-streaked, still walking. | `chapter-2.5-effects.typ` |
-| 46 | Core rules: Supplementary Effects | A sword knocked from its owner's grip, caught in mid-air between two fighters. | `chapter-2.10-conflict-system.typ` |
-| 47 | Core rules: Protected payments | A wounded guard holding a doorway alone while others escape behind. | `chapter-2.10-conflict-system.typ` |
+| 46 | Core rules: Supplementary Effects | A sword knocked from its owner's grip, caught in mid-air between two fighters. | `chapter-2.10-conflict-system-actions.typ` |
+| 47 | Core rules: Protected payments | A wounded guard holding a doorway alone while others escape behind. | `chapter-2.10-conflict-system-actions.typ` |
 | 48 | Core rules: Design notes | A cluttered workbench: dice, scraps of paper and a half-built clockwork. | `chapter-2.13-design-notes.typ` |
 | 49 | Modules: Combining modules | Nine keys of different shapes hanging from one iron ring. | `chapter-3-optional-modules.typ` |
 | 50 | Module A: Boons and artifacts | A longsword wreathed in flame, driven point-down into bare rock. | `chapter-3-module-a-boons-and-artifacts.typ` |

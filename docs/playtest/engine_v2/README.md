@@ -10,7 +10,7 @@ Approved scope: a reusable conflict engine, initially covering the Collectors ca
 
 Design baseline: playtest a57d200a516771fcc5fc7da9effdd4e52f1a0122. The eventual run must pin its own rules and engine revisions; this baseline is not a full-conformance claim.
 
-Rules sources in docs/2d12System/: chapter-2.2-core-resolution.typ sections 2.4-2.5; chapter-2.2-core-resolution-complications.typ section 2.6; chapter-2.10-conflict-system.typ sections 10.5-10.7; chapter-2.10-conflict-system-aftermath.typ sections 10.9-10.15. Resolve paths relative to docs, not as an import dependency.
+Rules sources in docs/2d12System/: chapter-2.2-core-resolution.typ sections 2.4-2.5; chapter-2.2-core-resolution-complications.typ section 2.6; chapter-2.10-conflict-system.typ sections 10.5-10.6; chapter-2.10-conflict-system-actions.typ section 10.7; chapter-2.10-conflict-system-aftermath.typ sections 10.9-10.15. Resolve paths relative to docs, not as an import dependency.
 
 ## Implemented in this first increment
 
