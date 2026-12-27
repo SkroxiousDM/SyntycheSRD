@@ -18,7 +18,7 @@
   paper-size: "a4",
   doc-title: "Syntyche — Generic Character Sheet",
   doc-keywords: ("2d12", "character sheet", "generic", "tabletop RPG"),
-  footer-label: [Generic Character Sheet · 2026-11-18],
+  footer-label: [Generic Character Sheet · 2026-12-27],
   insert: none,
 ) = [
 // ---------------------------------------------------------------- palette
@@ -369,7 +369,7 @@
   // ---------- right
   {
     sec([Load & Gear])
-    [#cb() *Light 3* #h(8pt) #cb() *Normal 5* #h(8pt) #cb() *Heavy 7* #h(4pt) #text(size: 6.4pt, style: "italic", fill: dust)[encumbered: Mētis Effort +1, Stealth one step harder]]
+    [#cb() *Light 3* #h(8pt) #cb() *Normal 5* #h(8pt) #cb() *Heavy 7* #h(4pt) #text(size: 6.4pt, style: "italic", fill: dust)[encumbered: Mētis Effort +1 (+2 with heavy armour), Stealth one step harder]]
     v(3pt)
     grid(columns: (1fr, 18pt, 1fr), column-gutter: 5pt, lbl[Item], align(center, lbl[Load]), lbl[Tags · action bonus])
     v(3pt)
@@ -383,7 +383,7 @@
     grid(columns: (auto, auto, 1fr), column-gutter: 10pt, align: horizon,
       [*Armour* #h(3pt) #cb() 1 #h(4pt) #cb() 2], [#cb() *Damaged* #text(size: 6.4pt, style: "italic", fill: dust)[(−1)]], [#cb() *Shield* #text(size: 6.4pt, style: "italic", fill: dust)[+1 Defend]])
     v(2pt)
-    text(size: 6.4pt, style: "italic", fill: dust)[Light armour (1 load) is Armour 1; heavy (2 load) is Armour 2 and Mētis Effort +1. When you Resist physical harm, reduce it by that many extra tiers. A tier-4+ hit damages armour until repaired in downtime.]
+    text(size: 6.4pt, style: "italic", fill: dust)[Light armour (1 load) is Armour 1; heavy (2 load) is Armour 2 and −1 Mētis Edge (Effort and Resistance). When you Resist physical harm, reduce it by that many extra tiers. A tier-4+ hit damages armour until repaired in downtime.]
 
     sec([Boons], sub: [Module A])
     [#lbl(fill: ink, size: 6.5pt)[Boon Limit] #h(4pt) #cb() 2 #h(4pt) #cb() 3]
