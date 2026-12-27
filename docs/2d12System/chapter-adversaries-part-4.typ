@@ -5,14 +5,14 @@
 == 9. Boss Phases <adv-boss-phases>
 #columns(2, gutter: 6mm)[ 
 // PLAYTEST: marker unified (M6)
-Boss Phases change a designated adversary's available options and ratings as its side loses ground. They use shared Disposition, never a personal Grit track. Phase activation costs no Woe; using a Special or calling reinforcements still requires its listed cost and procedure. (Playtest Value)
+Boss Phases change a designated adversary's available options and ratings as its side loses ground. They use shared Disposition, never a personal Threat track. Phase activation costs no Woe; using a Special or calling reinforcements still requires its listed cost and procedure. (Playtest Value)
 
 === 9.1 Eligibility and Fixed Designation <adv-eligibility-fixed-designation>
 When preparing an adversary, the GM may mark an Established, Great or Paramount adversary as a #strong[Phased Boss]. Rank and the Leader role don't grant phases automatically. Before calculating starting Disposition, designate at most one eligible phased boss per side and record the designation on its card or conflict record. A side may have none. Don't add, transfer or replace a designation after setup, including through reinforcement arrival or removal.
 
 Minion groups and Minor adversaries require an explicit eligibility exception. A full-PC rival requires an explicit phase-capable entry; fictional importance alone doesn't qualify it. Other adversaries retain their own ratings, Role traits and Specials but gain no phase benefit unless expressly included. Don't split a coordinated side merely to obtain more phase systems; separate sides need genuinely distinct objectives and independent participation.
 
-Designation switches on shares and escorts (@adv-bosses-escorts) as well as phases. It adds no Grit, starting Disposition, Woe, turn, script change, reinforcement or unlisted Special, and grants no immunity to defeat or finishing procedures. Encounter cost and phase bonuses are (Playtest Value).
+Designation switches on shares and escorts (@adv-bosses-escorts) as well as phases. It adds no Threat, starting Disposition, Woe, turn, script change, reinforcement or unlisted Special, and grants no immunity to defeat or finishing procedures. Encounter cost and phase bonuses are (Playtest Value).
 
 === 9.2 Bosses and Escorts <adv-bosses-escorts>
 // PLAYTEST: shares, escorts and boss turns; simplified simulation only.
