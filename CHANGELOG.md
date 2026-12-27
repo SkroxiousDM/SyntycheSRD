@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Fixed — Adversary read-through (2026-12-27)
+
+- **Running Syntyche** (§9.2) and **Glossary:** a sitting-out escort counts as cleared, including for Cornered.
+- **Example Exchange** (§9.9): says why the Hound Pack counts one tag.
+- **Chapter intro:** replaced the old budget wording.
+- **Simulation:** a lone Gate Warden no longer uses Hold the Line on itself.
+
 ### Added — Adversary rules simulation (2026-12-27)
 
 - **Playtest tools:** `docs/playtest/adversary-sim/` holds the seeded simulation of the new adversary rules, with its assumptions, results and limits. All numbers are PLAYTEST.
@@ -27,14 +34,12 @@ Part 4 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/Synty
 Part 4 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
 
 - **Quick Checklist** (Running Syntyche §10): replaced the budget and reinforcement Grit wording, added Cornered on cleared escorts, and added lines for boss shares and Paramount limits.
-- **Still to come:** the design notes.
 
 ### Changed — Character sheet armour and load (2026-12-27)
 
 Part 4 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
 
 - **Character sheet:** heavy armour shows −1 Mētis Edge for Effort and Resistance, and the load line shows that it stacks with *Heavy load*.
-- **Still to come:** the checklist and design notes.
 
 ### Changed — Blank adversary card (2026-12-27)
 
@@ -42,7 +47,6 @@ Part 4 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/Synty
 
 - **Blank card:** added *Cornered* and *Desperate* boxes and a *Strong in* / *Poor in* line; removed Threat and Guard.
 - **Printable Game Aids:** removed the note that Threat equals Grit.
-- **Still to come:** the character sheet, checklist and design notes.
 
 ### Changed — Player conflict sheet and glossary (2026-12-27)
 
@@ -50,7 +54,6 @@ Part 4 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/Synty
 
 - **Player conflict sheet:** Guard removed; Disarm includes shields and never works on worn armour.
 - **Glossary:** updated Adversary, Disarm, Disposition, Grit and Phased boss; removed Guard and Threat; added Cornered, Escort and Paramount limits.
-- **Still to come:** the character sheet, blank card, checklist and design notes.
 
 ### Changed — Limits and armour (2026-12-27)
 
@@ -60,7 +63,6 @@ Part 3 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/Synty
 - **Paramount limits** (Running Syntyche §3; pointer in Core Rules §10.13): a win can drive a Paramount adversary off and gain concessions, but can't kill or capture it, or make it give up its Wants, unless the PCs know a weakness and have a means to use it.
 - **Heavy armour** (Generic Playbooks §2.1, §2.3): gives −1 Mētis Edge for Effort and Resistance, and now stacks with *Heavy load*.
 - **Disarm** (Core Rules §10; Running Syntyche §3): lasts for the rest of the conflict, including against power tags, and can't disable worn armour.
-- **Still to come:** the glossary, quick reference sheets, character sheet, blank card, checklist and design notes.
 
 ### Changed — Bosses and escorts (2026-12-27)
 
@@ -71,7 +73,6 @@ Part 2 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/Synty
 - **Reinforcements** (Core Rules §9, §10.10; Running Syntyche §6.5): each adds 1 to current Disposition and costs 1, 2 or 3 Woe by Rank. Hired Guns, House Guard Bands and the Hound Pack now cost 1 Woe.
 - **Exceptions for boss sides** noted in Core Rules §6.4, §10.10 and §10.17.
 - **Example Exchange** (§9.9): rewritten with the Bounty Veteran as a boss in a Deadly fight.
-- **Still to come:** Paramount limits, other mentions of Guard and Threat, the glossary, checklist, blank card, quick reference sheets and design notes.
 
 ### Changed — Building adversaries: new starting Disposition, tags and difficulty (2026-12-26)
 
@@ -84,7 +85,6 @@ Part 1 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/Synty
 - **Encounter Difficulty** (§5, was Encounter Budget): compare the side's starting Disposition with the party's expected start. This replaces the Threat budget.
 - **Minion Bodies** (§6.6): Bodies don't change Grit or starting ratings.
 - **Templates** (§8): all eight cards updated, and set slightly closer together so they still fit one page.
-- **Still to come:** bosses and escorts, reinforcements, Paramount limits, other mentions of Guard and Threat, the §9.8 example, the glossary, the blank card and the quick reference sheets.
 
 ### Changed — Compelled Beliefs and Instincts earn XP (2026-12-26)
 
