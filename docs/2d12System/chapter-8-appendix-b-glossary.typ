@@ -15,7 +15,7 @@
 == A
 #glossary-entry("Advance.", [A permanent improvement purchased with 6 XP. Options include raised or new skills, pools, Edge, bought-back Refresh, Effort Level, tags, Specialisations, abilities and removing a Scar. See also Advancement; XP. Core Rules @core-spending-xp.])
 #glossary-entry("Advancement.", [Character development through XP and Advances. Some improvements open at your 3rd, 6th, 9th or 12th Advance; each still costs an Advance. Core Rules @core-advancement.])
-#glossary-entry("Adversary.", [Opposition represented by a simplified entry with action ratings, Grit, #emph[Strong in] and #emph[Poor in] conflict types, tags and listed features. Ordinary adversaries have no character pools or generic Effort. Woe funds only listed purchases; it grants no generic purchase of additional Power. See also Grit; Rank; Role; Special. Running Syntyche @adv-principles; Core Rules @core-doubles.])
+#glossary-entry("Adversary.", [Opposition represented by a simplified entry with action ratings, Threat, #emph[Strong in] and #emph[Poor in] conflict types, tags and listed features. Ordinary adversaries have no character pools or generic Effort. Woe funds only listed purchases; it grants no generic purchase of additional Power. See also Rank; Role; Special; Threat. Running Syntyche @adv-principles; Core Rules @core-doubles.])
 #glossary-entry("Affliction.", [A harmful condition with an ongoing or unusual cause, such as disease, poison, possession or a curse. Its source determines worsening, treatment and recovery rather than the ordinary injury-healing intervals. Core Rules @core-treatment-healing.])
 #glossary-entry("Anchor skill.", [A playbook's defining skill, which must occupy a +3 or +4 position in the starting skill pyramid. Core Rules @core-skill-pyramid.])
 #glossary-entry("Area effect.", [An effect reaching everyone within its established area unless specified otherwise. Ordinary conflict loss applies once to shared Disposition with its additional-participant bonus; explicit statuses resolve separately against affected targets. Core Rules @core-area-effects.])
@@ -115,7 +115,6 @@
 #glossary-entry("Goal.", [A concrete current objective with an observable completion point: what the character wants next, rather than why they act. Core Rules @core-beliefs-goals-instincts.])
 #glossary-entry("Grind.", [Module B's accumulating pressure of time, exertion and hostile circumstances. Its repeating clock imposes hardships as it fills. Module B.2.])
 #glossary-entry("Grind hardship.", [Hungry & Thirsty, Weary, Exposed, Shaken, Sick and Broken, gained in that order under Module B. Each has specific effects and removal requirements, no ordinary tier, no stacking and no Resistance. Module B.3.])
-#glossary-entry("Grit.", [An adversary's number from its Rank, which sets its action ratings and Disposition value. Not an individual health track. Running Syntyche @adv-card.])
 
 == H
 #glossary-entry("Haven.", [In Module D, shelter, food and sufficient safety to begin downtime. Arrival does not automatically refill pools, heal injuries or remove Scars. Module D.1.])
