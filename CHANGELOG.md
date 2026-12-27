@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Character sheet armour and load (2026-12-27)
+
+Part 4 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
+
+- **Character sheet:** heavy armour shows −1 Mētis Edge for Effort and Resistance, and the load line shows that it stacks with *Heavy load*.
+- **Still to come:** the checklist and design notes.
+
 ### Changed — Blank adversary card (2026-12-27)
 
 Part 4 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)).
