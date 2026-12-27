@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Split the Glossary source (2026-12-27)
+- **Appendix A, Glossary:** entries I–Z moved unchanged from `chapter-8-appendix-b-glossary.typ` to the new `chapter-8-appendix-b-glossary-i-z.typ`. The parent keeps the introduction, entries A–H and the closing art.
+- The new file is included inside the parent's two-column block and carries its own copy of the `glossary-entry` helper. PDF text and the web edition are unchanged (#45).
+
 ### Changed — Split CHANGELOG.md (2026-12-27)
 - Entries from 2026-11-07 to 2026-12-25 moved unchanged to `docs/changelog/`: `2026-12-22-to-25.md`, `2026-12-10-to-17.md` and `2026-11.md`.
 - `CHANGELOG.md` now holds 26 December onward and links to the [older entries](docs/changelog/README.md). No rules or build output changed.
