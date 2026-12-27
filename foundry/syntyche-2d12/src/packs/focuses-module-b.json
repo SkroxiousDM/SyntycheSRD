@@ -1,0 +1,103 @@
+[
+  {
+    "id": "foc-lives-off-the-land",
+    "number": 19,
+    "name": "Lives Off the Land",
+    "category": "Wilderness & Travel",
+    "weird": false,
+    "source": "chapter-6.7-wilderness-focuses.typ",
+    "description": "Survivalist, forager, or homesteader: you need nothing the world doesn't give.",
+    "pcLink": "\"I taught [PC] how to survive their first winter.\"",
+    "abilities": [
+      {
+        "id": "foc-lives-off-the-land-foragers-eye",
+        "name": "Forager's Eye",
+        "tier": "1",
+        "major": false,
+        "capstone": false,
+        "trigger": "The party travels (Module B), or you clear <em>Hungry &amp; Thirsty</em>.",
+        "cost": "No additional cost.",
+        "benefit": "The party loses Supplies only <strong>every other leg</strong>. You clear <em>Hungry &amp; Thirsty</em> with an Easy Survival roll.",
+        "limit": "Needs Module B.",
+        "modules": [
+          "B"
+        ],
+        "gmNotes": []
+      },
+      {
+        "id": "foc-lives-off-the-land-shelter-builder",
+        "name": "Shelter Builder",
+        "tier": "2a",
+        "major": false,
+        "capstone": false,
+        "trigger": "Allies rest in a camp you built.",
+        "cost": "No additional cost.",
+        "benefit": "Each clears <strong>one Grind hardship</strong> (Module B).",
+        "limit": "Needs Module B.",
+        "modules": [
+          "B"
+        ],
+        "gmNotes": []
+      },
+      {
+        "id": "foc-lives-off-the-land-natural-remedies",
+        "name": "Natural Remedies",
+        "tier": "2b",
+        "major": false,
+        "capstone": false,
+        "trigger": "You use a Restore effect.",
+        "cost": "No additional cost.",
+        "benefit": "Use Survival in place of Medicine.",
+        "limit": "Using what you gather.",
+        "modules": [],
+        "gmNotes": []
+      },
+      {
+        "id": "foc-lives-off-the-land-hardened",
+        "name": "Hardened",
+        "tier": "3a",
+        "major": false,
+        "capstone": false,
+        "trigger": "You would take <em>Exposed</em> or a Grind hardship on a journey (Module B).",
+        "cost": "No additional cost.",
+        "benefit": "Ignore <em>Exposed</em> and the first Grind hardship you'd take each journey.",
+        "limit": "The first Grind hardship each journey.",
+        "modules": [
+          "B"
+        ],
+        "gmNotes": [
+          "PLAYTEST: R3, replaces the undefined personal Grind clock."
+        ]
+      },
+      {
+        "id": "foc-lives-off-the-land-living-larder",
+        "name": "Living Larder",
+        "tier": "3b",
+        "major": true,
+        "capstone": false,
+        "trigger": "The party is in wild terrain that supports life (Module B).",
+        "cost": "No additional cost.",
+        "benefit": "The party never runs out of Supplies.",
+        "limit": "Only in wild terrain that supports life.",
+        "modules": [
+          "B"
+        ],
+        "gmNotes": []
+      }
+    ],
+    "tags": [
+      {
+        "name": "Nothing Goes to Waste",
+        "power": "Salvage materials and stretch limited resources.",
+        "compel": "You carry unnecessary salvage or spend precious time recovering it."
+      },
+      {
+        "name": "The Land Provides What I Need",
+        "power": "Find food, shelter, and useful natural materials.",
+        "compel": "You reject outside supplies or assistance that would make the journey safer."
+      }
+    ],
+    "note": "Requires Module B. This Focus uses the Grind, hardships, and Supplies throughout and is unavailable when that module is not used.",
+    "requiresModule": "B"
+  }
+]
