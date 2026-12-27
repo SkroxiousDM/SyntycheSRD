@@ -5,7 +5,7 @@
 
 == 1. Principles <adv-principles>
 #columns(2, gutter: 6mm)[
-- #strong[No pools.] Ordinary adversaries don't track Sōma, Mētis, Psychē or Pneuma. #strong[Grit] sets what they can bring to their side's starting Disposition. #strong[Shrugs] are free Resists. Rivals built as full PCs use their PC resources and applicable exceptions.
+- #strong[No pools.] Ordinary adversaries don't track Sōma, Mētis, Psychē or Pneuma. #strong[Threat] sets what they can bring to their side's starting Disposition. #strong[Shrugs] are free Resists. Rivals built as full PCs use their PC resources and applicable exceptions.
 - #strong[Tags give Power.] Ratings don't include tags. On a success or a won versus roll, each relevant power tag adds +1 Tag Power, to a maximum of +2 per action, as it does for PCs (Core Rules @core-outcomes). Normally count two for an adversary's action, provided both tags fit the approach. Power from a Role trait or a Special counts towards the same maximum, except Heavy Hitter (@adv-building-adversary, Step 3) and Savage Bite (@adv-kind-packages). A failure or lost versus roll gives none. PCs can Discover, Suppress and compel an adversary's tags.
 #colbreak()
 - #strong[Woe is fuel.] Ordinary adversaries buy bonus dice (1 Woe each, max +2 including free dice) and fire Specials with Woe. They never use Effort and can't overrun Woe costs.
@@ -15,7 +15,7 @@
 
 == 2. The Card <adv-card>
 ```
-NAME — Kind · Rank · Role                                Grit N
+NAME — Kind · Rank · Role                                Threat N
 Strong in: type N · Poor in: type N · Shrugs N · Armour N
 Attack +N · Defend +N · Feint +N · Maneuver +N · Other +N
 Harm: status (source)
@@ -28,16 +28,16 @@ Wants: what it is after in this scene
 ```
 #figure(table(columns: (16%, 84%),
   table.header([Field], [Meaning]),
-  [Grit], [Sets the adversary's ratings and its Disposition value. It isn't a personal track.],
-  [Strong in], [One conflict type, or up to two for a Great or Paramount adversary, where its Disposition value is 2 × Grit.],
-  [Poor in], [One conflict type where its Disposition value is half Grit, rounded up.],
+  [Threat], [Sets the adversary's ratings and its Disposition value. It isn't a personal track.],
+  [Strong in], [One conflict type, or up to two for a Great or Paramount adversary, where its Disposition value is 2 × Threat.],
+  [Poor in], [One conflict type where its Disposition value is half Threat, rounded up.],
   [Shrugs], [Free Resists per scene; each cuts an incoming status by 2 tiers. Extra Shrugs cost 1 Woe. Subject to the one-reduction limit below.],
   [Armour], [−1 tier of physical harm per point; subject to the one-reduction limit below.],
   [Ratings], [Bonus on each conflict action. Other covers rolls outside a conflict.],
   [Harm], [Status inflicted by a successful Attack outside a conflict. Tiers equal Power.],
 ))
 
-In every other conflict type, its Disposition value is its Grit.
+In every other conflict type, its Disposition value is its Threat.
 
 #strong[Reduction and payments.] Ordinary NPCs apply at most one eligible reduction per imposed status application (Core Rules @core-npcs-harm); don't stack Armour and repeated Shrugs against the same status. Neither reduces ordinary shared Disposition loss or protected payments. General immunity, prevention and redirection likewise can't cancel accepted injury trades, running-dry statuses, agreed concession costs or other accepted payments (Core Rules @core-costs-failures-complications). Later treatment or healing follows its own rules and refunds no benefit.
 #pagebreak()
@@ -49,9 +49,9 @@ One line: who it is and what it wants. Pick a #strong[Kind]: Human, Beast or Gua
 === Step 2 — Rank
 ]
 
-// PLAYTEST: Grit, Disposition values and formula ratings.
+// PLAYTEST: Threat, Disposition values and formula ratings.
 #figure(table(columns: (20%, 8%, 18%, 19%, 10%, 11%, 14%),
-  table.header([Rank], [Grit], [Strong / other / poor], [Best / Fair / Weak], [Shrugs], [Weakness tags], [Specials]),
+  table.header([Rank], [Threat], [Strong / other / poor], [Best / Fair / Weak], [Shrugs], [Weakness tags], [Specials]),
   [Minion group (3--6 Bodies)], [3], [6 / 3 / 2], [+2 / +1 / −1], [Bodies], [1], [1 group trait],
   [Minor], [3], [6 / 3 / 2], [+2 / +1 / −1], [0], [1], [1],
   [Established], [5], [10 / 5 / 3], [+4 / +2 / +0], [1], [1], [2],
@@ -61,9 +61,9 @@ One line: who it is and what it wants. Pick a #strong[Kind]: Human, Beast or Gua
 #columns(2, gutter: 6mm)[
 Rank is how dangerous it is #emph[now]. It sets every number on the card except Armour and the number of power tags.
 
-Settings supply any Kind-specific construction exceptions; don't add a setting bonus again when its listed Grit already includes it.
+Settings supply any Kind-specific construction exceptions; don't add a setting bonus again when its listed Threat already includes it.
 
-#strong[Other Grit values.] Divide Grit by 3 and round up to find the Fair rating. Best is twice Fair, and Weak is Fair − 2.
+#strong[Other Threat values.] Divide Threat by 3 and round up to find the Fair rating. Best is twice Fair, and Weak is Fair − 2.
 
 #strong[Strong and poor conflicts.] Choose one conflict type the adversary is strong in and one it is poor in (Core Rules @core-conflict-types). A Great or Paramount adversary can be strong in a second type. Base both on who it is: a duellist is strong in a Fight, and a proud lord may be poor in an Argument.
 

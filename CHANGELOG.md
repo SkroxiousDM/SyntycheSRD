@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Rename Grit to Threat (2026-12-27)
+
+- **Running Syntyche, Core Rules §10, Design Notes, Glossary, blank adversary card and web stat block:** the adversary number called Grit is now Threat. Values and procedures are unchanged.
+- **CONTRIBUTING:** removed Threat from the list of retired working names.
+
 ### Changed — Split the Conflict System source (2026-12-27)
 - **Core Rules §10.7–10.8:** Actions and Effects, and Costs, Failures and Complications, moved unchanged with their art from `chapter-2.10-conflict-system.typ` to the new `chapter-2.10-conflict-system-actions.typ`. PDF text and the web edition are unchanged (#45).
 - **References:** the playtest engine README, the encounter recalibration template and the art prompts file now name the new file.

@@ -36,7 +36,7 @@
 - #strong[Prepared in Advance] (@core-prepared-advance): watch Tychē use and overlap with the Furcifer's ★ #emph[Flashback].
 - #strong[Playtest flags in the text:] @core-roll status and Condition range; @core-personal-statuses stacking; @core-situational-conditions Condition accumulation; @core-resistance-harm-recovery negative Edge; @core-woe dangerous-circumstance Woe cap; @core-scenery-maneuvers Floor Collapse and Make a Hazard prices; @core-tier-6-scars one Scar per scene; @core-superiority PC/opposition symmetry and Superiority eligibility; @core-scripting-volleys Feint versus Maneuver; @core-compromise four-step compromise; @core-area-effects area effects. These notes don't settle them.
 - #strong[Heavy armour with #emph[Heavy load];:] Mētis Effort can cost 5 at Edge 0. Watch whether anyone still chooses both.
-- #strong[Adversary values:] watch whether 2 × Grit and half Grit make the conflict type matter too much, and whether one side's best type becomes the only one it accepts.
+- #strong[Adversary values:] watch whether 2 × Threat and half Threat make the conflict type matter too much, and whether one side's best type becomes the only one it accepts.
 - #strong[Difficulty bands] (@adv-encounter-budget): they don't count action ratings. Test Great and Paramount adversaries separately.
 - #strong[Paramount limits:] watch whether finding a weakness feels like play or a locked door.
 

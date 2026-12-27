@@ -66,7 +66,7 @@ The leader normally rolls #strong[2d12 + Disposition skill + highest Edge in tha
 
 Record the adjusted total. It stays fixed for the conflict as the recovery cap and compromise reference, even if participants later leave (@core-shared-disposition-participation).
 
-#strong[Adversary exception.] Sides built with Grit use the Running Syntyche setup procedure instead of the leader's Disposition roll.
+#strong[Adversary exception.] Sides built with Threat use the Running Syntyche setup procedure instead of the leader's Disposition roll.
 
 ==== Continuing the Same Conflict
 Set fresh Disposition only for a genuinely new conflict with a materially different objective or changed circumstances. Passing through a doorway, changing tactics, or turning a Fight into a Chase doesn't by itself begin a new conflict. Carry forward:
