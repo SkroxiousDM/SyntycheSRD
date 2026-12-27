@@ -69,6 +69,8 @@ When a PR merges, GitHub Actions on `main` rebuilds the PDFs with Typst 0.15.0 a
 
 Each PDF workflow commits its PDF straight to `main` as `docs: update … PDF [skip ci]`. It uses `scripts/commit_signed.py`, so GitHub signs the commit. Those bot commits are expected; don't revert them or copy them into your branch. If a build fails, its log and the PDF are kept as a workflow artifact for a short time. Fix the source in a new PR.
 
+The PDF workflows only run when `docs/2d12System/` changes. After a change to the build scripts, the dice font in `fonts/` or a PDF workflow, run them by hand from the Actions tab.
+
 The web edition only runs when `docs/2d12System/` or `web/` changes. It runs the tests in `web/` first, so keep them passing if you change `web/build_html.py`.
 
 ### Optional Modules

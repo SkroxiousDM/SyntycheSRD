@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — PDF workflows only run for rulebook changes (2026-12-27)
+
+- The print edition, character sheet and quick reference workflows now run on `main` only when files in `docs/2d12System/` change. They can still be run by hand from the Actions tab.
+- **CONTRIBUTING, What CI does:** says when the PDFs rebuild and when to run the workflows by hand.
+
 ### Changed — PDF workflows use Node.js 24 actions (2026-12-27)
 
 - `build-core-print.yml`, `build-generic-character-sheet.yml` and `build-quick-reference-sheets.yml` use `checkout` v7, `upload-artifact` v7 and `setup-typst` v5, because v4 of each ran on the deprecated Node.js 20. The PDFs are unchanged.
