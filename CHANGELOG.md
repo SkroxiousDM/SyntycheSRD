@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Dice pictures in primer Unit 5 (2026-12-27)
+
+- **Chapter I, Unit 5 (Read the Outcome):** the outcome table shows its six example rolls as small Polymath dice, black for the Complication die, to match Unit 6. The rolls and outcomes are unchanged.
+- In the web edition the small dice show no labels, but screen readers still hear each die's label and number.
+
 ### Changed — Rename Grit to Threat (2026-12-27)
 
 - **Running Syntyche, Core Rules §10, Design Notes, Glossary, blank adversary card and web stat block:** the adversary number called Grit is now Threat. Values and procedures are unchanged.
