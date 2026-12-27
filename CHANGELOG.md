@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Adversary guidance after simulation (2026-12-27)
+
+- **Running Syntyche:** an adversary normally adds two power tags to an action, and any Paramount counts as at least Deadly. PLAYTEST.
+
 ### Changed — Design notes and leftovers (2026-12-27)
 
 Part 4 of the adversary rework ([Issue #44](https://github.com/SkroxiousDM/SyntycheSRD/issues/44)). All numbers are PLAYTEST and haven't been simulated.
