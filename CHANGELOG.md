@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Split the Conflict System source (2026-12-27)
+- **Core Rules §10.7–10.8:** Actions and Effects, and Costs, Failures and Complications, moved unchanged with their art from `chapter-2.10-conflict-system.typ` to the new `chapter-2.10-conflict-system-actions.typ`. PDF text and the web edition are unchanged (#45).
+- **References:** the playtest engine README, the encounter recalibration template and the art prompts file now name the new file.
+
 ### Changed — Split the Running Adversaries source (2026-12-27)
 - **Running Syntyche §7, Special Rulings:** §7.1–7.5 moved unchanged from `chapter-adversaries-part-2.typ` to the new `chapter-adversaries-part-2-special-rulings.typ`. The parent keeps §6 and the closing art.
 - The new file is included inside the parent's two-column block. PDF text and the web edition are unchanged (#45).
