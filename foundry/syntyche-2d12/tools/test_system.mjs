@@ -1,6 +1,6 @@
 // Checks that the system's files agree with each other. Foundry isn't running here, so its classes are stand-ins.
 import assert from "node:assert/strict";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
@@ -27,6 +27,7 @@ globalThis.foundry = {
   documents: { Actor: class {} },
   applications: {
     api: { HandlebarsApplicationMixin: Base => class extends Base {} },
+    handlebars: { renderTemplate: async () => "" },
     sheets: { ActorSheetV2 },
     apps: { DocumentSheetConfig: { registerSheet: (...args) => registered.push(args) } }
   }
@@ -36,7 +37,9 @@ globalThis.Hooks = { once: (name, run) => { if (name === "init") start = run; } 
 
 await import("../syntyche.mjs");
 start();
-const { POOLS } = await import("../module/data-models.mjs");
+const { POOLS, SKILLS } = await import("../module/data-models.mjs");
+const { BONUS_SOURCES, DIFFICULTIES } = await import("../module/roll-rules.mjs");
+const OUTCOMES = ["cleanSuccess", "successWithComplication", "criticalSuccess", "failureWithBenefit", "failureWithComplication", "criticalFailure"];
 const [, scope, Sheet, options] = registered[0];
 const template = read("templates/character-sheet.hbs");
 
@@ -67,19 +70,43 @@ test("every Actor type has a data model, a sheet and a name", () => {
 test("every form field on the sheet is saved", () => {
   const schema = CONFIG.Actor.dataModels.character.defineSchema();
   const names = [...template.matchAll(/ name="system\.([^"]+)"/g)].map(match => match[1]);
-  const paths = names.flatMap(name => name.includes("{{id}}") ? POOLS.map(id => name.replace("{{id}}", id)) : [name]);
-  assert.equal(paths.length, 15);
+  const ids = name => name.startsWith("skills.") ? Object.keys(SKILLS) : POOLS;
+  const paths = names.flatMap(name => name.includes("{{id}}") ? ids(name).map(id => name.replace("{{id}}", id)) : [name]);
+  assert.equal(paths.length, 35);
   for (const path of paths) {
     const field = path.split(".").reduce((at, key) => (at?.fields ?? at)?.[key], schema);
     assert.ok(field instanceof NumberField || field instanceof StringField, path);
   }
 });
 
-test("every phrase on the sheet has English text", async () => {
-  const pools = Object.fromEntries(POOLS.map(id => [id, { value: 0, max: 0, edge: 0 }]));
-  const context = await new Sheet({ _source: { name: "Test", system: { pools } } })._prepareContext({});
-  const keys = [...template.matchAll(/localize "([^"]+)"/g)].map(match => match[1]);
-  for (const key of [...keys, ...context.pools.map(pool => pool.label), options.label]) {
-    assert.equal(typeof lookUp(words, key), "string", key);
+test("the book's 20 skills each have a pool", () => {
+  assert.equal(Object.keys(SKILLS).length, 20);
+  assert.deepEqual(POOLS.map(pool => Object.values(SKILLS).filter(id => id === pool).length), [5, 4, 6, 5]);
+});
+
+test("every phrase in the templates and code has English text", () => {
+  const templates = readdirSync(join(root, "templates")).map(name => read(`templates/${name}`)).join("\n");
+  const code = readdirSync(join(root, "module")).map(name => read(`module/${name}`)).join("\n");
+  const keys = [
+    options.label,
+    ...[...templates.matchAll(/localize "([^"]+)"/g)].map(match => match[1]),
+    ...[...code.matchAll(/"((?:Card|Roll)\.\w+)"/g)].map(match => `SYNTYCHE.${match[1]}`)
+  ];
+  for (const key of keys) assert.equal(typeof lookUp(words, key), "string", key);
+
+  // Phrases whose last word is filled in while the system runs.
+  const groups = {
+    Pool: POOLS,
+    Skill: Object.keys(SKILLS),
+    Difficulty: Object.keys(DIFFICULTIES),
+    Bonus: Object.keys(BONUS_SOURCES),
+    BonusHint: Object.keys(BONUS_SOURCES),
+    Cost: Object.keys(BONUS_SOURCES),
+    Outcome: OUTCOMES,
+    OutcomeHint: OUTCOMES,
+    Power: ["base", "margin", "tags", "critical"]
+  };
+  for (const [group, ids] of Object.entries(groups)) {
+    for (const id of ids) assert.equal(typeof words.SYNTYCHE[group][id], "string", `${group}.${id}`);
   }
 });
