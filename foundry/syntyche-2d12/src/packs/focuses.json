@@ -1376,7 +1376,8 @@
         "benefit": "For a conflict, choose one: your side gains +2 starting Disposition, or the opposing side takes −2 starting Disposition. With Module C or E: Instead of the Disposition modifier, advance or reverse one relevant faction or project clock by 2 segments.",
         "limit": "Once per session, choosing either use. For a conflict, declare the modifier before starting Disposition is calculated; the conflict must concern an institution, organisation, or public matter the contact can materially influence. For a project, identify the clock and the contact's method before applying progress or disruption; the contact must be able to affect it. Apply normal project-resolution timing. This cannot reverse a completed project or count the same contribution twice. The same arrangement grants no second Power Broker benefit.",
         "modules": [
-          "C"
+          "C",
+          "E"
         ],
         "gmNotes": []
       },
