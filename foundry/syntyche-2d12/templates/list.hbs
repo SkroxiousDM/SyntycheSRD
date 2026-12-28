@@ -1,0 +1,26 @@
+<div class="syntyche-list">
+  {{#each rows}}
+  <div class="entry">
+    <div class="entry-title">
+      <strong>{{title}}</strong>
+      {{#if boxes}}
+      <span class="track">
+        {{#each boxes}}<button type="button" class="{{#if marked}}marked{{/if}}" data-action="changeList" data-change="mark" data-kind="{{../../kind}}" data-id="{{../id}}" data-box="{{box}}" aria-label="{{label}}" title="{{label}}" aria-pressed="{{#if marked}}true{{else}}false{{/if}}" {{#unless ../../editable}}disabled{{/unless}}>{{box}}</button>{{/each}}
+      </span>
+      {{/if}}
+    </div>
+    {{#each notes}}<small>{{this}}</small>{{/each}}
+    {{#if warning}}<p class="warning">{{warning}}</p>{{/if}}
+    {{#if ../editable}}
+    <div class="entry-buttons">
+      {{#if boxes}}<button type="button" data-action="changeList" data-change="reduce" data-kind="{{../kind}}" data-id="{{id}}">{{localize "SYNTYCHE.List.Reduce"}}</button>{{/if}}
+      <button type="button" data-action="changeList" data-change="edit" data-kind="{{../kind}}" data-id="{{id}}">{{localize "SYNTYCHE.List.Edit"}}</button>
+      <button type="button" data-action="changeList" data-change="remove" data-kind="{{../kind}}" data-id="{{id}}">{{localize "SYNTYCHE.List.Remove"}}</button>
+    </div>
+    {{/if}}
+  </div>
+  {{else}}
+  <p>{{empty}}</p>
+  {{/each}}
+  {{#if editable}}<button type="button" class="add" data-action="changeList" data-change="add" data-kind="{{kind}}">{{addLabel}}</button>{{/if}}
+</div>
