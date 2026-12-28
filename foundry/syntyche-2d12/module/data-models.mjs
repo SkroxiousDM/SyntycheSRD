@@ -1,4 +1,4 @@
-// What Foundry saves for a character.
+// What Foundry saves for a character. Adversaries use some of the same fields; see adversary-model.mjs.
 const { ArrayField, BooleanField, NumberField, SchemaField, StringField } = foundry.data.fields;
 
 /** The four pools, in the order the character sheet lists them. */
@@ -26,7 +26,7 @@ export const MAX_REFRESH = 3;
 /** The character sheet's 12 tag slots. */
 export const TAGS = Array.from({ length: 12 }, (_, index) => `tag${index + 1}`);
 
-function wholeNumber(limits) {
+export function wholeNumber(limits) {
   return new NumberField({ required: true, nullable: false, integer: true, ...limits });
 }
 
@@ -49,7 +49,7 @@ function tag() {
 }
 
 /** A status keeps the pool that ran dry, if that is what caused it (Core Rules §5.1, §6.2). */
-function status() {
+export function status() {
   return new SchemaField({
     id: new StringField(),
     name: new StringField(),
