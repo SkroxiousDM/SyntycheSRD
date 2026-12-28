@@ -10,10 +10,15 @@
   <p class="outcome {{#if success}}success{{else}}failure{{/if}}">{{outcomeLabel}}</p>
   <p>{{outcomeHint}}</p>
   {{#if success}}<p><strong>{{localize "SYNTYCHE.Card.Power"}} {{totalPower}}</strong> ({{#each powerParts}}{{#unless @first}}, {{/unless}}{{this}}{{/each}})</p>{{/if}}
+  {{#if powerSpent}}<p>{{localize "SYNTYCHE.Card.PowerLeft"}} {{powerLeft}}</p>{{/if}}
   {{#if risk}}<p>{{risk}}</p>{{/if}}
+  {{#each complications}}<p class="consequence {{#if gone}}gone{{/if}}"><strong>{{label}}</strong>{{#if text}}: {{text}}{{/if}}{{#if note}} ({{note}}){{/if}}</p>{{/each}}
+  {{#if unstated}}<p>{{localize "SYNTYCHE.Card.Waiting"}}</p>{{/if}}
   {{#if costs}}
-  <p><strong>{{localize "SYNTYCHE.Card.BonusDice"}}</strong></p>
+  <p><strong>{{localize "SYNTYCHE.Card.Paid"}}</strong></p>
   <ul>{{#each costs}}<li>{{this}}</li>{{/each}}</ul>
-  {{#if runsDry}}<p class="dry">{{runsDry}}</p>{{/if}}
   {{/if}}
+  {{#if helpOwed}}<p>{{localize "SYNTYCHE.Card.HelpOwed"}} {{helpOwed}}</p>{{/if}}
+  {{#each dry}}<p class="dry">{{this}}</p>{{/each}}
+  {{#if finished}}<p><strong>{{localize "SYNTYCHE.Card.Finished"}}</strong></p>{{/if}}
 </div>
