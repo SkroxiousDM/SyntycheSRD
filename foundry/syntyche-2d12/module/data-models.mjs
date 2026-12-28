@@ -1,4 +1,4 @@
-// What Foundry saves for each kind of Actor.
+// What Foundry saves for a character.
 const { ArrayField, BooleanField, NumberField, SchemaField, StringField } = foundry.data.fields;
 
 /** The four pools, in the order the character sheet lists them. */
@@ -23,8 +23,8 @@ export const MAX_EFFORT_LEVEL = 3;
 /** Refresh runs from 1 to 3 (Core Rules §4.1). */
 export const MAX_REFRESH = 3;
 
-/** The character sheet's nine tag slots. */
-export const TAGS = Array.from({ length: 9 }, (_, index) => `tag${index + 1}`);
+/** The character sheet's 12 tag slots. */
+export const TAGS = Array.from({ length: 12 }, (_, index) => `tag${index + 1}`);
 
 function wholeNumber(limits) {
   return new NumberField({ required: true, nullable: false, integer: true, ...limits });
@@ -75,6 +75,7 @@ export class CharacterData extends foundry.abstract.TypeDataModel {
       pools: new SchemaField(Object.fromEntries(POOLS.map(id => [id, pool()]))),
       skills: new SchemaField(Object.fromEntries(Object.keys(SKILLS).map(id => [id, skill()]))),
       tags: new SchemaField(Object.fromEntries(TAGS.map(id => [id, tag()]))),
+      abilities: new ArrayField(new StringField()), // The ids of the Playbook and Focus abilities the character has.
       statuses: new ArrayField(status())
     };
   }
