@@ -1,13 +1,11 @@
 // Opens the roll window, pays for bonus dice, rolls and posts the result to chat.
+import { cardData, dryNote, rollDice, say, signed } from "./card.mjs";
 import { POOLS, SKILLS } from "./data-models.mjs";
-import { BONUS_SOURCES, DIFFICULTIES, MAX_BONUS_DICE, effortCost, findShortage, resolveRoll, sharedCost } from "./roll-rules.mjs";
+import { BONUS_SOURCES, DIFFICULTIES, MAX_BONUS_DICE, effortCost, findShortage, sharedCost } from "./roll-rules.mjs";
 import { changeTotals, getTotals, TOTALS_CHANGED } from "./shared-totals.mjs";
 
 const TEMPLATES = "systems/syntyche-2d12/templates";
 const { renderTemplate } = foundry.applications.handlebars;
-
-const say = (key, data) => game.i18n.format(`SYNTYCHE.${key}`, data ?? {});
-const signed = number => (number < 0 ? `−${-number}` : `+${number}`);
 
 /** Read a whole number from the roll window, kept between two limits. An empty box counts as 0. */
 const whole = (value, min, max) => Math.min(max, Math.max(min, Math.trunc(Number(value) || 0)));
@@ -108,48 +106,34 @@ async function makeRoll(actor, skill, answers, bonus) {
     [say("Roll.HarmfulCondition"), -whole(answers.conditionHarmful, 0, 6)],
     [say("Roll.OtherModifier"), whole(answers.otherModifier, -99, 99)]
   ];
-  const sum = modifiers.reduce((total, [, value]) => total + value, 0);
-
+  const modifier = modifiers.reduce((total, [, value]) => total + value, 0);
   const bonusDice = Object.values(bonus).reduce((total, dice) => total + dice, 0);
-  const modifier = sum ? ` ${sum < 0 ? "-" : "+"} ${Math.abs(sum)}` : "";
-  // The Complication die is always kept. Only the highest of the others is.
-  const roll = await new Roll(`1d12[${say("Card.ComplicationDie")}] + ${1 + bonusDice}d12kh1[${say("Card.ActionDice")}]${modifier}`).evaluate();
-  const [complicationDie, actionDice] = roll.dice;
-
   const risky = whole(answers.risky, 0, 3);
-  const riskRoll = risky ? await new Roll(`1d12[${say("Card.RiskDie")}]`).evaluate() : null;
+  const { rolls, dice } = await rollDice({ bonusDice, modifier, risky });
 
   const difficulty = Number(answers.difficulty);
-  const result = resolveRoll({
-    complication: complicationDie.total,
-    other: actionDice.total,
-    total: roll.total,
-    difficulty,
-    tags: whole(answers.tags, 0, 2)
-  });
-
-  const content = await renderTemplate(`${TEMPLATES}/roll-card.hbs`, {
-    ...result,
+  const card = {
+    actor: actor.uuid,
     heading: say("Card.Heading", { skill: say(`Skill.${skill}`), difficulty }),
-    complication: complicationDie.total,
-    other: actionDice.total,
-    dropped: actionDice.results.filter(die => !die.active).map(die => die.result),
+    difficulty, risky, modifier, bonus, dice,
+    tags: whole(answers.tags, 0, 2),
     modifiers: modifiers.filter(([, value], index) => index === 0 || value).map(([label, value]) => `${label} ${signed(value)}`),
-    total: roll.total,
-    outcomeLabel: say(`Outcome.${result.outcome}`),
-    outcomeHint: say(`OutcomeHint.${result.outcome}`),
-    powerParts: Object.entries(result.power).filter(([, value]) => value).map(([id, value]) => say(`Power.${id}`, { value })),
+    pool: answers.pool,
     costs: bonusDiceCosts(bonus, actor, answers),
-    runsDry: runsDry(bonus, actor, answers.pool),
-    risk: riskRoll && say(riskRoll.total <= risky ? "Card.RiskTriggered" : "Card.RiskSafe", { rating: risky, die: riskRoll.total })
-  });
+    dry: runsDry(bonus, actor, answers.pool) ? [dryNote(actor.name, answers.pool)] : [],
+    helpers: 0, // Bonus dice from Help that allies have paid for.
+    invokes: 0, // Times an Invoke has added +2.
+    complications: [],
+    power: { effort: 0, weal: 0 }, // Power bought after the roll.
+    banked: null // Power turned into Weal. Any number here means the card is finished.
+  };
 
   const ChatMessage = getDocumentClass("ChatMessage");
   const mode = game.settings.get("core", "messageMode");
   await ChatMessage.create({
     speaker: ChatMessage.getSpeaker({ actor }),
-    content,
-    rolls: riskRoll ? [roll, riskRoll] : [roll],
+    ...await cardData(card),
+    rolls,
     sound: CONFIG.sounds.dice
   }, { messageMode: mode === "ic" ? "public" : mode }); // "ic" is for speech, so a roll made in that mode is public.
 }
@@ -167,7 +151,7 @@ function countBonusDice(answers) {
   return bonus;
 }
 
-/** Say what was paid for each bonus die. An ally still pays for Help by hand. */
+/** Say what was paid for each bonus die. An ally pays for Help from the chat card. */
 function bonusDiceCosts(bonus, actor, { pool, secondDie }) {
   const each = effortCost(actor.system.pools[pool].edge);
   const { weal, woe } = sharedCost(bonus, secondDie);
@@ -175,15 +159,14 @@ function bonusDiceCosts(bonus, actor, { pool, secondDie }) {
     effort: { points: each * bonus.effort, pool: say(`Pool.${pool}`) },
     weal: { points: weal },
     woe: { points: woe },
-    help: {},
     specialisation: {}
   };
-  return Object.keys(bonus).filter(id => bonus[id]).map(id => say(`Cost.${id}`, { dice: bonus[id], ...costs[id] }));
+  return Object.keys(bonus).filter(id => bonus[id] && costs[id]).map(id => say(`Cost.${id}`, { dice: bonus[id], ...costs[id] }));
 }
 
 /** Spending a pool's last points on Effort makes the character run dry (Core Rules §6.1). */
 function runsDry(bonus, actor, pool) {
   const { value, edge } = actor.system.pools[pool];
   const spent = effortCost(edge) * bonus.effort;
-  return spent && value === 0 ? say("Card.RunsDry", { pool: say(`Pool.${pool}`) }) : null;
+  return spent > 0 && value === 0;
 }

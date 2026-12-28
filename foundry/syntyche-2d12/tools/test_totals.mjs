@@ -19,7 +19,7 @@ globalThis.game = {
 
 const { changeTotals, getTotals, registerSharedTotals } = await import("../module/shared-totals.mjs");
 registerSharedTotals();
-const asGM = { isSelf: true };
+const asGM = { isSelf: true, isGM: true };
 const asPlayer = { isSelf: false, query: (name, change) => CONFIG.queries[name](change, { user: player }) };
 
 beforeEach(() => { saved = { weal: 3, woe: 4 }; warnings = []; gm = asPlayer; });
@@ -35,6 +35,8 @@ test("only the GM can lower Woe", async () => {
   gm = asGM;
   assert.equal(await changeTotals({ set: { woe: 0 } }), true);
   assert.equal(getTotals().woe, 0);
+  assert.equal(await changeTotals({ add: { woe: -1 } }), false);
+  assert.deepEqual(warnings, ["SYNTYCHE.Totals.GMOnly", "SYNTYCHE.Totals.WoeShort"]);
 });
 
 test("two players can't spend the same Weal", async () => {

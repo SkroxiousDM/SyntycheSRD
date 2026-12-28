@@ -196,6 +196,15 @@
   width: 230px;
 }
 
+.syntyche-roll input[type="text"] {
+  flex: 0 0 230px;
+  width: 230px;
+}
+
+.syntyche-roll .hint {
+  margin: 0;
+}
+
 .syntyche-roll input[type="number"] {
   flex: 0 0 60px;
   width: 60px;
@@ -285,4 +294,24 @@
 
 .syntyche-card .failure {
   background: #7a1f1f;
+}
+
+.syntyche-card .dry {
+  margin-bottom: 6px;
+}
+
+.syntyche-card .gone {
+  opacity: 0.7;
+}
+
+.syntyche-card .actions {
+  display: grid;
+  gap: 4px;
+}
+
+.syntyche-card .actions button {
+  width: 100%;
+  height: auto;
+  min-height: 28px;
+  white-space: normal;
 }

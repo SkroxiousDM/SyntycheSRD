@@ -40,7 +40,9 @@ await import("../syntyche.mjs");
 start();
 const { POOLS, SKILLS } = await import("../module/data-models.mjs");
 const { BONUS_SOURCES, DIFFICULTIES } = await import("../module/roll-rules.mjs");
+const { SEVERITIES } = await import("../module/card-rules.mjs");
 const { Tracker } = await import("../module/tracker.mjs");
+const ASKED = ["help", "invoke", "state", "add", "bank"];
 const OUTCOMES = ["cleanSuccess", "successWithComplication", "criticalSuccess", "failureWithBenefit", "failureWithComplication", "criticalFailure"];
 const [, scope, Sheet, options] = registered[0];
 const template = read("templates/character-sheet.hbs");
@@ -92,7 +94,7 @@ test("every phrase in the templates and code has English text", () => {
   const keys = [
     options.label,
     ...[...templates.matchAll(/localize "([^"]+)"/g)].map(match => match[1]),
-    ...[...code.matchAll(/"((?:Card|Roll|Totals)\.\w+)"/g)].map(match => `SYNTYCHE.${match[1]}`),
+    ...[...code.matchAll(/"((?:Action|Ask|Card|Roll|Stop|Totals)\.\w+)"/g)].map(match => `SYNTYCHE.${match[1]}`),
     ...[...`${code}${read("syntyche.mjs")}`.matchAll(/"(SYNTYCHE\.[\w.]+)"/g)].map(match => match[1])
   ];
   for (const key of keys) assert.equal(typeof lookUp(words, key), "string", key);
@@ -104,11 +106,18 @@ test("every phrase in the templates and code has English text", () => {
     Difficulty: Object.keys(DIFFICULTIES),
     Bonus: Object.keys(BONUS_SOURCES),
     BonusHint: Object.keys(BONUS_SOURCES),
-    Cost: Object.keys(BONUS_SOURCES),
+    Cost: Object.keys(BONUS_SOURCES).filter(id => id !== "help"),
     Shortage: ["effortLevel", "pool", "weal"],
     Outcome: OUTCOMES,
     OutcomeHint: OUTCOMES,
-    Power: ["base", "margin", "tags", "critical"]
+    Power: ["base", "margin", "tags", "critical", "bought"],
+    Severity: Object.keys(SEVERITIES),
+    Source: ["roll", "risk"],
+    AskHint: ASKED,
+    AskButton: ASKED,
+    Action: [...ASKED, "buyOff", "reduce", "powerEffort", "powerWeal"],
+    Paid: ["help", "invoke", "reroll", "buyOff", "reduce", "powerEffort", "powerWeal", "bank", "add"],
+    Stop: ["closed", "notYours", "points", "tyche", "effortLevel", "weal", "woe", "bank"]
   };
   for (const [group, ids] of Object.entries(groups)) {
     for (const id of ids) assert.equal(typeof words.SYNTYCHE[group][id], "string", `${group}.${id}`);
