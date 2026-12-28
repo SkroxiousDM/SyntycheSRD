@@ -13,11 +13,18 @@
       <span class="boxes">{{#each boxes}}<input type="checkbox" name="{{this}}" aria-label="{{../label}}">{{/each}}</span>
     </div>
     {{/each}}
+    <label class="row" hidden><span>{{localize "SYNTYCHE.Roll.MixedPair"}}</span>
+      <select name="secondDie">
+        <option value="woe" selected>{{localize "SYNTYCHE.Roll.WoePaysMore"}}</option>
+        <option value="weal">{{localize "SYNTYCHE.Roll.WealPaysMore"}}</option>
+      </select>
+    </label>
     <label class="row"><span>{{localize "SYNTYCHE.Roll.Pool"}}</span>
       <select name="pool">
         {{#each pools}}<option value="{{id}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
       </select>
     </label>
+    <p class="problem" role="alert" hidden></p>
   </fieldset>
 
   <fieldset>
