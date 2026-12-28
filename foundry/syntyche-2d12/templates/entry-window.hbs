@@ -1,0 +1,31 @@
+<div class="syntyche-roll">
+  <p class="hint">{{hint}}</p>
+  <label class="row"><span>{{localize "SYNTYCHE.List.Name"}}</span><input type="text" name="name" value="{{name}}" autofocus></label>
+  {{#if effects}}
+  <label class="row"><span>{{localize "SYNTYCHE.List.Effect"}}</span>
+    <select name="effect">{{#each effects}}<option value="{{id}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select>
+  </label>
+  {{/if}}
+  {{#if levels}}
+  <label class="row"><span>{{levelLabel}}</span>
+    <select name="level">{{#each levels}}<option value="{{this}}">{{this}}</option>{{/each}}</select>
+  </label>
+  {{/if}}
+  {{#if boxes}}
+  <div class="row"><span>{{localize "SYNTYCHE.List.Marks"}}</span>
+    <span class="boxes">{{#each boxes}}<label>{{box}}<input type="checkbox" name="box{{box}}" {{#if marked}}checked{{/if}}></label>{{/each}}</span>
+  </div>
+  {{/if}}
+  {{#if scales}}
+  <label class="row"><span>{{localize "SYNTYCHE.List.Scale"}}</span>
+    <select name="scale">{{#each scales}}<option value="{{id}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select>
+  </label>
+  {{/if}}
+  <label class="row"><span>{{localize "SYNTYCHE.List.Scope"}}</span><input type="text" name="scope" value="{{scope}}"></label>
+  <label class="row"><span>{{localize "SYNTYCHE.List.Ending"}}</span><input type="text" name="ending" value="{{ending}}"></label>
+  {{#if pools}}
+  <label class="row"><span>{{localize "SYNTYCHE.List.Pool"}}</span>
+    <select name="pool"><option value="">{{localize "SYNTYCHE.List.NoPool"}}</option>{{#each pools}}<option value="{{id}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select>
+  </label>
+  {{/if}}
+</div>
