@@ -31,34 +31,39 @@ export function getTotals() {
  * @param {object} [change.add]  Amounts to add, such as { weal: -1, woe: 1 }.
  */
 export async function changeTotals(change) {
-  const gm = game.users.activeGM;
-  if (!gm) return warn("Totals.NoGM");
-  let problem;
-  try {
-    problem = gm.isSelf ? await applyChange(change, true) : await gm.query(REQUEST, change, { timeout: 10000 });
-  } catch (error) {
-    console.error(error);
-    problem = "Totals.NoAnswer";
-  }
+  const problem = await askGM(REQUEST, change);
   return problem ? warn(problem) : true;
 }
 
-function warn(key) {
-  ui.notifications.warn(game.i18n.localize(`SYNTYCHE.${key}`));
+/** Run a request on the GM's computer. Returns null, or the message that explains the problem. */
+export async function askGM(name, request) {
+  const gm = game.users.activeGM;
+  if (!gm) return "SYNTYCHE.Totals.NoGM";
+  try {
+    return gm.isSelf ? await CONFIG.queries[name](request, { user: gm }) : await gm.query(name, request, { timeout: 10000 });
+  } catch (error) {
+    console.error(error);
+    return "SYNTYCHE.Totals.NoAnswer";
+  }
+}
+
+export function warn(message) {
+  ui.notifications.warn(game.i18n.localize(message));
   return false;
 }
 
 // Changes wait in line, so two players spending at once can't overwrite each other.
 let line = Promise.resolve();
 
-/** Runs on the GM's computer. Returns null, or the name of the message that explains the problem. */
-function applyChange({ set = {}, add = {} }, fromGM) {
+/** Runs on the GM's computer. Returns null, or the message that explains the problem. */
+export function applyChange({ set = {}, add = {} }, fromGM) {
   const result = line.then(async () => {
     const now = getTotals();
     const next = {};
     for (const id of ["weal", "woe"]) next[id] = Math.trunc(Number(set[id] ?? now[id]) || 0) + Math.trunc(Number(add[id]) || 0);
-    if (next.woe < now.woe && !fromGM) return "Totals.GMOnly";
-    if (add.weal < 0 && next.weal < 0) return "Totals.WealShort";
+    if (next.woe < now.woe && !fromGM) return "SYNTYCHE.Totals.GMOnly";
+    if (add.weal < 0 && next.weal < 0) return "SYNTYCHE.Totals.WealShort";
+    if (add.woe < 0 && next.woe < 0) return "SYNTYCHE.Totals.WoeShort";
     next.weal = Math.min(MAX_WEAL, Math.max(0, next.weal));
     next.woe = Math.max(0, next.woe);
     await game.settings.set(SYSTEM, SETTING, next);
