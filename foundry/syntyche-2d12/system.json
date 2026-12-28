@@ -2,7 +2,7 @@
   "id": "syntyche-2d12",
   "title": "Syntyche",
   "description": "The core rules of Syntyche, a setting-neutral 2d12 roleplaying game by SkroxiousDM.",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14.371"
