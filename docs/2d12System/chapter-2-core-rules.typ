@@ -22,7 +22,6 @@
 #include "chapter-2.9-weal-and-woe.typ"
 
 #include "chapter-2.10-conflict-system.typ"
-#include "chapter-2.10-area-and-limits.typ"
 
 #include "chapter-2.11.playbooks.typ"
 

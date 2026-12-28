@@ -6,6 +6,12 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — One column block for the Conflict System (2026-12-28)
+
+- **Core Rules §10.1–10.18:** the whole section now sits in one two-column block in `chapter-2.10-conflict-system.typ`, so columns fill across file boundaries. The parts `-actions.typ`, `-aftermath.typ` and `chapter-2.10-area-and-limits.typ` carry no wrapper of their own, and the parent now includes `chapter-2.10-area-and-limits.typ`.
+- **Tables and art:** the five full-width tables stay full width and float to the top or bottom of a page. Pictures 46 and 47 have fixed heights and float within a column; picture 63 is cropped at the top and bottom to fill the column after §10.16 (the `.png` original is uncropped). Only two hand-placed column breaks remain, after picture 63 and before the closing picture in §10.18.
+- Layout only: no rules or wording change. §10 is one page shorter; the book is still 200 pages.
+
 ### Changed — The Foundry system moved to its own repository (2026-12-28)
 
 - The Foundry system is now in [SyntycheFoundry](https://github.com/SkroxiousDM/SyntycheFoundry), with its own changelog, tests and releases. The `foundry/` folder is removed here, but its history up to version 0.9.0 stays in this repository.

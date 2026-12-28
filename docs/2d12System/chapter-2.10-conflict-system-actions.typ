@@ -2,14 +2,13 @@
 
 === 10.7 Actions and Effects <core-actions-effects>
 Describe how the action pursues your side's objective.
-#figure(table(columns: (12%, 22%, 22%, 22%, 22%),
+#figure(placement: auto, scope: "parent", table(columns: (12%, 22%, 22%, 22%, 22%),
   table.header([Action], [Purpose], [Fight], [Argument], [Chase]),
   [Attack], [Advance the objective directly], [Press an opening], [Establish a decisive point], [Close distance],
   [Defend], [Restore or protect your position], [Regroup behind cover], [Answer an objection], [Recover a safe route],
   [Feint], [Exploit misdirection], [Draw and bypass a response], [Bait a revealing answer], [Fake a route],
   [Maneuver], [Establish an advantage], [Flank or obstruct], [Shift an audience's attention], [Block a path],
 ))
-#columns(2, gutter: 6mm)[
 ==== Three Separate Layers
 #figure(table(columns: (25%, 75%),
   table.header([Layer], [What it measures]),
@@ -52,7 +51,7 @@ Additional grants don't stack, refresh or extend pending Gain Position.
 
 Impede isn't a tiered status. Multiple pending Impedes don't stack, increase its penalty or extend its duration. Restore doesn't remove it merely because Restore removes statuses. Impede doesn't itself restrain, immobilise or render someone helpless.
 
-An ongoing hindrance needs its own name, tier or rating, scope and removal condition (@core-effects), and Impede and other tactical effects don't become statuses or #colbreak()Conditions automatically. For example: #emph[entangled −2] --- personal status, tier 2 --- movement and actions requiring free limbs --- ends when the net is cut or the target escapes. State fictional restrictions directly; a helpless body or inaccessible weapon isn't shorthand for temporary Impede.
+An ongoing hindrance needs its own name, tier or rating, scope and removal condition (@core-effects), and Impede and other tactical effects don't become statuses or Conditions automatically. For example: #emph[entangled −2] --- personal status, tier 2 --- movement and actions requiring free limbs --- ends when the net is cut or the target escapes. State fictional restrictions directly; a helpless body or inaccessible weapon isn't shorthand for temporary Impede.
 
 ==== Disarming and Denying Options
 Identify the disabled asset and explain how. Disabling one asset removes an action category only if it was the side's only plausible means of performing that action. A replacement may restore access when the fiction permits. Switching equipment doesn't itself change a script.
@@ -62,9 +61,8 @@ A successful action may buy its primary effect and the permitted supplementary E
 
 Fictional relevance is required, but doesn't unlock prohibited purchases or harmful-status purchases on ordinary Attacks or Feints. General prices and treatment rules remain in @core-effects.
 // ART: A sword knocked from its owner's grip, caught in mid-air between two fighters.
-#art-fill(min: 6cm, file: "46-core_rules-supplementary_effects.jpg")[A sword knocked from its owner's grip, caught in mid-air between two fighters.]
-]
-#figure(table(columns: (15%, 20%, 23%, 42%),
+#place(auto, float: true, art-fill(min: 6cm, file: "46-core_rules-supplementary_effects.jpg", height: 8.2cm)[A sword knocked from its owner's grip, caught in mid-air between two fighters.])
+#figure(placement: auto, scope: "parent", table(columns: (15%, 20%, 23%, 42%),
   table.header([Effect], [Permitted actions], [Price / limit], [Scope]),
   [Weaken], [Explicit ability only; any action], [As permitted by the ability and @core-effects], [Not a cheaper Disarm. Use Maneuver's priced Disarm to disable an asset.],
   [Create], [Maneuver], [2 Power per Truth, 2 per Situational Condition rating; explicit discounts and minimum cost apply], [Establish a justified scene Truth or Situational Condition.],
@@ -75,7 +73,6 @@ Fictional relevance is required, but doesn't unlock prohibited purchases or harm
   [Disrupt], [Maneuver], [3 Power; once per Maneuver], [Cancel or delay an established prepared action outside the committed script, or remove 1 available GM Woe.],
   [Extra Feat], [Any successful action], [Normal price (@core-effects); once per action unless expressly overridden], [One related secondary accomplishment within the action's scope, not another turn, roll or scripted action.],
 ))
-#columns(2, gutter: 6mm)[
 #strong[Exceptions.] Other actions require explicit permission. An exception grants only its named purchase, trigger, cost, frequency and scope; a procedure replacing ordinary Maneuver effects retains that restriction. Each ability that grants an exception states its own limits.
 
 #strong[Objective and script limits.] Tick can't automatically convert segments into Disposition loss or bypass a still-disputed objective. If clock completion would settle the conflict, establish that relationship before scripting.
@@ -119,8 +116,5 @@ Abilities, hazards, Risky rolls, scenery Dangers and other explicit rules may im
 #strong[Disposition.] Generic wording such as ignore harm, cancel a consequence, take the hit or protect an ally doesn't affect shared Disposition. A rule must explicitly mention Disposition to reduce, redirect, restore or prevent its loss.
 
 #strong[Afterwards.] Once recorded, a status can be treated or healed through the applicable procedure. Later healing doesn't refund the benefit, restore Disposition, refresh an injury trade or erase a Scar.
-// Starts a new column, because the text above fills this one. Remove the break if the text grows.
-#colbreak(weak: true)
 // ART: A wounded guard holding a doorway alone while others escape behind.
-#art-fill(min: 6cm, file: "47-core_rules-protected_payments.jpg")[A wounded guard holding a doorway alone while others escape behind.]
-]
+#place(auto, float: true, art-fill(min: 6cm, file: "47-core_rules-protected_payments.jpg", height: 11cm)[A wounded guard holding a doorway alone while others escape behind.])

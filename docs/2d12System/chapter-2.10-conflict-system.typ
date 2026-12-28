@@ -1,6 +1,7 @@
 #import "common.typ": *
 
 == 10. Conflict System <core-conflict-system>
+// One two-column block holds all of §10. The included parts carry no wrapper of their own.
 #columns(2, gutter: 6mm)[
 Use a scripted conflict for a consequential struggle in which opposing sides can make several meaningful tactical decisions. A conflict might be a fight, chase, argument, negotiation, infiltration, battle, supernatural contest, or struggle against a dangerous environment.
 
@@ -99,17 +100,16 @@ Setup defeat inflicts no injury, pool loss or Taken Out by itself, and doesn't s
 // PLAYTEST: retain the existing PC/opposition symmetry and eligibility flag.
 
 ==== Preparation and Other Benefits
-An asset may retain its normal benefits while also contributing to Superiority. A map might justify preparation and later help an action. These benefits perform different jobs: #colbreak()
+An asset may retain its normal benefits while also contributing to Superiority. A map might justify preparation and later help an action. These benefits perform different jobs:
 - Superiority represents preparation at setup.
 - An action tag supplies Power to a particular action.
 - A Situational Condition modifies relevant rolls; a Truth establishes what is possible.
 
 Apply each only when its requirements are met. One asset doesn't automatically provide all four.
-]
 
 === 10.4 Conflict Types <core-conflict-types>
 The conflict type determines which skills establish Disposition and resolve actions.
-#figure(table(columns: (17%, 21%, 19%, 16%, 10%, 17%),
+#figure(placement: auto, scope: "parent", table(columns: (17%, 21%, 19%, 16%, 10%, 17%),
   table.header([Type], [Disposition], [Attack], [Defend], [Feint], [Maneuver]),
   [Fight], [Fight or Brawl], [Fight / Brawl / Shoot], [Athletics / Endure], [Deceive], [Notice / Stealth],
   [Chase], [Athletics or Drive/Pilot], [Athletics / Drive], [Athletics / Drive], [Stealth], [Notice / Survival],
@@ -121,7 +121,6 @@ The conflict type determines which skills establish Disposition and resolve acti
   [Hack / Netwar], [Tech], [Tech], [Tech], [Deceive], [Investigate],
   [Survive the Wild], [Survival], [Survival], [Endure], [---], [Notice],
 ))
-#columns(2, gutter: 6mm)[
 A dash means the action is unavailable. Settings may add types. Each needs a Disposition skill and a skill for every available action. Use the listed skill that fits the description. An action's name doesn't remove the need for a plausible approach.
 
 === 10.5 Scripting and Volleys <core-scripting-volleys>
@@ -132,7 +131,6 @@ Each side secretly scripts three actions in order, assigning an eligible partici
 Reveal the corresponding actions together, describe them, and resolve their interaction. Repeat for the second and third volleys unless the conflict ends.
 
 If it continues, script another exchange.
-#colbreak()
 ==== Coordination and Rotation
 A side may appoint a coordinator to record its script and acting order. The coordinator doesn't have exclusive authority over the group's decisions.
 Rotation runs in rounds and carries across exchanges. Each round, every available participant acts once, in any order, and nobody acts in two volleys in a row unless they are the only one available. Helping doesn't count as a turn.    
@@ -142,17 +140,15 @@ Update rotation when someone joins, withdraws, or becomes unable to act. Assigni
 Before revealing a volley, spend 2 Weal for the players' side or 3 Woe for the GM's side.
 
 Replace one unrevealed action. Keep its assigned actor unless an explicit ability allows reassignment.
-]
 
 ==== Action Interactions
-#figure(table(columns: (18%, 21%, 23%, 20%, 18%),
+#figure(placement: auto, scope: "parent", table(columns: (18%, 21%, 23%, 20%, 18%),
   table.header([Your action], [Attack], [Defend], [Feint], [Maneuver]),
   [Attack], [Independent], [Versus], [Attack independent; Feint trumped], [Versus],
   [Defend], [Versus], [Independent], [Defend trumped; Feint independent], [Versus],
   [Feint], [Feint trumped; Attack independent], [Feint independent; Defend trumped], [Versus], [Versus],
   [Maneuver], [Versus], [Versus], [Versus], [Independent],
 ))
-#columns(2, gutter: 6mm)[
 #strong[Action completion.] Independent actions both resolve, even if one defeats a side or takes its actor out. Complete each action's costs, choices and effects before removing a participant because of that action; check victory after both independent actions finish.
 
 A trumped action makes no action roll, generates no Power and produces no normal action Effect. It isn't a Failure with a Benefit, Failure with Complication or Critical Failure, and its Complication die and Risk die aren't rolled. Describe the failed approach briefly. Trumping grants no replacement action or actor reassignment. Costs already paid remain spent; don't pay a cost whose payment trigger never occurs. A separate hazard or explicit consequence applies only if its own trigger occurs. Complications use @core-costs-failures-complications.
@@ -163,7 +159,6 @@ In short: Feint beats Defend and loses to Attack; two Attacks, two Defends or tw
 
 ==== Independent Tests
 Roll against Standard 15, adjusted by explicit difficulty modifiers; statuses and Situational Conditions modify the roll (@core-roll), and Truths decide what is possible (@core-truths). Tags add nothing to the roll. Classify each action's outcome and Power separately under @core-outcomes, and don't compare the actors' totals. A failed action generates no Power. Complete both independent actions before checking defeat or mutual defeat.
-  #colbreak() 
 ==== Versus Tests
 Both actors roll, retaining their Complication die and highest other action die (@core-roll). Compare final totals. The higher total wins and generates its Tag Power + 1 Power, plus 1 for every full 3 points of margin. The loser generates no Power, including Tag Power.
 
@@ -171,10 +166,8 @@ Each actor's own retained faces classify their outcome (@core-outcomes). The win
 Winning prevents the opposing action's normal effect, even if all Power funds permitted supplementary Effects rather than loss or recovery. Cancelling or reducing the loser's complication doesn't turn their action into a success or prevent the winner's purchased Effects.
 
 On an exact tie, neither action generates Power, produces its normal effect or receives a comparison-based benefit, complication or critical. Costs already paid remain spent. Independent complications, including a triggered Risk die, still resolve under @core-costs-failures-complications.
-]
 
 === 10.6 Order of Resolution <core-order-resolution>
-#columns(2, gutter: 6mm)[
 #strong[Setup]
 1. Establish objectives, stakes, participants and exits.
 2. Calculate starting Disposition and Superiority.
@@ -211,8 +204,10 @@ Repeat steps 5–20 for each volley, and step 4 for each new exchange, until a s
 23. Recover each layer only through its own procedure (@core-rest-recovery).
 
 Specific rules override general rules only on the subject addressed.
-]
 
 #include "chapter-2.10-conflict-system-actions.typ"
 
 #include "chapter-2.10-conflict-system-aftermath.typ"
+
+#include "chapter-2.10-area-and-limits.typ"
+]

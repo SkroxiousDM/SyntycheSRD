@@ -1,6 +1,5 @@
 #import "common.typ": *
 
-#columns(2, gutter: 6mm)[
 === 10.17 Area Effects <core-area-effects>
 #emph[(Playtest Value)]
 // Replaces earlier per-member Disposition wording and the full-effect-plus-tier-1-splash rule.
@@ -56,4 +55,3 @@ In a versus test, one automatic success wins, neither side rolls action dice, an
 #colbreak(weak: true)
 // ART: A ring of torches marking the edge of a battlefield as two lines close in.
 #art-fill(min: 6cm, file: "02-core_rules-area_and_limits.jpg")[A ring of torches marking the edge of a battlefield as two lines close in.]
-]
