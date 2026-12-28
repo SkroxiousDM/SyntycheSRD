@@ -6,12 +6,16 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Links to the Foundry system (2026-12-28)
+
+- The main README now has a Foundry VTT section that links to the [Foundry README](foundry/syntyche-2d12/README.md), and its repository layout lists the folder. The entry for version 0.9.0 links there too. No rules or code changed.
+
 ### Added — Foundry VTT conflict setup (2026-12-28)
 
 - A new conflict opens with setup steps that work out both sides' starting Disposition (Core Rules §§10.2–10.3, Running Syntyche §6.1). The party's leader rolls from the window, and backers, Threat, relevant tags, Ambush and other modifiers are added up in the book's order. Superiority comes off last.
 - **Finish setup** saves both totals and opens the scripts. If a side starts at 0, the window shows the result instead. A boss side's shares are filled in (Running Syntyche §9.2), and the GM can change them.
 - Players see the party's sum, but not how the GM side's total was made. The GM can type a roll or a final total instead. Conflicts saved by version 0.8.0 carry on where they were.
-- The window for burning a tag now says to choose a relevant tag that hasn't already given Power on the roll. The system is now version 0.9.0.
+- The window for burning a tag now says to choose a relevant tag that hasn't already given Power on the roll. The system is now version 0.9.0. Its [README](foundry/syntyche-2d12/README.md) describes the setup steps.
 
 ### Fixed — Clearer costs for mixed bonus dice and burned tags (2026-12-28)
 
