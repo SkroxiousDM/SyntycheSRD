@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Foundry VTT adversary sheet (2026-12-27)
+
+- The Foundry system has an Adversary sheet that follows the book's card. **Fill in from Rank and Role** sets Threat, Shrugs or Bodies, ratings and the Role trait after listing the changes.
+- Clicking an action rolls it against a Difficulty or the other side's roll. Woe pays for bonus dice and Specials, and the roll stops if it falls short.
+- Players a sheet is shared with see only the name, Tell and weaknesses marked Known.
+- A GM-only compendium holds the eight ready-made adversaries in the book's wording. The system is now version 0.7.0.
+
 ### Added — Foundry VTT compendiums and drag-and-drop characters (2026-12-27)
 
 - Three Foundry compendiums hold the 24 Descriptors, six Playbooks and 23 core Focuses in the book's wording, with links to the web edition. Abilities that mention an Optional Module say so. PLAYTEST notes show for the GM only.
