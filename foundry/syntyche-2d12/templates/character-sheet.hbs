@@ -23,4 +23,19 @@
     </fieldset>
     {{/each}}
   </div>
+
+  <h2>{{localize "SYNTYCHE.Sheet.Skills"}}</h2>
+  <div class="skills">
+    {{#each pools}}
+    <fieldset>
+      <legend>{{localize label}}</legend>
+      {{#each skills}}
+      <div class="skill">
+        <button type="button" data-action="rollSkill" data-skill="{{id}}">{{localize label}}</button>
+        <input type="number" name="system.skills.{{id}}" value="{{rating}}" min="0" max="{{@root.maxSkill}}" step="1" aria-label="{{localize label}}">
+      </div>
+      {{/each}}
+    </fieldset>
+    {{/each}}
+  </div>
 </div>
