@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Foundry VTT spending after a roll (2026-12-27)
+
+- Buttons on the Foundry chat card pay for Help, Invoke (+2 or a full reroll), +1 Power (Effort or 2 Weal) and complication buyoffs. A purchase stops if the points fall short.
+- Power from the roll or bought afterward can reduce a complication, at 1 Power for each step of severity. Woe buyoffs come first: buying Power or reducing a complication closes them.
+- The GM states each complication and its severity on the card, and can add one per roll for 1, 2 or 3 Woe.
+- Unspent Power can be banked as Weal, up to 6. This finishes the card. A GM must be logged in to use the buttons. The system is now version 0.4.0.
+
 ### Added — Foundry VTT points and automatic costs (2026-12-27)
 
 - The Foundry character sheet now has Effort Level, Tychē Points and Refresh. Tychē Points stop at Refresh + 3.
