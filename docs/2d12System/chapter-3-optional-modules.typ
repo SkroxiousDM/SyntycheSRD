@@ -26,21 +26,30 @@ Anything a module doesn't cover is an open ruling, not permission to add effects
 // ART: Nine keys of different shapes hanging from one iron ring.
 #art-fill(min: 6cm, file: "49-modules-combining_modules.jpg")[Nine keys of different shapes hanging from one iron ring.]
 
+// Every module starts on its own page. The breaks are here, not in the module files.
 #pagebreak(weak: true)
 #include "chapter-3-module-a-boons-and-artifacts.typ"
 
+#pagebreak(weak: true)
 #include "chapter-3-module-b-the-grind-and-travel.typ"
 
+#pagebreak(weak: true)
 #include "chapter-3-module-c-truth-driven-sandbox.typ"
 
+#pagebreak(weak: true)
 #include "chapter-3-module-d-downtime.typ"
 
+#pagebreak(weak: true)
 #include "chapter-3-module-e-factions.typ"
 
+#pagebreak(weak: true)
 #include "chapter-3-module-f-inquiry-and-revelation.typ"
 
+#pagebreak(weak: true)
 #include "chapter-3-module-g-spellcraft.typ"
 
+#pagebreak(weak: true)
 #include "chapter-3-module-h-true-names.typ"
 
+#pagebreak(weak: true)
 #include "chapter-3-module-i-oracle.typ"
