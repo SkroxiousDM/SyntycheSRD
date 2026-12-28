@@ -35,7 +35,7 @@
 #glossary-entry("Boon.", [In Module A, a one-use item or effect of tier 1–6. Usually no roll: its tier supplies one Power budget for its listed Effects. Fixed written benefits instead happen as stated. Module A.1.])
 #glossary-entry("Boon Limit.", [In Module A, the number a PC can safely carry, normally two. Extras generate Woe and risk a Volatile result at scene end. Module A.1.])
 #glossary-entry("Boosted skill.", [In Module F, a marked skill that restores 1 point to the paying pool after Buying an Insight. Recovery is after payment, not a discount, and does not prevent running dry. Module F.4.])
-#glossary-entry("Burned tag.", [A relevant tag made temporarily unusable to gain +1 Power on a success, outside the usual +2 Tag Power cap. Recover it through the applicable downtime or milestone procedure. Core Rules @core-tags.])
+#glossary-entry("Burned tag.", [A relevant tag made temporarily unusable to gain +1 Power after a success, outside the usual +2 Tag Power cap. It can't be a tag that already gave Power on the same roll. Recover it through the applicable downtime or milestone procedure. Core Rules @core-tags.])
 #glossary-entry("Buy.", [In Module F, gain one Insight without rolling by paying 4 − relevant pool Edge, minimum 1. Pay in full. See also Insight; Probe. Module F.2.])
 
 == C
