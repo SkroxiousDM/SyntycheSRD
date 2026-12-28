@@ -38,6 +38,7 @@ The core rulebook is the complete engine and is all you need to play. This repos
 │   ├── design/                               Core design notes, rulings and the rules audit
 │   ├── playtest/                             Playtest engine, calibration cards and session template
 │   └── Playtest tools.md                     Playtester's primer
+├── foundry/syntyche-2d12/                    Game system for Foundry Virtual Tabletop
 ├── scripts/                                  Print edition and form-field build scripts
 ├── web/                                      Core rulebook web edition build (Pandoc)
 └── pdf/                                      Built by CI
@@ -91,6 +92,10 @@ Symbols (★ ◆ ◈ →) use DejaVu Sans. Missing fonts fall back to Libertinus
 ## Web Edition
 
 The core rulebook is also published as web pages at [syntyche.skroxiousdm.com](https://syntyche.skroxiousdm.com/). When core source changes reach `main`, the *Build core rulebook web edition* workflow converts it with Pandoc and publishes it with GitHub Pages. See [`web/README.md`](web/README.md).
+
+## Foundry VTT System
+
+A game system for Foundry Virtual Tabletop v14 is in early development. Its [README](foundry/syntyche-2d12/README.md) covers what works so far and how to build the compendiums and the zip. The [changelog](CHANGELOG.md) lists what each version added.
 
 ## Contributing
 
