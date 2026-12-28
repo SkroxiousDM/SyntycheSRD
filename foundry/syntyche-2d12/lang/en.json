@@ -8,7 +8,8 @@
     "Sheet": {
       "Character": "Syntyche Character Sheet",
       "Name": "Name",
-      "PoolsAndEdge": "Pools & Edge"
+      "PoolsAndEdge": "Pools & Edge",
+      "Skills": "Skills (click a name to roll)"
     },
     "Sentence": {
       "IAmA": "I am a",
@@ -25,6 +26,114 @@
       "Current": "Current",
       "Max": "Max",
       "Edge": "Edge"
+    },
+    "Skill": {
+      "athletics": "Athletics",
+      "brawl": "Brawl",
+      "fight": "Fight",
+      "endure": "Endure",
+      "survival": "Survival",
+      "shoot": "Shoot",
+      "stealth": "Stealth",
+      "drive": "Drive/Pilot",
+      "craft": "Craft",
+      "notice": "Notice",
+      "investigate": "Investigate",
+      "lore": "Lore",
+      "tech": "Tech",
+      "medicine": "Medicine",
+      "deceive": "Deceive",
+      "will": "Will",
+      "persuade": "Persuade",
+      "intimidate": "Intimidate",
+      "empathy": "Empathy",
+      "arcana": "Arcana"
+    },
+    "Difficulty": {
+      "routine": "Routine",
+      "easy": "Easy",
+      "standard": "Standard",
+      "hard": "Hard",
+      "formidable": "Formidable",
+      "heroic": "Heroic",
+      "epic": "Epic",
+      "divine": "Divine"
+    },
+    "Roll": {
+      "Title": "{skill} {rating}",
+      "Button": "Roll",
+      "Difficulty": "Difficulty",
+      "Pool": "Pool for Effort",
+      "PoolChoice": "{pool} ({cost} per use)",
+      "Modifiers": "Modifiers",
+      "Helpful": "Helpful (+)",
+      "Harmful": "Harmful (−)",
+      "Status": "Highest status",
+      "Condition": "Highest Condition",
+      "HelpfulStatus": "Helpful status",
+      "HarmfulStatus": "Harmful status",
+      "HelpfulCondition": "Helpful Condition",
+      "HarmfulCondition": "Harmful Condition",
+      "OtherModifier": "Other modifier",
+      "BonusDice": "Bonus dice (up to 2)",
+      "Tags": "Relevant tags",
+      "Risky": "Risky"
+    },
+    "Bonus": {
+      "effort": "Effort",
+      "weal": "Weal",
+      "woe": "Woe",
+      "help": "Help",
+      "specialisation": "Specialisation"
+    },
+    "BonusHint": {
+      "effort": "A second die needs Effort Level 2",
+      "weal": "1 for the first die, 2 for the second",
+      "woe": "Give the GM 1 for the first die, 2 for the second",
+      "help": "An ally spends 1 point and shares the consequences",
+      "specialisation": "Free when it directly applies"
+    },
+    "Cost": {
+      "effort": "Effort, {dice}d12: {points} {pool}",
+      "weal": "Weal, {dice}d12: {points} Weal",
+      "woe": "Woe, {dice}d12: give the GM {points} Woe",
+      "help": "Help, {dice}d12: 1 point from the ally for each die",
+      "specialisation": "Specialisation, {dice}d12: free"
+    },
+    "Outcome": {
+      "cleanSuccess": "Clean Success",
+      "successWithComplication": "Success with Complication",
+      "criticalSuccess": "Critical Success",
+      "failureWithBenefit": "Failure with a Benefit",
+      "failureWithComplication": "Failure with Complication",
+      "criticalFailure": "Critical Failure"
+    },
+    "OutcomeHint": {
+      "cleanSuccess": "Spend Power on Effects.",
+      "successWithComplication": "Spend Power on Effects. The GM states a complication from the named danger.",
+      "criticalSuccess": "Spend Power on Effects, and add a flourish that fits the result.",
+      "failureWithBenefit": "The attempt fails, but the GM names a useful opening.",
+      "failureWithComplication": "The attempt fails, and the GM states a complication from the named danger.",
+      "criticalFailure": "The attempt fails, with one major complication from the named danger."
+    },
+    "Power": {
+      "base": "success {value}",
+      "margin": "margin {value}",
+      "tags": "tags {value}",
+      "critical": "critical {value}"
+    },
+    "Card": {
+      "Heading": "{skill} vs. Difficulty {difficulty}",
+      "ComplicationDie": "Complication die",
+      "OtherDie": "Other die",
+      "ActionDice": "Action dice",
+      "RiskDie": "Risk die",
+      "Dropped": "Dropped",
+      "Total": "Total",
+      "Power": "Power",
+      "BonusDice": "Bonus dice to pay for",
+      "RiskTriggered": "Risky {rating}: the Risk die shows {die}. An extra complication triggers.",
+      "RiskSafe": "Risky {rating}: the Risk die shows {die}. No extra complication."
     }
   }
 }
