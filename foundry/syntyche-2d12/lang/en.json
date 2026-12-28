@@ -228,7 +228,7 @@
       "bank": "Unspent Power becomes Weal, up to 6 for the party. This finishes the roll, so spend Power on Effects first.",
       "state": "Say what happens and how bad it is. After this, the player can't Invoke.",
       "add": "This costs Woe, and you can do it once per roll. After this, the player can't Invoke.",
-      "burn": "Choose a tag that helped this action. You can't use it again until you recover it in downtime or at a milestone.",
+      "burn": "Choose a tag that's relevant to this action and hasn't already given Power on this roll. You can't use it again until you recover it in downtime or at a milestone.",
       "dry": "The scope says which rolls the status hinders. It must fit the action that emptied the pool."
     },
     "AskButton": {
@@ -526,6 +526,69 @@
       "CostNote": "Cost note",
       "Text": "What it does"
     },
+    "Setup": {
+      "Title": "Setup",
+      "BeingWorkedOut": "Being worked out.",
+      "Leader": "Leader",
+      "ChooseLeader": "Choose",
+      "Skill": "Disposition skill",
+      "SkillChoice": "{skill} {rating}, {pool} Edge {edge}",
+      "BookSkills": "The book's choices",
+      "OtherSkills": "Other skills",
+      "Roll": "Roll Disposition",
+      "RollResult": "Leader's roll",
+      "RollHint": "Type the full result, before dividing by 3. Empty this box to let the leader roll again.",
+      "Backing": "Backing",
+      "NotBacking": "Not backing",
+      "Value": "Value",
+      "ValueFrom": "Use the value of",
+      "TagHint": "Tick the tags that are relevant to this conflict.",
+      "Ambush": "Ambush {value}",
+      "AmbushHint": "Tick this if the PCs haven't noticed the Trickster.",
+      "Other": "Other modifiers",
+      "Note": "What they're for",
+      "SuperiorityTitle": "Superiority",
+      "Superiority": {
+        "foe": "Know Thy Foe",
+        "battlefield": "Know Thy Battlefield",
+        "players": "Know Thy Players"
+      },
+      "Sum": {
+        "typed": "The GM typed this total.",
+        "noRoll": "Leader's roll: not yet",
+        "roll": "Leader's roll: {roll} ÷ 3 = {base}",
+        "value": "Highest value: {value}",
+        "backer": "1 backer: {value}",
+        "backers": "{count} backers: {value}",
+        "others": "Other participants: {value}",
+        "tags": "Relevant tags: {value}",
+        "ambush": "Ambush: {value}",
+        "minimum": "Raised to the minimum of 1",
+        "superiority": "The other side's Superiority: {value}"
+      },
+      "Missing": {
+        "NoLeader": "The GM must choose the party's leader.",
+        "NoRoll": "Waiting for the leader's roll.",
+        "NoValue": "Add a participant with a value."
+      },
+      "TypeTotal": "Or type the final total",
+      "TypeTotalHint": "This skips the sum. Take off the other side's Superiority first.",
+      "Finish": "Finish setup",
+      "Back": "Back to setup",
+      "Winner": {
+        "party": "The party wins before the first exchange",
+        "gm": "The GM's side wins before the first exchange",
+        "mutual": "Mutual defeat before the first exchange"
+      },
+      "WinnerHint": {
+        "one": "The other side starts at 0. The winner pays no cost, and wins only within the stated intent and stakes. This injures nobody and takes nobody out by itself.",
+        "mutual": "Both sides start at 0, so neither wins. This injures nobody and takes nobody out by itself."
+      },
+      "CardHeading": "{name}: starting Disposition",
+      "CardDie": "Die",
+      "CardEdge": "{pool} Edge {edge}",
+      "CardResult": "{total} ÷ 3 = {base}, rounded down"
+    },
     "Conflict": {
       "Title": "Conflict",
       "None": "There is no conflict right now.",
@@ -607,7 +670,13 @@
       "TooLate": "The conflict has moved on. Check the window and try again.",
       "SameAction": "That is already the action. Nothing was spent.",
       "GMOnly": "Only the GM can do that.",
-      "AlreadyBegun": "There is already a conflict."
+      "AlreadyBegun": "There is already a conflict.",
+      "NoLeader": "Choose the party's leader first.",
+      "NoRoll": "The party's leader hasn't rolled yet.",
+      "NoValue": "The GM's side needs a participant with a value.",
+      "OneBoss": "Tick Boss for one participant on the boss side, and only one.",
+      "NotLeader": "Only the leader's player or the GM can roll this.",
+      "AlreadyRolled": "The leader has already rolled. The GM can clear the roll."
     }
   }
 }
