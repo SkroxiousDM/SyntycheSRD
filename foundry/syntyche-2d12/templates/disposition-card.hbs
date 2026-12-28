@@ -1,0 +1,9 @@
+<div class="syntyche-card">
+  <h3>{{heading}}</h3>
+  <div class="dice">
+    {{#each dice}}<span><strong>{{this}}</strong><small>{{localize "SYNTYCHE.Setup.CardDie"}}</small></span>{{/each}}
+    <span class="total"><strong>{{total}}</strong><small>{{localize "SYNTYCHE.Card.Total"}}</small></span>
+  </div>
+  <p class="modifiers">{{#each modifiers}}<span>{{this}}</span>{{/each}}</p>
+  <p><strong>{{result}}</strong></p>
+</div>
