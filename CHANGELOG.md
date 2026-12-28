@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — The website uses the print edition's greys (2026-12-28)
+
+- In the web edition, the blues and blue-greys are now the greys of the print edition. The banner at the top stays dark, in near-black. Sidebars are white with dark text, and table headings are light grey with dark text. The area around the page is light grey. No rules or wording change, and the print edition isn't affected.
+
 ### Changed — White background behind the text on the website (2026-12-28)
 
 - In the web edition, the background behind the text is now white, not warm off-white, so the ink pictures blend into the page. The blue-grey around the page stays. No rules or wording change, and the print edition isn't affected.
