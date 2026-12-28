@@ -1,6 +1,6 @@
 # Foundry extractor review notes
 
-`foundry/syntyche-2d12/tools/extract.py` reads the generic Playbooks and Focuses from `docs/2d12System/` and writes JSON for the Syntyche system for Foundry VTT v14. The Typst source stays authoritative. To change the JSON, change the Typst and run the script again.
+`foundry/syntyche-2d12/tools/extract.py` reads the generic Descriptors, Playbooks and Focuses from `docs/2d12System/` and writes JSON for the Syntyche system for Foundry VTT v14. The Typst source stays authoritative. To change the JSON, change the Typst and run the script again.
 
 ## Settled
 
@@ -8,6 +8,10 @@
 - The book's wording is kept exactly.
 - `// PLAYTEST:` comments are kept with the ability that follows them, in `gmNotes`, for the GM only.
 - Focus 19, Lives Off the Land, requires Module B, so it stays out of the core pack and ships with the Module B add-on. The script writes it to `focuses-module-b.json`.
+- An ability that names an Optional Module stays in the core pack, worded as in the book, with a label such as "Mentions Module B". All 22 still work without the module.
+- References are section numbers that link to the web edition. `references.json` holds the numbers and links.
+- Starting Edge is written out as a list of every allowed combination, and the player picks one.
+- `tools/build-packs.js` turns the JSON into Foundry compendiums. They go into the zip, not onto GitHub.
 
 ## How the script treats the source
 
@@ -19,9 +23,4 @@
 
 ## Not extracted
 
-Starting equipment, BIG examples and relationships. One PLAYTEST comment sits in Furcifer's equipment table and is listed in the report. Descriptors and adversaries aren't read by this script.
-
-## Open
-
-- How abilities that name an Optional Module should appear in the core pack. The JSON lists the modules each one names, but not whether the ability still works without them.
-- Whether references become links to the web edition or plain section numbers.
+Starting equipment, BIG examples and relationships. One PLAYTEST comment sits in Furcifer's equipment table and is listed in the report. Adversaries aren't read by this script.

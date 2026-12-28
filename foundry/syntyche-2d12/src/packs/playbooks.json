@@ -14,6 +14,26 @@
     "anchorSkill": "Fight or Brawl",
     "suggestedSkills": "+4 Fight · +3 Athletics, Endure · +2 Brawl, Intimidate, Shoot · +1 Notice, Will, Survival, Medicine",
     "xpTrigger": "Address a challenge with force or threats",
+    "edgeOptions": [
+      {
+        "note": "",
+        "edge": {
+          "soma": 2,
+          "metis": 1,
+          "psyche": 0,
+          "pneuma": 0
+        }
+      },
+      {
+        "note": "",
+        "edge": {
+          "soma": 2,
+          "metis": 0,
+          "psyche": 0,
+          "pneuma": 1
+        }
+      }
+    ],
     "suggestedSkillRatings": {
       "Fight": 4,
       "Athletics": 3,
@@ -200,6 +220,26 @@
     "anchorSkill": "Stealth",
     "suggestedSkills": "+4 Stealth · +3 Notice, Craft · +2 Athletics, Deceive, Shoot · +1 Fight, Tech, Investigate, Drive/Pilot",
     "xpTrigger": "Address a challenge with stealth or precision",
+    "edgeOptions": [
+      {
+        "note": "",
+        "edge": {
+          "soma": 0,
+          "metis": 2,
+          "psyche": 1,
+          "pneuma": 0
+        }
+      },
+      {
+        "note": "",
+        "edge": {
+          "soma": 1,
+          "metis": 2,
+          "psyche": 0,
+          "pneuma": 0
+        }
+      }
+    ],
     "suggestedSkillRatings": {
       "Stealth": 4,
       "Notice": 3,
@@ -391,6 +431,26 @@
     "anchorSkill": "Lore or Investigate",
     "suggestedSkills": "+4 Lore · +3 Investigate, Medicine · +2 Notice, Tech, Empathy · +1 Persuade, Will, Craft, Arcana",
     "xpTrigger": "Address a challenge with knowledge or insight",
+    "edgeOptions": [
+      {
+        "note": "",
+        "edge": {
+          "soma": 0,
+          "metis": 0,
+          "psyche": 2,
+          "pneuma": 1
+        }
+      },
+      {
+        "note": "",
+        "edge": {
+          "soma": 0,
+          "metis": 1,
+          "psyche": 2,
+          "pneuma": 0
+        }
+      }
+    ],
     "suggestedSkillRatings": {
       "Lore": 4,
       "Investigate": 3,
@@ -577,6 +637,26 @@
     "anchorSkill": "Persuade",
     "suggestedSkills": "+4 Persuade · +3 Empathy, Deceive · +2 Will, Notice, Intimidate · +1 Lore, Fight, Stealth, Investigate",
     "xpTrigger": "Address a challenge with charm, lies, or bargaining",
+    "edgeOptions": [
+      {
+        "note": "",
+        "edge": {
+          "soma": 0,
+          "metis": 0,
+          "psyche": 1,
+          "pneuma": 2
+        }
+      },
+      {
+        "note": "",
+        "edge": {
+          "soma": 0,
+          "metis": 1,
+          "psyche": 0,
+          "pneuma": 2
+        }
+      }
+    ],
     "suggestedSkillRatings": {
       "Persuade": 4,
       "Empathy": 3,
@@ -763,6 +843,44 @@
     "anchorSkill": "Survival",
     "suggestedSkills": "+4 Survival · +3 Notice, Shoot · +2 Athletics, Endure, Drive/Pilot · +1 Stealth, Medicine, Lore, Fight",
     "xpTrigger": "Address a challenge with endurance, travel, or knowledge of the land",
+    "edgeOptions": [
+      {
+        "note": "",
+        "edge": {
+          "soma": 2,
+          "metis": 1,
+          "psyche": 0,
+          "pneuma": 0
+        }
+      },
+      {
+        "note": "",
+        "edge": {
+          "soma": 1,
+          "metis": 2,
+          "psyche": 0,
+          "pneuma": 0
+        }
+      },
+      {
+        "note": "",
+        "edge": {
+          "soma": 1,
+          "metis": 1,
+          "psyche": 1,
+          "pneuma": 0
+        }
+      },
+      {
+        "note": "",
+        "edge": {
+          "soma": 1,
+          "metis": 1,
+          "psyche": 0,
+          "pneuma": 1
+        }
+      }
+    ],
     "suggestedSkillRatings": {
       "Survival": 4,
       "Notice": 3,
@@ -959,6 +1077,62 @@
     "anchorSkill": "Arcana (magic, faith, psionics) or Tech (hacking, gadgets)",
     "suggestedSkills": "+4 Arcana · +3 Lore, Will · +2 Notice, Medicine, Persuade · +1 Investigate, Empathy, Deceive, Tech",
     "xpTrigger": "Address a challenge with your powers or gadgets",
+    "edgeOptions": [
+      {
+        "note": "Arcana Adepts",
+        "edge": {
+          "soma": 1,
+          "metis": 0,
+          "psyche": 0,
+          "pneuma": 2
+        }
+      },
+      {
+        "note": "Arcana Adepts",
+        "edge": {
+          "soma": 0,
+          "metis": 1,
+          "psyche": 0,
+          "pneuma": 2
+        }
+      },
+      {
+        "note": "Arcana Adepts",
+        "edge": {
+          "soma": 0,
+          "metis": 0,
+          "psyche": 1,
+          "pneuma": 2
+        }
+      },
+      {
+        "note": "Tech Adepts",
+        "edge": {
+          "soma": 1,
+          "metis": 0,
+          "psyche": 2,
+          "pneuma": 0
+        }
+      },
+      {
+        "note": "Tech Adepts",
+        "edge": {
+          "soma": 0,
+          "metis": 1,
+          "psyche": 2,
+          "pneuma": 0
+        }
+      },
+      {
+        "note": "Tech Adepts",
+        "edge": {
+          "soma": 0,
+          "metis": 0,
+          "psyche": 2,
+          "pneuma": 1
+        }
+      }
+    ],
     "suggestedSkillRatings": {
       "Arcana": 4,
       "Lore": 3,

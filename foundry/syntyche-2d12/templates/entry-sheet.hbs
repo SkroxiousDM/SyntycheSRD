@@ -1,0 +1,69 @@
+<div class="syntyche-entry">
+  <h1>{{name}}</h1>
+  <small>{{typeLabel}}{{#if system.category}} · {{system.category}}{{/if}}{{#if system.weird}} · {{localize "SYNTYCHE.Entry.Weird"}}{{/if}}</small>
+  <blockquote>{{system.description}}</blockquote>
+
+  {{#if isDescriptor}}
+  <dl>
+    <dt>{{localize "SYNTYCHE.Entry.Identity"}}</dt><dd>{{system.identity}}</dd>
+    <dt>{{localize "SYNTYCHE.Entry.Pool"}}</dt><dd>{{bonus}}</dd>
+    <dt>{{localize "SYNTYCHE.Entry.Instinct"}}</dt><dd>{{system.instinct}}</dd>
+    <dt>{{localize "SYNTYCHE.Entry.Hook"}}</dt><dd>{{system.hook}}</dd>
+  </dl>
+  {{/if}}
+
+  {{#if isPlaybook}}
+  <dl>
+    <dt>{{localize "SYNTYCHE.Entry.Pools"}}</dt><dd>{{pools}}</dd>
+    <dt>{{localize "SYNTYCHE.Pool.Edge"}}</dt><dd>{{system.edge}}</dd>
+    <dt>{{localize "SYNTYCHE.Entry.AnchorSkill"}}</dt><dd>{{system.anchorSkill}}</dd>
+    <dt>{{localize "SYNTYCHE.Entry.SuggestedSkills"}}</dt><dd>{{system.suggestedSkills}}</dd>
+    <dt>{{localize "SYNTYCHE.Entry.XPTrigger"}}</dt><dd>{{system.xpTrigger}}</dd>
+  </dl>
+  {{#with system.coreFeature}}
+  <h2>{{name}}</h2>
+  <div>{{{intro}}}</div>
+  <dl>
+    <dt>{{localize "SYNTYCHE.Ability.Trigger"}}</dt><dd>{{{trigger}}}</dd>
+    <dt>{{localize "SYNTYCHE.Ability.Cost"}}</dt><dd>{{{cost}}}</dd>
+    <dt>{{localize "SYNTYCHE.Ability.Benefit"}}</dt><dd>{{{benefit}}}</dd>
+    <dt>{{localize "SYNTYCHE.Ability.Limit"}}</dt><dd>{{{limit}}}</dd>
+  </dl>
+  <table>
+    <thead><tr>{{#each columns}}<th>{{this}}</th>{{/each}}</tr></thead>
+    <tbody>{{#each rows}}<tr>{{#each this}}<td>{{this}}</td>{{/each}}</tr>{{/each}}</tbody>
+  </table>
+  <div>{{{conflictRule}}}</div>
+  {{/with}}
+  {{/if}}
+
+  {{#if isFocus}}
+  <dl><dt>{{localize "SYNTYCHE.Entry.PCLink"}}</dt><dd>{{system.pcLink}}</dd></dl>
+  {{#if system.note}}<p>{{system.note}}</p>{{/if}}
+  {{/if}}
+
+  <h2>{{localize "SYNTYCHE.Sheet.Tags"}}</h2>
+  {{#if system.tagIntro}}<div>{{{system.tagIntro}}}</div>{{/if}}
+  {{#each system.tags}}
+  <div>
+    <strong>{{name}}</strong>
+    <div>{{localize "SYNTYCHE.Entry.Power"}} {{power}}</div>
+    <div>{{localize "SYNTYCHE.Entry.Compel"}} {{compel}}</div>
+  </div>
+  {{/each}}
+
+  {{#each system.sharedRules}}
+  <h2>{{name}}</h2>
+  <div>{{{text}}}</div>
+  {{/each}}
+
+  {{#if abilities}}
+  <h2>{{localize "SYNTYCHE.Ability.Heading"}}</h2>
+  {{#each abilities}}
+  <section>
+    <h3>{{title}}</h3>
+    {{> "systems/syntyche-2d12/templates/ability.hbs" this}}
+  </section>
+  {{/each}}
+  {{/if}}
+</div>

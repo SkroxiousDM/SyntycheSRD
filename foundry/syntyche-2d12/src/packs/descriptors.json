@@ -1,0 +1,554 @@
+[
+  {
+    "id": "desc-burly",
+    "number": 1,
+    "name": "Burly",
+    "source": "chapter-4-descriptors.typ",
+    "description": "You fill doorways. People step aside before you ask.",
+    "identity": "Your size clears a path, and it also means you're never easy to miss.",
+    "pool": "soma",
+    "instinct": "\"If something is heavy, I pick it up myself.\"",
+    "hook": "What did you carry, haul or break before this life began?",
+    "tags": [
+      {
+        "name": "Built Like a Door",
+        "power": "Lift, break, brace, or physically intimidate.",
+        "compel": "Your bulk prevents a discreet approach or passage through a cramped space."
+      },
+      {
+        "name": "Let Me Carry That",
+        "power": "Haul burdens or carry someone to safety.",
+        "compel": "You take on a load you should have shared or left behind."
+      }
+    ]
+  },
+  {
+    "id": "desc-charismatic",
+    "number": 2,
+    "name": "Charismatic",
+    "source": "chapter-4-descriptors.typ",
+    "description": "When you speak, people stop and listen, whether they want to or not.",
+    "identity": "You draw attention because you want it, and losing an audience's favour stings.",
+    "pool": "pneuma",
+    "instinct": "\"If a crowd gathers, I take the stage.\"",
+    "hook": "Who once followed you, and where did you lead them?",
+    "tags": [
+      {
+        "name": "All Eyes Turn to Me",
+        "power": "Hold attention, command a room, or distract an audience.",
+        "compel": "You attract recognition when you need anonymity."
+      },
+      {
+        "name": "I Give Them Someone to Believe In",
+        "power": "Inspire confidence and win support.",
+        "compel": "People expect you to live up to the person you presented."
+      }
+    ]
+  },
+  {
+    "id": "desc-compassionate",
+    "number": 3,
+    "name": "Compassionate",
+    "source": "chapter-4-descriptors.typ",
+    "description": "You have never walked past someone in pain. You have paid for that more than once.",
+    "identity": "Other people's suffering moves you to act. The kindness that opens hearts also makes it hard to walk away.",
+    "pool": "pneuma",
+    "instinct": "\"If someone is hurting, I stop to help.\"",
+    "hook": "Whose suffering did you fail to ease, and does it still weigh on you?",
+    "tags": [
+      {
+        "name": "Everyone Deserves Kindness",
+        "power": "Comfort someone, earn trust, or defuse hostility.",
+        "compel": "You extend kindness to someone who exploits it."
+      },
+      {
+        "name": "Your Pain Is My Concern",
+        "power": "Recognise distress and reach someone who is suffering.",
+        "compel": "You interrupt an urgent task to help someone in need."
+      }
+    ]
+  },
+  {
+    "id": "desc-cunning",
+    "number": 4,
+    "name": "Cunning",
+    "source": "chapter-4-descriptors.typ",
+    "description": "You see the board, the pieces and the hand moving them.",
+    "identity": "You see the hidden angle, and that confidence makes it hard to trust a plan you didn't make.",
+    "pool": "psyche",
+    "instinct": "\"If someone offers a deal, I look for the catch.\"",
+    "hook": "Whose plan did you once see through, and what did it cost them?",
+    "tags": [
+      {
+        "name": "Three Moves Ahead",
+        "power": "Anticipate reactions and prepare a clever approach.",
+        "compel": "You overcomplicate a straightforward problem or rely on a predicted response."
+      },
+      {
+        "name": "I Keep Something in Reserve",
+        "power": "Conceal leverage, intentions, or a fallback.",
+        "compel": "Withholding something important leaves your allies unprepared."
+      }
+    ]
+  },
+  {
+    "id": "desc-curious",
+    "number": 5,
+    "name": "Curious",
+    "source": "chapter-4-descriptors.typ",
+    "description": "A locked door is a question. You've never been good at leaving questions alone.",
+    "identity": "The hunger that uncovers answers also pulls you toward things better left closed.",
+    "pool": "psyche",
+    "instinct": "\"If something is hidden, I look inside.\"",
+    "hook": "What secret did you uncover that you wish you hadn't?",
+    "tags": [
+      {
+        "name": "I Have to Know Why",
+        "power": "Investigate causes and question easy answers.",
+        "compel": "You pursue an answer when leaving would be wiser."
+      },
+      {
+        "name": "Every Secret Is an Invitation",
+        "power": "Notice concealment and uncover hidden information.",
+        "compel": "You cross a boundary someone deliberately established."
+      }
+    ]
+  },
+  {
+    "id": "desc-furtive",
+    "number": 6,
+    "name": "Furtive",
+    "source": "chapter-4-descriptors.typ",
+    "description": "You keep to walls and corners. Being noticed has never gone well for you.",
+    "identity": "You're at home in the margins and exposed without them.",
+    "pool": "metis",
+    "instinct": "\"If I enter a room, I check the shadows first.\"",
+    "hook": "Who are you keeping out of sight of, and why?",
+    "tags": [
+      {
+        "name": "I Keep to the Edges",
+        "power": "Avoid notice and observe without drawing attention.",
+        "compel": "Staying peripheral keeps you from influencing an important moment."
+      },
+      {
+        "name": "I Never Show My Whole Hand",
+        "power": "Conceal your intentions and protect sensitive information.",
+        "compel": "Your evasiveness makes an ally doubt you."
+      }
+    ]
+  },
+  {
+    "id": "desc-hardy",
+    "number": 7,
+    "name": "Hardy",
+    "source": "chapter-4-descriptors.typ",
+    "description": "Cold, hunger and pain are old companions. You've learned to walk on with them.",
+    "identity": "You endure what others can't, including hurts you should be tending.",
+    "pool": "soma",
+    "instinct": "\"If I'm hurt, I keep going until the job is done.\"",
+    "hook": "What hardship did you survive that killed others?",
+    "tags": [
+      {
+        "name": "Hardship Is an Old Companion",
+        "power": "Endure exposure, deprivation, and punishing conditions.",
+        "compel": "You underestimate hardship that your companions cannot withstand."
+      },
+      {
+        "name": "I Can Keep Going",
+        "power": "Continue through fatigue and discomfort.",
+        "compel": "You refuse needed rest or treatment."
+      }
+    ]
+  },
+  {
+    "id": "desc-haunted",
+    "number": 8,
+    "name": "Haunted",
+    "source": "chapter-4-descriptors.typ",
+    "description": "Something from your past follows you. Some nights you can almost hear it.",
+    "identity": "What you survived taught you about the dark, and it still follows you.",
+    "pool": "pneuma",
+    "instinct": "\"If I'm alone at night, I keep a light on.\"",
+    "hook": "What did you see that you can never forget?",
+    "tags": [
+      {
+        "name": "I Know What Darkness Looks Like",
+        "power": "Recognise familiar horrors and understand others who have suffered.",
+        "compel": "A resemblance to the past makes you misjudge the present."
+      },
+      {
+        "name": "I Carry the Past With Me",
+        "power": "Draw resolve or insight from what you survived.",
+        "compel": "A memory, reminder, or unfinished obligation demands your attention."
+      }
+    ]
+  },
+  {
+    "id": "desc-light-fingered",
+    "number": 9,
+    "name": "Light-Fingered",
+    "source": "chapter-4-descriptors.typ",
+    "description": "Things find their way into your hands. You rarely remember deciding to take them.",
+    "identity": "Your hands are fast, and they itch to prove it.",
+    "pool": "metis",
+    "instinct": "\"If something valuable is left unattended, I take it.\"",
+    "hook": "What is the one thing you stole that you can never give back?",
+    "tags": [
+      {
+        "name": "My Hands Have a Mind of Their Own",
+        "power": "Palm, plant, or manipulate something without drawing notice.",
+        "compel": "You reach for something before considering who is watching."
+      },
+      {
+        "name": "Unattended Means Unclaimed",
+        "power": "Spot opportunities to acquire something useful.",
+        "compel": "You take something whose owner will want it back."
+      }
+    ]
+  },
+  {
+    "id": "desc-loyal",
+    "number": 10,
+    "name": "Loyal",
+    "source": "chapter-4-descriptors.typ",
+    "description": "You chose your people. Nothing will make you abandon them.",
+    "identity": "Your devotion holds firm, even when the people you trust don't deserve it.",
+    "pool": "pneuma",
+    "instinct": "\"If someone I trust is threatened, I step between them and it.\"",
+    "hook": "Who did you swear to stand by, and have they earned it?",
+    "tags": [
+      {
+        "name": "I Stand by My Own",
+        "power": "Protect, support, or speak for your people.",
+        "compel": "You take their side when doing so puts you in the wrong."
+      },
+      {
+        "name": "I Remember Who Stood With Me",
+        "power": "Strengthen an old bond or rally someone through shared history.",
+        "compel": "An old loyalty conflicts with your present responsibilities."
+      }
+    ]
+  },
+  {
+    "id": "desc-methodical",
+    "number": 11,
+    "name": "Methodical",
+    "source": "chapter-4-descriptors.typ",
+    "description": "Haste makes mistakes. You check everything twice and trust your notes.",
+    "identity": "Care makes your work reliable and makes you slow when time runs short.",
+    "pool": "psyche",
+    "instinct": "\"If I'm unsure, I make a list.\"",
+    "hook": "What disaster taught you never to skip a step?",
+    "tags": [
+      {
+        "name": "Measure Twice, Cut Once",
+        "power": "Plan carefully and avoid preventable mistakes.",
+        "compel": "You lose an opportunity while checking your work."
+      },
+      {
+        "name": "Everything in Its Proper Order",
+        "power": "Organise a complicated task or follow a demanding procedure.",
+        "compel": "Disruption leaves you struggling to improvise."
+      }
+    ]
+  },
+  {
+    "id": "desc-nimble",
+    "number": 12,
+    "name": "Nimble",
+    "source": "chapter-4-descriptors.typ",
+    "description": "You move like water, over walls and through gaps others never see.",
+    "identity": "Your agility carries you through, until your confidence outruns the ground.",
+    "pool": "metis",
+    "instinct": "\"If the ground gives way, I move before I think.\"",
+    "hook": "What did you learn to escape from, and who taught you?",
+    "tags": [
+      {
+        "name": "I Trust My Feet",
+        "power": "Balance, climb, tumble, or cross precarious ground.",
+        "compel": "You commit to footing that cannot support you."
+      },
+      {
+        "name": "There Is Always a Way Through",
+        "power": "Slip through gaps and navigate crowded or obstructed spaces.",
+        "compel": "You take a route your companions cannot follow."
+      }
+    ]
+  },
+  {
+    "id": "desc-observant",
+    "number": 13,
+    "name": "Observant",
+    "source": "chapter-4-descriptors.typ",
+    "description": "You notice the scuffed boot, the nervous glance, the window left open.",
+    "identity": "You notice everything, and sometimes that means you notice the wrong thing.",
+    "pool": "psyche",
+    "instinct": "\"If I enter a place, I count the exits and the people.\"",
+    "hook": "What small detail once saved your life?",
+    "tags": [
+      {
+        "name": "The Small Things Matter",
+        "power": "Notice subtle clues and changes.",
+        "compel": "A minor detail draws you away from the larger danger."
+      },
+      {
+        "name": "I Keep an Eye on Everyone",
+        "power": "Track movements and notice suspicious behaviour.",
+        "compel": "Your scrutiny makes someone feel watched or distrusted."
+      }
+    ]
+  },
+  {
+    "id": "desc-reckless",
+    "number": 14,
+    "name": "Reckless",
+    "source": "chapter-4-descriptors.typ",
+    "description": "Thinking is for later. Right now, something needs doing.",
+    "identity": "Your boldness gets you there first, before anyone has checked what's waiting.",
+    "pool": "soma",
+    "instinct": "\"If there's danger ahead, I go at it head-on.\"",
+    "hook": "Who got hurt the last time you charged in?",
+    "tags": [
+      {
+        "name": "First Into Trouble",
+        "power": "Seize the initiative and act before hesitation takes hold.",
+        "compel": "You enter danger before your allies are ready."
+      },
+      {
+        "name": "I Like My Odds",
+        "power": "Commit decisively to a dangerous opportunity.",
+        "compel": "You accept a gamble you cannot afford to lose."
+      }
+    ]
+  },
+  {
+    "id": "desc-relentless",
+    "number": 15,
+    "name": "Relentless",
+    "source": "chapter-4-descriptors.typ",
+    "description": "You don't stop. Not when you're tired, not when you're hurt, not when it's hopeless.",
+    "identity": "You keep going after others stop, even when stopping would be wiser.",
+    "pool": "soma",
+    "instinct": "\"If I start a chase, I finish it.\"",
+    "hook": "What did you chase and never catch?",
+    "tags": [
+      {
+        "name": "I Finish What I Start",
+        "power": "Persist through setbacks and sustained effort.",
+        "compel": "You refuse to abandon a task that no longer serves its purpose."
+      },
+      {
+        "name": "I Never Let the Trail Go Cold",
+        "power": "Maintain a pursuit and keep pressure on a quarry.",
+        "compel": "You follow too far or neglect something more urgent."
+      }
+    ]
+  },
+  {
+    "id": "desc-resolute",
+    "number": 16,
+    "name": "Resolute",
+    "source": "chapter-4-descriptors.typ",
+    "description": "Your word is iron. Once you decide, the world bends or breaks against you.",
+    "identity": "Your will doesn't bend, even when the situation demands it.",
+    "pool": "pneuma",
+    "instinct": "\"If I give my word, I keep it.\"",
+    "hook": "What promise are you still keeping, and to whom?",
+    "tags": [
+      {
+        "name": "My Word Is Iron",
+        "power": "Inspire trust and withstand pressure to break a promise.",
+        "compel": "Keeping your word demands a serious sacrifice."
+      },
+      {
+        "name": "I Know What I Stand For",
+        "power": "Resist intimidation, temptation, and manipulation.",
+        "compel": "You reject a necessary compromise."
+      }
+    ]
+  },
+  {
+    "id": "desc-restless",
+    "number": 17,
+    "name": "Restless",
+    "source": "chapter-4-descriptors.typ",
+    "description": "Stillness itches. You need to move, act, see what is over the next hill.",
+    "identity": "Your energy keeps you moving, and patience is the price.",
+    "pool": "metis",
+    "instinct": "\"If things go quiet, I go looking for trouble.\"",
+    "hook": "What place could never hold you, and who did you leave there?",
+    "tags": [
+      {
+        "name": "I Need to Keep Moving",
+        "power": "Sustain motion and respond quickly to a changing situation.",
+        "compel": "Waiting in place becomes intolerable."
+      },
+      {
+        "name": "Something Better Lies Ahead",
+        "power": "Find a new route or rally yourself to move beyond a setback.",
+        "compel": "You abandon something worthwhile for an uncertain possibility."
+      }
+    ]
+  },
+  {
+    "id": "desc-scholarly",
+    "number": 18,
+    "name": "Scholarly",
+    "source": "chapter-4-descriptors.typ",
+    "description": "You have read more than most people will ever hear spoken.",
+    "identity": "You know a great deal from study and less from hard experience.",
+    "pool": "psyche",
+    "instinct": "\"If a problem is new, I look for precedent.\"",
+    "hook": "Which book or teacher shaped you, and what did it leave unanswered?",
+    "tags": [
+      {
+        "name": "I Have Read About This",
+        "power": "Recall relevant knowledge and recognise a precedent.",
+        "compel": "You trust a written account over contradictory experience."
+      },
+      {
+        "name": "There Must Be a Source",
+        "power": "Research a question and verify a claim.",
+        "compel": "You delay action while seeking an authority or reference."
+      }
+    ]
+  },
+  {
+    "id": "desc-serene",
+    "number": 19,
+    "name": "Serene",
+    "source": "chapter-4-descriptors.typ",
+    "description": "Storms rage around you. Inside, you are still water.",
+    "identity": "Your calm steadies others, and it can leave you still when action is needed.",
+    "pool": "pneuma",
+    "instinct": "\"If panic spreads, I stay still and speak softly.\"",
+    "hook": "What taught you peace, and what would shatter it?",
+    "tags": [
+      {
+        "name": "Still Water in a Storm",
+        "power": "Remain composed and steady others during a crisis.",
+        "compel": "Your composure is mistaken for indifference when someone needs visible concern."
+      },
+      {
+        "name": "I Will Hear You Out",
+        "power": "Listen patiently and defuse a confrontation.",
+        "compel": "You give someone time to stall, escape, or prepare."
+      }
+    ]
+  },
+  {
+    "id": "desc-sly",
+    "number": 20,
+    "name": "Sly",
+    "source": "chapter-4-descriptors.typ",
+    "description": "There is always another way in, another word to say, another deal to make.",
+    "identity": "You always find an angle, and people have learned to doubt your word.",
+    "pool": "metis",
+    "instinct": "\"If there's a shortcut, I find it.\"",
+    "hook": "Who did you outwit, and are they still looking for you?",
+    "tags": [
+      {
+        "name": "There Is Always Another Angle",
+        "power": "Find a loophole, shortcut, or indirect approach.",
+        "compel": "You complicate a situation rather than accept an honest answer."
+      },
+      {
+        "name": "Why Pay the Asking Price?",
+        "power": "Bargain, bluff, or find cheaper leverage.",
+        "compel": "You insult someone or jeopardise a fair agreement by pushing for more."
+      }
+    ]
+  },
+  {
+    "id": "desc-steady",
+    "number": 21,
+    "name": "Steady",
+    "source": "chapter-4-descriptors.typ",
+    "description": "Your hands don't shake. When everyone else panics, you are the one who aims.",
+    "identity": "Your control is precise because you take your time to find it.",
+    "pool": "metis",
+    "instinct": "\"If the moment is tense, I breathe and take my time.\"",
+    "hook": "When did your steadiness matter most, and who was counting on you?",
+    "tags": [
+      {
+        "name": "I Take the Time to Get It Right",
+        "power": "Aim carefully or perform delicate work.",
+        "compel": "You hesitate when speed matters more than precision."
+      },
+      {
+        "name": "I Hold Until the Moment Comes",
+        "power": "Maintain a position or wait for the right opening.",
+        "compel": "You remain committed after the useful moment has passed."
+      }
+    ]
+  },
+  {
+    "id": "desc-stubborn",
+    "number": 22,
+    "name": "Stubborn",
+    "source": "chapter-4-descriptors.typ",
+    "description": "You've been told no all your life. You've ignored it all your life.",
+    "identity": "You hold your ground, including when the ground is wrong.",
+    "pool": "soma",
+    "instinct": "\"If someone tells me to stop, I dig in.\"",
+    "hook": "What did everyone say was impossible that you did anyway?",
+    "tags": [
+      {
+        "name": "You Will Have to Move Me",
+        "power": "Hold your ground against force or pressure.",
+        "compel": "You refuse a sensible retreat or change of position."
+      },
+      {
+        "name": "I Decide When I Am Done",
+        "power": "Push through discouragement and others’ expectations.",
+        "compel": "You reject good advice because it sounds like an order to quit."
+      }
+    ]
+  },
+  {
+    "id": "desc-suspicious",
+    "number": 23,
+    "name": "Suspicious",
+    "source": "chapter-4-descriptors.typ",
+    "description": "Everyone wants something. You just haven't worked out what yet.",
+    "identity": "Your wariness spots real danger and invents some too.",
+    "pool": "psyche",
+    "instinct": "\"If a stranger is too friendly, I watch their hands.\"",
+    "hook": "Who betrayed you, and how did you not see it coming?",
+    "tags": [
+      {
+        "name": "Everyone Wants Something",
+        "power": "Identify motives and hidden interests.",
+        "compel": "You treat sincere help as an attempted manipulation."
+      },
+      {
+        "name": "Trust Comes After Proof",
+        "power": "Verify claims and take precautions against betrayal.",
+        "compel": "You withhold trust when cooperation cannot wait."
+      }
+    ]
+  },
+  {
+    "id": "desc-weathered",
+    "number": 24,
+    "name": "Weathered",
+    "source": "chapter-4-descriptors.typ",
+    "description": "Wind, sun and years have worn you down to something hard and lasting.",
+    "identity": "Hard years taught you to stay calm, and they left marks that still hurt.",
+    "pool": "soma",
+    "instinct": "\"If conditions turn harsh, I take the worst of it first.\"",
+    "hook": "Where did you earn your scars, and who was with you?",
+    "tags": [
+      {
+        "name": "I Have Survived Worse",
+        "power": "Endure familiar hardship and reassure less experienced companions.",
+        "compel": "You dismiss a danger because an earlier ordeal seemed worse."
+      },
+      {
+        "name": "My Scars Taught Me",
+        "power": "Recognise hazards and apply hard-earned practical lessons.",
+        "compel": "An old injury or painful association complicates a familiar task."
+      }
+    ]
+  }
+]

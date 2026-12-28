@@ -1,0 +1,46 @@
+<div class="syntyche-roll">
+  <ul class="changes">
+    {{#each changes}}<li>{{this}}</li>{{/each}}
+  </ul>
+
+  {{#if canChangePools}}
+  <fieldset>
+    <legend>{{localize "SYNTYCHE.Drop.Pools"}}</legend>
+    <label><input type="checkbox" name="changePools" checked> {{poolsLabel}}</label>
+    <p class="hint">{{localize "SYNTYCHE.Drop.PoolsHint"}}</p>
+    <ul class="changes">
+      {{#each pools}}<li>{{this}}</li>{{else}}<li>{{localize "SYNTYCHE.Drop.SamePools"}}</li>{{/each}}
+    </ul>
+    {{#if edges}}
+    <label class="row"><span>{{localize "SYNTYCHE.Drop.Edge"}}</span>
+      <select name="edge">
+        <option value="">{{localize "SYNTYCHE.Drop.Choose"}}</option>
+        {{#each edges}}<option value="{{index}}">{{label}}</option>{{/each}}
+      </select>
+    </label>
+    {{/if}}
+  </fieldset>
+  {{/if}}
+
+  {{#if coreFeature}}
+  <fieldset>
+    <legend>{{localize "SYNTYCHE.Drop.Domain"}}</legend>
+    <div class="hint">{{{coreFeature.intro}}}</div>
+    <label class="row"><span>{{localize "SYNTYCHE.Drop.DomainName"}}</span><input type="text" name="domain" value="{{domain}}"></label>
+  </fieldset>
+  {{/if}}
+
+  {{#if tags}}
+  <fieldset class="tag-choices">
+    <legend>{{localize "SYNTYCHE.Drop.Tags"}}</legend>
+    <div class="hint">{{{tagIntro}}}</div>
+    {{#each tags}}
+    <div class="choice">
+      <label><input type="checkbox" name="tag{{index}}" {{#if chosen}}checked{{/if}}> <strong>{{name}}</strong></label>
+      <div>{{localize "SYNTYCHE.Entry.Power"}} {{power}}</div>
+      <div>{{localize "SYNTYCHE.Entry.Compel"}} {{compel}}</div>
+    </div>
+    {{/each}}
+  </fieldset>
+  {{/if}}
+</div>

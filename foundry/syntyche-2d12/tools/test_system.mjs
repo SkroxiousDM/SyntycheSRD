@@ -13,9 +13,12 @@ const lookUp = (object, path) => path.split(".").reduce((value, key) => value?.[
 
 class NumberField { constructor(options) { this.options = options; } }
 class StringField {}
+class HTMLField extends StringField {}
+class ObjectField {}
 class BooleanField {}
 class ArrayField { constructor(element) { this.element = element; } }
 class SchemaField { constructor(fields) { this.fields = fields; } }
+class ItemSheetV2 {}
 class ActorSheetV2 {
   constructor(document) { this.document = document; }
   async _prepareContext() { return {}; }
@@ -24,17 +27,17 @@ class ActorSheetV2 {
 const registered = [];
 let start;
 globalThis.foundry = {
-  data: { fields: { ArrayField, BooleanField, NumberField, SchemaField, StringField } },
+  data: { fields: { ArrayField, BooleanField, HTMLField, NumberField, ObjectField, SchemaField, StringField } },
   abstract: { TypeDataModel: class {} },
-  documents: { Actor: class {} },
+  documents: { Actor: class {}, Item: class {} },
   applications: {
     api: { ApplicationV2: class {}, HandlebarsApplicationMixin: Base => class extends Base {} },
     handlebars: { renderTemplate: async () => "" },
-    sheets: { ActorSheetV2 },
+    sheets: { ActorSheetV2, ItemSheetV2 },
     apps: { DocumentSheetConfig: { registerSheet: (...args) => registered.push(args) } }
   }
 };
-globalThis.CONFIG = { Actor: { dataModels: {} }, queries: {} };
+globalThis.CONFIG = { Actor: { dataModels: {} }, Item: { dataModels: {} }, queries: {} };
 globalThis.game = { settings: { register: () => {} } };
 globalThis.Hooks = { once: (name, run) => { if (name === "init") start = run; }, on: () => {} };
 
@@ -44,6 +47,8 @@ const { POOLS, SKILLS, TAGS } = await import("../module/data-models.mjs");
 const { BONUS_SOURCES, DIFFICULTIES } = await import("../module/roll-rules.mjs");
 const { SEVERITIES } = await import("../module/card-rules.mjs");
 const { SceneList } = await import("../module/scene-list.mjs");
+const { EntrySheet } = await import("../module/entry-sheet.mjs");
+const { PACKS, makeItems } = await import("./build-packs.js");
 const { SCALES } = await import("../module/lists.mjs");
 const { Tracker } = await import("../module/tracker.mjs");
 const ASKED = ["help", "invoke", "state", "add", "bank", "burn", "dry"];
@@ -57,7 +62,7 @@ test("the id matches the folder and every listed file exists", () => {
   for (const path of [...manifest.esmodules, ...manifest.styles, ...manifest.languages.map(l => l.path)]) {
     assert.ok(existsSync(join(root, path)), path);
   }
-  for (const { template, templates = [] } of [Sheet, Tracker, SceneList].flatMap(({ PARTS }) => Object.values(PARTS))) {
+  for (const { template, templates = [] } of [Sheet, EntrySheet, Tracker, SceneList].flatMap(({ PARTS }) => Object.values(PARTS))) {
     for (const path of [template, ...templates]) assert.ok(existsSync(join(root, path.replace(`systems/${manifest.id}/`, ""))), path);
     // Foundry can only use a shared template if the window lists it.
     for (const [, path] of read(template.replace(`systems/${manifest.id}/`, "")).matchAll(/{{> "([^"]+)"/g)) assert.ok(templates.includes(path), path);
@@ -78,12 +83,53 @@ test("every Actor type has a data model, a sheet and a name", () => {
   for (const type of types) assert.ok(words.TYPES.Actor[type], type);
 });
 
+/** Follow a saved value down through the data model, and list the text it finds. */
+function compare(field, value, path, found) {
+  if (field instanceof SchemaField) {
+    if (value === null) return;
+    assert.deepEqual(Object.keys(value).filter(key => !(key in field.fields)), [], `${path} isn't saved`);
+    for (const [key, inner] of Object.entries(field.fields)) {
+      assert.ok(key in value, `${path}.${key} is missing`);
+      compare(inner, value[key], path ? `${path}.${key}` : key, found);
+    }
+  } else if (field instanceof ArrayField) for (const item of value) compare(field.element, item, `${path}.*`, found);
+  else if (field instanceof StringField) found.push({ path, value, html: field instanceof HTMLField });
+}
+
+test("the compendiums fit the data models, and all formatted text is listed in the manifest", () => {
+  assert.deepEqual(Object.keys(CONFIG.Item.dataModels), Object.keys(manifest.documentTypes.Item));
+  assert.deepEqual(registered[1][3].types, Object.keys(manifest.documentTypes.Item));
+  assert.deepEqual(manifest.packs.map(pack => pack.name), Object.keys(PACKS));
+  const ids = [];
+  for (const [pack, count] of Object.entries({ descriptors: 24, playbooks: 6, focuses: 23 })) {
+    const items = makeItems(pack);
+    const { type } = PACKS[pack];
+    assert.equal(items.length, count);
+    assert.ok(words.TYPES.Item[type] && words.SYNTYCHE.Sentence[type] && words.SYNTYCHE.Sheet.Read[type], type);
+    const found = [];
+    for (const item of items) {
+      ids.push(item._id);
+      assert.match(item._id, /^[a-zA-Z0-9]{16}$/);
+      compare(new SchemaField(CONFIG.Item.dataModels[type].defineSchema()), item.system, "", found);
+    }
+    for (const { path, value, html } of found) {
+      assert.ok(!value.includes("{{"), `${path}: ${value}`);
+      if (!html) assert.doesNotMatch(value, /<|&\w+;/, path);
+    }
+    const formatted = new Set(found.filter(({ html }) => html).map(({ path }) => path));
+    assert.deepEqual(new Set(manifest.documentTypes.Item[type].htmlFields), formatted, type);
+  }
+  assert.equal(new Set(ids).size, 53);
+  assert.ok(!makeItems("focuses").some(item => item.name === "Lives Off the Land"));
+});
+
 test("every form field on the sheet is saved", () => {
   const schema = CONFIG.Actor.dataModels.character.defineSchema();
   const names = [...template.matchAll(/ name="system\.([^"]+)"/g)].map(match => match[1]);
   const ids = name => ({ skills: Object.keys(SKILLS), tags: TAGS, pools: POOLS })[name.split(".")[0]];
   const paths = names.flatMap(name => name.includes("{{id}}") ? ids(name).map(id => name.replace("{{id}}", id)) : [name]);
-  assert.equal(paths.length, 56);
+  assert.equal(TAGS.length, 12);
+  assert.equal(paths.length, 62);
   for (const path of paths) {
     const field = path.split(".").reduce((at, key) => (at?.fields ?? at)?.[key], schema);
     assert.ok([BooleanField, NumberField, StringField].some(type => field instanceof type), path);
@@ -101,7 +147,7 @@ test("every phrase in the templates and code has English text", () => {
   const keys = [
     options.label,
     ...[...templates.matchAll(/localize "([^"]+)"/g)].map(match => match[1]),
-    ...[...code.matchAll(/"((?:Action|Ask|Card|List|Roll|Stop|Totals)\.\w+)"/g)].map(match => `SYNTYCHE.${match[1]}`),
+    ...[...code.matchAll(/"((?:Ability|Action|Ask|Card|Drop|List|Roll|Stop|Totals)\.\w+)"/g)].map(match => `SYNTYCHE.${match[1]}`),
     ...[...`${code}${read("syntyche.mjs")}`.matchAll(/"(SYNTYCHE\.[\w.]+)"/g)].map(match => match[1])
   ];
   for (const key of keys) assert.equal(typeof lookUp(words, key), "string", key);
@@ -128,6 +174,9 @@ test("every phrase in the templates and code has English text", () => {
     DryStatus: POOLS,
     Effect: ["harmful", "helpful"],
     Scale: SCALES,
+    Sentence: ["descriptor", "playbook", "focus"],
+    Tier: ["tier1", "tier2", "tier3", "major", "capstone"],
+    "Ability.hint": ["playbook", "focus"],
     "List.add": KINDS,
     "List.empty": KINDS,
     "List.hint": KINDS,

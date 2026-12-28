@@ -6,11 +6,15 @@
 
   <div class="sentence">
     <span>{{localize "SYNTYCHE.Sentence.IAmA"}}</span>
-    <label><input type="text" name="system.descriptor" value="{{system.descriptor}}"><small>{{localize "SYNTYCHE.Sentence.Descriptor"}}</small></label>
-    <label><input type="text" name="system.playbook" value="{{system.playbook}}"><small>{{localize "SYNTYCHE.Sentence.Playbook"}}</small></label>
+    <label><input type="text" name="system.descriptor" value="{{system.descriptor}}"><small>{{localize "SYNTYCHE.Sentence.descriptor"}}</small></label>
+    {{#if sentence.descriptor}}<button type="button" class="read" data-action="readEntry" data-type="descriptor" aria-label="{{localize "SYNTYCHE.Sheet.Read.descriptor"}}" data-tooltip="{{localize "SYNTYCHE.Sheet.Read.descriptor"}}"><i class="fa-solid fa-book-open" inert></i></button>{{/if}}
+    <label><input type="text" name="system.playbook" value="{{system.playbook}}"><small>{{localize "SYNTYCHE.Sentence.playbook"}}</small></label>
+    {{#if sentence.playbook}}<button type="button" class="read" data-action="readEntry" data-type="playbook" aria-label="{{localize "SYNTYCHE.Sheet.Read.playbook"}}" data-tooltip="{{localize "SYNTYCHE.Sheet.Read.playbook"}}"><i class="fa-solid fa-book-open" inert></i></button>{{/if}}
     <span>{{localize "SYNTYCHE.Sentence.Who"}}</span>
-    <label class="focus"><input type="text" name="system.focus" value="{{system.focus}}"><small>{{localize "SYNTYCHE.Sentence.Focus"}}</small></label>
+    <label class="focus"><input type="text" name="system.focus" value="{{system.focus}}"><small>{{localize "SYNTYCHE.Sentence.focus"}}</small></label>
+    {{#if sentence.focus}}<button type="button" class="read" data-action="readEntry" data-type="focus" aria-label="{{localize "SYNTYCHE.Sheet.Read.focus"}}" data-tooltip="{{localize "SYNTYCHE.Sheet.Read.focus"}}"><i class="fa-solid fa-book-open" inert></i></button>{{/if}}
   </div>
+  <small>{{localize "SYNTYCHE.Sheet.DropHint"}}</small>
 
   <h2>{{localize "SYNTYCHE.Sheet.PoolsAndEdge"}}</h2>
   <div class="pools">
@@ -54,6 +58,19 @@
       <label><input type="checkbox" name="system.tags.{{id}}.burned" {{#if burned}}checked{{/if}}> {{localize "SYNTYCHE.Sheet.Burned"}}</label>
     </div>
     {{/each}}
+  </div>
+
+  <h2>{{localize "SYNTYCHE.Ability.Heading"}}</h2>
+  <div class="abilities">
+    {{#each abilities}}
+    <details data-id="{{id}}">
+      <summary>{{title}} <small>{{from}}</small></summary>
+      {{> "systems/syntyche-2d12/templates/ability.hbs" this}}
+    </details>
+    {{else}}
+    <p>{{localize "SYNTYCHE.Ability.None"}}</p>
+    {{/each}}
+    <button type="button" data-action="chooseAbilities">{{localize "SYNTYCHE.Ability.Add"}}</button>
   </div>
 
   <h2>{{localize "SYNTYCHE.Sheet.Statuses"}}</h2>

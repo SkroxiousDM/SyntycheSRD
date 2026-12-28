@@ -1,5 +1,7 @@
 Extraction report
 
+Descriptors: 24
+  tags: 48
 Playbooks: 6
   abilities: 54
   major (★): 12
@@ -34,7 +36,7 @@ Notes for review: 32
 - Focus 12 Remembers What Was Forgotten, Rewrite History: names Module C
 - Focus 15 Knows Everyone Worth Knowing, Favour Bank: names Module B, E
 - Focus 15 Knows Everyone Worth Knowing, Gossip Network: names Module C
-- Focus 15 Knows Everyone Worth Knowing, Power Broker: names Module C
+- Focus 15 Knows Everyone Worth Knowing, Power Broker: names Module C, E
 - Focus 16 Carries the Weight of a Crown, Holdings: names Module B, C, D
 - Focus 18 Charts the Unknown: soft hyphens removed from "Cartographer"
 - Focus 18 Charts the Unknown, Shortcut: names Module B

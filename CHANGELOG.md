@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Foundry VTT compendiums and drag-and-drop characters (2026-12-27)
+
+- Three Foundry compendiums hold the 24 Descriptors, six Playbooks and 23 core Focuses in the book's wording, with links to the web edition. Abilities that mention an Optional Module say so. PLAYTEST notes show for the GM only.
+- Dragging an entry onto the character sheet lists the changes first, then fills in its name, tags, starting pools and Edge. A Playbook asks for two tags and the free Edge point. An Adept also chooses Arcana or Tech and a Domain.
+- The sheet shows the character's abilities, and **Add ability** lists the rest. Refresh is still changed by hand. There are now 12 tag slots, up from nine.
+- `tools/extract.py` now reads Descriptors, and lists every module in wording such as "Module C or E" (Power Broker). `tools/build-packs.js` builds the compendiums. The system is now version 0.6.0.
+
 ### Fixed — Missing semicolon in Pathfinder (2026-12-27)
 
 - The Explorator's Pathfinder ability printed "1 extra segment without Module B" with no break between its two rules. The semicolon now shows in the book, the web edition and the Foundry data. The rule is unchanged.

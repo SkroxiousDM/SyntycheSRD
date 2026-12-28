@@ -2,6 +2,11 @@
   "TYPES": {
     "Actor": {
       "character": "Character"
+    },
+    "Item": {
+      "descriptor": "Descriptor",
+      "playbook": "Playbook",
+      "focus": "Focus"
     }
   },
   "SYNTYCHE": {
@@ -16,14 +21,21 @@
       "Tags": "Tags",
       "Tag": "Tag",
       "Burned": "Burned",
-      "Statuses": "Statuses"
+      "Statuses": "Statuses",
+      "Entry": "Syntyche Reading Window",
+      "DropHint": "Drag a Descriptor, Playbook or Focus here from the compendiums, or type your own.",
+      "Read": {
+        "descriptor": "Read the Descriptor",
+        "playbook": "Read the Playbook",
+        "focus": "Read the Focus"
+      }
     },
     "Sentence": {
       "IAmA": "I am a",
-      "Descriptor": "Descriptor",
-      "Playbook": "Playbook",
+      "descriptor": "Descriptor",
+      "playbook": "Playbook",
       "Who": "who",
-      "Focus": "Focus"
+      "focus": "Focus"
     },
     "Pool": {
       "soma": "Sōma",
@@ -332,6 +344,67 @@
         "status": "Tier 6: Taken Out within its scope. Record a Scar unless a rule says otherwise.",
         "condition": "Rating 6: if this is harmful and new, the GM gets one free consequence or a matching Truth."
       }
+    },
+    "Ability": {
+      "Heading": "Abilities",
+      "Add": "Add ability",
+      "None": "No abilities yet.",
+      "Trigger": "Trigger",
+      "Cost": "Cost",
+      "Benefit": "Benefit",
+      "Limit": "Limit",
+      "Mentions": "Mentions Module {modules}",
+      "GMOnly": "GM only:",
+      "Title": "Abilities: {name}",
+      "NoEntries": "Drag a Playbook or Focus onto the sheet first.",
+      "RefreshNow": "Tick the abilities this character has. Refresh is {refresh} now. Change it on the sheet yourself; it can't go below 1.",
+      "hint": {
+        "playbook": "At creation, one is free and you can take up to two more at 1 Refresh each. A ★ ability always costs 1 extra Refresh. Later, each one is an Advance.",
+        "focus": "Tier 1 is free. Take one of the two options in each later tier, as an Advance. A ★ ability costs 1 Refresh."
+      }
+    },
+    "Tier": {
+      "tier1": "Tier 1",
+      "tier2": "Tier 2, from your 3rd Advance",
+      "tier3": "Tier 3, from your 6th Advance",
+      "major": "Costs 1 extra Refresh",
+      "capstone": "Capstone, from your 12th Advance, with at least 4 abilities from this Playbook"
+    },
+    "Drop": {
+      "Title": "Add {name}",
+      "Button": "Add to sheet",
+      "Sets": "{type}: {name}",
+      "Replaces": "{type}: {old} becomes {name}",
+      "AddsTags": "Adds the tags: {tags}",
+      "RemovesTags": "Removes the tags: {tags}",
+      "AddsAbility": "Adds the ability: {ability}",
+      "RemovesAbilities": "Removes the abilities: {abilities}",
+      "NoRoom": "There is no empty tag slot for: {tags}",
+      "Pool": "{pool}: {oldValue} of {oldMax} becomes {value} of {max}",
+      "Pools": "Pools",
+      "ChangePools": "Change the pools",
+      "ChangePoolsAndEdge": "Change the pools and Edge",
+      "PoolsHint": "Untick this if the character's numbers are already right. Your four extra points are still added by hand.",
+      "SamePools": "No pool changes.",
+      "Edge": "Starting Edge",
+      "Choose": "Choose one",
+      "Domain": "Domain",
+      "DomainName": "Your Domain",
+      "Tags": "Choose two tags"
+    },
+    "Entry": {
+      "Weird": "Weird",
+      "Identity": "Identity",
+      "Pool": "Pool",
+      "Instinct": "Suggested Instinct",
+      "Hook": "Hook",
+      "Pools": "Base pools",
+      "AnchorSkill": "Anchor skill",
+      "SuggestedSkills": "Suggested skills",
+      "XPTrigger": "XP trigger",
+      "PCLink": "PC link",
+      "Power": "Power:",
+      "Compel": "Compel:"
     }
   }
 }
