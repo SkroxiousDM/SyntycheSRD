@@ -193,7 +193,8 @@ Syntyche is my own answer to some of those questions, but I did not arrive at th
 // =====================================================================
 #include "chapter-3-optional-modules.typ"
 
-// ART: fills the end of the previous chapter when 4.5 cm or more is free
+// ART: has a page to itself at the end of the chapter
+#pagebreak(weak: true)
 #art-fill(file: "27-optional_modules-closing_fill.jpg")[A traveller's field kit spread across a map table: a half-filled clock dial, a faction seal, a bundle of letters and a lantern.]
 
 // =====================================================================
