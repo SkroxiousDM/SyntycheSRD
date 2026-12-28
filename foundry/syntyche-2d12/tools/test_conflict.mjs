@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const words = JSON.parse(readFileSync(join(root, "lang/en.json"), "utf8")).SYNTYCHE;
 const format = (key, data = {}) => key.replace("SYNTYCHE.", "").split(".").reduce((at, part) => at[part], words).replace(/{(\w+)}/g, (token, name) => data[name]);
-let saved, warnings, asGM;
+let saved, warnings, asGM, actors, posted, nextDice;
 globalThis.CONFIG = { queries: {} };
 globalThis.Hooks = { on: () => {}, callAll: () => {} };
 globalThis.ui = { notifications: { warn: text => warnings.push(text) } };
@@ -16,17 +16,29 @@ globalThis.game = {
   i18n: { format, localize: format },
   get user() { return { isGM: asGM }; },
   users: { get activeGM() { return { isSelf: false, query: (name, request) => CONFIG.queries[name](structuredClone(request), { user: { isGM: asGM } }) }; } },
-  settings: { register: () => {}, get: (system, name) => saved[name], set: async (system, name, value) => { saved[name] = structuredClone(value); } }
+  settings: { register: () => {}, get: (system, name) => saved[name] ?? "public", set: async (system, name, value) => { saved[name] = structuredClone(value); } }
 };
-globalThis.foundry = { applications: {
+globalThis.fromUuid = async uuid => actors[uuid] ?? null;
+globalThis.CONFIG.sounds = {};
+globalThis.getDocumentClass = () => ({ getSpeaker: () => ({}), create: async data => posted.push(data) });
+globalThis.Roll = class {
+  constructor(formula) { this.formula = formula; }
+  async evaluate() {
+    this.dice = [{ results: nextDice.map(result => ({ result })) }];
+    this.total = nextDice[0] + nextDice[1] + Number(this.formula.slice(4).replaceAll(" ", ""));
+    return this;
+  }
+};
+globalThis.foundry = { abstract: { TypeDataModel: class {} }, data: { fields: {} }, applications: {
   api: { ApplicationV2: class { async _prepareContext() { return {}; } }, DialogV2: {}, HandlebarsApplicationMixin: Base => class extends Base {} },
-  handlebars: {}
+  handlebars: { renderTemplate: async (path, data) => JSON.stringify(data) }
 } };
 
-const { changeConflict, checkRotation, dispositionOf, interact, suggestedCost } = await import("../module/conflict-rules.mjs");
+const { changeConflict, checkRotation, DISPOSITION_SKILLS, dispositionOf, interact, splitShares, suggestedCost } = await import("../module/conflict-rules.mjs");
 const { getConflict, registerConflict, requestChange } = await import("../module/conflict-store.mjs");
 const { registerSharedTotals } = await import("../module/shared-totals.mjs");
 const { ConflictWindow } = await import("../module/conflict.mjs");
+const { rollForDisposition } = await import("../module/conflict-setup.mjs");
 registerConflict();
 registerSharedTotals();
 
@@ -36,17 +48,26 @@ const script = (actors, actions = ["attack", "defend", "feint"]) => actions.map(
 const here = { conflict: "c", exchange: 1 };
 const view = async isGM => { asGM = isGM; return new ConflictWindow()._prepareContext(); };
 
+const setup = (side, field, value) => gm({ type: "setSetup", side, field, value });
+/** Skip setup by typing both totals. */
+async function skipSetup(party = 8, other = 8) {
+  await setup("party", "total", party);
+  await setup("gm", "total", other);
+  return gm({ type: "finishSetup" });
+}
+
 /** Start a conflict with two people on each side, and lock in both scripts. */
 async function lockBoth() {
   await gm({ type: "begin", id: "c" });
   for (const [side, id, name, more] of [["party", "k", "Kade"], ["party", "m", "Mira"], ["gm", "v", "Marshal", { leader: true, boss: true }], ["gm", "h", "Hired Gun"]]) {
     await gm({ type: "addPerson", side, person: { id, name, ...more } });
   }
+  await skipSetup();
   await player({ type: "lock", ...here, script: script(["k", "m", "k"]) });
   await gm({ type: "lock", ...here, script: script(["v", "h", "v"], ["maneuver", "feint", "attack"]) });
 }
 
-beforeEach(() => { saved = { sharedTotals: { weal: 3, woe: 4 }, conflict: { now: null } }; warnings = []; });
+beforeEach(() => { saved = { sharedTotals: { weal: 3, woe: 4 }, conflict: { now: null } }; warnings = []; actors = {}; posted = []; nextDice = [7, 8]; });
 
 test("actions interact as the book's table says", () => {
   const book = readFileSync(join(root, "../../docs/2d12System/chapter-2.10-conflict-system.typ"), "utf8").split("==== Action Interactions")[1];
@@ -186,4 +207,178 @@ test("current Disposition follows the start until it changes", async () => {
 test("nobody is removed while their side is locked in", async () => {
   await lockBoth();
   assert.equal(await gm({ type: "removePerson", side: "party", id: "m" }), false);
+});
+
+/* ---- Setup ---- */
+
+const character = (name, mine, skills = {}, edge = {}) => ({
+  type: "character", name, testUserPermission: () => mine,
+  system: { skills: { fight: 0, brawl: 0, stealth: 0, ...skills }, pools: Object.fromEntries(["soma", "metis", "psyche", "pneuma"].map(pool => [pool, { edge: edge[pool] ?? 0 }])) }
+});
+const adversary = (name, more) => ({ type: "adversary", name, system: { threat: 3, strong: "", strong2: "", poor: "", role: "", powerTags: {}, ...more } });
+const tags = (...names) => Object.fromEntries(names.map((name, index) => [`power${index + 1}`, { name, suppressed: name === "broken" }]));
+
+/** The book's example (Running Syntyche §6.1): a Bounty Veteran and a Hired Gun in a Fight. Kade leads Mira and Oz. */
+async function setTheScene() {
+  actors = {
+    k: character("Kade", true, { fight: 3 }, { soma: 2 }), m: character("Mira", false), o: character("Oz", false),
+    v: adversary("Bounty Veteran", { threat: 5, strong: "Fight", poor: "Argument", powerTags: tags("shot", "hunts", "broken") }),
+    h: adversary("Hired Gun", { strong: "Fight" })
+  };
+  await gm({ type: "begin", id: "c" });
+  await gm({ type: "setType", value: "Fight" });
+  for (const id of ["k", "m", "o"]) await gm({ type: "addPerson", side: "party", person: { id, uuid: id, name: actors[id].name, character: true } });
+  for (const id of ["v", "h"]) await gm({ type: "addPerson", side: "gm", person: { id, uuid: id, name: actors[id].name } });
+}
+const tag = (id, field, value = true) => gm({ type: "setTag", side: "gm", id, field, value });
+const totalOf = async side => (await view(true)).sides[side === "party" ? 0 : 1].setup.total;
+const starts = () => ["party", "gm"].map(side => getConflict().sides[side].start);
+
+test("the Disposition skills match the book's table", () => {
+  const book = readFileSync(join(root, "../../docs/2d12System/chapter-2.10-conflict-system.typ"), "utf8").split("<core-conflict-types>")[1].split("<core-scripting-volleys>")[0];
+  for (const [type, skills] of Object.entries(DISPOSITION_SKILLS)) {
+    const cell = book.split(`[${type}], [`)[1].split("]")[0];
+    assert.equal(skills.map(skill => words.Skill[skill]).join(" or "), cell.split(",")[0]);
+  }
+});
+
+test("the leader's roll and backers set the party's Disposition", async () => {
+  await setTheScene();
+  assert.equal((await view(true)).canFinish, false);
+  await setup("party", "partyLeader", "k");
+  asGM = false;
+  await rollForDisposition("fight"); // 7 + 8 + 3 + 2 is 20, which gives 6. Two backers make it 8.
+  assert.equal(getConflict().sides.party.setup.roll, 20);
+  assert.equal(posted.length, 1);
+  assert.match(posted[0].content, /20 ÷ 3 = 6/);
+  assert.equal(await totalOf("party"), 8);
+  await gm({ type: "setPerson", side: "party", id: "o", field: "backing", value: false });
+  assert.equal(await totalOf("party"), 7);
+  await setup("party", "other", "-2");
+  assert.equal(await totalOf("party"), 5);
+  // The leader rolls once. The GM can clear the roll or type it.
+  asGM = false;
+  await rollForDisposition("fight");
+  assert.equal(posted.length, 1);
+  await setup("party", "roll", "");
+  assert.equal(await totalOf("party"), null);
+  await setup("party", "roll", "14");
+  assert.equal(await totalOf("party"), 3);
+  await setup("party", "partyLeader", "m");
+  assert.equal(getConflict().sides.party.setup.roll, null);
+});
+
+test("only the leader's player or the GM can roll, and the dice must be real", async () => {
+  await setTheScene();
+  const roll = { type: "rollDisposition", conflict: "c", leader: "m", skill: "fight", dice: [7, 8] };
+  assert.equal(await player(roll), false); // Mira isn't the leader yet.
+  await setup("party", "partyLeader", "m");
+  assert.equal(await player(roll), false); // This player doesn't own Mira.
+  assert.equal(warnings.at(-1), words.Conflict.NotLeader);
+  assert.equal(await gm({ ...roll, dice: [7, 40] }), false);
+  assert.equal(await gm(roll), true);
+  assert.equal(await player({ type: "setSetup", side: "party", field: "other", value: 5 }), false);
+});
+
+test("the GM side matches the book's example, and Superiority comes off last", async () => {
+  await setTheScene();
+  assert.equal(await totalOf("gm"), 11);
+  await tag("v", "power1");
+  await tag("v", "power2");
+  await tag("h", "power1"); // Only tags on the one whose value is used count.
+  await tag("v", "power3"); // This tag is suppressed.
+  assert.equal(await totalOf("gm"), 13);
+  await gm({ type: "setType", value: "Argument" }); // The Veteran is poor in this, so he is worth 3, and so is the Hired Gun.
+  assert.equal(await totalOf("gm"), 6);
+  await setup("gm", "valueFrom", "h");
+  assert.equal(await totalOf("gm"), 4);
+  await setup("gm", "other", "-20");
+  assert.equal(await totalOf("gm"), 1);
+  await setup("party", "foe", true);
+  assert.equal(await totalOf("gm"), 0);
+});
+
+test("Ambush counts once, and only while a Trickster is there", async () => {
+  await setTheScene();
+  await setup("gm", "ambush", true);
+  assert.equal(await totalOf("gm"), 11);
+  actors.h.system.role = "trickster";
+  assert.equal(await totalOf("gm"), 13);
+  actors.v.system.role = "trickster";
+  assert.equal(await totalOf("gm"), 13);
+});
+
+test("someone without a sheet uses the value the GM types", async () => {
+  await gm({ type: "begin", id: "c" });
+  await gm({ type: "addPerson", side: "gm", person: { id: "x", name: "Guard" } });
+  assert.equal(await totalOf("gm"), null);
+  await gm({ type: "setPerson", side: "gm", id: "x", field: "value", value: "4" });
+  assert.equal(await totalOf("gm"), 4);
+});
+
+test("players never get the GM side's sum", async () => {
+  await setTheScene();
+  await tag("v", "power1");
+  await setup("gm", "note", "secret");
+  await setup("gm", "battlefield", true);
+  const { sides } = await view(false);
+  assert.deepEqual(Object.keys(sides[1].setup), ["hidden", "superiority"]);
+  assert.equal(sides[1].setup.superiority[1].ticked, true);
+  assert.deepEqual(sides[1].people, [{ name: "Bounty Veteran" }, { name: "Hired Gun" }]);
+  assert.ok(sides[0].setup.lines.length);
+  assert.doesNotMatch(JSON.stringify(await view(false)), /secret|hunts|"value"/);
+  await skipSetup();
+  assert.doesNotMatch(JSON.stringify(await view(false)), /secret|power1|"value"/);
+});
+
+test("finishing saves both totals and opens the scripts, and the GM can go back until a script is locked", async () => {
+  await setTheScene();
+  await setup("party", "partyLeader", "k");
+  assert.equal(await gm({ type: "finishSetup" }), false);
+  assert.equal(await player({ type: "lock", ...here, script: script(["k", "m", "k"]) }), false);
+  await setup("party", "roll", "20");
+  await setup("gm", "players", true);
+  await gm({ type: "finishSetup" });
+  assert.deepEqual(starts(), [7, 11]);
+  assert.equal((await view(false)).scripting, true);
+  assert.equal(await setup("party", "other", 5), false);
+  await gm({ type: "backToSetup" });
+  assert.equal((await view(true)).settingUp, true);
+  await gm({ type: "finishSetup" });
+  await player({ type: "lock", ...here, script: script(["k", "m", "k"]) });
+  assert.equal((await view(true)).canGoBack, false);
+  assert.equal(await gm({ type: "backToSetup" }), false);
+});
+
+test("a side at 0 ends the conflict before scripting", async () => {
+  for (const [party, other, winner] of [[0, 5, "gm"], [5, 0, "party"], [0, 0, "mutual"]]) {
+    await gm({ type: "end" });
+    await gm({ type: "begin", id: "c" });
+    await skipSetup(party, other);
+    const { defeat, scripting, canGoBack } = await view(false);
+    assert.equal(defeat.title, words.Setup.Winner[winner]);
+    assert.deepEqual([scripting, canGoBack], [false, true]);
+    assert.equal(await gm({ type: "backToSetup" }), true);
+  }
+});
+
+test("a boss side splits its total as the book says", async () => {
+  assert.deepEqual([splitShares(14, 2), splitShares(7, 2), splitShares(3, 2), splitShares(9, 0)], [[10, 2, 2], [4, 2, 1], [2, 1, 0], [9]]);
+  await setTheScene();
+  await gm({ type: "setSide", side: "gm", field: "bossSide", value: true });
+  assert.equal(await skipSetup(8, 7), false);
+  assert.equal(warnings.at(-1), words.Conflict.OneBoss);
+  await gm({ type: "setPerson", side: "gm", id: "h", field: "boss", value: true });
+  assert.equal(await skipSetup(8, 7), true);
+  assert.deepEqual(getConflict().sides.gm.participants.map(({ share }) => share), [2, 5]);
+  assert.equal(dispositionOf(getConflict().sides.gm), 7);
+});
+
+test("a conflict saved by version 0.8.0 carries on with its scripts", async () => {
+  const side = () => ({ objective: "", start: 8, current: 6, bossSide: false, participants: [{ id: "k", name: "Kade", out: false, acted: false, boss: false, leader: false, share: 0 }], script: null, last: "" });
+  saved.conflict.now = { id: "c", type: "Fight", exchange: 1, revealed: 0, sides: { party: side(), gm: side() } };
+  const { scripting, canGoBack } = await view(true);
+  assert.deepEqual([scripting, canGoBack], [true, false]);
+  assert.equal(await player({ type: "lock", ...here, script: script(["k", "k", "k"]) }), true);
+  assert.equal(await gm({ type: "removePerson", side: "gm", id: "k" }), true);
 });
