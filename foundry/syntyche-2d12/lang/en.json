@@ -1,0 +1,30 @@
+{
+  "TYPES": {
+    "Actor": {
+      "character": "Character"
+    }
+  },
+  "SYNTYCHE": {
+    "Sheet": {
+      "Character": "Syntyche Character Sheet",
+      "Name": "Name",
+      "PoolsAndEdge": "Pools & Edge"
+    },
+    "Sentence": {
+      "IAmA": "I am a",
+      "Descriptor": "Descriptor",
+      "Playbook": "Playbook",
+      "Who": "who",
+      "Focus": "Focus"
+    },
+    "Pool": {
+      "soma": "Sōma",
+      "metis": "Mētis",
+      "psyche": "Psychē",
+      "pneuma": "Pneuma",
+      "Current": "Current",
+      "Max": "Max",
+      "Edge": "Edge"
+    }
+  }
+}

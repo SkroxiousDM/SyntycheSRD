@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Foundry VTT system with a first character sheet (2026-12-27)
+
+- `foundry/syntyche-2d12/` is now an installable system for Foundry VTT v14, version 0.1.0. Its character sheet saves the character's name, Descriptor, Playbook, Focus, and the current points, maximum and Edge of each pool. Nothing rolls yet.
+- `README.md` in that folder gives the install steps, and `tools/test_system.mjs` checks the system's files without running Foundry.
+
 ### Added — Foundry VTT data extractor (2026-12-27)
 
 - `foundry/syntyche-2d12/tools/extract.py` reads the six generic Playbooks and 24 Focuses from the Typst source and writes JSON for a planned Foundry VTT system. The JSON and a review report are in `foundry/syntyche-2d12/src/packs/`. Focus 19, Lives Off the Land, requires Module B, so it has its own file to ship with that module's add-on. The rules text is unchanged.
