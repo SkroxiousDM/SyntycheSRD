@@ -1,6 +1,7 @@
-// Opens the roll window, rolls the dice and posts the result to chat.
+// Opens the roll window, pays for bonus dice, rolls and posts the result to chat.
 import { POOLS, SKILLS } from "./data-models.mjs";
-import { BONUS_SOURCES, DIFFICULTIES, MAX_BONUS_DICE, effortCost, resolveRoll, wealCost } from "./roll-rules.mjs";
+import { BONUS_SOURCES, DIFFICULTIES, MAX_BONUS_DICE, effortCost, findShortage, resolveRoll, sharedCost } from "./roll-rules.mjs";
+import { changeTotals, getTotals, TOTALS_CHANGED } from "./shared-totals.mjs";
 
 const TEMPLATES = "systems/syntyche-2d12/templates";
 const { renderTemplate } = foundry.applications.handlebars;
@@ -11,10 +12,35 @@ const signed = number => (number < 0 ? `−${-number}` : `+${number}`);
 /** Read a whole number from the roll window, kept between two limits. An empty box counts as 0. */
 const whole = (value, min, max) => Math.min(max, Math.max(min, Math.trunc(Number(value) || 0)));
 
-/** Ask for the roll's details, then roll. Nothing happens if the player closes the window. */
+/** Ask for the roll's details, pay for its bonus dice, then roll. Nothing happens if the player closes the window. */
 export async function rollSkill(actor, skill) {
   const answers = await askForRoll(actor, skill);
-  if (answers) await makeRoll(actor, skill, answers);
+  if (!answers) return;
+  const bonus = countBonusDice(answers);
+  const problem = findProblem(actor, bonus, answers);
+  if (problem) return void ui.notifications.warn(problem);
+  if (await payForBonusDice(actor, bonus, answers)) await makeRoll(actor, skill, answers, bonus);
+}
+
+/** Say why the roll can't go ahead, or return null. */
+function findProblem(actor, bonus, { pool, secondDie }) {
+  const { effortLevel, pools } = actor.system;
+  const shortage = findShortage({
+    bonus, effortLevel, secondDie, edge: pools[pool].edge, points: pools[pool].value, weal: getTotals().weal
+  });
+  if (shortage) return say(`Shortage.${shortage.reason}`, { ...shortage, pool: say(`Pool.${pool}`) });
+  if ((bonus.weal || bonus.woe) && !game.users.activeGM) return say("Totals.NoGM");
+  return null;
+}
+
+/** Take the points for Effort, Weal and Woe dice. Returns false if they couldn't be paid. */
+async function payForBonusDice(actor, bonus, { pool, secondDie }) {
+  const { weal, woe } = sharedCost(bonus, secondDie);
+  if ((bonus.weal || bonus.woe) && !await changeTotals({ add: { weal: -weal, woe } })) return false;
+  const { value, edge } = actor.system.pools[pool];
+  const effort = effortCost(edge) * bonus.effort;
+  if (effort) await actor.update({ [`system.pools.${pool}.value`]: value - effort });
+  return true;
 }
 
 async function askForRoll(actor, skill) {
@@ -25,7 +51,7 @@ async function askForRoll(actor, skill) {
     })),
     pools: POOLS.map(id => ({
       id,
-      label: say("Roll.PoolChoice", { pool: say(`Pool.${id}`), cost: effortCost(actor.system.pools[id].edge) }),
+      label: say("Roll.PoolChoice", { pool: say(`Pool.${id}`), cost: effortCost(actor.system.pools[id].edge), points: actor.system.pools[id].value }),
       selected: id === SKILLS[skill]
     })),
     sources: Object.entries(BONUS_SOURCES).map(([id, most]) => ({
@@ -34,28 +60,46 @@ async function askForRoll(actor, skill) {
     }))
   });
 
-  return foundry.applications.api.DialogV2.input({
+  let refresh = () => {};
+  const watching = [TOTALS_CHANGED, "updateActor"].map(name => [name, Hooks.on(name, () => refresh())]);
+  const answers = await foundry.applications.api.DialogV2.input({
     classes: ["syntyche"],
     window: { title: say("Roll.Title", { skill: say(`Skill.${skill}`), rating: signed(actor.system.skills[skill]) }) },
     position: { width: 460 },
     content,
-    ok: { label: say("Roll.Button"), icon: "fa-solid fa-dice" },
+    ok: { action: "ok", label: say("Roll.Button"), icon: "fa-solid fa-dice" },
     rejectClose: false,
-    render: (event, dialog) => limitBonusDice(dialog.element)
+    render: (event, dialog) => { refresh = watchBonusDice(dialog.element, actor); }
   });
+  for (const [name, id] of watching) Hooks.off(name, id);
+  return answers;
 }
 
-/** Once two bonus dice are ticked, lock the boxes that are left. */
-function limitBonusDice(element) {
+/**
+ * Once two bonus dice are ticked, lock the boxes that are left. For one Weal die and one Woe die, ask which pays 2. If
+ * the ticked dice can't be paid for, say why and lock the Roll button. Returns the function that checks again.
+ */
+function watchBonusDice(element, actor) {
   const boxes = [...element.querySelectorAll(".bonus-dice input")];
+  const pool = element.querySelector("[name=pool]");
+  const secondDie = element.querySelector("[name=secondDie]");
+  const message = element.querySelector(".problem");
+  const button = element.querySelector("[data-action=ok]");
   const update = () => {
     const full = boxes.filter(box => box.checked).length >= MAX_BONUS_DICE;
     for (const box of boxes) box.disabled = full && !box.checked;
+    const bonus = countBonusDice(Object.fromEntries(boxes.map(box => [box.name, box.checked])));
+    secondDie.closest(".row").hidden = !(bonus.weal && bonus.woe);
+    const problem = findProblem(actor, bonus, { pool: pool.value, secondDie: secondDie.value });
+    message.textContent = problem ?? "";
+    message.hidden = !problem;
+    if (button) button.disabled = !!problem;
   };
-  for (const box of boxes) box.addEventListener("change", update);
+  for (const input of [...boxes, pool, secondDie]) input.addEventListener("change", update);
+  return update;
 }
 
-async function makeRoll(actor, skill, answers) {
+async function makeRoll(actor, skill, answers, bonus) {
   const modifiers = [
     [say(`Skill.${skill}`), actor.system.skills[skill]],
     [say("Roll.HelpfulStatus"), whole(answers.statusHelpful, 0, 6)],
@@ -66,7 +110,6 @@ async function makeRoll(actor, skill, answers) {
   ];
   const sum = modifiers.reduce((total, [, value]) => total + value, 0);
 
-  const bonus = countBonusDice(answers);
   const bonusDice = Object.values(bonus).reduce((total, dice) => total + dice, 0);
   const modifier = sum ? ` ${sum < 0 ? "-" : "+"} ${Math.abs(sum)}` : "";
   // The Complication die is always kept. Only the highest of the others is.
@@ -96,7 +139,8 @@ async function makeRoll(actor, skill, answers) {
     outcomeLabel: say(`Outcome.${result.outcome}`),
     outcomeHint: say(`OutcomeHint.${result.outcome}`),
     powerParts: Object.entries(result.power).filter(([, value]) => value).map(([id, value]) => say(`Power.${id}`, { value })),
-    costs: bonusDiceCosts(bonus, actor, answers.pool),
+    costs: bonusDiceCosts(bonus, actor, answers),
+    runsDry: runsDry(bonus, actor, answers.pool),
     risk: riskRoll && say(riskRoll.total <= risky ? "Card.RiskTriggered" : "Card.RiskSafe", { rating: risky, die: riskRoll.total })
   });
 
@@ -123,15 +167,23 @@ function countBonusDice(answers) {
   return bonus;
 }
 
-/** Say what each bonus die costs. The player pays by hand for now. */
-function bonusDiceCosts(bonus, actor, pool) {
+/** Say what was paid for each bonus die. An ally still pays for Help by hand. */
+function bonusDiceCosts(bonus, actor, { pool, secondDie }) {
   const each = effortCost(actor.system.pools[pool].edge);
+  const { weal, woe } = sharedCost(bonus, secondDie);
   const costs = {
     effort: { points: each * bonus.effort, pool: say(`Pool.${pool}`) },
-    weal: { points: wealCost(bonus.weal) },
-    woe: { points: wealCost(bonus.woe) },
+    weal: { points: weal },
+    woe: { points: woe },
     help: {},
     specialisation: {}
   };
   return Object.keys(bonus).filter(id => bonus[id]).map(id => say(`Cost.${id}`, { dice: bonus[id], ...costs[id] }));
+}
+
+/** Spending a pool's last points on Effort makes the character run dry (Core Rules §6.1). */
+function runsDry(bonus, actor, pool) {
+  const { value, edge } = actor.system.pools[pool];
+  const spent = effortCost(edge) * bonus.effort;
+  return spent && value === 0 ? say("Card.RunsDry", { pool: say(`Pool.${pool}`) }) : null;
 }
