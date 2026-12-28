@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Read the generic Playbooks and Focuses from the Typst source and write JSON.
+"""Read the generic Descriptors, Playbooks and Focuses from the Typst source and write JSON.
 
-Writes playbooks.json, focuses.json and report.txt for review. A Focus that
+Writes descriptors.json, playbooks.json, focuses.json, references.json (where each
+@label points in the book and its web edition) and report.txt for review. A Focus that
 requires an Optional Module goes in focuses-module-<letter>.json instead, to
 ship with that module's add-on. The JSON is generated: fix the Typst source and run this again, don't edit it by hand.
 
@@ -28,6 +29,10 @@ FIELDS = ['trigger', 'cost', 'benefit', 'limit']
 TIERS = {'playbook': ['1', '2', '3', '4', '5', '6', '7', '8', '◆'], 'focus': ['1', '2a', '2b', '3a', '3b']}
 HEADER = {'Base pools (Sōm / Mēt / Psy / Pne)': 'pools', 'Edge': 'edge', 'Anchor skill': 'anchorSkill',
           'Suggested skills': 'suggestedSkills', 'XP trigger': 'xpTrigger'}
+POOLS = {'Sōma': 'soma', 'Mētis': 'metis', 'Psychē': 'psyche', 'Pneuma': 'pneuma'}
+DESCRIPTOR = {'Identity': 'identity', 'Pool': 'pool', 'Suggested Instinct': 'instinct', 'Hook': 'hook'}
+WEB = 'https://syntyche.skroxiousdm.com/'
+WEB_CHAPTERS = {'core': 'core-rules', 'pb': 'generic-playbooks', 'foc': 'generic-focuses'}  # By the start of the label.
 SOFT_HYPHEN = '\u00ad'
 
 
@@ -140,6 +145,27 @@ def slug(text):
     return re.sub(r'[^a-z0-9]+', '-', text.replace("'", '')).strip('-')
 
 
+def named_modules(text):
+    """List the Optional Modules a text names, including both in "Module C or E"."""
+    found = re.findall(r'\bModules? ([A-Z](?:(?:, (?:and |or )?| and | or )[A-Z])*)\b', text)
+    return sorted({letter for group in found for letter in re.findall(r'\b[A-Z]\b', group)})
+
+
+def edge_options(text):
+    """List every starting Edge the rule allows, such as "Sōma 2, plus 1 in Mētis or Pneuma"."""
+    fixed, free = re.fullmatch(r'(.+), plus 1 in (.+)', text).groups()
+    options = []
+    for start in fixed.split(' or '):
+        note = re.search(r' \((.+)\)$', start)
+        edge = {POOLS[name]: int(points) for name, points in re.findall(r'(\w+) (\d)', start[:note.start()] if note else start)}
+        choices = {'any pool': list(POOLS.values()), 'any other pool': [p for p in POOLS.values() if p not in edge]}
+        for pool in choices.get(free) or [POOLS[name] for name in free.split(' or ')]:
+            options.append({'note': note[1] if note else '', 'edge': {**dict.fromkeys(POOLS.values(), 0), **edge, pool: edge.get(pool, 0) + 1}})
+    if any(sum(o['edge'].values()) != 3 or max(o['edge'].values()) > 2 for o in options):
+        raise ParseError('Edge isn\'t 3 points with at most 2 in a pool: ' + text)
+    return options
+
+
 class Section:
     """A stretch of source. Text is crossed off as it is read; residue() is what's left."""
 
@@ -218,7 +244,7 @@ def read_abilities(table, kind, owner, where, report):
             except ParseError as error:
                 raise ParseError(f'{where}, {name}: {error}') from None
             report.refs += [(f'{where}, {name}', ref) for ref in refs]
-            modules = sorted(set(re.findall(r'\bModule ([A-Z])\b', body)))
+            modules = named_modules(body)
             if modules:
                 report.notes.append(f'{where}, {name}: names Module {", ".join(modules)}')
             abilities.append({'id': f'{owner}-{slug(name)}', 'name': name, 'tier': tier.strip(), 'major': major,
@@ -279,6 +305,10 @@ def read_playbook(path, report):
     if not pools:
         raise ParseError(f'{where}: base pools are "{book["pools"]}"')
     book['pools'] = dict(zip(['soma', 'metis', 'psyche', 'pneuma'], map(int, pools.groups())))
+    try:
+        book['edgeOptions'] = edge_options(book['edge'])
+    except (AttributeError, KeyError):
+        raise ParseError(f'{where}: Edge is "{book["edge"]}"') from None
     book['suggestedSkillRatings'] = {}
     for group in book['suggestedSkills'].split(' · '):
         rating, names = re.fullmatch(r'\+(\d) (.+)', group).groups()
@@ -374,6 +404,36 @@ def read_focuses(path, report):
     return focuses
 
 
+def read_descriptors(path, report):
+    """Read each Descriptor. The table and rules before the first one aren't needed."""
+    descriptors = []
+    for heading, body in split_headings(path.read_text(encoding='utf-8'), 3)[1:]:
+        number, name = re.fullmatch(r'(\d+)\. (.+)', heading.strip()).groups()
+        part = Section(body, f'Descriptor {number} {name}')
+        item = {'id': 'desc-' + slug(name), 'number': int(number), 'name': name, 'source': path.name,
+                'description': to_html(part.content(r'#quote\(block: true\)\['), [])}
+        for label, key in DESCRIPTOR.items():
+            line = part.match(r'^- #strong\[%s:\] (.+?)$' % label)
+            if not line:
+                raise ParseError(f'{part.where}: no {label} line')
+            item[key] = to_html(line[1], [])
+        bonus = re.fullmatch(r'\+2 (\w+)', item['pool'])
+        if not bonus or bonus[1] not in POOLS:
+            raise ParseError(f'{part.where}: Pool is "{item["pool"]}"')
+        item['pool'] = POOLS[bonus[1]]
+        if not part.match(r'^- #strong\[Tags:\]'):
+            raise ParseError(f'{part.where}: no Tags line')
+        item['tags'] = read_tags(part)
+        if len(item['tags']) != 2:
+            report.problems.append(f'{part.where}: {len(item["tags"])} tags, expected 2')
+        part.match(r'^#block\(breakable: false, width: 100%\)\[$')  # Opens the next Descriptor.
+        while part.match(r'^\]$'):
+            pass
+        finish(part, report)
+        descriptors.append(item)
+    return descriptors
+
+
 def heading_numbers(source):
     """Map each heading label in the book to its section number."""
     labels = {}
@@ -384,8 +444,20 @@ def heading_numbers(source):
     return labels
 
 
-def write_report(playbooks, focuses, labels, report):
-    lines = ['Extraction report', '']
+def references(labels, report):
+    """Say what each reference prints, and where it is in the web edition."""
+    found = {}
+    for ref in sorted({ref for _, ref in report.refs if ref in labels}):
+        chapter = WEB_CHAPTERS.get(ref.split('-')[0])
+        if chapter:
+            found[ref] = {'section': labels[ref], 'url': f'{WEB}{chapter}/#{ref}'}
+        else:
+            report.problems.append(f'no web chapter for @{ref}')
+    return found
+
+
+def write_report(descriptors, playbooks, focuses, labels, report):
+    lines = ['Extraction report', '', f'Descriptors: {len(descriptors)}', f'  tags: {sum(len(d["tags"]) for d in descriptors)}']
     for kind, items in (('Playbooks', playbooks), ('Focuses', focuses)):
         abilities = [a for item in items for a in item['abilities']]
         lines += [f'{kind}: {len(items)}', f'  abilities: {len(abilities)}',
@@ -406,22 +478,29 @@ def write_report(playbooks, focuses, labels, report):
 
 
 def extract(source):
+    """Return the files to write, by name, then the report and whether it found a problem."""
     report = Report()
-    playbooks, focuses = [], []
-    for names, read, found in ((PLAYBOOKS, lambda p: [read_playbook(p, report)], playbooks),
+    descriptors, playbooks, focuses = [], [], []
+    for names, read, found in ((['4-descriptors'], lambda p: read_descriptors(p, report), descriptors),
+                               (PLAYBOOKS, lambda p: [read_playbook(p, report)], playbooks),
                                ([f + '-focuses' for f in FOCUSES], lambda p: read_focuses(p, report), focuses)):
         for name in names:
             try:
                 found += read(source / f'chapter-{name}.typ')
             except ParseError as error:
                 report.problems.append(f'chapter-{name}.typ: {error}')
-    if [f['number'] for f in focuses] != list(range(1, 25)):
-        report.problems.append('Focuses aren\'t numbered 1 to 24 in order')
-    ids = [x['id'] for item in playbooks + focuses for x in [item, *item['abilities']]]
+    for kind, items in (('Descriptors', descriptors), ('Focuses', focuses)):
+        if [item['number'] for item in items] != list(range(1, 25)):
+            report.problems.append(f'{kind} aren\'t numbered 1 to 24 in order')
+    ids = [x['id'] for item in descriptors + playbooks + focuses for x in [item, *item.get('abilities', [])]]
     report.problems += [f'duplicate id: {i}' for i in sorted({i for i in ids if ids.count(i) > 1})]
     labels = heading_numbers(source)
     report.problems += [f'{where}: broken reference @{ref}' for where, ref in report.refs if ref not in labels]
-    return playbooks, focuses, write_report(playbooks, focuses, labels, report), bool(report.problems)
+    files = {'descriptors': descriptors, 'playbooks': playbooks, 'focuses': [], 'references': references(labels, report)}
+    for focus in focuses:
+        module = focus['requiresModule']
+        files.setdefault(f'focuses-module-{module.lower()}' if module else 'focuses', []).append(focus)
+    return files, write_report(descriptors, playbooks, focuses, labels, report), bool(report.problems)
 
 
 def main():
@@ -429,12 +508,8 @@ def main():
     parser.add_argument('--source', type=Path, default=ROOT / 'docs/2d12System')
     parser.add_argument('--out', type=Path, default=ROOT / 'foundry/syntyche-2d12/src/packs')
     args = parser.parse_args()
-    playbooks, focuses, report, failed = extract(args.source)
+    files, report, failed = extract(args.source)
     args.out.mkdir(parents=True, exist_ok=True)
-    files = {'playbooks': playbooks, 'focuses': []}
-    for focus in focuses:
-        module = focus['requiresModule']
-        files.setdefault(f'focuses-module-{module.lower()}' if module else 'focuses', []).append(focus)
     for name, data in files.items():
         text = json.dumps(data, ensure_ascii=False, indent=2) + '\n'
         (args.out / f'{name}.json').write_text(text, encoding='utf-8')
