@@ -66,3 +66,151 @@
   width: 56px;
   text-align: center;
 }
+
+.syntyche-sheet .skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 8px;
+}
+
+.syntyche-sheet .skills fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 6px;
+}
+
+.syntyche-sheet .skill {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 4px;
+}
+
+.syntyche-sheet .skill button {
+  flex: 1;
+  min-width: 0;
+  padding: 0 6px;
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.syntyche-sheet .skill input {
+  flex: 0 0 40px;
+  width: 40px;
+  text-align: center;
+}
+
+/* The roll window */
+.syntyche-roll {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.syntyche-roll fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+}
+
+.syntyche-roll .row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.syntyche-roll small {
+  opacity: 0.8;
+}
+
+.syntyche-roll .boxes {
+  display: flex;
+  flex: 0 0 auto;
+}
+
+.syntyche-roll select {
+  flex: 0 0 200px;
+  width: 200px;
+}
+
+.syntyche-roll input[type="number"] {
+  flex: 0 0 60px;
+  width: 60px;
+  text-align: center;
+}
+
+.syntyche-roll .modifiers {
+  display: grid;
+  grid-template-columns: 1fr 80px 80px;
+  align-items: center;
+  justify-items: center;
+  gap: 4px;
+}
+
+.syntyche-roll .modifiers > span {
+  justify-self: start;
+}
+
+/* The chat card */
+.syntyche-card h3,
+.syntyche-card p,
+.syntyche-card ul {
+  margin: 0 0 6px;
+}
+
+.syntyche-card .dice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.syntyche-card .dice span {
+  display: flex;
+  flex: 1 1 56px;
+  flex-direction: column;
+  align-items: center;
+  padding: 4px 2px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.syntyche-card .dice strong {
+  font-size: 1.4em;
+}
+
+.syntyche-card .dice .complication {
+  border-width: 3px;
+}
+
+.syntyche-card .dice .dropped {
+  border-style: dashed;
+}
+
+.syntyche-card .dice .dropped strong {
+  text-decoration: line-through;
+}
+
+.syntyche-card .modifiers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 12px;
+}
+
+.syntyche-card .outcome {
+  padding: 4px;
+  border-radius: 4px;
+  color: #fff;
+  font-weight: bold;
+  text-align: center;
+}
+
+.syntyche-card .success {
+  background: #1f5c3a;
+}
+
+.syntyche-card .failure {
+  background: #7a1f1f;
+}

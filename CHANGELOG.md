@@ -6,6 +6,12 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Foundry VTT skills and dice roller (2026-12-27)
+
+- The Foundry character sheet now has the 20 skills. Clicking a skill's name opens a roll window for the Difficulty, bonus dice, modifiers, tags and Risky rating.
+- The chat card shows the dice, total, outcome and Power, what the bonus dice cost, and whether the Risk die triggers a complication. Players still pay those costs by hand.
+- `tools/test_rolls.mjs` checks the roll rules against the odds table in §2.3. The system is now version 0.2.0.
+
 ### Added — Foundry VTT system with a first character sheet (2026-12-27)
 
 - `foundry/syntyche-2d12/` is now an installable system for Foundry VTT v14, version 0.1.0. Its character sheet saves the character's name, Descriptor, Playbook, Focus, and the current points, maximum and Edge of each pool. Nothing rolls yet.
