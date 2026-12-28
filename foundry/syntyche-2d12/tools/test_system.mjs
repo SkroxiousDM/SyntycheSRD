@@ -26,19 +26,21 @@ globalThis.foundry = {
   abstract: { TypeDataModel: class {} },
   documents: { Actor: class {} },
   applications: {
-    api: { HandlebarsApplicationMixin: Base => class extends Base {} },
+    api: { ApplicationV2: class {}, HandlebarsApplicationMixin: Base => class extends Base {} },
     handlebars: { renderTemplate: async () => "" },
     sheets: { ActorSheetV2 },
     apps: { DocumentSheetConfig: { registerSheet: (...args) => registered.push(args) } }
   }
 };
-globalThis.CONFIG = { Actor: { dataModels: {} } };
-globalThis.Hooks = { once: (name, run) => { if (name === "init") start = run; } };
+globalThis.CONFIG = { Actor: { dataModels: {} }, queries: {} };
+globalThis.game = { settings: { register: () => {} } };
+globalThis.Hooks = { once: (name, run) => { if (name === "init") start = run; }, on: () => {} };
 
 await import("../syntyche.mjs");
 start();
 const { POOLS, SKILLS } = await import("../module/data-models.mjs");
 const { BONUS_SOURCES, DIFFICULTIES } = await import("../module/roll-rules.mjs");
+const { Tracker } = await import("../module/tracker.mjs");
 const OUTCOMES = ["cleanSuccess", "successWithComplication", "criticalSuccess", "failureWithBenefit", "failureWithComplication", "criticalFailure"];
 const [, scope, Sheet, options] = registered[0];
 const template = read("templates/character-sheet.hbs");
@@ -48,7 +50,7 @@ test("the id matches the folder and every listed file exists", () => {
   for (const path of [...manifest.esmodules, ...manifest.styles, ...manifest.languages.map(l => l.path)]) {
     assert.ok(existsSync(join(root, path)), path);
   }
-  for (const { template } of Object.values(Sheet.PARTS)) {
+  for (const { template } of [...Object.values(Sheet.PARTS), ...Object.values(Tracker.PARTS)]) {
     assert.ok(existsSync(join(root, template.replace(`systems/${manifest.id}/`, ""))), template);
   }
 });
@@ -72,7 +74,7 @@ test("every form field on the sheet is saved", () => {
   const names = [...template.matchAll(/ name="system\.([^"]+)"/g)].map(match => match[1]);
   const ids = name => name.startsWith("skills.") ? Object.keys(SKILLS) : POOLS;
   const paths = names.flatMap(name => name.includes("{{id}}") ? ids(name).map(id => name.replace("{{id}}", id)) : [name]);
-  assert.equal(paths.length, 35);
+  assert.equal(paths.length, 38);
   for (const path of paths) {
     const field = path.split(".").reduce((at, key) => (at?.fields ?? at)?.[key], schema);
     assert.ok(field instanceof NumberField || field instanceof StringField, path);
@@ -90,7 +92,8 @@ test("every phrase in the templates and code has English text", () => {
   const keys = [
     options.label,
     ...[...templates.matchAll(/localize "([^"]+)"/g)].map(match => match[1]),
-    ...[...code.matchAll(/"((?:Card|Roll)\.\w+)"/g)].map(match => `SYNTYCHE.${match[1]}`)
+    ...[...code.matchAll(/"((?:Card|Roll|Totals)\.\w+)"/g)].map(match => `SYNTYCHE.${match[1]}`),
+    ...[...`${code}${read("syntyche.mjs")}`.matchAll(/"(SYNTYCHE\.[\w.]+)"/g)].map(match => match[1])
   ];
   for (const key of keys) assert.equal(typeof lookUp(words, key), "string", key);
 
@@ -102,6 +105,7 @@ test("every phrase in the templates and code has English text", () => {
     Bonus: Object.keys(BONUS_SOURCES),
     BonusHint: Object.keys(BONUS_SOURCES),
     Cost: Object.keys(BONUS_SOURCES),
+    Shortage: ["effortLevel", "pool", "weal"],
     Outcome: OUTCOMES,
     OutcomeHint: OUTCOMES,
     Power: ["base", "margin", "tags", "critical"]
