@@ -1,0 +1,14 @@
+<div class="syntyche-roll">
+  <label class="row"><span>{{localize "SYNTYCHE.Conflict.Replace"}}</span>
+    <select name="volley" autofocus>{{#each steps}}<option value="{{index}}">{{label}}</option>{{/each}}</select>
+  </label>
+  <label class="row"><span>{{localize "SYNTYCHE.Conflict.With"}}</span>
+    <select name="action">{{#each actions}}<option value="{{id}}">{{label}}</option>{{/each}}</select>
+  </label>
+  {{#if isGM}}
+  <label class="row"><span>{{localize "SYNTYCHE.Conflict.WoeCost"}}</span><input type="number" name="cost" value="{{cost}}" min="0" step="1"></label>
+  <p class="hint">{{localize "SYNTYCHE.Conflict.GMChangeHint"}}</p>
+  {{else}}
+  <p class="hint">{{localize "SYNTYCHE.Conflict.PartyChangeHint"}}</p>
+  {{/if}}
+</div>
