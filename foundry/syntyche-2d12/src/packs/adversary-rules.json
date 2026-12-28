@@ -1,0 +1,133 @@
+{
+  "ranks": {
+    "minionGroup": {
+      "threat": 3,
+      "values": [
+        6,
+        3,
+        2
+      ],
+      "best": 2,
+      "fair": 1,
+      "weak": -1,
+      "shrugs": 0,
+      "weaknesses": 1,
+      "specials": 1
+    },
+    "minor": {
+      "threat": 3,
+      "values": [
+        6,
+        3,
+        2
+      ],
+      "best": 2,
+      "fair": 1,
+      "weak": -1,
+      "shrugs": 0,
+      "weaknesses": 1,
+      "specials": 1
+    },
+    "established": {
+      "threat": 5,
+      "values": [
+        10,
+        5,
+        3
+      ],
+      "best": 4,
+      "fair": 2,
+      "weak": 0,
+      "shrugs": 1,
+      "weaknesses": 1,
+      "specials": 2
+    },
+    "great": {
+      "threat": 8,
+      "values": [
+        16,
+        8,
+        4
+      ],
+      "best": 6,
+      "fair": 3,
+      "weak": 1,
+      "shrugs": 2,
+      "weaknesses": 2,
+      "specials": 3
+    },
+    "paramount": {
+      "threat": 12,
+      "values": [
+        24,
+        12,
+        6
+      ],
+      "best": 8,
+      "fair": 4,
+      "weak": 2,
+      "shrugs": 3,
+      "weaknesses": 2,
+      "specials": 4
+    }
+  },
+  "roles": {
+    "brute": {
+      "name": "Brute",
+      "best": [
+        "attack"
+      ],
+      "trait": "Heavy Hitter",
+      "text": "First successful Attack each exchange gets +1 Power, outside the +2 cap. It doesn't stack with Savage Bite. Resolve area effects under Core Rules {{ref:core-area-effects}}; don't multiply this bonus across shared Disposition. Outside conflicts, its Harm is +1 tier."
+    },
+    "shooter": {
+      "name": "Shooter",
+      "best": [
+        "attack"
+      ],
+      "trait": "Dead Aim",
+      "text": "Free bonus die on its first Attack each scene."
+    },
+    "bulwark": {
+      "name": "Bulwark",
+      "best": [
+        "defend"
+      ],
+      "trait": "Interpose",
+      "text": "Once per exchange, it may intercept an ally's imposed status before Resistance or harm reduction, using its own normal reduction instead. Alternatively, use Hold the Line to reduce one successful opposing Attack's ordinary loss by 1. Both options share one use per exchange ({{ref:adv-interpose}}). Outside conflicts, it may likewise intercept fitting harm without a separate frequency limit. Follow the full timing, exclusions and area restrictions in {{ref:adv-interpose}}."
+    },
+    "skirmisher": {
+      "name": "Skirmisher",
+      "best": [
+        "maneuver"
+      ],
+      "trait": "Hit and Run",
+      "text": "A successful Maneuver also removes 1 Disposition from the opponent."
+    },
+    "controller": {
+      "name": "Controller",
+      "best": [
+        "maneuver"
+      ],
+      "trait": "Shape the Ground",
+      "text": "Once per scene, Create a Truth, or instead a harmful rating-1 Situational Condition (<em>choking smoke 1</em>), for 1 Woe or for 1 Power from a Maneuver."
+    },
+    "trickster": {
+      "name": "Trickster",
+      "best": [
+        "feint"
+      ],
+      "trait": "Ambush",
+      "text": "If the PCs have not noticed it when the conflict begins, its side starts with +2 Disposition."
+    },
+    "leader": {
+      "name": "Leader",
+      "best": [
+        "defend",
+        "maneuver"
+      ],
+      "trait": "Command",
+      "text": "While the Leader remains able to participate, minion groups on its side get +1 to all ratings, and changing its side's script costs 2 Woe (not 3)."
+    }
+  }
+}
