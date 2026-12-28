@@ -96,14 +96,13 @@
       "effort": "A second die needs Effort Level 2",
       "weal": "1 for the first die, 2 for the second",
       "woe": "Give the GM 1 for the first die, 2 for the second",
-      "help": "An ally spends 1 point and shares the consequences",
+      "help": "An ally pays 1 point on the chat card and shares the consequences",
       "specialisation": "Free when it directly applies"
     },
     "Cost": {
       "effort": "Effort, {dice}d12: paid {points} {pool}",
       "weal": "Weal, {dice}d12: paid {points} Weal",
       "woe": "Woe, {dice}d12: gave the GM {points} Woe",
-      "help": "Help, {dice}d12: the ally still pays 1 point for each die",
       "specialisation": "Specialisation, {dice}d12: free"
     },
     "Outcome": {
@@ -126,7 +125,8 @@
       "base": "success {value}",
       "margin": "margin {value}",
       "tags": "tags {value}",
-      "critical": "critical {value}"
+      "critical": "critical {value}",
+      "bought": "bought {value}"
     },
     "Card": {
       "Heading": "{skill} vs. Difficulty {difficulty}",
@@ -137,10 +137,20 @@
       "Dropped": "Dropped",
       "Total": "Total",
       "Power": "Power",
-      "BonusDice": "Bonus dice",
       "RiskTriggered": "Risky {rating}: the Risk die shows {die}. An extra complication triggers.",
       "RiskSafe": "Risky {rating}: the Risk die shows {die}. No extra complication.",
-      "RunsDry": "{pool} is empty, so you run dry. Take a tier 1 running-dry status."
+      "RunsDry": "{name} runs dry: {pool} is empty. Take a tier 1 running-dry status.",
+      "Invoke": "Invoke",
+      "Paid": "Paid",
+      "HelpOwed": "Help dice an ally still has to pay for:",
+      "Waiting": "The GM still has to state a complication.",
+      "BoughtOff": "bought off",
+      "Removed": "removed with Power",
+      "ReducedFrom": "was {severity}",
+      "PowerLeft": "Power left after complications:",
+      "BuyOffNote": "Decide on Woe first. Once you buy Power or reduce a complication, you can't buy any off.",
+      "ReduceNote": "Keep enough Power for the Effect you agreed.",
+      "Finished": "This roll is finished."
     },
     "Shortage": {
       "effortLevel": "Two Effort dice need Effort Level {level}.",
@@ -148,10 +158,11 @@
       "weal": "These dice cost {cost} Weal. The party is {missing} short."
     },
     "Totals": {
-      "NoGM": "Weal and Woe can't change until a GM is logged in.",
-      "NoAnswer": "The GM's computer didn't answer. Check the Weal and Woe totals before you try again.",
+      "NoGM": "A GM must be logged in to do that.",
+      "NoAnswer": "The GM's computer didn't answer. Check the points before you try again.",
       "GMOnly": "Only the GM can lower Woe.",
-      "WealShort": "The party doesn't have enough Weal."
+      "WealShort": "The party doesn't have enough Weal.",
+      "WoeShort": "There isn't enough Woe."
     },
     "Tracker": {
       "Title": "Weal and Woe",
@@ -165,6 +176,73 @@
       "Button": "Start session",
       "Hint": "Tick the characters who are playing. Woe is set to 2 for each, and their Tychē Points rise to Refresh.",
       "NoCharacters": "There are no characters yet, so Woe is set to 0."
+    },
+    "Severity": {
+      "minor": "Minor complication",
+      "moderate": "Moderate complication",
+      "major": "Major complication"
+    },
+    "Source": {
+      "roll": "From the roll",
+      "risk": "From the Risk die"
+    },
+    "Action": {
+      "help": "Pay for Help",
+      "invoke": "Invoke",
+      "buyOff": "Buy off {severity} ({cost} Woe)",
+      "reduce": "Reduce {severity} (1 Power)",
+      "powerEffort": "+1 Power ({cost} {pool})",
+      "powerWeal": "+1 Power (2 Weal)",
+      "bank": "Bank unspent Power",
+      "state": "State the complication",
+      "add": "Add a complication"
+    },
+    "AskHint": {
+      "help": "Help costs 1 point for each die. Your character shares the consequences.",
+      "invoke": "This costs 1 Tychē Point. A reroll replaces every die, even the Risk die, and you can't keep the first roll.",
+      "bank": "Unspent Power becomes Weal, up to 6 for the party. This finishes the roll, so spend Power on Effects first.",
+      "state": "Say what happens and how bad it is. After this, the player can't Invoke.",
+      "add": "This costs Woe, and you can do it once per roll. After this, the player can't Invoke."
+    },
+    "AskButton": {
+      "help": "Pay 1 point",
+      "invoke": "Pay 1 Tychē Point",
+      "bank": "Bank and finish",
+      "state": "State it",
+      "add": "Pay Woe and add it"
+    },
+    "Ask": {
+      "Choice": "Benefit",
+      "Bonus": "Add +2 to the total",
+      "Reroll": "Reroll all the dice",
+      "Reason": "Tag or Truth",
+      "Payer": "Who pays",
+      "HelpPool": "{name}: {pool} ({points} left)",
+      "Severity": "Severity",
+      "SeverityCost": "{severity} ({cost} Woe)",
+      "What": "What happens",
+      "Amount": "Power to bank (0 to {most})"
+    },
+    "Paid": {
+      "help": "Help: {name} paid {points} {pool}",
+      "invoke": "Invoke, +2: paid 1 Tychē Point",
+      "reroll": "Invoke, replacing a total of {total}: paid 1 Tychē Point",
+      "buyOff": "Buyoff: gave the GM {woe} Woe",
+      "reduce": "Reduced {severity}: paid 1 Power",
+      "powerEffort": "+1 Power: paid {points} {pool}",
+      "powerWeal": "+1 Power: paid {weal} Weal",
+      "bank": "Banked {amount} Power: Weal rose by {weal}",
+      "add": "The GM paid {woe} Woe to add a complication"
+    },
+    "Stop": {
+      "closed": "That step has passed for this roll.",
+      "notYours": "You can't pay for that with this character.",
+      "points": "That costs {cost} {pool}, and there isn't enough left.",
+      "tyche": "You have no Tychē Points left.",
+      "effortLevel": "This roll has used all the Effort your Effort Level of {level} allows.",
+      "weal": "That costs {cost} Weal, and the party doesn't have enough.",
+      "woe": "That costs {cost} Woe, and you don't have enough.",
+      "bank": "You can bank from 0 to {most} Power."
     }
   }
 }
