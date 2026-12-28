@@ -106,10 +106,12 @@ The **Syntyche SRD** is licensed under the [Creative Commons Attribution 4.0 Int
 
 Many of the illustrations are AI-generated. The licence covers whatever rights SkroxiousDM holds in them, which may be limited in some countries.
 
-**The licence doesn't cover:**
+**The Foundry system** in `foundry/syntyche-2d12/` has two licences. Its code is under the GNU General Public License, version 3 or later, with an added permission for Foundry and separate modules. The rules text in its compendiums is part of the SRD, under CC BY 4.0. The exact terms are in its [`NOTICE.md`](foundry/syntyche-2d12/NOTICE.md).
+
+**These licences don't cover:**
 
 - the design notes and playtest material in `docs/design/` and `docs/playtest/`
-- the build scripts and playtest engine code
+- the build scripts in `scripts/` and `web/`, and the playtest engine code
 - other creators' work, names and trademarks, including the sources credited in the rulebook
 
 Those parts stay all rights reserved, or belong to their own creators.

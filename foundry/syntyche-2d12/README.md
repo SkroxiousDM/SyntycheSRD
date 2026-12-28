@@ -34,6 +34,7 @@ zip -qr syntyche-2d12.zip syntyche-2d12 -x '*/src/*' '*/tools/*'
 
 | File | Job |
 |---|---|
+| `LICENSE`, `NOTICE.md` | Say how others may use the system |
 | `system.json` | Tells Foundry the system's name, version and files |
 | `syntyche.mjs` | Starts the system |
 | `module/data-models.mjs` | Lists what is saved for a character |
@@ -67,6 +68,10 @@ zip -qr syntyche-2d12.zip syntyche-2d12 -x '*/src/*' '*/tools/*'
 | `lang/en.json` | Holds the words shown on screen |
 | `packs/` | Holds the built compendiums. It isn't on GitHub |
 | `src/packs/`, `tools/` | Generated rules data, scripts and tests. Foundry doesn't load these |
+
+## Licence
+
+The code is licensed under the GNU General Public License, version 3 or later. An added permission lets you use it with Foundry and with separate modules under any licence. The rules text in the compendiums is licensed under CC BY 4.0. [`NOTICE.md`](NOTICE.md) has the exact terms, and [`LICENSE`](LICENSE) has the full GPL.
 
 ## Tests
 

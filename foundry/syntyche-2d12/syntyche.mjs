@@ -1,3 +1,4 @@
+// Copyright © 2026 SkroxiousDM. GNU GPL version 3 or later, with an additional permission. See NOTICE.md, which covers every code file in this folder.
 // Foundry loads this file first. It sets up the character and adversary sheets, the reading windows, the chat cards, the scene list, the conflict window and the Weal and Woe tracker.
 import { AdversaryData } from "./module/adversary-model.mjs";
 import { AdversarySheet } from "./module/adversary-sheet.mjs";

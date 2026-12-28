@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Licence for the Foundry system (2026-12-28)
+
+- The Foundry system's code is now licensed under the GNU GPL, version 3 or later. An added permission covers Foundry and separate modules. The rules text in its compendiums stays under CC BY 4.0.
+
 ### Added — Foundry VTT conflict tracker (2026-12-27)
 
 - A conflict window shows both sides' objectives, Disposition and participants. Each side locks in a hidden three-action script, and the GM reveals one volley at a time as independent, versus or trumped.
