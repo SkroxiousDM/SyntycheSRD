@@ -1,0 +1,10 @@
+<div class="syntyche-roll">
+  <p class="hint">{{hint}}</p>
+  {{#each rows}}
+  <label class="row"><span>{{label}}</span>
+    {{#if options}}<select name="{{name}}">{{#each options}}<option value="{{value}}">{{label}}</option>{{/each}}</select>{{/if}}
+    {{#if text}}<input type="text" name="{{name}}">{{/if}}
+    {{#if number}}<input type="number" name="{{name}}" value="0" min="0" max="{{most}}" step="1" autofocus>{{/if}}
+  </label>
+  {{/each}}
+</div>
