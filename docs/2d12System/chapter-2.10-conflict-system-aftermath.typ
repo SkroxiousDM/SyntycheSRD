@@ -1,14 +1,12 @@
 #import "common.typ": *
 
-#columns(2, gutter: 6mm)[
 === 10.9 Scenery Maneuvers <core-scenery-maneuvers>
 A Maneuver may exploit an established feature: a Scene Truth, Situational Condition or established fact. If it isn't established, create or discover it first.
 
-Name the feature when scripting. If it is unavailable at resolution, the Maneuver produces no scenery effect; #colbreak()don't substitute another feature for free.
+Name the feature when scripting. If it is unavailable at resolution, the Maneuver produces no scenery effect; don't substitute another feature for free.
 
 Each feature supports one scenery action per conflict unless its nature clearly permits reuse.
-]
-#figure(table(columns: (17%, 20%, 8%, 30%, 25%),
+#figure(placement: auto, scope: "parent", table(columns: (17%, 20%, 8%, 30%, 25%),
   table.header([Action], [Requirement], [Power], [Result], [Danger]),
   [Grab a Ride], [A fixture and clear path], [2], [Gain Position and move to another reachable location; ignore Impede this volley.], [#emph[winded −1].],
   [Tip & Drop], [A heavy object and a target below], [3], [Remove 3 opposing Disposition, without the Attack bonus.], [An ally takes #emph[struck −1].],
@@ -18,7 +16,6 @@ Each feature supports one scenery action per conflict unless its nature clearly 
   [Shove ’Em Off], [An edge and an adjacent target], [3], [One opponent loses their next scripted action while recovering.], [#emph[off balance −2].],
   [Make a Hazard], [Fuel, fluid or a breakable container], [2], [Create a dangerous Truth in the area, naming its exposure and consequence (@core-dangers-conflicts).], [You are also exposed to it.],
 ))
-#columns(2, gutter: 6mm)[
 The GM may trigger the listed Danger for 1 Woe at the reveal (@core-order-resolution). Danger statuses are Resistable normally.
 
 A fall is lethal only with established lethal stakes. Describe results consistently: a collapsing floor or spreading fire affects everyone within its established scope. Dangerous circumstances generate Woe under the scene cap (@core-woe).
@@ -190,7 +187,6 @@ A complication on an NPC's action follows the NPC procedure in @core-doubles: th
 NPC defeat uses @core-defeat-mutual-defeat-concession. Capture, escape, injury and death follow the stakes and outcome. Use a #emph[Dying] clock when rescue matters, not to make an accepted rescue objective impossible.
 
 Creature-specific rules remain in force, including breaking points that replace the tier-6 procedure (@core-tier-6-scars). Immunity may stop an unsuitable status without stopping Disposition loss in a contest the creature can lose.
-#colbreak()
 === 10.16 Keeping It Fast <core-keeping-it-fast>
 - Use full conflicts only when several tactical decisions matter.
 - Record objectives and starting Disposition visibly.
@@ -202,6 +198,7 @@ Creature-specific rules remain in force, including breaking points that replace 
 
 Disposition around 8--11 is the initial pacing target. Aim for two or three exchanges and roughly 15--20 minutes, then adjust through playtesting rather than adding steps.
 // ART: A sand timer running out beside three face-down cards.
-#art-fill(min: 6cm, file: "63-core_rules-keeping_it_fast.jpg", height: 12.3cm)[A sand timer running out beside three face-down cards.]
-]
+#art-fill(min: 6cm, file: "63-core_rules-keeping_it_fast.jpg")[A sand timer running out beside three face-down cards.]
+// Keeps the art beside §10.16: without this break, §10.17 takes its space.
+#colbreak(weak: true)
 
