@@ -738,3 +738,22 @@
 .syntyche-conflict .trumped span:first-of-type {
   text-decoration: line-through;
 }
+
+.syntyche-conflict .sum,
+.syntyche-conflict .defeat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 6px 8px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+}
+
+.syntyche-conflict .sum strong,
+.syntyche-conflict .defeat strong {
+  font-size: 1.2em;
+}
+
+.syntyche-conflict .defeat {
+  border-width: 3px;
+}

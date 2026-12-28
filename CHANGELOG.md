@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Foundry VTT conflict setup (2026-12-28)
+
+- A new conflict opens with setup steps that work out both sides' starting Disposition (Core Rules §§10.2–10.3, Running Syntyche §6.1). The party's leader rolls from the window, and backers, Threat, relevant tags, Ambush and other modifiers are added up in the book's order. Superiority comes off last.
+- **Finish setup** saves both totals and opens the scripts. If a side starts at 0, the window shows the result instead. A boss side's shares are filled in (Running Syntyche §9.2), and the GM can change them.
+- Players see the party's sum, but not how the GM side's total was made. The GM can type a roll or a final total instead. Conflicts saved by version 0.8.0 carry on where they were.
+- The window for burning a tag now says to choose a relevant tag that hasn't already given Power on the roll. The system is now version 0.9.0.
+
 ### Fixed — Clearer costs for mixed bonus dice and burned tags (2026-12-28)
 
 - §2.4 now says that Weal and Woe dice share one price. Two bonus dice cost 3 in total, even if one is paid for with Weal and the other with Woe, and the player chooses which one pays the 2.

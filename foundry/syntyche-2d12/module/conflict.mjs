@@ -1,7 +1,8 @@
-// The conflict window. Its layout is in templates/conflict.hbs.
+// The conflict window. Its layout is in templates/conflict.hbs. The setup steps are in conflict-setup.mjs.
 import { ACTIONS, CONFLICT_TYPES } from "./adversary-rules.mjs";
-import { CHANGE_COST, SIDES, VOLLEYS, canAct, checkRotation, dispositionOf, interact, scriptFor, suggestedCost } from "./conflict-rules.mjs";
-import { CONFLICT_CHANGED, getConflict, requestChange } from "./conflict-store.mjs";
+import { CHANGE_COST, SIDES, VOLLEYS, canAct, canGoBack, checkRotation, dispositionOf, interact, scriptFor, setupWinner, stageOf, suggestedCost } from "./conflict-rules.mjs";
+import { rollForDisposition, setupContext } from "./conflict-setup.mjs";
+import { CONFLICT_CHANGED, getConflict, readSheets, requestChange } from "./conflict-store.mjs";
 import { say } from "./words.mjs";
 
 const { ApplicationV2, DialogV2, HandlebarsApplicationMixin } = foundry.applications.api;
@@ -23,6 +24,9 @@ export class ConflictWindow extends HandlebarsApplicationMixin(ApplicationV2) {
       end: ConflictWindow.#onEnd,
       addPerson: ConflictWindow.#onAddPerson,
       removePerson: ConflictWindow.#onRemovePerson,
+      rollDisposition: ConflictWindow.#onRollDisposition,
+      finishSetup: ConflictWindow.#onFinishSetup,
+      backToSetup: ConflictWindow.#onBackToSetup,
       lock: ConflictWindow.#onLock,
       change: ConflictWindow.#onChange,
       reveal: ConflictWindow.#onReveal,
@@ -31,12 +35,15 @@ export class ConflictWindow extends HandlebarsApplicationMixin(ApplicationV2) {
   };
 
   static PARTS = {
-    conflict: { template: "systems/syntyche-2d12/templates/conflict.hbs", scrollable: [""] }
+    conflict: { template: "systems/syntyche-2d12/templates/conflict.hbs", templates: ["systems/syntyche-2d12/templates/conflict-setup.hbs"], scrollable: [""] }
   };
 
   /** The script being chosen. Only this screen has it until it is locked in. */
   #draft = emptyDraft();
   #draftFor = "";
+
+  /** The skill chosen for the leader's roll. Only this screen has it until the roll. */
+  #skill = "";
 
   /** Start with an empty script in each new exchange. */
   #readDraft(conflict) {
@@ -53,6 +60,12 @@ export class ConflictWindow extends HandlebarsApplicationMixin(ApplicationV2) {
     const conflict = getConflict();
     const { isGM } = game.user;
     if (!conflict) return Object.assign(context, { isGM, conflict: false });
+    const stage = stageOf(conflict);
+    const settingUp = stage === "setup";
+    // A player's screen reads only the party's sheets, so the GM side's numbers never reach the template.
+    const sheets = await readSheets(conflict, isGM ? SIDES : ["party"], game.user);
+    const sides = SIDES.map(side => (settingUp ? this.#setupSide(conflict, side, sheets) : this.#sideContext(conflict, side)));
+    const winner = stage === "defeat" && setupWinner(conflict);
     const locked = SIDES.every(side => conflict.sides[side].script);
     const finished = conflict.revealed >= VOLLEYS;
     return Object.assign(context, {
@@ -60,14 +73,31 @@ export class ConflictWindow extends HandlebarsApplicationMixin(ApplicationV2) {
       conflict: true,
       type: conflict.type,
       types: CONFLICT_TYPES,
-      exchange: say("Conflict.Exchange", { number: conflict.exchange }),
-      sides: SIDES.map(side => this.#sideContext(conflict, side)),
+      exchange: stage === "scripts" ? say("Conflict.Exchange", { number: conflict.exchange }) : say("Setup.Title"),
+      settingUp, sides,
+      scripting: stage === "scripts",
+      defeat: winner && { title: say(`Setup.Winner.${winner}`), text: say(`Setup.WinnerHint.${winner === "mutual" ? "mutual" : "one"}`) },
+      canGoBack: canGoBack(conflict),
+      canFinish: settingUp && sides.every(({ setup }) => !setup.problem),
       volleys: Array.from({ length: conflict.revealed }, (_, index) => volleyContext(conflict, index)),
       canReveal: locked && !finished,
       finished,
       revealLabel: say("Conflict.Reveal", { number: Math.min(conflict.revealed + 1, VOLLEYS) }),
       waiting: !locked
     });
+  }
+
+  #setupSide(conflict, id, sheets) {
+    const { objective, bossSide, participants } = conflict.sides[id];
+    const { isGM } = game.user;
+    const setup = setupContext(conflict, id, sheets, { isGM, skill: this.#skill });
+    return {
+      id, isGM, objective, setup,
+      label: say(`Conflict.Side.${id}`),
+      isGMSide: id === "gm",
+      bossSide: isGM && bossSide,
+      people: participants.map(({ name }) => ({ name }))
+    };
   }
 
   #sideContext(conflict, id) {
@@ -87,7 +117,7 @@ export class ConflictWindow extends HandlebarsApplicationMixin(ApplicationV2) {
       bossSide: side.bossSide,
       typeCurrent: game.user.isGM && !side.bossSide,
       canRemove: game.user.isGM && !side.script,
-      people: side.participants.map(person => ({ ...person, bossSide: side.bossSide, cleared: !person.out && !canAct(side, person) })),
+      people: side.participants.map(({ value, tags, backing, ...person }) => ({ ...person, bossSide: side.bossSide, cleared: !person.out && !canAct(side, person) })),
       choosing: mine && !script,
       draft: steps.map((step, index) => ({
         index,
@@ -123,6 +153,7 @@ export class ConflictWindow extends HandlebarsApplicationMixin(ApplicationV2) {
         this.render();
       });
     }
+    element.querySelector("[data-skill]")?.addEventListener("change", event => { this.#skill = event.target.value; });
     if (!game.user.isGM) return;
     for (const box of element.querySelectorAll("[data-drop]")) {
       box.addEventListener("dragover", event => event.preventDefault());
@@ -162,6 +193,18 @@ export class ConflictWindow extends HandlebarsApplicationMixin(ApplicationV2) {
 
   static #onRemovePerson(event, target) {
     return requestChange({ type: "removePerson", side: target.dataset.side, id: target.dataset.id });
+  }
+
+  static #onRollDisposition() {
+    return rollForDisposition(this.element.querySelector("[data-skill]").value);
+  }
+
+  static #onFinishSetup() {
+    return requestChange({ type: "finishSetup" });
+  }
+
+  static #onBackToSetup() {
+    return requestChange({ type: "backToSetup" });
   }
 
   static async #onLock() {
@@ -248,7 +291,12 @@ export function openConflict() {
   return conflictWindow.render({ force: true });
 }
 
-/** Keep the window up to date. */
+/** Keep the window up to date. During setup, its numbers also come from the sheets. */
 export function watchConflict() {
-  Hooks.on(CONFLICT_CHANGED, () => { if (conflictWindow?.rendered) conflictWindow.render(); });
+  const refresh = () => { if (conflictWindow?.rendered) conflictWindow.render(); };
+  Hooks.on(CONFLICT_CHANGED, refresh);
+  Hooks.on("updateActor", () => {
+    const conflict = getConflict();
+    if (conflict && stageOf(conflict) === "setup") refresh();
+  });
 }

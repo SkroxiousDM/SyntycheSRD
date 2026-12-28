@@ -1,0 +1,99 @@
+{{#if setup.hidden}}
+<p>{{localize "SYNTYCHE.Setup.BeingWorkedOut"}}</p>
+<h3>{{localize "SYNTYCHE.Conflict.Participants"}}</h3>
+{{#each people}}<strong>{{name}}</strong>{{else}}<p>{{localize "SYNTYCHE.Conflict.Nobody"}}</p>{{/each}}
+{{else}}
+{{#if isGMSide}}<label class="tick"><input type="checkbox" name="bossSide" {{#if bossSide}}checked{{/if}} data-set="setSide" data-side="gm" data-field="bossSide"> {{localize "SYNTYCHE.Conflict.BossSide"}}</label>{{/if}}
+<h3>{{localize "SYNTYCHE.Conflict.Participants"}}</h3>
+{{#each setup.people}}
+<div class="person">
+  {{#if ../isGM}}
+  <div class="line">
+    <input type="text" name="{{id}}-name" value="{{name}}" aria-label="{{localize "SYNTYCHE.Conflict.PersonName"}}" data-set="setPerson" data-side="{{../id}}" data-id="{{id}}" data-field="name">
+    <button type="button" data-action="removePerson" data-side="{{../id}}" data-id="{{id}}">{{localize "SYNTYCHE.List.Remove"}}</button>
+  </div>
+  <div class="line">
+    {{#if ../isGMSide}}
+    {{#if hasSheet}}<span>{{localize "SYNTYCHE.Setup.Value"}} {{value}}</span>
+    {{else}}<label class="tick">{{localize "SYNTYCHE.Setup.Value"}} <input type="number" name="{{id}}-value" value="{{value}}" min="0" step="1" data-set="setPerson" data-side="gm" data-id="{{id}}" data-field="value"></label>{{/if}}
+    {{#if bossSide}}<label class="tick"><input type="checkbox" name="{{id}}-boss" {{#if boss}}checked{{/if}} data-set="setPerson" data-side="gm" data-id="{{id}}" data-field="boss"> {{localize "SYNTYCHE.Conflict.Boss"}}</label>{{/if}}
+    {{else if isLeader}}<span>{{localize "SYNTYCHE.Setup.Leader"}}</span>
+    {{else}}<label class="tick"><input type="checkbox" name="{{id}}-backing" {{#if backing}}checked{{/if}} data-set="setPerson" data-side="party" data-id="{{id}}" data-field="backing"> {{localize "SYNTYCHE.Setup.Backing"}}</label>
+    {{/if}}
+  </div>
+  {{#if tags}}
+  <small>{{localize "SYNTYCHE.Setup.TagHint"}}</small>
+  {{#each tags}}<label class="tick"><input type="checkbox" name="{{../id}}-{{id}}" {{#if ticked}}checked{{/if}} {{#if suppressed}}disabled{{/if}} data-set="setTag" data-side="gm" data-id="{{../id}}" data-field="{{id}}"> {{name}}{{#if suppressed}} <small>{{localize "SYNTYCHE.Adversary.TagSuppressed"}}</small>{{/if}}</label>{{/each}}
+  {{/if}}
+  {{else}}
+  <div class="line"><strong>{{name}}</strong> <span>{{#if isLeader}}{{localize "SYNTYCHE.Setup.Leader"}}{{else if backing}}{{localize "SYNTYCHE.Setup.Backing"}}{{else}}{{localize "SYNTYCHE.Setup.NotBacking"}}{{/if}}</span></div>
+  {{/if}}
+</div>
+{{else}}
+<p>{{localize "SYNTYCHE.Conflict.Nobody"}}</p>
+{{/each}}
+{{#if isGM}}
+<div class="line">
+  <input type="text" name="{{id}}-new" placeholder="{{localize "SYNTYCHE.Conflict.NewName"}}" aria-label="{{localize "SYNTYCHE.Conflict.NewName"}}" data-new-name="{{id}}">
+  <button type="button" data-action="addPerson">{{localize "SYNTYCHE.Conflict.Add"}}</button>
+</div>
+<small>{{localize "SYNTYCHE.Conflict.DropHint"}}</small>
+{{/if}}
+
+{{#if isGM}}<h3>{{localize "SYNTYCHE.Conflict.Start"}}</h3>{{else if setup.canRoll}}<h3>{{localize "SYNTYCHE.Conflict.Start"}}</h3>{{/if}}
+{{#if setup.isParty}}
+{{#if isGM}}
+<label class="line"><span>{{localize "SYNTYCHE.Setup.Leader"}}</span>
+  <select name="partyLeader" data-set="setSetup" data-side="party" data-field="partyLeader">
+    <option value="">{{localize "SYNTYCHE.Setup.ChooseLeader"}}</option>
+    {{#each setup.leaders}}<option value="{{id}}" {{#if selected}}selected{{/if}}>{{name}}</option>{{/each}}
+  </select>
+</label>
+{{/if}}
+{{#if setup.canRoll}}
+<div class="line">
+  <select name="disposition-skill" aria-label="{{localize "SYNTYCHE.Setup.Skill"}}" data-skill>
+    {{#each setup.skills}}<optgroup label="{{label}}">{{#each choices}}<option value="{{id}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</optgroup>{{/each}}
+  </select>
+  <button type="button" data-action="rollDisposition">{{localize "SYNTYCHE.Setup.Roll"}}</button>
+</div>
+{{/if}}
+{{#if isGM}}
+<label class="line"><span>{{localize "SYNTYCHE.Setup.RollResult"}}</span> <input type="number" name="party-roll" value="{{setup.roll}}" step="1" data-set="setSetup" data-side="party" data-field="roll"></label>
+<small>{{localize "SYNTYCHE.Setup.RollHint"}}</small>
+{{/if}}
+{{else}}
+{{#if setup.level}}
+<label class="line"><span>{{localize "SYNTYCHE.Setup.ValueFrom"}}</span>
+  <select name="valueFrom" data-set="setSetup" data-side="gm" data-field="valueFrom">{{#each setup.level}}<option value="{{id}}" {{#if selected}}selected{{/if}}>{{name}}</option>{{/each}}</select>
+</label>
+{{/if}}
+{{#if setup.trickster}}
+<label class="tick"><input type="checkbox" name="ambush" {{#if setup.ambush}}checked{{/if}} data-set="setSetup" data-side="gm" data-field="ambush"> {{setup.ambushLabel}}</label>
+<small>{{localize "SYNTYCHE.Setup.AmbushHint"}}</small>
+{{/if}}
+{{/if}}
+{{#if isGM}}
+<div class="line">
+  <label class="tick">{{localize "SYNTYCHE.Setup.Other"}} <input type="number" name="{{id}}-other" value="{{setup.other}}" step="1" data-set="setSetup" data-side="{{id}}" data-field="other"></label>
+  <input type="text" name="{{id}}-note" value="{{setup.note}}" placeholder="{{localize "SYNTYCHE.Setup.Note"}}" aria-label="{{localize "SYNTYCHE.Setup.Note"}}" data-set="setSetup" data-side="{{id}}" data-field="note">
+</div>
+{{/if}}
+{{/if}}
+
+<h3>{{localize "SYNTYCHE.Setup.SuperiorityTitle"}}</h3>
+{{#each setup.superiority}}
+<label class="tick"><input type="checkbox" name="{{../id}}-{{kind}}" {{#if ticked}}checked{{/if}} {{#unless ../isGM}}disabled{{/unless}} data-set="setSetup" data-side="{{../id}}" data-field="{{kind}}"> {{label}}</label>
+{{/each}}
+
+{{#unless setup.hidden}}
+<div class="sum">
+  {{#each setup.lines}}<span>{{this}}</span>{{/each}}
+  {{#if setup.problem}}<em>{{setup.problem}}</em>
+  {{else}}<strong>{{localize "SYNTYCHE.Conflict.Start"}}: {{setup.total}}</strong>{{/if}}
+</div>
+{{#if isGM}}
+<label class="line"><span>{{localize "SYNTYCHE.Setup.TypeTotal"}}</span> <input type="number" name="{{id}}-total" value="{{setup.typedTotal}}" min="0" step="1" data-set="setSetup" data-side="{{id}}" data-field="total"></label>
+<small>{{localize "SYNTYCHE.Setup.TypeTotalHint"}}</small>
+{{/if}}
+{{/unless}}
