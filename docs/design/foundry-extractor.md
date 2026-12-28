@@ -1,10 +1,10 @@
 # Foundry extractor review notes
 
-`foundry/syntyche-2d12/tools/extract.py` reads the generic Descriptors, Playbooks and Focuses, and the eight ready-made adversaries, from `docs/2d12System/` and writes JSON for the Syntyche system for Foundry VTT v14. The Typst source stays authoritative. To change the JSON, change the Typst and run the script again.
+`tools/extract.py` in [SyntycheFoundry](https://github.com/SkroxiousDM/SyntycheFoundry) reads the generic Descriptors, Playbooks and Focuses, and the eight ready-made adversaries, from the latest `docs/2d12System/` in this repository and writes JSON for the Syntyche system for Foundry VTT v14. The Typst source stays authoritative. To change the JSON, change the Typst and run the script again.
 
 ## Settled
 
-- System id `syntyche-2d12`, in its own top-level folder. Version 1 is core rules only; Optional Modules become separate Foundry modules.
+- System id `syntyche-2d12`, in its own repository. Version 1 is core rules only; Optional Modules become separate Foundry modules.
 - The book's wording is kept exactly.
 - `// PLAYTEST:` comments are kept with the ability that follows them, in `gmNotes`, for the GM only.
 - Focus 19, Lives Off the Land, requires Module B, so it stays out of the core pack and ships with the Module B add-on. The script writes it to `focuses-module-b.json`.
