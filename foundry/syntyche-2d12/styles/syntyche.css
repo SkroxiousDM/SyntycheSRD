@@ -525,3 +525,74 @@
   align-items: center;
   gap: 4px;
 }
+
+/* The adversary sheet */
+.syntyche-sheet .card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 8px;
+}
+
+.syntyche-sheet .card-grid.three {
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
+
+.syntyche-sheet .card-grid.ratings {
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+}
+
+.syntyche-sheet .card-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.syntyche-sheet .card-grid label input,
+.syntyche-sheet .card-grid select {
+  width: 100%;
+}
+
+.syntyche-sheet .count {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.syntyche-sheet .points input[type="checkbox"] {
+  width: auto;
+}
+
+.syntyche-sheet .points .wide {
+  flex: 1 1 180px;
+}
+
+.syntyche-sheet .points .wide span {
+  white-space: nowrap;
+}
+
+.syntyche-sheet .points .wide input {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+}
+
+.syntyche-sheet > p,
+.syntyche-sheet > ul {
+  margin: 0;
+}
+
+.syntyche-sheet .gm-note {
+  padding: 4px 8px;
+  border: 1px dashed currentColor;
+}
+
+.syntyche-roll .stacked {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.syntyche-roll textarea {
+  width: 100%;
+}
