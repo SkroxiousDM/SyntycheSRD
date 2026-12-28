@@ -1,10 +1,16 @@
 // Opens the roll window, pays for bonus dice, rolls and posts the result to chat.
-import { cardData, dryNote, rollDice, say, signed } from "./card.mjs";
-import { POOLS, SKILLS } from "./data-models.mjs";
+import { cardData, dryNote, rollDice } from "./card.mjs";
+import { POOLS, SKILLS, TAGS } from "./data-models.mjs";
+import { statusName, statusValue } from "./lists.mjs";
 import { BONUS_SOURCES, DIFFICULTIES, MAX_BONUS_DICE, effortCost, findShortage, sharedCost } from "./roll-rules.mjs";
+import { SCENE_CHANGED, getScene } from "./scene-list.mjs";
 import { changeTotals, getTotals, TOTALS_CHANGED } from "./shared-totals.mjs";
+import { levelOf, pickModifiers } from "./track-rules.mjs";
+import { say, signed } from "./words.mjs";
 
 const TEMPLATES = "systems/syntyche-2d12/templates";
+/** The most tags that can add Power to one roll (Core Rules §3.4). */
+const MAX_TAGS = 2;
 const { renderTemplate } = foundry.applications.handlebars;
 
 /** Read a whole number from the roll window, kept between two limits. An empty box counts as 0. */
@@ -55,11 +61,14 @@ async function askForRoll(actor, skill) {
     sources: Object.entries(BONUS_SOURCES).map(([id, most]) => ({
       label: say(`Bonus.${id}`), hint: say(`BonusHint.${id}`),
       boxes: Array.from({ length: most }, (_, index) => `${id}${index + 1}`)
-    }))
+    })),
+    statuses: actor.system.statuses.map(status => ({ id: status.id, label: statusName(status), scope: status.scope })),
+    conditions: getScene().conditions.map(({ id, name, marks, scope }) => ({ id, label: `${name} ${levelOf(marks)}`, scope })),
+    tags: TAGS.map(id => ({ id, ...actor.system.tags[id] })).filter(tag => tag.name)
   });
 
   let refresh = () => {};
-  const watching = [TOTALS_CHANGED, "updateActor"].map(name => [name, Hooks.on(name, () => refresh())]);
+  const watching = [TOTALS_CHANGED, SCENE_CHANGED, "updateActor"].map(name => [name, Hooks.on(name, () => refresh())]);
   const answers = await foundry.applications.api.DialogV2.input({
     classes: ["syntyche"],
     window: { title: say("Roll.Title", { skill: say(`Skill.${skill}`), rating: signed(actor.system.skills[skill]) }) },
@@ -67,7 +76,11 @@ async function askForRoll(actor, skill) {
     content,
     ok: { action: "ok", label: say("Roll.Button"), icon: "fa-solid fa-dice" },
     rejectClose: false,
-    render: (event, dialog) => { refresh = watchBonusDice(dialog.element, actor); }
+    render: (event, dialog) => {
+      const checks = [watchBonusDice(dialog.element, actor), watchModifiers(dialog.element, actor), watchTags(dialog.element)];
+      refresh = () => checks.forEach(check => check());
+      refresh();
+    }
   });
   for (const [name, id] of watching) Hooks.off(name, id);
   return answers;
@@ -97,13 +110,43 @@ function watchBonusDice(element, actor) {
   return update;
 }
 
+/** Show which statuses and Conditions count. Returns the function that works them out again. */
+function watchModifiers(element, actor) {
+  const inputs = [...element.querySelectorAll("[name^=status-], [name^=condition-]")];
+  const line = element.querySelector(".counted");
+  const update = () => {
+    const answers = Object.fromEntries(inputs.map(input => [input.name, input.type === "checkbox" ? input.checked : input.value]));
+    const counted = countModifiers(actor, answers).map(({ name, value }) => `${name} ${signed(value)}`);
+    line.textContent = counted.length ? say("Roll.Counted", { list: counted.join(", ") }) : "";
+  };
+  for (const input of inputs) input.addEventListener("change", update);
+  return update;
+}
+
+/** Once two tags count, lock the boxes that are left. Burned tags are always locked. */
+function watchTags(element) {
+  const boxes = [...element.querySelectorAll(".tag-choices [type=checkbox]:not([disabled])")];
+  const other = element.querySelector("[name=otherTags]");
+  const update = () => {
+    const full = boxes.filter(box => box.checked).length + whole(other.value, 0, MAX_TAGS) >= MAX_TAGS;
+    for (const box of boxes) box.disabled = full && !box.checked;
+  };
+  for (const input of [...boxes, other]) input.addEventListener("change", update);
+  return update;
+}
+
+/** The highest helpful and harmful status, then the highest helpful and harmful Condition, from those the player chose. */
+function countModifiers(actor, answers) {
+  const statuses = actor.system.statuses.filter(({ id }) => answers[`status-${id}`]).map(status => ({ name: status.name, value: statusValue(status) }));
+  const signs = { helps: 1, hinders: -1 };
+  const conditions = getScene().conditions.map(({ id, name, marks }) => ({ name, value: levelOf(marks) * (signs[answers[`condition-${id}`]] ?? 0) }));
+  return [...pickModifiers(statuses), ...pickModifiers(conditions)];
+}
+
 async function makeRoll(actor, skill, answers, bonus) {
   const modifiers = [
     [say(`Skill.${skill}`), actor.system.skills[skill]],
-    [say("Roll.HelpfulStatus"), whole(answers.statusHelpful, 0, 6)],
-    [say("Roll.HarmfulStatus"), -whole(answers.statusHarmful, 0, 6)],
-    [say("Roll.HelpfulCondition"), whole(answers.conditionHelpful, 0, 6)],
-    [say("Roll.HarmfulCondition"), -whole(answers.conditionHarmful, 0, 6)],
+    ...countModifiers(actor, answers).map(({ name, value }) => [name, value]),
     [say("Roll.OtherModifier"), whole(answers.otherModifier, -99, 99)]
   ];
   const modifier = modifiers.reduce((total, [, value]) => total + value, 0);
@@ -112,19 +155,24 @@ async function makeRoll(actor, skill, answers, bonus) {
   const { rolls, dice } = await rollDice({ bonusDice, modifier, risky });
 
   const difficulty = Number(answers.difficulty);
+  const tagsUsed = TAGS.filter(id => answers[id] && actor.system.tags[id].name && !actor.system.tags[id].burned).slice(0, MAX_TAGS);
+  const dry = runsDry(bonus, actor, answers.pool);
   const card = {
     actor: actor.uuid,
     heading: say("Card.Heading", { skill: say(`Skill.${skill}`), difficulty }),
     difficulty, risky, modifier, bonus, dice,
-    tags: whole(answers.tags, 0, 2),
+    tags: Math.min(MAX_TAGS, tagsUsed.length + whole(answers.otherTags, 0, MAX_TAGS)),
+    tagsUsed, // These can't also be burned on this roll.
+    tagNames: tagsUsed.map(id => actor.system.tags[id].name).join(", "),
     modifiers: modifiers.filter(([, value], index) => index === 0 || value).map(([label, value]) => `${label} ${signed(value)}`),
     pool: answers.pool,
     costs: bonusDiceCosts(bonus, actor, answers),
-    dry: runsDry(bonus, actor, answers.pool) ? [dryNote(actor.name, answers.pool)] : [],
+    dry: dry ? [dryNote(actor.name, answers.pool)] : [],
+    dryOwed: dry ? [{ actor: actor.uuid, pool: answers.pool }] : [], // Running-dry statuses still to record.
     helpers: 0, // Bonus dice from Help that allies have paid for.
     invokes: 0, // Times an Invoke has added +2.
     complications: [],
-    power: { effort: 0, weal: 0 }, // Power bought after the roll.
+    power: { effort: 0, weal: 0, burned: 0 }, // Power bought after the roll, or gained by burning tags.
     banked: null // Power turned into Weal. Any number here means the card is finished.
   };
 
