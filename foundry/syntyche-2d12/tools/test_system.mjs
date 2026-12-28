@@ -48,13 +48,17 @@ const { BONUS_SOURCES, DIFFICULTIES } = await import("../module/roll-rules.mjs")
 const { SEVERITIES } = await import("../module/card-rules.mjs");
 const { SceneList } = await import("../module/scene-list.mjs");
 const { EntrySheet } = await import("../module/entry-sheet.mjs");
+const { AdversarySheet } = await import("../module/adversary-sheet.mjs");
+const { POWER_TAGS, WEAKNESS_TAGS } = await import("../module/adversary-model.mjs");
+const { RANKS, RATINGS, ROLES } = await import("../module/adversary-rules.mjs");
 const { PACKS, makeItems } = await import("./build-packs.js");
 const { SCALES } = await import("../module/lists.mjs");
 const { Tracker } = await import("../module/tracker.mjs");
 const ASKED = ["help", "invoke", "state", "add", "bank", "burn", "dry"];
 const KINDS = ["status", "condition", "truth"];
 const OUTCOMES = ["cleanSuccess", "successWithComplication", "criticalSuccess", "failureWithBenefit", "failureWithComplication", "criticalFailure"];
-const [, scope, Sheet, options] = registered[0];
+const sheetFor = type => registered.find(([, , , { types }]) => types.includes(type));
+const [, , Sheet, options] = sheetFor("character");
 const template = read("templates/character-sheet.hbs");
 
 test("the id matches the folder and every listed file exists", () => {
@@ -62,7 +66,7 @@ test("the id matches the folder and every listed file exists", () => {
   for (const path of [...manifest.esmodules, ...manifest.styles, ...manifest.languages.map(l => l.path)]) {
     assert.ok(existsSync(join(root, path)), path);
   }
-  for (const { template, templates = [] } of [Sheet, EntrySheet, Tracker, SceneList].flatMap(({ PARTS }) => Object.values(PARTS))) {
+  for (const { template, templates = [] } of [Sheet, AdversarySheet, EntrySheet, Tracker, SceneList].flatMap(({ PARTS }) => Object.values(PARTS))) {
     for (const path of [template, ...templates]) assert.ok(existsSync(join(root, path.replace(`systems/${manifest.id}/`, ""))), path);
     // Foundry can only use a shared template if the window lists it.
     for (const [, path] of read(template.replace(`systems/${manifest.id}/`, "")).matchAll(/{{> "([^"]+)"/g)) assert.ok(templates.includes(path), path);
@@ -78,9 +82,12 @@ test("the manifest gives a minimum and a verified Foundry version", () => {
 test("every Actor type has a data model, a sheet and a name", () => {
   const types = Object.keys(manifest.documentTypes.Actor);
   assert.deepEqual(Object.keys(CONFIG.Actor.dataModels), types);
-  assert.deepEqual(options.types, types);
-  assert.equal(scope, manifest.id);
-  for (const type of types) assert.ok(words.TYPES.Actor[type], type);
+  for (const type of types) {
+    const [, scope, , { types: listed, label }] = sheetFor(type);
+    assert.equal(scope, manifest.id);
+    assert.deepEqual(listed, [type]);
+    assert.ok(words.TYPES.Actor[type] && lookUp(words, label), type);
+  }
 });
 
 /** Follow a saved value down through the data model, and list the text it finds. */
@@ -98,7 +105,7 @@ function compare(field, value, path, found) {
 
 test("the compendiums fit the data models, and all formatted text is listed in the manifest", () => {
   assert.deepEqual(Object.keys(CONFIG.Item.dataModels), Object.keys(manifest.documentTypes.Item));
-  assert.deepEqual(registered[1][3].types, Object.keys(manifest.documentTypes.Item));
+  assert.deepEqual(sheetFor("focus")[3].types, Object.keys(manifest.documentTypes.Item));
   assert.deepEqual(manifest.packs.map(pack => pack.name), Object.keys(PACKS));
   const ids = [];
   for (const [pack, count] of Object.entries({ descriptors: 24, playbooks: 6, focuses: 23 })) {
@@ -119,21 +126,40 @@ test("the compendiums fit the data models, and all formatted text is listed in t
     const formatted = new Set(found.filter(({ html }) => html).map(({ path }) => path));
     assert.deepEqual(new Set(manifest.documentTypes.Item[type].htmlFields), formatted, type);
   }
-  assert.equal(new Set(ids).size, 53);
+  const adversaries = makeItems("adversaries");
+  assert.equal(adversaries.length, 8);
+  for (const actor of adversaries) {
+    ids.push(actor._id);
+    assert.equal(actor._key, `!actors!${actor._id}`);
+    const found = [];
+    compare(new SchemaField(CONFIG.Actor.dataModels.adversary.defineSchema()), actor.system, "", found);
+    for (const { path, value } of found) assert.doesNotMatch(value, /{{|<|&\w+;/, `${actor.name} ${path}`);
+  }
+  assert.equal(new Set(ids).size, 61);
   assert.ok(!makeItems("focuses").some(item => item.name === "Lives Off the Land"));
 });
 
-test("every form field on the sheet is saved", () => {
-  const schema = CONFIG.Actor.dataModels.character.defineSchema();
-  const names = [...template.matchAll(/ name="system\.([^"]+)"/g)].map(match => match[1]);
-  const ids = name => ({ skills: Object.keys(SKILLS), tags: TAGS, pools: POOLS })[name.split(".")[0]];
-  const paths = names.flatMap(name => name.includes("{{id}}") ? ids(name).map(id => name.replace("{{id}}", id)) : [name]);
-  assert.equal(TAGS.length, 12);
-  assert.equal(paths.length, 62);
+/** Check that each box on a sheet has a saved field, and return how many boxes there are. */
+function checkForm(type, text, groups) {
+  const schema = CONFIG.Actor.dataModels[type].defineSchema();
+  const names = [...text.matchAll(/ name="system\.([^"]+)"/g)].map(match => match[1]);
+  const paths = names.flatMap(name => name.includes("{{id}}") ? groups[name.split(".")[0]].map(id => name.replace("{{id}}", id)) : [name]);
   for (const path of paths) {
     const field = path.split(".").reduce((at, key) => (at?.fields ?? at)?.[key], schema);
-    assert.ok([BooleanField, NumberField, StringField].some(type => field instanceof type), path);
+    assert.ok([BooleanField, NumberField, StringField].some(kind => field instanceof kind), path);
   }
+  return paths.length;
+}
+
+test("every form field on the sheets is saved", () => {
+  assert.equal(TAGS.length, 12);
+  assert.equal(checkForm("character", template, { skills: Object.keys(SKILLS), tags: TAGS, pools: POOLS }), 62);
+  const groups = { ratings: RATINGS, powerTags: POWER_TAGS, weaknessTags: WEAKNESS_TAGS };
+  assert.equal(checkForm("adversary", read("templates/adversary-sheet.hbs"), groups), 49);
+});
+
+test("only the GM can open the adversary compendium", () => {
+  assert.deepEqual(manifest.packs.filter(pack => pack.ownership.PLAYER === "NONE").map(pack => pack.name), ["adversaries"]);
 });
 
 test("the book's 20 skills each have a pool", () => {
@@ -147,7 +173,7 @@ test("every phrase in the templates and code has English text", () => {
   const keys = [
     options.label,
     ...[...templates.matchAll(/localize "([^"]+)"/g)].map(match => match[1]),
-    ...[...code.matchAll(/"((?:Ability|Action|Ask|Card|Drop|List|Roll|Stop|Totals)\.\w+)"/g)].map(match => `SYNTYCHE.${match[1]}`),
+    ...[...code.matchAll(/"((?:Ability|Action|Adversary|Ask|Card|Drop|Fill|List|Roll|Special|Stop|Totals)\.\w+)"/g)].map(match => `SYNTYCHE.${match[1]}`),
     ...[...`${code}${read("syntyche.mjs")}`.matchAll(/"(SYNTYCHE\.[\w.]+)"/g)].map(match => match[1])
   ];
   for (const key of keys) assert.equal(typeof lookUp(words, key), "string", key);
@@ -155,6 +181,10 @@ test("every phrase in the templates and code has English text", () => {
   // Phrases whose last word is filled in while the system runs.
   const groups = {
     Pool: POOLS,
+    Rank: Object.keys(RANKS),
+    Role: Object.keys(ROLES),
+    RoleTrait: Object.keys(ROLES),
+    Rating: RATINGS,
     Skill: Object.keys(SKILLS),
     Difficulty: Object.keys(DIFFICULTIES),
     Bonus: Object.keys(BONUS_SOURCES),
