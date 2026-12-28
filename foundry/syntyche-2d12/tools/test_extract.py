@@ -58,6 +58,8 @@ class Book(unittest.TestCase):
         self.assertEqual(len(files['focuses']), 23)
         self.assertEqual([len(p['abilities']) for p in playbooks], [9] * 6)
         self.assertEqual([len(f['abilities']) for f in focuses], [5] * 24)
+        self.assertEqual(len(files['adversaries']), 8)
+        self.assertEqual([len(a['specials']) for a in files['adversaries']], [1, 1, 1, 2, 1, 2, 2, 3])
         self.assertEqual([(f['number'], f['requiresModule']) for f in focuses if f['requiresModule']], [(19, 'B')])
 
     def changed(self, name, old, new):
@@ -90,6 +92,9 @@ class Book(unittest.TestCase):
                 ('chapter-5.3-bellator.typ', '    [2], [#strong[Bodyguard]', '    [2a], [#strong[Bodyguard]'),
                 ('chapter-5.3-bellator.typ', '@pb-ability-notation', '@pb-missing'),
                 ('chapter-5.4-furcifer.typ', '=== 4.1', 'A stray rule.\n\n=== 4.1'),
+                ('chapter-adversaries-part-3.typ', 'Tell: the circling', 'Tells: the circling'),
+                ('chapter-adversaries-part-3.typ', 'Dirty Trick (1)', 'Dirty Tricks (1)'),
+                ('chapter-adversaries.typ', '[Brute], [Attack]', '[Brute]'),
                 ('chapter-6.3-combat-focuses.typ', '- #strong[Tags:]', 'A stray rule.\n\n- #strong[Tags:]')):
             with self.subTest(new=new):
                 report, failed = self.changed(name, old, new)
