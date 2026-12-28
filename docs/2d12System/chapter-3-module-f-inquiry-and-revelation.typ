@@ -123,4 +123,3 @@ Oracles, divinations, scrying, speaking to the dead and similar methods are tool
 ]]
 // ART: An investigator's wall of pinned notes and string converging on one name.
 #art-fill(min: 6cm, file: "25-module_f-inquiry.jpg")[An investigator's wall of pinned notes and string converging on one name.]
-#pagebreak()
