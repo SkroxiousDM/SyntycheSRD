@@ -1,4 +1,4 @@
-// Builds the three compendiums in packs/ from the generated JSON in src/packs/. Close Foundry first, then run `npm install` and `npm run build` in this folder.
+// Builds the four compendiums in packs/ from the generated JSON in src/packs/. Close Foundry first, then run `npm install` and `npm run build` in this folder.
 import { createHash } from "node:crypto";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -11,7 +11,8 @@ const read = path => JSON.parse(readFileSync(join(root, path), "utf8"));
 export const PACKS = {
   descriptors: { type: "descriptor", img: "icons/svg/eye.svg" },
   playbooks: { type: "playbook", img: "icons/svg/book.svg" },
-  focuses: { type: "focus", img: "icons/svg/target.svg" }
+  focuses: { type: "focus", img: "icons/svg/target.svg" },
+  adversaries: { type: "adversary", img: "icons/svg/mystery-man.svg" }
 };
 
 /** Foundry needs a 16-character id. Making it from ours keeps it the same in every build, so links to entries still work. */
@@ -34,19 +35,58 @@ function linkAll(value, references) {
   return value;
 }
 
-/** The Items for one compendium, as Foundry stores them. */
+/** Write section numbers as plain text, for boxes the GM can edit. The links are listed beside the text. */
+export function listReferences(text, references) {
+  const links = [];
+  const plain = text.replace(/{{ref:([\w-]+)(?:\|(§*))?}}/g, (token, label, sign = "§") => {
+    const { section, url } = references[label];
+    if (!links.some(link => link.section === section)) links.push({ section, url });
+    return sign + section;
+  });
+  return { plain, links };
+}
+
+/** Put a list of names into the sheet's numbered boxes. */
+function fillSlots(names, word, count, extra) {
+  if (names.length > count) throw new Error(`The sheet has only ${count} ${word} boxes`);
+  return Object.fromEntries(Array.from({ length: count }, (_, index) => [`${word}${index + 1}`, { name: names[index] ?? "", ...extra }]));
+}
+
+/** What the adversary sheet saves for one of the book's cards. */
+function adversarySystem({ strong, poor, shrugs, bodies, powerTags, weaknessTags, specials, ...card }, references) {
+  return {
+    ...card,
+    strong: strong[0][0],
+    strong2: strong[1]?.[0] ?? "",
+    poor: poor[0][0],
+    shrugs: { value: shrugs, max: shrugs },
+    bodies: { value: bodies, max: bodies },
+    powerTags: fillSlots(powerTags, "power", 8, { suppressed: false }),
+    weaknessTags: fillSlots(weaknessTags, "weakness", 4, { known: false }),
+    specials: specials.map(({ name, cost, costNote, text }, index) => {
+      const [note, body] = [costNote, text].map(words => listReferences(words, references));
+      const links = [...note.links, ...body.links.filter(link => !note.links.some(({ section }) => section === link.section))];
+      return { id: `special${index + 1}`, name, cost, costNote: note.plain, text: body.plain, links };
+    }),
+    statuses: []
+  };
+}
+
+/** The entries for one compendium, as Foundry stores them. */
 export function makeItems(pack) {
-  const { version, id: systemId, compatibility } = read("system.json");
+  const { version, id: systemId, compatibility, packs } = read("system.json");
   const references = read("src/packs/references.json");
   const { type, img } = PACKS[pack];
+  const isActor = packs.find(({ name }) => name === pack).type === "Actor";
   return read(`src/packs/${pack}.json`).map(({ id, name, source, suggestedSkillRatings, requiresModule, ...system }, index) => {
     if (requiresModule) throw new Error(`${name} belongs in a module, not the core compendium`);
     if (type === "descriptor") delete system.number;
     return {
       _id: packId(id),
-      _key: `!items!${packId(id)}`,
+      _key: `!${isActor ? "actors" : "items"}!${packId(id)}`,
       name, type, img,
-      system: { key: id, ...linkAll(system, references) },
+      system: isActor ? adversarySystem(system, references) : { key: id, ...linkAll(system, references) },
+      ...(isActor ? { items: [], prototypeToken: { name, texture: { src: img }, disposition: -1 } } : {}),
       effects: [], folder: null, flags: {},
       sort: (index + 1) * 100000,
       ownership: { default: 0 },
