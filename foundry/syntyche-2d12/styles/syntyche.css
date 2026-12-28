@@ -427,3 +427,101 @@
   align-self: flex-start;
   width: auto;
 }
+
+/* Abilities, reading windows, and the windows for adding entries and choosing abilities */
+.syntyche-sheet .read {
+  flex: 0 0 28px;
+  width: 28px;
+  padding: 0;
+}
+
+.syntyche-sheet .abilities {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.syntyche-sheet .abilities p {
+  margin: 0;
+}
+
+.syntyche-sheet .abilities details {
+  padding: 6px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+}
+
+.syntyche-sheet .abilities summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.syntyche-sheet .abilities > button {
+  align-self: flex-start;
+  width: auto;
+}
+
+.syntyche-entry {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.syntyche-entry > * {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+.syntyche-entry dl,
+.syntyche-ability dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 4px 10px;
+  margin: 4px 0;
+}
+
+.syntyche-entry dl {
+  grid-template-columns: minmax(auto, 130px) 1fr;
+}
+
+.syntyche-entry .syntyche-ability dl {
+  grid-template-columns: 60px 1fr;
+}
+
+.syntyche-entry dt,
+.syntyche-ability dt {
+  font-weight: bold;
+}
+
+.syntyche-entry dd,
+.syntyche-ability dd {
+  min-width: 0;
+  margin: 0;
+}
+
+.syntyche-ability .module,
+.syntyche-roll .module {
+  display: inline-block;
+  padding: 0 6px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+}
+
+.syntyche-ability .gm-note {
+  margin: 4px 0;
+  padding: 4px 8px;
+  border: 1px dashed currentColor;
+}
+
+.syntyche-roll .changes {
+  margin: 0;
+}
+
+.syntyche-roll .choice label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
