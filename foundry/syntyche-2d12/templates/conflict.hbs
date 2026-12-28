@@ -13,6 +13,13 @@
     <strong>{{exchange}}</strong>
   </div>
 
+  {{#if defeat}}
+  <div class="defeat">
+    <strong>{{defeat.title}}</strong>
+    <p>{{defeat.text}}</p>
+  </div>
+  {{/if}}
+
   <div class="sides">
     {{#each sides}}
     <section class="side" {{#if isGM}}data-drop="{{id}}"{{/if}}>
@@ -21,6 +28,11 @@
         {{#if isGM}}<input type="text" name="{{id}}-objective" value="{{objective}}" data-set="setSide" data-side="{{id}}" data-field="objective">
         {{else}}<span>{{#if objective}}{{objective}}{{else}}{{localize "SYNTYCHE.Conflict.NoObjective"}}{{/if}}</span>{{/if}}
       </label>
+      {{#if ../settingUp}}
+      {{> "systems/syntyche-2d12/templates/conflict-setup.hbs" this}}
+      {{else if ../defeat}}
+      <div class="disposition"><span>{{localize "SYNTYCHE.Conflict.Start"}}</span> <strong>{{start}}</strong></div>
+      {{else}}
       <div class="disposition">
         <span>{{localize "SYNTYCHE.Conflict.Disposition"}}</span>
         {{#if typeCurrent}}<input type="number" name="{{id}}-current" value="{{current}}" min="0" step="1" aria-label="{{localize "SYNTYCHE.Conflict.Current"}}" data-set="setSide" data-side="{{id}}" data-field="current">
@@ -92,6 +104,7 @@
       {{#if canChange}}<button type="button" data-action="change">{{localize "SYNTYCHE.Conflict.Change"}}</button>{{/if}}
       {{/if}}
       {{/if}}
+      {{/if}}
     </section>
     {{/each}}
   </div>
@@ -110,11 +123,14 @@
 
   {{#if isGM}}
   <div class="line buttons">
-    {{#if finished}}<button type="button" data-action="nextExchange">{{localize "SYNTYCHE.Conflict.Next"}}</button>
+    {{#if settingUp}}<button type="button" data-action="finishSetup" {{#unless canFinish}}disabled{{/unless}}>{{localize "SYNTYCHE.Setup.Finish"}}</button>
+    {{else if defeat}}
+    {{else if finished}}<button type="button" data-action="nextExchange">{{localize "SYNTYCHE.Conflict.Next"}}</button>
     {{else}}<button type="button" data-action="reveal" {{#unless canReveal}}disabled{{/unless}}>{{revealLabel}}</button>{{/if}}
+    {{#if canGoBack}}<button type="button" data-action="backToSetup">{{localize "SYNTYCHE.Setup.Back"}}</button>{{/if}}
     <button type="button" data-action="end">{{localize "SYNTYCHE.Conflict.End"}}</button>
   </div>
-  {{#if waiting}}<small>{{localize "SYNTYCHE.Conflict.Waiting"}}</small>{{/if}}
+  {{#if scripting}}{{#if waiting}}<small>{{localize "SYNTYCHE.Conflict.Waiting"}}</small>{{/if}}{{/if}}
   {{/if}}
   {{/unless}}
 </div>
