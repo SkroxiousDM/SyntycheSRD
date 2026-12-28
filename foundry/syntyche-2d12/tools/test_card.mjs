@@ -10,7 +10,8 @@ const makeCard = (complication, other, extra = {}) => ({
   bonus: { effort: 0, weal: 0, woe: 0, help: 0, specialisation: 0 },
   helpers: 0, invokes: 0, complications: [], power: { effort: 0, weal: 0 }, banked: null, ...extra
 });
-const purse = { effortLevel: 1, edge: 0, points: 9, tyche: 3, weal: 4, woe: 4 };
+const tags = { tag1: { name: "Built Like a Door" }, tag2: { name: "My Word Is Iron" }, tag3: { name: "Old Debt", burned: true }, tag4: { name: "" } };
+const purse = { effortLevel: 1, edge: 0, points: 9, tyche: 3, weal: 4, woe: 4, tags };
 const buy = (card, request, extra) => planPurchase(card, request, { ...purse, ...extra });
 const clean = makeCard(6, 12); // Total 18: Clean Success with 2 Power.
 const trouble = makeCard(12, 6); // Success with Complication.
@@ -114,6 +115,18 @@ test("+1 Power costs 2 Weal, or Effort up to the Effort Level", () => {
   assert.equal(buy({ ...clean, bonus: { ...clean.bonus, effort: 1 } }, { step: "powerEffort" }).problem, "effortLevel");
   assert.equal(buy(clean, { step: "powerEffort" }, { points: 2 }).problem, "points");
   assert.equal(buy(clean, { step: "powerEffort" }, { points: 3 }).points, -3); // Exact last points are allowed.
+});
+
+test("burning a tag adds 1 Power on a success, past the limit of two tags", () => {
+  const card = { ...clean, tags: 2, tagsUsed: ["tag1"] };
+  assert.equal(resolveCard(card).totalPower, 4);
+  const plan = buy(card, { step: "burn", tag: "tag2" });
+  assert.equal(plan.burn, "tag2");
+  assert.equal(resolveCard(plan.card).totalPower, 5);
+  // Not a tag that already adds Power here, a burned one, an empty slot or one that doesn't exist.
+  for (const tag of ["tag1", "tag3", "tag4", "tag99", undefined]) assert.equal(buy(card, { step: "burn", tag }).problem, "tag");
+  assert.equal(buy(makeCard(3, 5), { step: "burn", tag: "tag2" }).problem, "closed"); // A failed roll.
+  assert.deepEqual(openSteps(buy(state(trouble, "minor"), { step: "burn", tag: "tag2" }).card).buyOff, []);
 });
 
 test("a failed roll can't buy or bank Power", () => {

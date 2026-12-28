@@ -1,7 +1,8 @@
-// Foundry loads this file first. It sets up the character sheet, the chat cards and the Weal and Woe tracker.
+// Foundry loads this file first. It sets up the character sheet, the chat cards, the scene list and the Weal and Woe tracker.
 import { CharacterData } from "./module/data-models.mjs";
 import { CharacterSheet } from "./module/character-sheet.mjs";
 import { registerCards } from "./module/card.mjs";
+import { registerSceneList } from "./module/scene-list.mjs";
 import { registerSharedTotals } from "./module/shared-totals.mjs";
 import { openTracker, startTracker } from "./module/tracker.mjs";
 
@@ -13,6 +14,7 @@ Hooks.once("init", () => {
     label: "SYNTYCHE.Sheet.Character"
   });
   registerSharedTotals();
+  registerSceneList();
   registerCards();
 });
 

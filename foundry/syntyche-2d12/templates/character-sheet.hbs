@@ -45,4 +45,18 @@
     </fieldset>
     {{/each}}
   </div>
+
+  <h2>{{localize "SYNTYCHE.Sheet.Tags"}}</h2>
+  <div class="tags">
+    {{#each tags}}
+    <div class="tag">
+      <input type="text" name="system.tags.{{id}}.name" value="{{name}}" aria-label="{{localize "SYNTYCHE.Sheet.Tag"}}">
+      <label><input type="checkbox" name="system.tags.{{id}}.burned" {{#if burned}}checked{{/if}}> {{localize "SYNTYCHE.Sheet.Burned"}}</label>
+    </div>
+    {{/each}}
+  </div>
+
+  <h2>{{localize "SYNTYCHE.Sheet.Statuses"}}</h2>
+  <small>{{localize "SYNTYCHE.List.TrackHint"}}</small>
+  {{> "systems/syntyche-2d12/templates/list.hbs" statuses}}
 </div>

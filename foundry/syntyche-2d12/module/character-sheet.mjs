@@ -1,5 +1,6 @@
 // The character sheet window. Its layout is in templates/character-sheet.hbs.
-import { MAX_EDGE, MAX_EFFORT_LEVEL, MAX_REFRESH, MAX_SKILL, POOLS, SKILLS } from "./data-models.mjs";
+import { MAX_EDGE, MAX_EFFORT_LEVEL, MAX_REFRESH, MAX_SKILL, POOLS, SKILLS, TAGS } from "./data-models.mjs";
+import { LIST_TEMPLATE, changeList, listContext } from "./lists.mjs";
 import { rollSkill } from "./roll.mjs";
 import { tycheCap } from "./roll-rules.mjs";
 import { openTracker } from "./tracker.mjs";
@@ -10,14 +11,14 @@ const { ActorSheetV2 } = foundry.applications.sheets;
 export class CharacterSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   static DEFAULT_OPTIONS = {
     classes: ["syntyche", "character"],
-    position: { width: 640 },
+    position: { width: 640, height: 800 },
     window: { resizable: true },
     form: { submitOnChange: true }, // Save each field as soon as it changes.
-    actions: { rollSkill: CharacterSheet.#onRollSkill, openTracker: () => openTracker() }
+    actions: { rollSkill: CharacterSheet.#onRollSkill, changeList: CharacterSheet.#onChangeList, openTracker: () => openTracker() }
   };
 
   static PARTS = {
-    sheet: { template: "systems/syntyche-2d12/templates/character-sheet.hbs" }
+    sheet: { template: "systems/syntyche-2d12/templates/character-sheet.hbs", templates: [LIST_TEMPLATE], scrollable: [""] }
   };
 
   /** Gather what the template shows. */
@@ -33,6 +34,8 @@ export class CharacterSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       maxEffortLevel: MAX_EFFORT_LEVEL,
       maxRefresh: MAX_REFRESH,
       maxTyche: tycheCap(system.tyche.refresh),
+      tags: TAGS.map(id => ({ id, ...system.tags[id] })),
+      statuses: listContext("status", system.statuses, this.isEditable),
       pools: POOLS.map(pool => ({
         id: pool,
         label: `SYNTYCHE.Pool.${pool}`,
@@ -58,5 +61,12 @@ export class CharacterSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   /** Open the roll window for the skill that was clicked. */
   static #onRollSkill(event, target) {
     return rollSkill(this.document, target.dataset.skill);
+  }
+
+  /** Add, change or remove a status. */
+  static #onChangeList(event, target) {
+    if (!this.isEditable) return;
+    const actor = this.document;
+    return changeList(target.dataset, () => actor._source.system.statuses, statuses => actor.update({ "system.statuses": statuses }));
   }
 }

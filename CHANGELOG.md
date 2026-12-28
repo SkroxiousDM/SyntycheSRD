@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Foundry VTT tags, statuses and scene list (2026-12-27)
+
+- The Foundry character sheet has nine tags, each with a Burned box, and statuses on six-box tracks.
+- A scene window, opened from the Weal and Woe tracker, lists situational Conditions and Truths. Everyone can read it and the GM edits it.
+- The roll window lists the character's tags and statuses and the scene's Conditions. The player ticks what applies, and only the strongest helpful and harmful status and Condition count.
+- Chat card buttons burn a tag for +1 Power after a success and record a running-dry status on the character's sheet. The system is now version 0.5.0.
+
 ### Added — Foundry VTT spending after a roll (2026-12-27)
 
 - Buttons on the Foundry chat card pay for Help, Invoke (+2 or a full reroll), +1 Power (Effort or 2 Weal) and complication buyoffs. A purchase stops if the points fall short.

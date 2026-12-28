@@ -211,16 +211,30 @@
   text-align: center;
 }
 
-.syntyche-roll .modifiers {
-  display: grid;
-  grid-template-columns: 1fr 80px 80px;
-  align-items: center;
-  justify-items: center;
-  gap: 4px;
+.syntyche-roll .short {
+  flex: 0 0 130px;
+  width: 130px;
 }
 
-.syntyche-roll .modifiers > span {
-  justify-self: start;
+.syntyche-roll .counted {
+  margin: 0;
+  font-weight: bold;
+}
+
+.syntyche-roll .boxes label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* A long list of statuses, Conditions and tags scrolls, so the Roll button stays on the screen. */
+.syntyche-roll {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.syntyche-roll > * {
+  flex: 0 0 auto;
 }
 
 /* Red text can be hard to read on a dark theme, so a problem gets a red background like a failed roll. */
@@ -314,4 +328,102 @@
   height: auto;
   min-height: 28px;
   white-space: normal;
+}
+
+/* Tags, and the lists of statuses, Conditions and Truths */
+.syntyche-sheet {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.syntyche-sheet > * {
+  flex: 0 0 auto;
+}
+
+.syntyche-sheet .tags {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 6px 16px;
+}
+
+.syntyche-sheet .tag,
+.syntyche-sheet .tag label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.syntyche-sheet .tag input[type="text"] {
+  flex: 1;
+  min-width: 0;
+}
+
+.syntyche-list,
+.syntyche-scene {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.syntyche-scene {
+  overflow-y: auto;
+}
+
+.syntyche-scene > * {
+  flex: 0 0 auto;
+}
+
+.syntyche-scene h2,
+.syntyche-list p {
+  margin: 0;
+}
+
+.syntyche-list .entry {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+}
+
+.syntyche-list .entry-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 8px;
+}
+
+.syntyche-list .track,
+.syntyche-list .entry-buttons {
+  display: flex;
+  gap: 4px;
+}
+
+.syntyche-list .track button {
+  flex: 0 0 26px;
+  width: 26px;
+  height: 26px;
+  min-height: 0;
+  padding: 0;
+}
+
+.syntyche-list .track .marked {
+  background: #1f5c3a;
+  color: #fff;
+  font-weight: bold;
+}
+
+.syntyche-list .warning {
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: #7a1f1f;
+  color: #fff;
+}
+
+.syntyche-list .add {
+  align-self: flex-start;
+  width: auto;
 }

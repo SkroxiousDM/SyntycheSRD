@@ -19,7 +19,7 @@ export function resolveCard(card) {
   const other = Math.max(...others);
   const total = complication + other + card.modifier + INVOKE_BONUS * card.invokes;
   const result = resolveRoll({ complication, other, total, difficulty: card.difficulty, tags: card.tags });
-  const bought = card.power.effort + card.power.weal;
+  const bought = card.power.effort + card.power.weal + (card.power.burned ?? 0);
 
   const due = [];
   if (["successWithComplication", "failureWithComplication", "criticalFailure"].includes(result.outcome)) due.push("roll");
@@ -38,8 +38,8 @@ export function severitiesFor(card, source) {
 }
 
 /**
- * Which steps are open now, in the order of Core Rules §2: Woe buyoffs, then extra Power, then Power spent on
- * complications. Buying Power or reducing any complication ends the buyoffs for the whole roll.
+ * Which steps are open now, in the order of Core Rules §2: Woe buyoffs, then extra Power (bought, or from burning a tag), then Power spent on
+ * complications. Gaining Power or reducing any complication ends the buyoffs for the whole roll.
  */
 export function openSteps(card) {
   const { success, unstated, bought, powerLeft } = resolveCard(card);
@@ -64,7 +64,7 @@ export function openSteps(card) {
  * Work out what a purchase costs and how it changes the card. The card that is passed in stays as it was.
  * @param {object} card
  * @param {object} request          What was clicked, with the choices made. Its step is a name from openSteps.
- * @param {object} purse            What can be spent: { effortLevel, edge, points, tyche, weal, woe }.
+ * @param {object} purse            What can be spent: { effortLevel, edge, points, tyche, tags, weal, woe }.
  * @returns {object} Either { problem, ... }, or { card, points, tyche, weal, woe } with the amounts to add to each.
  */
 export function planPurchase(card, request, purse) {
@@ -130,6 +130,15 @@ export function planPurchase(card, request, purse) {
       if (purse.weal < POWER_IN_WEAL) return { problem: "weal", cost: POWER_IN_WEAL };
       next.power.weal++;
       return { ...plan, weal: -POWER_IN_WEAL };
+
+    case "burn": {
+      // A tag that already adds its Power to this roll can't be burned for more.
+      const tag = purse.tags[request.tag];
+      if (!steps.power) return closed;
+      if (!tag?.name || tag.burned || card.tagsUsed?.includes(request.tag)) return { problem: "tag" };
+      next.power.burned = (next.power.burned ?? 0) + 1;
+      return { ...plan, burn: request.tag };
+    }
 
     case "bank": {
       const { amount } = request;
