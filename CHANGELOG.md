@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Foundry VTT conflict tracker (2026-12-27)
+
+- A conflict window shows both sides' objectives, Disposition and participants. Each side locks in a hidden three-action script, and the GM reveals one volley at a time as independent, versus or trumped.
+- It warns about choices that break rotation. Changing a hidden action takes 2 Weal or 3 Woe (2 with a Leader). A boss side adds up shares typed by hand. The system is now version 0.8.0.
+
 ### Added — Foundry VTT adversary sheet (2026-12-27)
 
 - The Foundry system has an Adversary sheet that follows the book's card. **Fill in from Rank and Role** sets Threat, Shrugs or Bodies, ratings and the Role trait after listing the changes.
