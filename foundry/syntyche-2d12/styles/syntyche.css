@@ -99,6 +99,64 @@
   text-align: center;
 }
 
+.syntyche-sheet .points {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+}
+
+.syntyche-sheet .points label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.syntyche-sheet .points input {
+  width: 48px;
+  text-align: center;
+}
+
+.syntyche-sheet .points button {
+  width: auto;
+  margin-left: auto;
+}
+
+/* The Weal and Woe tracker, and its New session window */
+.syntyche-tracker,
+.syntyche-session {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.syntyche-tracker .totals,
+.syntyche-tracker .buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.syntyche-tracker .totals > * {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.syntyche-tracker input,
+.syntyche-tracker strong {
+  width: 64px;
+  height: 40px;
+  font-size: 1.6em;
+  line-height: 40px;
+  text-align: center;
+}
+
+.syntyche-session p {
+  margin: 0;
+}
+
 /* The roll window */
 .syntyche-roll {
   display: flex;
@@ -111,6 +169,10 @@
   flex-direction: column;
   gap: 6px;
   margin: 0;
+}
+
+.syntyche-roll .row[hidden] {
+  display: none;
 }
 
 .syntyche-roll .row {
@@ -130,8 +192,8 @@
 }
 
 .syntyche-roll select {
-  flex: 0 0 200px;
-  width: 200px;
+  flex: 0 0 230px;
+  width: 230px;
 }
 
 .syntyche-roll input[type="number"] {
@@ -150,6 +212,16 @@
 
 .syntyche-roll .modifiers > span {
   justify-self: start;
+}
+
+/* Red text can be hard to read on a dark theme, so a problem gets a red background like a failed roll. */
+.syntyche-roll .problem,
+.syntyche-card .dry {
+  margin: 0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: #7a1f1f;
+  color: #fff;
 }
 
 /* The chat card */
