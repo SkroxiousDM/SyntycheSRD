@@ -1,5 +1,5 @@
 #import "common.typ": *
-#pagebreak()
+
 == Module B --- The Grind & Travel
 #columns(2, gutter: 4mm)[
 The Grind turns time, distance and hardship into slow, steady pressure. Play alternates between a GM's Turn (the mission) and a Players' Turn (downtime).

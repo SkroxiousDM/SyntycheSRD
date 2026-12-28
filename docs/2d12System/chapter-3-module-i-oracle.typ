@@ -75,6 +75,8 @@ Ask a question once. Ask it again only after materially new information or circu
 - #strong[Roll.] The Complication die shows 4 and the other die 9, total 13. That meets the target. The Complication die is lower, so it is a Clean Success: #emph[Yes], and the ferry is running.
 - #strong[Follow-up.] She asks whether the ferryman will carry them without questions. The table agrees it is unlikely: target 16. The Complication die shows 12 and the other die 5, total 17. The Complication die is higher: a Success with Complication, so #emph[Yes, but]. Her player proposes that he asks for a favour later, and the table agrees. Nothing in the rider hurts anyone, so it needs no severity.
 
+// Evens out the columns on the last page and keeps the odds text with its table.
+#colbreak(weak: true)
 === I.7 Odds Reference <mod-oracle-odds>
 Chance of each answer by likelihood. Figures assume fair dice, no bonus dice, no Tychē and the mandatory Complication-die rule.
 

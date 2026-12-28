@@ -62,7 +62,11 @@ When the owner obeys a command unrelated to the sentence, it adds a limitation, 
 
 - #strong[Situation.] The campaign uses #emph[Magic Is Wary], so spells are Risky 1. Imra, an Arcana Adept (Arcana +3), knows #emph[drive] and #emph[bargain] from an imp's name. Two words are missing.
 - #strong[Spell.] She casts a Name-Divining Tool spell and pays 1 Pneuma. The GM names Exposure. Two missing words make it Hard 18.
+// Splits the example evenly, so the art below fills the rest of the page.
+#colbreak(weak: true)
 - #strong[Roll.] The Complication die shows 8 and the other die 11 = 19, plus Arcana +3 = 22. The Risk die shows 4, so Risky 1 triggers nothing.
 - #strong[Result.] The Complication die is lower, so it's a Clean Success. Power: 1 (Name tag) + 1 + 1 (4 above the Difficulty, one full 3 points) = 3.
 - #strong[Buy.] She spends the Power Discover needs to confirm the guess. Any Power left becomes Weal.
 ]
+// ART: A chained, horned spirit recoiling as a hooded caster speaks its name.
+#art-fill(min: 6cm, file: "69-module_h-true_names.jpg")[A chained, horned spirit recoiling as a hooded caster speaks its name.]

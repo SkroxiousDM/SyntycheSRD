@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Each optional module starts on its own page (2026-12-28)
+
+- **Optional Modules:** True Names (H) and The Oracle (I) no longer start partway down another module's last page. `chapter-3-optional-modules.typ` now holds a page break before every module, and the breaks inside the module files are removed.
+- **Art:** new pictures 68, a caster's circle, and 69, a chained spirit, fill the last pages of Spellcraft (G) and True Names (H). Picture 27 has a page to itself at the end of the chapter. The art prompt list has the two new subjects.
+- **The Oracle §I.7:** a column break evens out the last page and keeps the odds text with its table.
+- No rules or wording change. The chapter is two pages longer, and the book goes from 196 to 200 pages, including two blank pages at the back for printing.
+
 ### Fixed — Empty columns in Running Syntyche (2026-12-28)
 
 - **§§3–5:** picture 19 now sits beside the end of §3, so §4 starts on the same page. Picture 65 sits under the end of §5, and §6 starts a new page.
