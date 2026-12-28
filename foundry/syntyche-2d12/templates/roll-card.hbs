@@ -14,5 +14,6 @@
   {{#if costs}}
   <p><strong>{{localize "SYNTYCHE.Card.BonusDice"}}</strong></p>
   <ul>{{#each costs}}<li>{{this}}</li>{{/each}}</ul>
+  {{#if runsDry}}<p class="dry">{{runsDry}}</p>{{/if}}
   {{/if}}
 </div>
