@@ -144,8 +144,8 @@ Before any reveal, the party commits Attack, Defend, Defend, assigned to three e
 - One Tell per adversary, shown before its Best action.
 - Woe tracked; costs paid without overrun.
 - Ordinary Disposition loss kept separate from statuses, pools and Bodies.
-- Independent actions finished before victory; only continuing conflicts with an eligible boss check phases, including Cornered when every escort is cleared; benefits begin next volley.
 #colbreak()
+- Independent actions finished before victory; only continuing conflicts with an eligible boss check phases, including Cornered when every escort is cleared; benefits begin next volley.
 - Last Stand: eligible unlocked bearer, 2 Woe, one final volley per side per conflict; pending defeat can't be recovered.
 - Final outcome, eligible Fail-safe activation, finishing procedure, deferred applications, then injury credit and settlement.
 - Fail-safe: active eligible Guardian, 3 Woe, established PC blast reach; no mutual-defeat or concession trigger.
