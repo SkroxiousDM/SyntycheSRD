@@ -115,6 +115,8 @@ You can add d12s to the roll. Always retain the Complication die and highest sin
   , kind: table
   )
 
+#strong[Mixing Weal and Woe.] Weal and Woe dice share one price: the first costs 1 and the second costs 2, even if you pay for one with Weal and the other with Woe. Two dice always cost 3 in total. You choose which one pays the 2.
+
 #strong[Negative Edge] raises the cost of Effort: 4 at Edge −1 and 5 at Edge −2. Resistance has its own rule for negative Edge (@core-resistance-harm-recovery).
 
 #strong[Effort.] You can use Effort up to your #strong[Effort Level] times per roll (1 at start; advancement unlocks 2 and 3). Each use buys one of:
