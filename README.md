@@ -38,7 +38,6 @@ The core rulebook is the complete engine and is all you need to play. This repos
 │   ├── design/                               Core design notes, rulings and the rules audit
 │   ├── playtest/                             Playtest engine, calibration cards and session template
 │   └── Playtest tools.md                     Playtester's primer
-├── foundry/syntyche-2d12/                    Game system for Foundry Virtual Tabletop
 ├── scripts/                                  Print edition and form-field build scripts
 ├── web/                                      Core rulebook web edition build (Pandoc)
 └── pdf/                                      Built by CI
@@ -95,7 +94,7 @@ The core rulebook is also published as web pages at [syntyche.skroxiousdm.com](h
 
 ## Foundry VTT System
 
-A game system for Foundry Virtual Tabletop v14 is in early development. Its [README](foundry/syntyche-2d12/README.md) covers what works so far and how to build the compendiums and the zip. The [changelog](CHANGELOG.md) lists what each version added.
+A game system for Foundry Virtual Tabletop v14 is in early development, in its own repository: [SyntycheFoundry](https://github.com/SkroxiousDM/SyntycheFoundry). Its README covers what works so far and how to install it. The [changelog](CHANGELOG.md) here lists what versions 0.1.0 to 0.9.0 added.
 
 ## Contributing
 
@@ -111,7 +110,7 @@ The **Syntyche SRD** is licensed under the [Creative Commons Attribution 4.0 Int
 
 Many of the illustrations are AI-generated. The licence covers whatever rights SkroxiousDM holds in them, which may be limited in some countries.
 
-**The Foundry system** in `foundry/syntyche-2d12/` has two licences. Its code is under the GNU General Public License, version 3 or later, with an added permission for Foundry and separate modules. The rules text in its compendiums is part of the SRD, under CC BY 4.0. The exact terms are in its [`NOTICE.md`](foundry/syntyche-2d12/NOTICE.md).
+**The Foundry system** in [SyntycheFoundry](https://github.com/SkroxiousDM/SyntycheFoundry) has two licences. Its code is under the GNU General Public License, version 3 or later, with an added permission for Foundry and separate modules. The rules text in its compendiums is part of the SRD, under CC BY 4.0. The exact terms are in its [`NOTICE.md`](https://github.com/SkroxiousDM/SyntycheFoundry/blob/main/NOTICE.md).
 
 **These licences don't cover:**
 
