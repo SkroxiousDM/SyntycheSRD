@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Fixed — Missing semicolon in Pathfinder (2026-12-27)
+
+- The Explorator's Pathfinder ability printed "1 extra segment without Module B" with no break between its two rules. The semicolon now shows in the book, the web edition and the Foundry data. The rule is unchanged.
+
 ### Added — Foundry VTT tags, statuses and scene list (2026-12-27)
 
 - The Foundry character sheet has nine tags, each with a Burned box, and statuses on six-box tracks.
