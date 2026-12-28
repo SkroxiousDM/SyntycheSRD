@@ -1,0 +1,131 @@
+<div class="syntyche-sheet">
+  {{#unless seesAll}}
+  <h1>{{name}}</h1>
+  <h2>{{localize "SYNTYCHE.Adversary.Tell"}}</h2>
+  <p>{{#if tell}}{{tell}}{{else}}{{localize "SYNTYCHE.Adversary.NoTell"}}{{/if}}</p>
+  <h2>{{localize "SYNTYCHE.Adversary.KnownWeaknesses"}}</h2>
+  {{#if known}}<ul>{{#each known}}<li>{{name}}</li>{{/each}}</ul>{{else}}<p>{{localize "SYNTYCHE.Adversary.NoneKnown"}}</p>{{/if}}
+  {{else}}
+  <datalist id="{{listId}}-kinds">{{#each kinds}}<option value="{{this}}"></option>{{/each}}</datalist>
+  <datalist id="{{listId}}-types">{{#each conflictTypes}}<option value="{{this}}"></option>{{/each}}</datalist>
+
+  <label class="name">
+    <span>{{localize "SYNTYCHE.Sheet.Name"}}</span>
+    <input type="text" name="name" value="{{name}}" required>
+  </label>
+
+  <div class="card-grid three">
+    <label><span>{{localize "SYNTYCHE.Adversary.Kind"}}</span><input type="text" name="system.kind" value="{{system.kind}}" list="{{listId}}-kinds"></label>
+    <label><span>{{localize "SYNTYCHE.Adversary.Rank"}}</span>
+      <select name="system.rank"><option value="">{{localize "SYNTYCHE.Adversary.Choose"}}</option>{{#each ranks}}<option value="{{id}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select>
+    </label>
+    <label><span>{{localize "SYNTYCHE.Adversary.Role"}}</span>
+      <select name="system.role"><option value="">{{localize "SYNTYCHE.Adversary.Choose"}}</option>{{#each roles}}<option value="{{id}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select>
+    </label>
+  </div>
+  <div class="points">
+    <label><input type="checkbox" name="system.boss" {{#if system.boss}}checked{{/if}}> {{localize "SYNTYCHE.Adversary.Boss"}}</label>
+    <button type="button" data-action="fillCard" {{#unless canFill}}disabled{{/unless}}>{{localize "SYNTYCHE.Fill.Open"}}</button>
+  </div>
+
+  <div class="points">
+    <label><span>{{localize "SYNTYCHE.Adversary.Threat"}}</span><input type="number" name="system.threat" value="{{system.threat}}" min="0" step="1"></label>
+    {{#if isGroup}}
+    <span class="count"><span>{{localize "SYNTYCHE.Adversary.Bodies"}}</span>
+      <input type="number" name="system.bodies.value" value="{{system.bodies.value}}" min="0" step="1" aria-label="{{localize "SYNTYCHE.Adversary.BodiesLeft"}}"> {{localize "SYNTYCHE.Adversary.Of"}}
+      <input type="number" name="system.bodies.max" value="{{system.bodies.max}}" min="0" step="1" aria-label="{{localize "SYNTYCHE.Adversary.BodiesMax"}}"></span>
+    {{else}}
+    <span class="count"><span>{{localize "SYNTYCHE.Adversary.Shrugs"}}</span>
+      <input type="number" name="system.shrugs.value" value="{{system.shrugs.value}}" min="0" step="1" aria-label="{{localize "SYNTYCHE.Adversary.ShrugsLeft"}}"> {{localize "SYNTYCHE.Adversary.Of"}}
+      <input type="number" name="system.shrugs.max" value="{{system.shrugs.max}}" min="0" step="1" aria-label="{{localize "SYNTYCHE.Adversary.ShrugsMax"}}"></span>
+    {{/if}}
+    <label><span>{{localize "SYNTYCHE.Adversary.Armour"}}</span><input type="number" name="system.armour" value="{{system.armour}}" min="0" max="2" step="1"></label>
+    <label class="wide"><span>{{localize "SYNTYCHE.Adversary.ArmourNote"}}</span><input type="text" name="system.armourNote" value="{{system.armourNote}}"></label>
+  </div>
+
+  <div class="card-grid three">
+    <label><span>{{localize "SYNTYCHE.Adversary.Strong"}} {{#if system.strong}}({{strongValue}}){{/if}}</span><input type="text" name="system.strong" value="{{system.strong}}" list="{{listId}}-types"></label>
+    <label><span>{{localize "SYNTYCHE.Adversary.Strong2"}} {{#if system.strong2}}({{strongValue}}){{/if}}</span><input type="text" name="system.strong2" value="{{system.strong2}}" list="{{listId}}-types"></label>
+    <label><span>{{localize "SYNTYCHE.Adversary.Poor"}} {{#if system.poor}}({{poorValue}}){{/if}}</span><input type="text" name="system.poor" value="{{system.poor}}" list="{{listId}}-types"></label>
+  </div>
+
+  <h2>{{localize "SYNTYCHE.Adversary.Ratings"}}</h2>
+  <div class="card-grid ratings">
+    {{#each ratings}}
+    <div class="skill">
+      <button type="button" data-action="rollRating" data-rating="{{id}}" {{#if missing}}disabled{{/if}}>{{label}}</button>
+      <input type="number" name="system.ratings.{{id}}" value="{{value}}" step="1" placeholder="—" aria-label="{{label}}">
+    </div>
+    {{/each}}
+  </div>
+  <div class="card-grid">
+    <label><span>{{localize "SYNTYCHE.Adversary.OtherNote"}}</span><input type="text" name="system.otherNote" value="{{system.otherNote}}"></label>
+    <label><span>{{localize "SYNTYCHE.Adversary.Harm"}}</span><input type="text" name="system.harm" value="{{system.harm}}"></label>
+  </div>
+
+  <h2>{{localize "SYNTYCHE.Adversary.PowerTags"}}</h2>
+  <div class="tags">
+    {{#each powerTags}}
+    <div class="tag">
+      <input type="text" name="system.powerTags.{{id}}.name" value="{{name}}" aria-label="{{localize "SYNTYCHE.Adversary.PowerTag"}}">
+      <label><input type="checkbox" name="system.powerTags.{{id}}.suppressed" {{#if suppressed}}checked{{/if}}> {{localize "SYNTYCHE.Adversary.Suppressed"}}</label>
+    </div>
+    {{/each}}
+  </div>
+
+  <h2>{{localize "SYNTYCHE.Adversary.WeaknessTags"}}</h2>
+  <small>{{localize "SYNTYCHE.Adversary.KnownHint"}}</small>
+  <div class="tags">
+    {{#each weaknesses}}
+    <div class="tag">
+      <input type="text" name="system.weaknessTags.{{id}}.name" value="{{name}}" aria-label="{{localize "SYNTYCHE.Adversary.WeaknessTag"}}">
+      <label><input type="checkbox" name="system.weaknessTags.{{id}}.known" {{#if known}}checked{{/if}}> {{localize "SYNTYCHE.Adversary.Known"}}</label>
+    </div>
+    {{/each}}
+  </div>
+
+  <h2>{{localize "SYNTYCHE.Adversary.Traits"}}</h2>
+  <div class="card-grid">
+    <label><span>{{localize "SYNTYCHE.Adversary.KindTraits"}}</span><input type="text" name="system.kindTraits" value="{{system.kindTraits}}"></label>
+    <label><span>{{localize "SYNTYCHE.Adversary.RoleTrait"}}</span><input type="text" name="system.roleTrait" value="{{system.roleTrait}}"></label>
+  </div>
+  {{#if traitText}}
+  <div class="abilities"><details>
+    <summary>{{localize "SYNTYCHE.Adversary.WhatItDoes"}} {{system.roleTrait}}</summary>
+    <div>{{{traitText}}}</div>
+  </details></div>
+  {{/if}}
+
+  <h2>{{specialsLabel}}</h2>
+  <div class="syntyche-list">
+    {{#each specials}}
+    <div class="entry">
+      <div class="entry-title"><strong>{{name}}</strong> <span>{{{cost}}}</span></div>
+      {{#if text}}<div>{{{text}}}</div>{{/if}}
+      <div class="entry-buttons">
+        <button type="button" data-action="useSpecial" data-id="{{id}}">{{localize "SYNTYCHE.Special.Use"}}</button>
+        {{#if ../editable}}
+        <button type="button" data-action="changeSpecials" data-change="edit" data-id="{{id}}">{{localize "SYNTYCHE.List.Edit"}}</button>
+        <button type="button" data-action="changeSpecials" data-change="remove" data-id="{{id}}">{{localize "SYNTYCHE.List.Remove"}}</button>
+        {{/if}}
+      </div>
+    </div>
+    {{else}}
+    <p>{{localize "SYNTYCHE.Special.None"}}</p>
+    {{/each}}
+    {{#if editable}}<button type="button" class="add" data-action="changeSpecials" data-change="add">{{localize "SYNTYCHE.Special.Add"}}</button>{{/if}}
+  </div>
+
+  <h2>{{localize "SYNTYCHE.Adversary.InPlay"}}</h2>
+  <div class="card-grid">
+    <label><span>{{localize "SYNTYCHE.Adversary.Tell"}}</span><input type="text" name="system.tell" value="{{system.tell}}"></label>
+    <label><span>{{localize "SYNTYCHE.Adversary.Wants"}}</span><input type="text" name="system.wants" value="{{system.wants}}"></label>
+  </div>
+
+  <h2>{{localize "SYNTYCHE.Sheet.Statuses"}}</h2>
+  <small>{{localize "SYNTYCHE.List.TrackHint"}}</small>
+  {{> "systems/syntyche-2d12/templates/list.hbs" statuses}}
+
+  {{#each gmNotes}}<p class="gm-note"><strong>{{localize "SYNTYCHE.Ability.GMOnly"}}</strong> {{this}}</p>{{/each}}
+  {{/unless}}
+</div>
