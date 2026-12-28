@@ -1,5 +1,5 @@
 // What Foundry saves for each kind of Actor.
-const { NumberField, SchemaField, StringField } = foundry.data.fields;
+const { ArrayField, BooleanField, NumberField, SchemaField, StringField } = foundry.data.fields;
 
 /** The four pools, in the order the character sheet lists them. */
 export const POOLS = ["soma", "metis", "psyche", "pneuma"];
@@ -23,6 +23,9 @@ export const MAX_EFFORT_LEVEL = 3;
 /** Refresh runs from 1 to 3 (Core Rules §4.1). */
 export const MAX_REFRESH = 3;
 
+/** The character sheet's nine tag slots. */
+export const TAGS = Array.from({ length: 9 }, (_, index) => `tag${index + 1}`);
+
 function wholeNumber(limits) {
   return new NumberField({ required: true, nullable: false, integer: true, ...limits });
 }
@@ -41,6 +44,23 @@ function skill() {
   return wholeNumber({ min: 0, max: MAX_SKILL, initial: 0 });
 }
 
+function tag() {
+  return new SchemaField({ name: new StringField(), burned: new BooleanField() });
+}
+
+/** A status keeps the pool that ran dry, if that is what caused it (Core Rules §5.1, §6.2). */
+function status() {
+  return new SchemaField({
+    id: new StringField(),
+    name: new StringField(),
+    helpful: new BooleanField(),
+    marks: new ArrayField(wholeNumber({ min: 1, max: 6 })),
+    scope: new StringField(),
+    ending: new StringField(),
+    pool: new StringField()
+  });
+}
+
 export class CharacterData extends foundry.abstract.TypeDataModel {
   static defineSchema() {
     return {
@@ -53,7 +73,9 @@ export class CharacterData extends foundry.abstract.TypeDataModel {
         refresh: wholeNumber({ min: 1, max: MAX_REFRESH, initial: MAX_REFRESH })
       }),
       pools: new SchemaField(Object.fromEntries(POOLS.map(id => [id, pool()]))),
-      skills: new SchemaField(Object.fromEntries(Object.keys(SKILLS).map(id => [id, skill()])))
+      skills: new SchemaField(Object.fromEntries(Object.keys(SKILLS).map(id => [id, skill()]))),
+      tags: new SchemaField(Object.fromEntries(TAGS.map(id => [id, tag()]))),
+      statuses: new ArrayField(status())
     };
   }
 }
