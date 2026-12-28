@@ -596,3 +596,145 @@
 .syntyche-roll textarea {
   width: 100%;
 }
+
+/* The conflict window */
+.syntyche-conflict {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.syntyche-conflict > * {
+  flex: 0 0 auto;
+}
+
+.syntyche-conflict h2,
+.syntyche-conflict h3,
+.syntyche-conflict p,
+.syntyche-conflict ul {
+  margin: 0;
+}
+
+.syntyche-conflict ul {
+  padding: 0;
+  list-style: none;
+}
+
+.syntyche-conflict .top,
+.syntyche-conflict .top label,
+.syntyche-conflict .line,
+.syntyche-conflict .disposition,
+.syntyche-conflict .tick {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.syntyche-conflict .top {
+  justify-content: space-between;
+}
+
+.syntyche-conflict .line {
+  flex-wrap: wrap;
+}
+
+.syntyche-conflict .sides {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 12px;
+}
+
+.syntyche-conflict .side {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  padding: 8px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+}
+
+.syntyche-conflict .stacked {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.syntyche-conflict .line input[type="text"],
+.syntyche-conflict .line select {
+  flex: 1 1 90px;
+  width: auto;
+  min-width: 0;
+}
+
+.syntyche-conflict .line button {
+  flex: 0 0 auto;
+  width: auto;
+}
+
+.syntyche-conflict .person .line button {
+  margin-left: auto;
+}
+
+.syntyche-conflict input[type="number"] {
+  flex: 0 0 48px;
+  width: 48px;
+  text-align: center;
+}
+
+.syntyche-conflict .disposition input,
+.syntyche-conflict .disposition strong {
+  font-size: 1.3em;
+}
+
+.syntyche-conflict .person {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-bottom: 6px;
+  border-bottom: 1px dashed currentColor;
+}
+
+.syntyche-conflict .problem,
+.syntyche-conflict .locked {
+  padding: 4px 8px;
+  border-radius: 4px;
+  color: #fff;
+}
+
+.syntyche-conflict .problem {
+  background: #7a1f1f;
+}
+
+.syntyche-conflict .locked {
+  background: #1f5c3a;
+}
+
+.syntyche-conflict .done {
+  opacity: 0.7;
+}
+
+.syntyche-conflict .volley {
+  display: grid;
+  grid-template-columns: 70px 1fr 1fr;
+  gap: 8px;
+  padding: 6px 8px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+}
+
+.syntyche-conflict .volley.latest {
+  border-width: 3px;
+}
+
+.syntyche-conflict .volley div {
+  display: flex;
+  flex-direction: column;
+}
+
+.syntyche-conflict .trumped span:first-of-type {
+  text-decoration: line-through;
+}

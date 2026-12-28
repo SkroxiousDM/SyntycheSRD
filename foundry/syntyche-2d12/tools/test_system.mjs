@@ -52,6 +52,7 @@ const { AdversarySheet } = await import("../module/adversary-sheet.mjs");
 const { POWER_TAGS, WEAKNESS_TAGS } = await import("../module/adversary-model.mjs");
 const { RANKS, RATINGS, ROLES } = await import("../module/adversary-rules.mjs");
 const { PACKS, makeItems } = await import("./build-packs.js");
+const { ConflictWindow } = await import("../module/conflict.mjs");
 const { SCALES } = await import("../module/lists.mjs");
 const { Tracker } = await import("../module/tracker.mjs");
 const ASKED = ["help", "invoke", "state", "add", "bank", "burn", "dry"];
@@ -66,7 +67,7 @@ test("the id matches the folder and every listed file exists", () => {
   for (const path of [...manifest.esmodules, ...manifest.styles, ...manifest.languages.map(l => l.path)]) {
     assert.ok(existsSync(join(root, path)), path);
   }
-  for (const { template, templates = [] } of [Sheet, AdversarySheet, EntrySheet, Tracker, SceneList].flatMap(({ PARTS }) => Object.values(PARTS))) {
+  for (const { template, templates = [] } of [Sheet, AdversarySheet, EntrySheet, Tracker, SceneList, ConflictWindow].flatMap(({ PARTS }) => Object.values(PARTS))) {
     for (const path of [template, ...templates]) assert.ok(existsSync(join(root, path.replace(`systems/${manifest.id}/`, ""))), path);
     // Foundry can only use a shared template if the window lists it.
     for (const [, path] of read(template.replace(`systems/${manifest.id}/`, "")).matchAll(/{{> "([^"]+)"/g)) assert.ok(templates.includes(path), path);
@@ -173,7 +174,7 @@ test("every phrase in the templates and code has English text", () => {
   const keys = [
     options.label,
     ...[...templates.matchAll(/localize "([^"]+)"/g)].map(match => match[1]),
-    ...[...code.matchAll(/"((?:Ability|Action|Adversary|Ask|Card|Drop|Fill|List|Roll|Special|Stop|Totals)\.\w+)"/g)].map(match => `SYNTYCHE.${match[1]}`),
+    ...[...code.matchAll(/"((?:Ability|Action|Adversary|Ask|Card|Conflict|Drop|Fill|List|Roll|Special|Stop|Totals)\.\w+)"/g)].map(match => `SYNTYCHE.${match[1]}`),
     ...[...`${code}${read("syntyche.mjs")}`.matchAll(/"(SYNTYCHE\.[\w.]+)"/g)].map(match => match[1])
   ];
   for (const key of keys) assert.equal(typeof lookUp(words, key), "string", key);
@@ -181,6 +182,12 @@ test("every phrase in the templates and code has English text", () => {
   // Phrases whose last word is filled in while the system runs.
   const groups = {
     Pool: POOLS,
+    "Conflict.Side": ["party", "gm"],
+    "Conflict.Result": ["independent", "versus", "trumped"],
+    "Conflict.Rotation": ["out", "twice", "acted"],
+    "Conflict.Confirm": ["Lock", "End"],
+    "Conflict.ConfirmHint": ["Lock", "End"],
+    Conflict: ["AlreadyIn", "RemoveLocked", "NotReady", "NotFinished", "AlreadyLocked", "Incomplete", "TooLate", "SameAction", "GMOnly", "AlreadyBegun"],
     Rank: Object.keys(RANKS),
     Role: Object.keys(ROLES),
     RoleTrait: Object.keys(ROLES),

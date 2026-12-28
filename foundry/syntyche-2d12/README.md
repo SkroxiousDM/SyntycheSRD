@@ -1,10 +1,12 @@
 # Syntyche for Foundry VTT
 
-The core rules of Syntyche as a game system for Foundry Virtual Tabletop v14. It is in early development: version 0.7.0 has an adversary sheet, and a character sheet with the character sentence, pools, Edge, Effort Level, Tychē Points, Refresh, skills, tags, abilities and statuses. The Weal and Woe tracker opens a list of the scene's Conditions and Truths. Click a skill's name to roll it, then tick the tags, statuses and Conditions that apply. Effort, Weal and Woe dice are paid for you. Buttons on the chat card pay for Help, Invoke, extra Power and complication buyoffs, burn a tag, record a running-dry status, spend Power to reduce a complication, and bank unspent Power as Weal. A GM must be logged in to use those buttons or to change Weal or Woe.
+The core rules of Syntyche as a game system for Foundry Virtual Tabletop v14. It is in early development: version 0.8.0 has a conflict tracker, an adversary sheet, and a character sheet with the character sentence, pools, Edge, Effort Level, Tychē Points, Refresh, skills, tags, abilities and statuses. The Weal and Woe tracker opens a list of the scene's Conditions and Truths. Click a skill's name to roll it, then tick the tags, statuses and Conditions that apply. Effort, Weal and Woe dice are paid for you. Buttons on the chat card pay for Help, Invoke, extra Power and complication buyoffs, burn a tag, record a running-dry status, spend Power to reduce a complication, and bank unspent Power as Weal. A GM must be logged in to use those buttons or to change Weal or Woe.
 
 Three of the four compendiums hold the generic Descriptors, Playbooks and core Focuses. Click an entry to read it, or drag it onto a character sheet. A window lists what will change, and asks for a Playbook's two tags and free Edge point. Dropping another entry of the same kind replaces the first. **Add ability** on the sheet lists the character's Playbook and Focus abilities. You still set skills, the four extra pool points and Refresh yourself, and abilities don't change rolls. Entries are read-only. PLAYTEST notes are hidden from players, but a player who knows how to read Foundry's data can still find them.
 
 The **Adversary** sheet follows the book's card. Choose a Rank and Role, then press **Fill in from Rank and Role** to set Threat, Shrugs or Bodies, the action ratings and the Role trait. A window lists the changes first, and every number stays editable. Click an action to roll it against a Difficulty or the other side's roll. The GM's Woe pays for bonus dice and Specials. You still count Shrugs and Bodies, spend an adversary's Power and apply traits yourself. Players can't open an adversary until you share it through Foundry's ownership settings. After that they see its name, its Tell and the weaknesses you tick **Known**. The fourth compendium holds the book's eight ready-made adversaries, for the GM only. As with PLAYTEST notes, a player who can read Foundry's data can still find the rest of a shared adversary.
+
+**Conflict** on the Weal and Woe tracker opens the conflict window. The GM starts a conflict, types each side's objective and starting Disposition, and drags in characters and adversaries. Each side chooses three actions and who takes them, then locks them in. The window warns about a choice that breaks rotation, but allows it. The GM reveals one volley at a time, and the window shows whether each action is independent, versus or trumped. You roll from the sheets as usual, and the GM types Disposition changes. **Change an action** takes 2 Weal or 3 Woe, and the other side isn't told. Scripts are hidden on screen only: someone who can read Foundry's data can still find them.
 
 ## Build the compendiums
 
@@ -47,6 +49,9 @@ zip -qr syntyche-2d12.zip syntyche-2d12 -x '*/src/*' '*/tools/*'
 | `module/adversary-fill.mjs` | Runs the Fill in window |
 | `module/adversary-roll.mjs` | Rolls an adversary's action, pays its Woe and posts the card |
 | `module/specials.mjs` | Adds, edits, removes and uses Specials |
+| `module/conflict-rules.mjs` | Works out interactions, rotation and each change to a conflict |
+| `module/conflict-store.mjs` | Saves the conflict |
+| `module/conflict.mjs` | Runs the conflict window |
 | `module/roll-rules.mjs` | Works out outcomes, Power, costs and limits |
 | `module/roll.mjs` | Opens the roll window, pays for bonus dice and posts the roll to chat |
 | `module/card-rules.mjs` | Works out which purchases are open after a roll, and what they cost |
@@ -70,4 +75,4 @@ node --test foundry/syntyche-2d12/tools/*.mjs
 python3 -m unittest discover -s foundry/syntyche-2d12/tools
 ```
 
-The first line checks the system's files against each other, the roll, spending and track rules against the book, the compendium entries, the adversary rules, what dropping an entry changes, and how Weal and Woe are saved, without running Foundry. The second checks the rules data extractor.
+The first line checks the system's files against each other, the roll, spending and track rules against the book, the compendium entries, the adversary and conflict rules, what dropping an entry changes, and how Weal and Woe are saved, without running Foundry. The second checks the rules data extractor.

@@ -1,4 +1,4 @@
-// Foundry loads this file first. It sets up the character and adversary sheets, the reading windows, the chat cards, the scene list and the Weal and Woe tracker.
+// Foundry loads this file first. It sets up the character and adversary sheets, the reading windows, the chat cards, the scene list, the conflict window and the Weal and Woe tracker.
 import { AdversaryData } from "./module/adversary-model.mjs";
 import { AdversarySheet } from "./module/adversary-sheet.mjs";
 import { CharacterData } from "./module/data-models.mjs";
@@ -6,6 +6,8 @@ import { CharacterSheet } from "./module/character-sheet.mjs";
 import { EntrySheet } from "./module/entry-sheet.mjs";
 import { ITEM_MODELS } from "./module/item-models.mjs";
 import { registerCards } from "./module/card.mjs";
+import { watchConflict } from "./module/conflict.mjs";
+import { registerConflict } from "./module/conflict-store.mjs";
 import { registerSceneList } from "./module/scene-list.mjs";
 import { registerSharedTotals } from "./module/shared-totals.mjs";
 import { openTracker, startTracker } from "./module/tracker.mjs";
@@ -31,6 +33,8 @@ Hooks.once("init", () => {
   });
   registerSharedTotals();
   registerSceneList();
+  registerConflict();
+  watchConflict();
   registerCards();
 });
 
