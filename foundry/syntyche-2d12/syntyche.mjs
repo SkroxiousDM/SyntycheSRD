@@ -1,4 +1,6 @@
-// Foundry loads this file first. It sets up the character sheet, the reading windows, the chat cards, the scene list and the Weal and Woe tracker.
+// Foundry loads this file first. It sets up the character and adversary sheets, the reading windows, the chat cards, the scene list and the Weal and Woe tracker.
+import { AdversaryData } from "./module/adversary-model.mjs";
+import { AdversarySheet } from "./module/adversary-sheet.mjs";
 import { CharacterData } from "./module/data-models.mjs";
 import { CharacterSheet } from "./module/character-sheet.mjs";
 import { EntrySheet } from "./module/entry-sheet.mjs";
@@ -14,6 +16,12 @@ Hooks.once("init", () => {
     types: ["character"],
     makeDefault: true,
     label: "SYNTYCHE.Sheet.Character"
+  });
+  CONFIG.Actor.dataModels.adversary = AdversaryData;
+  foundry.applications.apps.DocumentSheetConfig.registerSheet(foundry.documents.Actor, "syntyche-2d12", AdversarySheet, {
+    types: ["adversary"],
+    makeDefault: true,
+    label: "SYNTYCHE.Sheet.Adversary"
   });
   Object.assign(CONFIG.Item.dataModels, ITEM_MODELS);
   foundry.applications.apps.DocumentSheetConfig.registerSheet(foundry.documents.Item, "syntyche-2d12", EntrySheet, {
