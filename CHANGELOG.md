@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — White background behind the text on the website (2026-12-28)
+
+- In the web edition, the background behind the text is now white, not warm off-white, so the ink pictures blend into the page. The blue-grey around the page stays. No rules or wording change, and the print edition isn't affected.
+
 ### Changed — Each optional module starts on its own page (2026-12-28)
 
 - **Optional Modules:** True Names (H) and The Oracle (I) no longer start partway down another module's last page. `chapter-3-optional-modules.typ` now holds a page break before every module, and the breaks inside the module files are removed.
