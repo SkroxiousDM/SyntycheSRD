@@ -1,0 +1,18 @@
+<div class="syntyche-card">
+  <h3>{{heading}}</h3>
+  <div class="dice">
+    <span class="complication"><strong>{{complication}}</strong><small>{{localize "SYNTYCHE.Card.ComplicationDie"}}</small></span>
+    <span><strong>{{other}}</strong><small>{{localize "SYNTYCHE.Card.OtherDie"}}</small></span>
+    {{#each dropped}}<span class="dropped"><strong>{{this}}</strong><small>{{localize "SYNTYCHE.Card.Dropped"}}</small></span>{{/each}}
+    <span class="total"><strong>{{total}}</strong><small>{{localize "SYNTYCHE.Card.Total"}}</small></span>
+  </div>
+  <p class="modifiers">{{#each modifiers}}<span>{{this}}</span>{{/each}}</p>
+  {{#if versus}}
+  <p><strong>{{localize "SYNTYCHE.Adversary.Compare"}}</strong></p>
+  <ul><li>{{versus.win}}</li><li>{{versus.loss}}</li><li>{{versus.tie}}</li></ul>
+  {{else}}
+  <p class="outcome {{#if success}}success{{else}}failure{{/if}}">{{outcomeLabel}}</p>
+  {{#if success}}<p><strong>{{localize "SYNTYCHE.Card.Power"}} {{totalPower}}</strong> ({{powerParts}})</p>{{/if}}
+  {{/if}}
+  {{#each paid}}<p>{{this}}</p>{{/each}}
+</div>
