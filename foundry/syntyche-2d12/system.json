@@ -1,0 +1,21 @@
+{
+  "id": "syntyche-2d12",
+  "title": "Syntyche",
+  "description": "The core rules of Syntyche, a setting-neutral 2d12 roleplaying game by SkroxiousDM.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371"
+  },
+  "authors": [{ "name": "SkroxiousDM", "url": "https://github.com/SkroxiousDM" }],
+  "url": "https://github.com/SkroxiousDM/SyntycheSRD",
+  "esmodules": ["syntyche.mjs"],
+  "styles": ["styles/syntyche.css"],
+  "languages": [{ "lang": "en", "name": "English", "path": "lang/en.json" }],
+  "documentTypes": {
+    "Actor": {
+      "character": {}
+    }
+  },
+  "grid": { "distance": 1, "units": "m" }
+}
