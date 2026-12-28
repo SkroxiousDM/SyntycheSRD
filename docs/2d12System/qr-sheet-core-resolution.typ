@@ -85,7 +85,7 @@ Maximum *+2 bonus dice* from all sources, free dice included. Retain the Complic
   table.header([Source], [Cost]),
   [Effort], [3 points from the relevant pool, minus that pool's Edge (minimum 0), per use. Negative Edge raises it: 4 at −1, 5 at −2.],
   [Weal], [1 for the first die, 2 for the second.],
-  [Woe], [Give the GM 1 Woe for the first die, 2 for the second (Playtest Value).],
+  [Woe], [Give the GM 1 Woe for the first die, 2 for the second (Playtest Value). Weal and Woe dice share one price, so two dice always cost 3.],
   [Help], [An ally spends 1 pool point and shares the consequences.],
   [Specialisation], [Free: one die when a Specialisation directly applies.],
 )
