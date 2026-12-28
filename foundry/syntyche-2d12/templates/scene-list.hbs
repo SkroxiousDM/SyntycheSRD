@@ -1,0 +1,7 @@
+<div class="syntyche-scene">
+  <h2>{{localize "SYNTYCHE.Scene.Conditions"}}</h2>
+  {{#if isGM}}<small>{{localize "SYNTYCHE.List.TrackHint"}}</small>{{/if}}
+  {{> "systems/syntyche-2d12/templates/list.hbs" conditions}}
+  <h2>{{localize "SYNTYCHE.Scene.Truths"}}</h2>
+  {{> "systems/syntyche-2d12/templates/list.hbs" truths}}
+</div>
