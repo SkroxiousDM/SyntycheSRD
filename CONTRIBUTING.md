@@ -220,7 +220,9 @@ If a change renumbers sections or changes a term, search the whole book, the cha
 
 ## Rights in Contributions
 
-The SRD is licensed under CC BY 4.0. The code in `foundry/syntyche-2d12/` is licensed under the GNU GPL, version 3 or later, with the additional permission in its [`NOTICE.md`](foundry/syntyche-2d12/NOTICE.md). The rest of the repository is all rights reserved (see the [README](README.md#license) for what falls where). By opening a pull request, you confirm the contribution is your own work, you license any part that goes into the SRD under CC BY 4.0, you license any code that goes into the Foundry system under that GPL licence and additional permission, and you grant SkroxiousDM the right to use, change and publish it as part of Syntyche and works based on it.
+The SRD is licensed under CC BY 4.0. The rest of the repository is all rights reserved (see the [README](README.md#license) for what falls where). By opening a pull request, you confirm the contribution is your own work, you license any part that goes into the SRD under CC BY 4.0, and you grant SkroxiousDM the right to use, change and publish it as part of Syntyche and works based on it.
+
+The Foundry system has its own licence and contributor guide in [SyntycheFoundry](https://github.com/SkroxiousDM/SyntycheFoundry).
 
 ## Conduct
 

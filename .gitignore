@@ -1,6 +1,5 @@
 build/
 node_modules/
 __pycache__/
-foundry/syntyche-2d12/packs/
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
