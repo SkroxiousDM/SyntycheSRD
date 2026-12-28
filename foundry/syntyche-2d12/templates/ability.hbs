@@ -1,0 +1,13 @@
+<div class="syntyche-ability">
+  {{#if tierLabel}}<small>{{tierLabel}}</small>{{/if}}
+  {{#if moduleLabel}}<small class="module">{{moduleLabel}}</small>{{/if}}
+  <dl>
+    <dt>{{localize "SYNTYCHE.Ability.Trigger"}}</dt><dd>{{{trigger}}}</dd>
+    <dt>{{localize "SYNTYCHE.Ability.Cost"}}</dt><dd>{{{cost}}}</dd>
+    <dt>{{localize "SYNTYCHE.Ability.Benefit"}}</dt><dd>{{{benefit}}}</dd>
+    <dt>{{localize "SYNTYCHE.Ability.Limit"}}</dt><dd>{{{limit}}}</dd>
+  </dl>
+  {{#each gmNotes}}
+  <p class="gm-note"><strong>{{localize "SYNTYCHE.Ability.GMOnly"}}</strong> {{this}}</p>
+  {{/each}}
+</div>
