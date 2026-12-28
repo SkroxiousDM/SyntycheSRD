@@ -1,0 +1,484 @@
+[
+  {
+    "id": "adv-raider-band",
+    "name": "Raider Band",
+    "source": "chapter-adversaries-part-3.typ",
+    "kind": "Human",
+    "rank": "minionGroup",
+    "role": "shooter",
+    "boss": false,
+    "threat": 3,
+    "strong": [
+      [
+        "Fight",
+        6
+      ]
+    ],
+    "poor": [
+      [
+        "Argument",
+        2
+      ]
+    ],
+    "shrugs": 0,
+    "bodies": 4,
+    "armour": 0,
+    "armourNote": "",
+    "ratings": {
+      "attack": 2,
+      "defend": 1,
+      "feint": -1,
+      "maneuver": 1,
+      "other": 1
+    },
+    "otherNote": "",
+    "harm": "wounded (carbines)",
+    "powerTags": [
+      "plenty of bullets",
+      "know the ground"
+    ],
+    "weaknessTags": [
+      "break and run"
+    ],
+    "kindTraits": "Morale",
+    "roleTrait": "Dead Aim",
+    "specials": [
+      {
+        "name": "Volley",
+        "cost": 2,
+        "costNote": "",
+        "text": "area Attack."
+      }
+    ],
+    "tell": "hats come off as rifles shoulder.",
+    "wants": "the strongbox, no heroics.",
+    "gmNotes": []
+  },
+  {
+    "id": "adv-hound-pack",
+    "name": "Hound Pack",
+    "source": "chapter-adversaries-part-3.typ",
+    "kind": "Beast",
+    "rank": "minionGroup",
+    "role": "skirmisher",
+    "boss": false,
+    "threat": 3,
+    "strong": [
+      [
+        "Chase",
+        6
+      ]
+    ],
+    "poor": [
+      [
+        "Battle",
+        2
+      ]
+    ],
+    "shrugs": 0,
+    "bodies": 5,
+    "armour": 0,
+    "armourNote": "",
+    "ratings": {
+      "attack": 1,
+      "defend": 1,
+      "feint": null,
+      "maneuver": 2,
+      "other": 1
+    },
+    "otherNote": "Notice +2",
+    "harm": "wounded (bites)",
+    "powerTags": [
+      "noses for blood",
+      "run as a pack"
+    ],
+    "weaknessTags": [
+      "fears fire"
+    ],
+    "kindTraits": "no Feint, Morale (scatter if the handler falls)",
+    "roleTrait": "Hit and Run",
+    "specials": [
+      {
+        "name": "Pack Tactics",
+        "cost": 0,
+        "costNote": "",
+        "text": "Group trait. +1 Attack if another member of its side Attacked earlier this exchange."
+      }
+    ],
+    "tell": "the circling tightens.",
+    "wants": "drive the prey toward the den.",
+    "gmNotes": []
+  },
+  {
+    "id": "adv-knife-in-the-dark",
+    "name": "Knife in the Dark",
+    "source": "chapter-adversaries-part-3.typ",
+    "kind": "Human",
+    "rank": "minor",
+    "role": "trickster",
+    "boss": false,
+    "threat": 3,
+    "strong": [
+      [
+        "Infiltration",
+        6
+      ]
+    ],
+    "poor": [
+      [
+        "Fight",
+        2
+      ]
+    ],
+    "shrugs": 0,
+    "bodies": 0,
+    "armour": 0,
+    "armourNote": "",
+    "ratings": {
+      "attack": 1,
+      "defend": -1,
+      "feint": 2,
+      "maneuver": 1,
+      "other": 1
+    },
+    "otherNote": "Stealth +2",
+    "harm": "wounded (paired knives)",
+    "powerTags": [
+      "one with the shadows",
+      "a knife for every hand"
+    ],
+    "weaknessTags": [
+      "the oath before my life"
+    ],
+    "kindTraits": "Morale",
+    "roleTrait": "Ambush",
+    "specials": [
+      {
+        "name": "Dirty Trick",
+        "cost": 1,
+        "costNote": "",
+        "text": "Once per bearer per exchange after a successful assigned action, Impede the opposing next scripted action in a later volley ({{ref:adv-dirty-trick}})."
+      }
+    ],
+    "tell": "the nearest lamp gutters.",
+    "wants": "no witnesses.",
+    "gmNotes": []
+  },
+  {
+    "id": "adv-bounty-veteran",
+    "name": "Bounty Veteran",
+    "source": "chapter-adversaries-part-3.typ",
+    "kind": "Human",
+    "rank": "established",
+    "role": "brute",
+    "boss": false,
+    "threat": 5,
+    "strong": [
+      [
+        "Fight",
+        10
+      ]
+    ],
+    "poor": [
+      [
+        "Negotiation",
+        3
+      ]
+    ],
+    "shrugs": 1,
+    "bodies": 0,
+    "armour": 1,
+    "armourNote": "oilskin and mail",
+    "ratings": {
+      "attack": 4,
+      "defend": 2,
+      "feint": 0,
+      "maneuver": 2,
+      "other": 2
+    },
+    "otherNote": "",
+    "harm": "wounded (silver-and-wood shotgun), +1 tier from Heavy Hitter outside conflicts",
+    "powerTags": [
+      "silver-and-wood shot",
+      "twenty years of hunts",
+      "a veteran hunter's reputation"
+    ],
+    "weaknessTags": [
+      "greedy for the bounty"
+    ],
+    "kindTraits": "Morale; can be bargained with",
+    "roleTrait": "Heavy Hitter",
+    "specials": [
+      {
+        "name": "Last Stand",
+        "cost": 2,
+        "costNote": "",
+        "text": "Defeat-triggered. At an eligible defeat at 0 shared Disposition, postpone defeat for one final volley for both sides ({{ref:adv-last-stand}}). Once per side per conflict; no personal extra action."
+      },
+      {
+        "name": "Call for Help",
+        "cost": 1,
+        "costNote": "per Hired Gun; two named reserve copies; {{ref:adv-caller-specific-reserve-packages}}",
+        "text": "Action-free named-reserve call. Use the caller-specific package, shared call window and arrival procedure ({{ref:adv-reinforcements|§§}}, {{ref:adv-caller-specific-reserve-packages|}})."
+      }
+    ],
+    "tell": "he thumbs back both hammers.",
+    "wants": "the bounty, and the credit.",
+    "gmNotes": []
+  },
+  {
+    "id": "adv-hired-gun",
+    "name": "Hired Gun",
+    "source": "chapter-adversaries-part-3.typ",
+    "kind": "Human",
+    "rank": "minor",
+    "role": "shooter",
+    "boss": false,
+    "threat": 3,
+    "strong": [
+      [
+        "Fight",
+        6
+      ]
+    ],
+    "poor": [
+      [
+        "Negotiation",
+        2
+      ]
+    ],
+    "shrugs": 0,
+    "bodies": 0,
+    "armour": 0,
+    "armourNote": "",
+    "ratings": {
+      "attack": 2,
+      "defend": 1,
+      "feint": -1,
+      "maneuver": 1,
+      "other": 1
+    },
+    "otherNote": "",
+    "harm": "wounded (carbine)",
+    "powerTags": [
+      "steady aim",
+      "reliable carbine"
+    ],
+    "weaknessTags": [
+      "not paid to die"
+    ],
+    "kindTraits": "Morale; can be bargained with",
+    "roleTrait": "Dead Aim",
+    "specials": [
+      {
+        "name": "Volley",
+        "cost": 2,
+        "costNote": "",
+        "text": "before rolling its assigned Attack, make it an area Attack under the common area rule."
+      }
+    ],
+    "tell": "they plant their feet and bring the carbine to their shoulder.",
+    "wants": "collect their pay and leave alive.",
+    "gmNotes": [
+      "PLAYTEST: Veteran reserve has two identical copies; track uses separately. Dead Aim grants one free die on each copy's first Attack each scene, within the cap. Volley grants no extra action or automatic status and no automatic ally exclusion. Resolve ordinary area loss once, +1 per additional opposing participant affected; apply common group counting and injury-trade limits."
+    ]
+  },
+  {
+    "id": "adv-hedge-adept",
+    "name": "Hedge Adept",
+    "source": "chapter-adversaries-part-3.typ",
+    "kind": "Human",
+    "rank": "established",
+    "role": "controller",
+    "boss": false,
+    "threat": 5,
+    "strong": [
+      [
+        "Spirit Duel",
+        10
+      ]
+    ],
+    "poor": [
+      [
+        "Fight",
+        3
+      ]
+    ],
+    "shrugs": 1,
+    "bodies": 0,
+    "armour": 0,
+    "armourNote": "",
+    "ratings": {
+      "attack": 0,
+      "defend": 2,
+      "feint": 2,
+      "maneuver": 4,
+      "other": 2
+    },
+    "otherNote": "Lore +4",
+    "harm": "wounded or shaken (rite)",
+    "powerTags": [
+      "binding rites",
+      "a ledger of debts",
+      "hands that never shake"
+    ],
+    "weaknessTags": [
+      "proud beyond reason"
+    ],
+    "kindTraits": "Morale",
+    "roleTrait": "Shape the Ground",
+    "specials": [
+      {
+        "name": "Dirty Trick",
+        "cost": 1,
+        "costNote": "",
+        "text": "Once per bearer per exchange after a successful assigned action, Impede the opposing next scripted action in a later volley ({{ref:adv-dirty-trick}})."
+      },
+      {
+        "name": "Covering Move",
+        "cost": 1,
+        "costNote": "",
+        "text": "Once per bearer per exchange after a successful Maneuver, grant Gain Position to the next friendly scripted action in a later volley. Can't activate while pending or already declared ({{ref:adv-covering-move}})."
+      }
+    ],
+    "tell": "he straightens his cuffs.",
+    "wants": "finish the rite before dawn.",
+    "gmNotes": []
+  },
+  {
+    "id": "adv-gate-warden",
+    "name": "Gate Warden",
+    "source": "chapter-adversaries-part-3.typ",
+    "kind": "Guardian",
+    "rank": "established",
+    "role": "bulwark",
+    "boss": false,
+    "threat": 5,
+    "strong": [
+      [
+        "Infiltration",
+        10
+      ]
+    ],
+    "poor": [
+      [
+        "Hack / Netwar",
+        3
+      ]
+    ],
+    "shrugs": 1,
+    "bodies": 0,
+    "armour": 1,
+    "armourNote": "",
+    "ratings": {
+      "attack": 2,
+      "defend": 4,
+      "feint": 0,
+      "maneuver": 2,
+      "other": 2
+    },
+    "otherNote": "Tech +4",
+    "harm": "wounded (shock-baton)",
+    "powerTags": [
+      "old-world steel",
+      "knows every corridor",
+      "obeys the bloodline"
+    ],
+    "weaknessTags": [
+      "answers to the old codes"
+    ],
+    "kindTraits": "Unfeeling, Protocol, Machine",
+    "roleTrait": "Interpose",
+    "specials": [
+      {
+        "name": "Self-Repair",
+        "cost": 1,
+        "costNote": "",
+        "text": "After successful assigned action, once per Guardian per exchange, repair up to 2 shared Disposition or physical-status tiers at volley end. No Disposition recovery from 0 ({{ref:adv-guardian-self-repair}})."
+      },
+      {
+        "name": "Lockdown",
+        "cost": 2,
+        "costNote": "",
+        "text": "Once per scene after successful Maneuver, create the scene Truth Sealed Doors over named existing controlled barriers ({{ref:adv-lockdown}})."
+      }
+    ],
+    "tell": "\"Please remain where you are.\"",
+    "wants": "guests kept safe, intruders out.",
+    "gmNotes": []
+  },
+  {
+    "id": "adv-the-iron-marshal",
+    "name": "The Iron Marshal",
+    "source": "chapter-adversaries-part-3.typ",
+    "kind": "Human",
+    "rank": "great",
+    "role": "leader",
+    "boss": true,
+    "threat": 8,
+    "strong": [
+      [
+        "Battle",
+        16
+      ],
+      [
+        "Fight",
+        16
+      ]
+    ],
+    "poor": [
+      [
+        "Argument",
+        4
+      ]
+    ],
+    "shrugs": 2,
+    "bodies": 0,
+    "armour": 1,
+    "armourNote": "house mail",
+    "ratings": {
+      "attack": 3,
+      "defend": 6,
+      "feint": 1,
+      "maneuver": 3,
+      "other": 3
+    },
+    "otherNote": "",
+    "harm": "wounded (old-world sabre)",
+    "powerTags": [
+      "remembers the founding",
+      "a hundred sworn swords",
+      "the house is armed",
+      "never loses a flank"
+    ],
+    "weaknessTags": [
+      "proud beyond reason",
+      "believes the old stories"
+    ],
+    "kindTraits": "Morale",
+    "roleTrait": "Command",
+    "specials": [
+      {
+        "name": "Call for Help",
+        "cost": 1,
+        "costNote": "per House Guard Band; two named reserve copies; {{ref:adv-caller-specific-reserve-packages}}",
+        "text": "Action-free named-reserve call. Use the caller-specific package, shared call window and arrival procedure ({{ref:adv-reinforcements|§§}}, {{ref:adv-caller-specific-reserve-packages|}})."
+      },
+      {
+        "name": "Covering Move",
+        "cost": 1,
+        "costNote": "",
+        "text": "Once per bearer per exchange after a successful Maneuver, grant Gain Position to the next friendly scripted action in a later volley. Can't activate while pending or already declared ({{ref:adv-covering-move}})."
+      },
+      {
+        "name": "Last Stand",
+        "cost": 2,
+        "costNote": "",
+        "text": "Defeat-triggered. At an eligible defeat at 0 shared Disposition, postpone defeat for one final volley for both sides ({{ref:adv-last-stand}}). Once per side per conflict; no personal extra action."
+      }
+    ],
+    "tell": "she sets down her glass.",
+    "wants": "the intruders alive, kneeling and useful.",
+    "gmNotes": []
+  }
+]
