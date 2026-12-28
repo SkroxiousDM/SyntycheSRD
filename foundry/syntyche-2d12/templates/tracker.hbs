@@ -1,0 +1,20 @@
+<div class="syntyche-tracker">
+  <div class="totals">
+    <label><span>{{localize "SYNTYCHE.Tracker.Weal"}} <small>0–{{maxWeal}}</small></span>
+      <input type="number" name="weal" value="{{weal}}" min="0" max="{{maxWeal}}" step="1">
+    </label>
+    {{#if isGM}}
+    <label><span>{{localize "SYNTYCHE.Tracker.Woe"}}</span>
+      <input type="number" name="woe" value="{{woe}}" min="0" step="1">
+    </label>
+    {{else}}
+    <div><span>{{localize "SYNTYCHE.Tracker.Woe"}}</span><strong>{{woe}}</strong></div>
+    {{/if}}
+  </div>
+  {{#if isGM}}
+  <div class="buttons">
+    <button type="button" data-action="endScene">{{localize "SYNTYCHE.Tracker.EndScene"}}</button>
+    <button type="button" data-action="newSession">{{localize "SYNTYCHE.Tracker.NewSession"}}</button>
+  </div>
+  {{/if}}
+</div>
