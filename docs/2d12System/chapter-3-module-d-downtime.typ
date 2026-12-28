@@ -1,5 +1,5 @@
 #import "common.typ": *
-#pagebreak()
+
 == Module D --- Downtime
 #columns(2, gutter: 4mm)[ 
 Downtime is the stretch between expeditions when the party is safe enough to recover, prepare, build and answer to the people around them. It has three equal jobs: #strong[recover and prepare] (treat injuries, restore tags, restock), #strong[make and grow] (craft, research, adapt to loss) and #strong[connect] (tend allies, settle obligations, push on the wider world). Module D adds #strong[no new currency]. It runs on Checks, Power, clocks and Woe, all of which already exist.
