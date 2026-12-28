@@ -111,7 +111,7 @@ A new character has #strong[six identity tags]: the 2 fixed tags from the Descri
 - #strong[One description, two sides.] Each tag is a single description (#emph[Built Like a Door], #emph[My Word Is Iron], #emph[Favours Run Both Ways]). Neither tag in a pair is assigned the role of strength or weakness. Both helpful uses and complications must follow naturally from that tag's wording and the established fiction.
 - #strong[When it helps,] it supplies #strong[+1 Power] on any success, #strong[max +2 per action] (@core-outcomes). Explain how it helps. Tags never add to or subtract from the roll.
 - #strong[When it causes trouble,] it can be compelled for a Tychē Point (@core-tyche-points). A tag can supply Power and be compelled in the same action when the help and the trouble are distinct.
-- #strong[Burning a tag:] mark a relevant tag as burned to gain an automatic +1 Power on a success. It stays unusable until you recover it (a downtime action or a milestone). Burning ignores the +2 cap.
+- #strong[Burning a tag:] after a success, mark a relevant tag as burned to gain +1 Power. You can't burn a tag that already gave Power on the same roll. You can burn more than one tag, for +1 Power each. Burning ignores the +2 cap. A burned tag stays unusable until you recover it (a downtime action or a milestone).
 
 #emph[Example:] #emph[My Word Is Iron] can supply Power when your reputation for keeping promises helps you earn trust. It can be compelled when honouring a promise demands a serious sacrifice. Both uses come from the same commitment.
 

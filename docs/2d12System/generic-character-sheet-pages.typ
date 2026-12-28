@@ -253,7 +253,7 @@
       *Meet it:* Success, Tag Power + 1 (+1 per full 3 over). Below it: Failure, no Power and no Woe. \
       *Outcome:* Complication die lower than the other die: Clean Success or Failure with a Benefit. Higher: Success with Complication or Failure with Complication. Matching: Critical Success (+1 Power) or Critical Failure (major complication). \
       *Complications:* buy off at original severity by giving the GM 1 / 2 / 3 Woe (minor / moderate / major), mitigate with surplus Power, or Resist. The GM may buy one per roll for the same Woe. \
-      *Bonus dice:* Effort · Weal (1, then 2) · give the GM Woe (1, then 2) · Help · Specialisation (free). Unspent Power → party *Weal* (max 6).
+      *Bonus dice:* Effort · Weal or Woe to the GM (1, then 2, even if mixed) · Help · Specialisation (free). Unspent Power → party *Weal* (max 6).
     ]
   },
   // ---------- right column
@@ -266,7 +266,7 @@
         fline(0.5pt + ash), align(right, pad(bottom: 1pt, cb()))))
     }
     v(3pt)
-    text(size: 6.6pt, style: "italic", fill: dust)[*Burn* a tag: +1 Power on a success, ignoring the cap. Recover it in downtime or at a milestone.]
+    text(size: 6.6pt, style: "italic", fill: dust)[*Burn* a relevant tag that gave no Power this roll: +1 Power after a success, ignoring the cap. Recover it in downtime or at a milestone.]
 
     sec([Tychē Points])
     grid(columns: (44pt, 44pt, 1fr), column-gutter: 7pt,

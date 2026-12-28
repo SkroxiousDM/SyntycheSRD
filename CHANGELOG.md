@@ -6,6 +6,12 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Fixed — Clearer costs for mixed bonus dice and burned tags (2026-12-28)
+
+- §2.4 now says that Weal and Woe dice share one price. Two bonus dice cost 3 in total, even if one is paid for with Weal and the other with Woe, and the player chooses which one pays the 2.
+- §3.4 now says that you burn a relevant tag after a success, that a tag which already gave Power can't be burned on the same roll, and that you can burn more than one tag.
+- The glossary, character sheet, core resolution quick reference and Module F are updated to match. The Foundry system already charges and burns this way.
+
 ### Changed — Older changelog entries archived (2026-12-28)
 
 - The 30 entries from 26 December 2026 moved, unchanged, from `CHANGELOG.md` to `docs/changelog/2026-12-26.md`. This keeps the file under the 28,000-byte target. No rules or build output changed.
