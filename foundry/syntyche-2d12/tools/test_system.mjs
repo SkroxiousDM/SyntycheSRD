@@ -53,6 +53,7 @@ const { POWER_TAGS, WEAKNESS_TAGS } = await import("../module/adversary-model.mj
 const { RANKS, RATINGS, ROLES } = await import("../module/adversary-rules.mjs");
 const { PACKS, makeItems } = await import("./build-packs.js");
 const { ConflictWindow } = await import("../module/conflict.mjs");
+const { SUPERIORITY } = await import("../module/conflict-rules.mjs");
 const { SCALES } = await import("../module/lists.mjs");
 const { Tracker } = await import("../module/tracker.mjs");
 const ASKED = ["help", "invoke", "state", "add", "bank", "burn", "dry"];
@@ -174,7 +175,7 @@ test("every phrase in the templates and code has English text", () => {
   const keys = [
     options.label,
     ...[...templates.matchAll(/localize "([^"]+)"/g)].map(match => match[1]),
-    ...[...code.matchAll(/"((?:Ability|Action|Adversary|Ask|Card|Conflict|Drop|Fill|List|Roll|Special|Stop|Totals)\.\w+)"/g)].map(match => `SYNTYCHE.${match[1]}`),
+    ...[...code.matchAll(/"((?:Ability|Action|Adversary|Ask|Card|Conflict|Drop|Fill|List|Roll|Setup|Special|Stop|Totals)\.\w+)"/g)].map(match => `SYNTYCHE.${match[1]}`),
     ...[...`${code}${read("syntyche.mjs")}`.matchAll(/"(SYNTYCHE\.[\w.]+)"/g)].map(match => match[1])
   ];
   for (const key of keys) assert.equal(typeof lookUp(words, key), "string", key);
@@ -187,7 +188,12 @@ test("every phrase in the templates and code has English text", () => {
     "Conflict.Rotation": ["out", "twice", "acted"],
     "Conflict.Confirm": ["Lock", "End"],
     "Conflict.ConfirmHint": ["Lock", "End"],
-    Conflict: ["AlreadyIn", "RemoveLocked", "NotReady", "NotFinished", "AlreadyLocked", "Incomplete", "TooLate", "SameAction", "GMOnly", "AlreadyBegun"],
+    Conflict: ["AlreadyIn", "RemoveLocked", "NotReady", "NotFinished", "AlreadyLocked", "Incomplete", "TooLate", "SameAction", "GMOnly", "AlreadyBegun", "NoLeader", "NoRoll", "NoValue", "OneBoss", "NotLeader", "AlreadyRolled"],
+    "Setup.Superiority": SUPERIORITY,
+    "Setup.Sum": ["typed", "noRoll", "roll", "value", "backer", "backers", "others", "tags", "ambush", "minimum", "superiority"],
+    "Setup.Missing": ["NoLeader", "NoRoll", "NoValue"],
+    "Setup.Winner": ["party", "gm", "mutual"],
+    "Setup.WinnerHint": ["one", "mutual"],
     Rank: Object.keys(RANKS),
     Role: Object.keys(ROLES),
     RoleTrait: Object.keys(ROLES),
