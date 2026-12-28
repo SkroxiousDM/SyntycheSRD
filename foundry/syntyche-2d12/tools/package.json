@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build-packs.js" },
+  "devDependencies": { "@foundryvtt/foundryvtt-cli": "3.0.5" }
+}
