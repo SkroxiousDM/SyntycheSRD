@@ -13,6 +13,8 @@ const lookUp = (object, path) => path.split(".").reduce((value, key) => value?.[
 
 class NumberField { constructor(options) { this.options = options; } }
 class StringField {}
+class BooleanField {}
+class ArrayField { constructor(element) { this.element = element; } }
 class SchemaField { constructor(fields) { this.fields = fields; } }
 class ActorSheetV2 {
   constructor(document) { this.document = document; }
@@ -22,7 +24,7 @@ class ActorSheetV2 {
 const registered = [];
 let start;
 globalThis.foundry = {
-  data: { fields: { NumberField, SchemaField, StringField } },
+  data: { fields: { ArrayField, BooleanField, NumberField, SchemaField, StringField } },
   abstract: { TypeDataModel: class {} },
   documents: { Actor: class {} },
   applications: {
@@ -38,11 +40,14 @@ globalThis.Hooks = { once: (name, run) => { if (name === "init") start = run; },
 
 await import("../syntyche.mjs");
 start();
-const { POOLS, SKILLS } = await import("../module/data-models.mjs");
+const { POOLS, SKILLS, TAGS } = await import("../module/data-models.mjs");
 const { BONUS_SOURCES, DIFFICULTIES } = await import("../module/roll-rules.mjs");
 const { SEVERITIES } = await import("../module/card-rules.mjs");
+const { SceneList } = await import("../module/scene-list.mjs");
+const { SCALES } = await import("../module/lists.mjs");
 const { Tracker } = await import("../module/tracker.mjs");
-const ASKED = ["help", "invoke", "state", "add", "bank"];
+const ASKED = ["help", "invoke", "state", "add", "bank", "burn", "dry"];
+const KINDS = ["status", "condition", "truth"];
 const OUTCOMES = ["cleanSuccess", "successWithComplication", "criticalSuccess", "failureWithBenefit", "failureWithComplication", "criticalFailure"];
 const [, scope, Sheet, options] = registered[0];
 const template = read("templates/character-sheet.hbs");
@@ -52,8 +57,10 @@ test("the id matches the folder and every listed file exists", () => {
   for (const path of [...manifest.esmodules, ...manifest.styles, ...manifest.languages.map(l => l.path)]) {
     assert.ok(existsSync(join(root, path)), path);
   }
-  for (const { template } of [...Object.values(Sheet.PARTS), ...Object.values(Tracker.PARTS)]) {
-    assert.ok(existsSync(join(root, template.replace(`systems/${manifest.id}/`, ""))), template);
+  for (const { template, templates = [] } of [Sheet, Tracker, SceneList].flatMap(({ PARTS }) => Object.values(PARTS))) {
+    for (const path of [template, ...templates]) assert.ok(existsSync(join(root, path.replace(`systems/${manifest.id}/`, ""))), path);
+    // Foundry can only use a shared template if the window lists it.
+    for (const [, path] of read(template.replace(`systems/${manifest.id}/`, "")).matchAll(/{{> "([^"]+)"/g)) assert.ok(templates.includes(path), path);
   }
 });
 
@@ -74,12 +81,12 @@ test("every Actor type has a data model, a sheet and a name", () => {
 test("every form field on the sheet is saved", () => {
   const schema = CONFIG.Actor.dataModels.character.defineSchema();
   const names = [...template.matchAll(/ name="system\.([^"]+)"/g)].map(match => match[1]);
-  const ids = name => name.startsWith("skills.") ? Object.keys(SKILLS) : POOLS;
+  const ids = name => ({ skills: Object.keys(SKILLS), tags: TAGS, pools: POOLS })[name.split(".")[0]];
   const paths = names.flatMap(name => name.includes("{{id}}") ? ids(name).map(id => name.replace("{{id}}", id)) : [name]);
-  assert.equal(paths.length, 38);
+  assert.equal(paths.length, 56);
   for (const path of paths) {
     const field = path.split(".").reduce((at, key) => (at?.fields ?? at)?.[key], schema);
-    assert.ok(field instanceof NumberField || field instanceof StringField, path);
+    assert.ok([BooleanField, NumberField, StringField].some(type => field instanceof type), path);
   }
 });
 
@@ -94,7 +101,7 @@ test("every phrase in the templates and code has English text", () => {
   const keys = [
     options.label,
     ...[...templates.matchAll(/localize "([^"]+)"/g)].map(match => match[1]),
-    ...[...code.matchAll(/"((?:Action|Ask|Card|Roll|Stop|Totals)\.\w+)"/g)].map(match => `SYNTYCHE.${match[1]}`),
+    ...[...code.matchAll(/"((?:Action|Ask|Card|List|Roll|Stop|Totals)\.\w+)"/g)].map(match => `SYNTYCHE.${match[1]}`),
     ...[...`${code}${read("syntyche.mjs")}`.matchAll(/"(SYNTYCHE\.[\w.]+)"/g)].map(match => match[1])
   ];
   for (const key of keys) assert.equal(typeof lookUp(words, key), "string", key);
@@ -110,16 +117,24 @@ test("every phrase in the templates and code has English text", () => {
     Shortage: ["effortLevel", "pool", "weal"],
     Outcome: OUTCOMES,
     OutcomeHint: OUTCOMES,
-    Power: ["base", "margin", "tags", "critical", "bought"],
+    Power: ["base", "margin", "tags", "critical", "bought", "burned"],
     Severity: Object.keys(SEVERITIES),
     Source: ["roll", "risk"],
     AskHint: ASKED,
     AskButton: ASKED,
-    Action: [...ASKED, "buyOff", "reduce", "powerEffort", "powerWeal"],
-    Paid: ["help", "invoke", "reroll", "buyOff", "reduce", "powerEffort", "powerWeal", "bank", "add"],
-    Stop: ["closed", "notYours", "points", "tyche", "effortLevel", "weal", "woe", "bank"]
+    Action: [...ASKED, "buyOff", "reduce", "powerEffort", "powerWeal", "dryFor"],
+    Paid: ["help", "invoke", "reroll", "buyOff", "reduce", "powerEffort", "powerWeal", "bank", "add", "burn", "dry"],
+    Stop: ["closed", "notYours", "points", "tyche", "effortLevel", "weal", "woe", "bank", "tag"],
+    DryStatus: POOLS,
+    Effect: ["harmful", "helpful"],
+    Scale: SCALES,
+    "List.add": KINDS,
+    "List.empty": KINDS,
+    "List.hint": KINDS,
+    "List.apply": ["status", "condition"],
+    "List.six": ["status", "condition"]
   };
   for (const [group, ids] of Object.entries(groups)) {
-    for (const id of ids) assert.equal(typeof words.SYNTYCHE[group][id], "string", `${group}.${id}`);
+    for (const id of ids) assert.equal(typeof lookUp(words.SYNTYCHE, `${group}.${id}`), "string", `${group}.${id}`);
   }
 });
