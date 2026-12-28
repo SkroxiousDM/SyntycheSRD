@@ -12,7 +12,11 @@
       "Skills": "Skills (click a name to roll)",
       "EffortLevel": "Effort Level",
       "TychePoints": "Tychē Points",
-      "Refresh": "Refresh"
+      "Refresh": "Refresh",
+      "Tags": "Tags",
+      "Tag": "Tag",
+      "Burned": "Burned",
+      "Statuses": "Statuses"
     },
     "Sentence": {
       "IAmA": "I am a",
@@ -72,18 +76,20 @@
       "Pool": "Pool for Effort",
       "PoolChoice": "{pool} ({cost} per use, {points} left)",
       "Modifiers": "Modifiers",
-      "Helpful": "Helpful (+)",
-      "Harmful": "Harmful (−)",
-      "Status": "Highest status",
-      "Condition": "Highest Condition",
-      "HelpfulStatus": "Helpful status",
-      "HarmfulStatus": "Harmful status",
-      "HelpfulCondition": "Helpful Condition",
-      "HarmfulCondition": "Harmful Condition",
       "OtherModifier": "Other modifier",
       "BonusDice": "Bonus dice (up to 2)",
-      "Tags": "Relevant tags",
-      "Risky": "Risky"
+      "Tags": "Relevant tags (up to 2, +1 Power each on a success)",
+      "Risky": "Risky",
+      "Statuses": "Statuses that apply",
+      "NoStatuses": "No statuses on the sheet.",
+      "Conditions": "Situational Conditions",
+      "NoConditions": "No Conditions on the scene list.",
+      "NoEffect": "Doesn't apply",
+      "Helps": "Helps",
+      "Hinders": "Hinders",
+      "Counted": "On this roll: {list}",
+      "Burned": "burned",
+      "OtherTags": "Other tags, such as gear"
     },
     "Bonus": {
       "effort": "Effort",
@@ -126,7 +132,8 @@
       "margin": "margin {value}",
       "tags": "tags {value}",
       "critical": "critical {value}",
-      "bought": "bought {value}"
+      "bought": "bought {value}",
+      "burned": "burned tags {value}"
     },
     "Card": {
       "Heading": "{skill} vs. Difficulty {difficulty}",
@@ -139,7 +146,7 @@
       "Power": "Power",
       "RiskTriggered": "Risky {rating}: the Risk die shows {die}. An extra complication triggers.",
       "RiskSafe": "Risky {rating}: the Risk die shows {die}. No extra complication.",
-      "RunsDry": "{name} runs dry: {pool} is empty. Take a tier 1 running-dry status.",
+      "RunsDry": "{name} runs dry: {pool} is empty. Record a tier 1 running-dry status.",
       "Invoke": "Invoke",
       "Paid": "Paid",
       "HelpOwed": "Help dice an ally still has to pay for:",
@@ -148,9 +155,10 @@
       "Removed": "removed with Power",
       "ReducedFrom": "was {severity}",
       "PowerLeft": "Power left after complications:",
-      "BuyOffNote": "Decide on Woe first. Once you buy Power or reduce a complication, you can't buy any off.",
+      "BuyOffNote": "Decide on Woe first. Once you gain Power or reduce a complication, you can't buy any off.",
       "ReduceNote": "Keep enough Power for the Effect you agreed.",
-      "Finished": "This roll is finished."
+      "Finished": "This roll is finished.",
+      "Tags": "Tags used:"
     },
     "Shortage": {
       "effortLevel": "Two Effort dice need Effort Level {level}.",
@@ -195,21 +203,28 @@
       "powerWeal": "+1 Power (2 Weal)",
       "bank": "Bank unspent Power",
       "state": "State the complication",
-      "add": "Add a complication"
+      "add": "Add a complication",
+      "burn": "Burn a tag (+1 Power)",
+      "dry": "Running-dry status",
+      "dryFor": "Record running-dry status ({name})"
     },
     "AskHint": {
       "help": "Help costs 1 point for each die. Your character shares the consequences.",
       "invoke": "This costs 1 Tychē Point. A reroll replaces every die, even the Risk die, and you can't keep the first roll.",
       "bank": "Unspent Power becomes Weal, up to 6 for the party. This finishes the roll, so spend Power on Effects first.",
       "state": "Say what happens and how bad it is. After this, the player can't Invoke.",
-      "add": "This costs Woe, and you can do it once per roll. After this, the player can't Invoke."
+      "add": "This costs Woe, and you can do it once per roll. After this, the player can't Invoke.",
+      "burn": "Choose a tag that helped this action. You can't use it again until you recover it in downtime or at a milestone.",
+      "dry": "The scope says which rolls the status hinders. It must fit the action that emptied the pool."
     },
     "AskButton": {
       "help": "Pay 1 point",
       "invoke": "Pay 1 Tychē Point",
       "bank": "Bank and finish",
       "state": "State it",
-      "add": "Pay Woe and add it"
+      "add": "Pay Woe and add it",
+      "burn": "Burn it",
+      "dry": "Record it"
     },
     "Ask": {
       "Choice": "Benefit",
@@ -221,7 +236,11 @@
       "Severity": "Severity",
       "SeverityCost": "{severity} ({cost} Woe)",
       "What": "What happens",
-      "Amount": "Power to bank (0 to {most})"
+      "Amount": "Power to bank (0 to {most})",
+      "Tag": "Tag to burn",
+      "Status": "Status",
+      "Worsens": "This adds a tier 1 mark to {status}.",
+      "DryEnding": "rest and recovery"
     },
     "Paid": {
       "help": "Help: {name} paid {points} {pool}",
@@ -232,7 +251,9 @@
       "powerEffort": "+1 Power: paid {points} {pool}",
       "powerWeal": "+1 Power: paid {weal} Weal",
       "bank": "Banked {amount} Power: Weal rose by {weal}",
-      "add": "The GM paid {woe} Woe to add a complication"
+      "add": "The GM paid {woe} Woe to add a complication",
+      "burn": "Burned {tag}: +1 Power",
+      "dry": "Running dry: {name} now has {status}"
     },
     "Stop": {
       "closed": "That step has passed for this roll.",
@@ -242,7 +263,75 @@
       "effortLevel": "This roll has used all the Effort your Effort Level of {level} allows.",
       "weal": "That costs {cost} Weal, and the party doesn't have enough.",
       "woe": "That costs {cost} Woe, and you don't have enough.",
-      "bank": "You can bank from 0 to {most} Power."
+      "bank": "You can bank from 0 to {most} Power.",
+      "tag": "You can't burn that tag on this roll."
+    },
+    "DryStatus": {
+      "soma": "physically exhausted",
+      "metis": "unsteady",
+      "psyche": "mentally exhausted",
+      "pneuma": "spiritually drained"
+    },
+    "Scene": {
+      "Title": "Conditions and Truths",
+      "Conditions": "Situational Conditions",
+      "Truths": "Truths"
+    },
+    "Effect": {
+      "harmful": "Harmful (−)",
+      "helpful": "Helpful (+)"
+    },
+    "Scale": {
+      "scene": "Scene",
+      "site": "Site",
+      "region": "Region",
+      "campaign": "Campaign"
+    },
+    "List": {
+      "TrackHint": "Click a box to add that much. If it is already marked, the next empty box is marked. Reduce moves every mark one box left. Use Edit to fix a mistake.",
+      "Reduce": "Reduce by 1",
+      "Edit": "Edit",
+      "Remove": "Remove",
+      "Save": "Save",
+      "Name": "Name",
+      "Effect": "Effect",
+      "Tier": "Tier",
+      "Rating": "Rating",
+      "Marks": "Marked boxes",
+      "Scale": "Scale",
+      "Scope": "What it affects",
+      "Ending": "What ends it",
+      "Pool": "Running-dry pool",
+      "NoPool": "None",
+      "Unnamed": "Unnamed",
+      "Ends": "Ends: {ending}",
+      "FromPool": "Running dry: {pool}",
+      "EditTitle": "Edit {name}",
+      "RemoveTitle": "Remove {name}?",
+      "RemoveHint": "You can't undo this.",
+      "add": {
+        "status": "Add a status",
+        "condition": "Add a Condition",
+        "truth": "Add a Truth"
+      },
+      "empty": {
+        "status": "No statuses.",
+        "condition": "No Conditions.",
+        "truth": "No Truths."
+      },
+      "hint": {
+        "status": "A status changes only the rolls within its scope.",
+        "condition": "A Condition is outside the character. The player chooses whether it helps or hinders each roll.",
+        "truth": "A Truth is an established fact. It never changes a roll by a number."
+      },
+      "apply": {
+        "status": "Apply tier {box}",
+        "condition": "Apply rating {box}"
+      },
+      "six": {
+        "status": "Tier 6: Taken Out within its scope. Record a Scar unless a rule says otherwise.",
+        "condition": "Rating 6: if this is harmful and new, the GM gets one free consequence or a matching Truth."
+      }
     }
   }
 }
