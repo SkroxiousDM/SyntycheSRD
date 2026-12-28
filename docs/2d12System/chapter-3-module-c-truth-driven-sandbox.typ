@@ -1,5 +1,5 @@
 #import "common.typ": *
-#pagebreak()
+
 == Module C --- Truth-Driven Sandbox
 #columns(2, gutter: 4mm)[
 Truths become the backbone of an open-world campaign: regions, sites, and factions are defined by Truths that players can discover, exploit, and change.
