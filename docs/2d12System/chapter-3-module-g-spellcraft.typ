@@ -198,3 +198,5 @@ A spell above Hard 18 can't be a Blessing, but holding Favour still removes its 
 #colbreak()
 #strong[Sources.] Module G adapts the Element, Art and Conduit structure and the list of dangers from #link("https://levikornelsen.itch.io/witchery")[Witchery: A System of Magic for Tabletop Roleplaying]."Some text is from Witchery by Levi Kornelsen; used with permission." G.8's Vow and G.10 adapt the ideas of the Cultist's Favour in #emph[Tales of Argosa] (Pickpocket Press) and of temple vows in #emph[Witches of the Wenderweald] (Odinson Games).
 ]
+// ART: A caster's circle: a steaming cauldron ringed with chalk and a long knotted cord.
+#art-fill(min: 6cm, file: "68-module_g-spellcraft.jpg")[A caster's circle: a steaming cauldron ringed with chalk and a long knotted cord.]
