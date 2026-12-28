@@ -1,0 +1,17 @@
+<div class="syntyche-roll">
+  <p class="hint">{{refresh}}</p>
+  {{#each entries}}
+  <fieldset>
+    <legend>{{name}}</legend>
+    <p class="hint">{{hint}}</p>
+    {{#each abilities}}
+    <div class="choice">
+      <label><input type="checkbox" name="{{id}}" {{#if chosen}}checked{{/if}}> <strong>{{title}}</strong></label>
+      {{#if tierLabel}}<small>{{tierLabel}}</small>{{/if}}
+      {{#if moduleLabel}}<small class="module">{{moduleLabel}}</small>{{/if}}
+      <div>{{{benefit}}}</div>
+    </div>
+    {{/each}}
+  </fieldset>
+  {{/each}}
+</div>
