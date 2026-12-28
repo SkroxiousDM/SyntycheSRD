@@ -17,18 +17,28 @@ export const MAX_SKILL = 4;
 /** Edge can't go above 3 in a pool (Core Rules §12). Penalties can take it below 0. */
 export const MAX_EDGE = 3;
 
+/** How many times a character can use Effort on one roll (Core Rules §2.4). */
+export const MAX_EFFORT_LEVEL = 3;
+
+/** Refresh runs from 1 to 3 (Core Rules §4.1). */
+export const MAX_REFRESH = 3;
+
+function wholeNumber(limits) {
+  return new NumberField({ required: true, nullable: false, integer: true, ...limits });
+}
+
 function pool() {
-  const points = () => new NumberField({ required: true, nullable: false, integer: true, min: 0, initial: 0 });
+  const points = () => wholeNumber({ min: 0, initial: 0 });
   return new SchemaField({
     value: points(),
     max: points(),
-    edge: new NumberField({ required: true, nullable: false, integer: true, max: MAX_EDGE, initial: 0 })
+    edge: wholeNumber({ max: MAX_EDGE, initial: 0 })
   });
 }
 
 /** 0 is untrained. */
 function skill() {
-  return new NumberField({ required: true, nullable: false, integer: true, min: 0, max: MAX_SKILL, initial: 0 });
+  return wholeNumber({ min: 0, max: MAX_SKILL, initial: 0 });
 }
 
 export class CharacterData extends foundry.abstract.TypeDataModel {
@@ -37,6 +47,11 @@ export class CharacterData extends foundry.abstract.TypeDataModel {
       descriptor: new StringField(),
       playbook: new StringField(),
       focus: new StringField(),
+      effortLevel: wholeNumber({ min: 1, max: MAX_EFFORT_LEVEL, initial: 1 }),
+      tyche: new SchemaField({
+        value: wholeNumber({ min: 0, initial: MAX_REFRESH }),
+        refresh: wholeNumber({ min: 1, max: MAX_REFRESH, initial: MAX_REFRESH })
+      }),
       pools: new SchemaField(Object.fromEntries(POOLS.map(id => [id, pool()]))),
       skills: new SchemaField(Object.fromEntries(Object.keys(SKILLS).map(id => [id, skill()])))
     };

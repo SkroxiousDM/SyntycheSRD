@@ -9,7 +9,10 @@
       "Character": "Syntyche Character Sheet",
       "Name": "Name",
       "PoolsAndEdge": "Pools & Edge",
-      "Skills": "Skills (click a name to roll)"
+      "Skills": "Skills (click a name to roll)",
+      "EffortLevel": "Effort Level",
+      "TychePoints": "Tychē Points",
+      "Refresh": "Refresh"
     },
     "Sentence": {
       "IAmA": "I am a",
@@ -63,8 +66,11 @@
       "Title": "{skill} {rating}",
       "Button": "Roll",
       "Difficulty": "Difficulty",
+      "MixedPair": "One Weal die and one Woe die",
+      "WoePaysMore": "Pay 1 Weal and 2 Woe",
+      "WealPaysMore": "Pay 2 Weal and 1 Woe",
       "Pool": "Pool for Effort",
-      "PoolChoice": "{pool} ({cost} per use)",
+      "PoolChoice": "{pool} ({cost} per use, {points} left)",
       "Modifiers": "Modifiers",
       "Helpful": "Helpful (+)",
       "Harmful": "Harmful (−)",
@@ -94,10 +100,10 @@
       "specialisation": "Free when it directly applies"
     },
     "Cost": {
-      "effort": "Effort, {dice}d12: {points} {pool}",
-      "weal": "Weal, {dice}d12: {points} Weal",
-      "woe": "Woe, {dice}d12: give the GM {points} Woe",
-      "help": "Help, {dice}d12: 1 point from the ally for each die",
+      "effort": "Effort, {dice}d12: paid {points} {pool}",
+      "weal": "Weal, {dice}d12: paid {points} Weal",
+      "woe": "Woe, {dice}d12: gave the GM {points} Woe",
+      "help": "Help, {dice}d12: the ally still pays 1 point for each die",
       "specialisation": "Specialisation, {dice}d12: free"
     },
     "Outcome": {
@@ -131,9 +137,34 @@
       "Dropped": "Dropped",
       "Total": "Total",
       "Power": "Power",
-      "BonusDice": "Bonus dice to pay for",
+      "BonusDice": "Bonus dice",
       "RiskTriggered": "Risky {rating}: the Risk die shows {die}. An extra complication triggers.",
-      "RiskSafe": "Risky {rating}: the Risk die shows {die}. No extra complication."
+      "RiskSafe": "Risky {rating}: the Risk die shows {die}. No extra complication.",
+      "RunsDry": "{pool} is empty, so you run dry. Take a tier 1 running-dry status."
+    },
+    "Shortage": {
+      "effortLevel": "Two Effort dice need Effort Level {level}.",
+      "pool": "Effort costs {cost} {pool}. You are {missing} short.",
+      "weal": "These dice cost {cost} Weal. The party is {missing} short."
+    },
+    "Totals": {
+      "NoGM": "Weal and Woe can't change until a GM is logged in.",
+      "NoAnswer": "The GM's computer didn't answer. Check the Weal and Woe totals before you try again.",
+      "GMOnly": "Only the GM can lower Woe.",
+      "WealShort": "The party doesn't have enough Weal."
+    },
+    "Tracker": {
+      "Title": "Weal and Woe",
+      "Weal": "Weal",
+      "Woe": "Woe",
+      "EndScene": "End scene",
+      "NewSession": "New session"
+    },
+    "Session": {
+      "Title": "New session",
+      "Button": "Start session",
+      "Hint": "Tick the characters who are playing. Woe is set to 2 for each, and their Tychē Points rise to Refresh.",
+      "NoCharacters": "There are no characters yet, so Woe is set to 0."
     }
   }
 }

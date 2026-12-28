@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Foundry VTT points and automatic costs (2026-12-27)
+
+- The Foundry character sheet now has Effort Level, Tychē Points and Refresh. Tychē Points stop at Refresh + 3.
+- A tracker shows everyone the party's Weal and the GM's Woe. The GM can end a scene (−1 Weal) or start a session (2 Woe for each player character, and Tychē Points raised to Refresh).
+- Effort, Weal and Woe dice are paid for when the roll is made. One Weal die and one Woe die cost 3 in total, and the player picks which pays 2. The roll stops if the points or Effort Level fall short, and the chat card says when a pool runs dry. An ally still pays for Help by hand.
+- A GM must be logged in to change Weal or Woe. The system is now version 0.3.0.
+
 ### Added — Foundry VTT skills and dice roller (2026-12-27)
 
 - The Foundry character sheet now has the 20 skills. Clicking a skill's name opens a roll window for the Difficulty, bonus dice, modifiers, tags and Risky rating.

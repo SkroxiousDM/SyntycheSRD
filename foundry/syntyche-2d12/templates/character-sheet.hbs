@@ -24,6 +24,13 @@
     {{/each}}
   </div>
 
+  <div class="points">
+    <label><span>{{localize "SYNTYCHE.Sheet.EffortLevel"}}</span><input type="number" name="system.effortLevel" value="{{system.effortLevel}}" min="1" max="{{maxEffortLevel}}" step="1"></label>
+    <label><span>{{localize "SYNTYCHE.Sheet.TychePoints"}}</span><input type="number" name="system.tyche.value" value="{{system.tyche.value}}" min="0" max="{{maxTyche}}" step="1"></label>
+    <label><span>{{localize "SYNTYCHE.Sheet.Refresh"}}</span><input type="number" name="system.tyche.refresh" value="{{system.tyche.refresh}}" min="1" max="{{maxRefresh}}" step="1"></label>
+    <button type="button" data-action="openTracker">{{localize "SYNTYCHE.Tracker.Title"}}</button>
+  </div>
+
   <h2>{{localize "SYNTYCHE.Sheet.Skills"}}</h2>
   <div class="skills">
     {{#each pools}}

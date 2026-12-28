@@ -1,0 +1,8 @@
+<div class="syntyche-session">
+  <p>{{localize "SYNTYCHE.Session.Hint"}}</p>
+  {{#each characters}}
+  <label><input type="checkbox" name="playing-{{id}}" {{#if playing}}checked{{/if}}> {{name}}</label>
+  {{else}}
+  <p>{{localize "SYNTYCHE.Session.NoCharacters"}}</p>
+  {{/each}}
+</div>

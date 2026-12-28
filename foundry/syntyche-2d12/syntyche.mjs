@@ -1,6 +1,8 @@
-// Foundry loads this file first. It tells Foundry which data and which sheet a character uses.
+// Foundry loads this file first. It sets up the character sheet and the Weal and Woe tracker.
 import { CharacterData } from "./module/data-models.mjs";
 import { CharacterSheet } from "./module/character-sheet.mjs";
+import { registerSharedTotals } from "./module/shared-totals.mjs";
+import { openTracker, startTracker } from "./module/tracker.mjs";
 
 Hooks.once("init", () => {
   CONFIG.Actor.dataModels.character = CharacterData;
@@ -9,4 +11,19 @@ Hooks.once("init", () => {
     makeDefault: true,
     label: "SYNTYCHE.Sheet.Character"
   });
+  registerSharedTotals();
+});
+
+Hooks.once("ready", startTracker);
+
+// A button in the token controls, for opening the tracker again after closing it.
+Hooks.on("getSceneControlButtons", controls => {
+  controls.tokens.tools.syntycheTracker = {
+    name: "syntycheTracker",
+    title: "SYNTYCHE.Tracker.Title",
+    icon: "fa-solid fa-scale-balanced",
+    order: Object.keys(controls.tokens.tools).length,
+    button: true,
+    onChange: () => openTracker()
+  };
 });
