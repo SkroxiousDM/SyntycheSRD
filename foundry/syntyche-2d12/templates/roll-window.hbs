@@ -1,0 +1,39 @@
+<div class="syntyche-roll">
+  <label class="row"><span>{{localize "SYNTYCHE.Roll.Difficulty"}}</span>
+    <select name="difficulty" autofocus>
+      {{#each difficulties}}<option value="{{target}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+    </select>
+  </label>
+
+  <fieldset class="bonus-dice">
+    <legend>{{localize "SYNTYCHE.Roll.BonusDice"}}</legend>
+    {{#each sources}}
+    <div class="row">
+      <span>{{label}} <small>{{hint}}</small></span>
+      <span class="boxes">{{#each boxes}}<input type="checkbox" name="{{this}}" aria-label="{{../label}}">{{/each}}</span>
+    </div>
+    {{/each}}
+    <label class="row"><span>{{localize "SYNTYCHE.Roll.Pool"}}</span>
+      <select name="pool">
+        {{#each pools}}<option value="{{id}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+      </select>
+    </label>
+  </fieldset>
+
+  <fieldset>
+    <legend>{{localize "SYNTYCHE.Roll.Modifiers"}}</legend>
+    <div class="modifiers">
+      <span></span><small>{{localize "SYNTYCHE.Roll.Helpful"}}</small><small>{{localize "SYNTYCHE.Roll.Harmful"}}</small>
+      <span>{{localize "SYNTYCHE.Roll.Status"}}</span>
+      <input type="number" name="statusHelpful" value="0" min="0" max="6" step="1" aria-label="{{localize "SYNTYCHE.Roll.HelpfulStatus"}}">
+      <input type="number" name="statusHarmful" value="0" min="0" max="6" step="1" aria-label="{{localize "SYNTYCHE.Roll.HarmfulStatus"}}">
+      <span>{{localize "SYNTYCHE.Roll.Condition"}}</span>
+      <input type="number" name="conditionHelpful" value="0" min="0" max="6" step="1" aria-label="{{localize "SYNTYCHE.Roll.HelpfulCondition"}}">
+      <input type="number" name="conditionHarmful" value="0" min="0" max="6" step="1" aria-label="{{localize "SYNTYCHE.Roll.HarmfulCondition"}}">
+    </div>
+    <label class="row"><span>{{localize "SYNTYCHE.Roll.OtherModifier"}}</span><input type="number" name="otherModifier" value="0" step="1"></label>
+  </fieldset>
+
+  <label class="row"><span>{{localize "SYNTYCHE.Roll.Tags"}} <small>0–2</small></span><input type="number" name="tags" value="0" min="0" max="2" step="1"></label>
+  <label class="row"><span>{{localize "SYNTYCHE.Roll.Risky"}} <small>0–3</small></span><input type="number" name="risky" value="0" min="0" max="3" step="1"></label>
+</div>
