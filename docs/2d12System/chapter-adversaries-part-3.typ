@@ -1,10 +1,10 @@
 #import "common.typ": *
 #import "adversaries-common.typ": statblock
 
-// Both pictures share a page between §7 and §8.
-#pagebreak(weak: true)
+// The first picture fills the page under §7.15. The second has a page to itself.
 // ART: A war-band leader signalling from a ridge as raiders pour into the valley below.
 #art-fill(min: 6cm, file: "20-adversaries-part_3.jpg")[A war-band leader signalling from a ridge as raiders pour into the valley below.]
+#pagebreak(weak: true)
 // ART: Raiders on horseback charging through smoke toward a palisade.
 #art-fill(min: 6cm, file: "21-adversaries-part_3.jpg")[Raiders on horseback charging through smoke toward a palisade.]
 #pagebreak() 
