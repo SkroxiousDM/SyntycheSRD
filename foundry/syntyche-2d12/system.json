@@ -9,6 +9,7 @@
   },
   "authors": [{ "name": "SkroxiousDM", "url": "https://github.com/SkroxiousDM" }],
   "url": "https://github.com/SkroxiousDM/SyntycheSRD",
+  "license": "NOTICE.md",
   "esmodules": ["syntyche.mjs"],
   "styles": ["styles/syntyche.css"],
   "languages": [{ "lang": "en", "name": "English", "path": "lang/en.json" }],
