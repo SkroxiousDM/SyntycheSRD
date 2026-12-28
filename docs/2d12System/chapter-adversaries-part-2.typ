@@ -2,6 +2,7 @@
 #import "adversaries-common.typ": statblock
 
 == 6. Running Adversaries <adv-running-adversaries>
+// One two-column block holds §6 and all of §7. The included parts carry no wrapper of their own.
 #columns(2, gutter: 6mm)[
 === 6.1 Setup <adv-setup>
 + State intent, stakes and exits for both sides (Core Rules @core-setup). State whether death is possible before any roll.
@@ -83,10 +84,7 @@ Minion groups have Bodies (3--6) instead of Shrugs. Bodies don't change a group'
 The same card runs any type in Core Rules @core-conflict-types. Swap Attack, Defend, Feint and Maneuver for that type's skills and keep the ratings, Threat and Woe costs. Rename Specials to fit: Covering Move becomes support for an ally's argument, Lockdown a sealed network in a Hack. A reskin still needs a plausible approach and can't widen intent, stakes or effect permissions.
 #include "chapter-adversaries-part-2-special-rulings.typ"
 
-// Starts a new column, because the text above fills this one. Remove the break if the text grows.
-#colbreak(weak: true)
-// ART: A towering stone guardian fitting its own broken arm back into place.
-#art-fill(min: 6cm, file: "54-adversaries-guardian_self_repair.jpg")[A towering stone guardian fitting its own broken arm back into place.]
+#include "chapter-adversaries-part-2-special-rulings-continued.typ"
 ]
 
 #include "chapter-adversaries-part-3.typ"

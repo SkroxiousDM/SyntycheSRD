@@ -6,6 +6,12 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — One column block for Running Syntyche §7 (2026-12-28)
+
+- **Running Syntyche §§6–7:** all of §7 now shares the two-column block that §6 opens in `chapter-adversaries-part-2.typ`, so columns fill across file boundaries. §§7.6–7.15 moved, unchanged, from `chapter-adversaries-part-3.typ` to the new `chapter-adversaries-part-2-special-rulings-continued.typ`. Part 3 keeps pictures 20 and 21 and §8.
+- **Art:** picture 54, the guardian repairing itself, now floats beside §7.5 instead of taking its own page.
+- Layout only: no rules or wording change. §7 is one page shorter. With fewer blank pages before Chapter 4 and at the back, the book goes from 200 to 196 pages.
+
 ### Changed — One column block for the Conflict System (2026-12-28)
 
 - **Core Rules §10.1–10.18:** the whole section now sits in one two-column block in `chapter-2.10-conflict-system.typ`, so columns fill across file boundaries. The parts `-actions.typ`, `-aftermath.typ` and `chapter-2.10-area-and-limits.typ` carry no wrapper of their own, and the parent now includes `chapter-2.10-area-and-limits.typ`.
