@@ -196,7 +196,7 @@ Use this procedure when a file you're editing is over 28,000 bytes. Do the split
    - For Markdown, `long_document.md` → a folder `long-document/` with `01-…md`, `02-…md` and so on.
 5. **Make a baseline build** of the book from `main` before you change anything (see [Building the PDFs](README.md#building-the-pdfs)). Save the PDF as `before.pdf` outside the repository. Skip this step for Markdown.
 6. **Create each part file.**
-   - Typst: start it with the same `#import` line as the parent (`#import "common.typ": *`). If the moved text sat inside `#columns(...)[ … ]` or another wrapper, repeat that wrapper in the part.
+   - Typst: start it with the same `#import` line as the parent (`#import "common.typ": *`). If the moved text sat inside `#columns(...)[ … ]`, don't repeat it in the part. Keep the one wrapper in the parent, put the `#include` inside it so the columns fill across files, and add a comment that says which sections it holds. If the moved text sat inside any other wrapper, repeat that wrapper in the part.
    - Move the text **unchanged**: same headings, labels (`<core-scenery-maneuvers>`), wording, typographic marks and blank lines. Cut and paste; don't retype.
 7. **Replace the moved text in the parent** with `#include "part-file.typ"` at the same place, so the reading order doesn't change. For Markdown, replace it with a link to the part, and add a `README.md` in the new folder that lists the parts in reading order.
 8. **Fix paths.** If a part is in a different folder from the parent, update its `#import`, `#include` and image paths. Search the repository for links to the old file name or old anchors (`README.md`, `CONTRIBUTING.md`, `docs/design/`, `web/`) and update them.
