@@ -19,6 +19,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 - **Art:** picture 54, the guardian repairing itself, now floats beside §7.5 instead of taking its own page.
 - Layout only: no rules or wording change. §7 is one page shorter. With fewer blank pages before Chapter 4 and at the back, the book goes from 200 to 196 pages.
 
+### Changed — Column wrappers when splitting a file (2026-12-28)
+
+- Step 6 of the splitting procedure in CONTRIBUTING now says to keep one `#columns` wrapper in the parent and include the parts inside it, as Core Rules §10 does. It used to say to repeat the wrapper in each part. No rules or build output changed.
+
 ### Changed — One column block for the Conflict System (2026-12-28)
 
 - **Core Rules §10.1–10.18:** the whole section now sits in one two-column block in `chapter-2.10-conflict-system.typ`, so columns fill across file boundaries. The parts `-actions.typ`, `-aftermath.typ` and `chapter-2.10-area-and-limits.typ` carry no wrapper of their own, and the parent now includes `chapter-2.10-area-and-limits.typ`.
