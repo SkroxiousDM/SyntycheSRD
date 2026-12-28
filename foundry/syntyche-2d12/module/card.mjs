@@ -1,16 +1,15 @@
 // The chat card for a roll, and the buttons that spend points on it.
-import { POOLS } from "./data-models.mjs";
+import { POOLS, TAGS } from "./data-models.mjs";
 import { SEVERITIES, openSteps, planPurchase, resolveCard, severitiesFor, severityLeft } from "./card-rules.mjs";
+import { addRunningDry, findRunningDry, statusName } from "./lists.mjs";
 import { effortCost } from "./roll-rules.mjs";
 import { applyChange, askGM, getTotals, warn } from "./shared-totals.mjs";
+import { say, signed } from "./words.mjs";
 
 const SYSTEM = "syntyche-2d12";
 const REQUEST = `${SYSTEM}.spendOnCard`;
 const TEMPLATES = `systems/${SYSTEM}/templates`;
 const { renderTemplate } = foundry.applications.handlebars;
-
-export const say = (key, data) => game.i18n.format(`SYNTYCHE.${key}`, data ?? {});
-export const signed = number => (number < 0 ? `−${-number}` : `+${number}`);
 
 /** Let players' purchases reach the GM's computer, and add buttons to each card as it appears. */
 export function registerCards() {
@@ -37,10 +36,12 @@ export async function cardData(card) {
   const { complication, others, risk } = card.dice;
   const dropped = [...others].sort((a, b) => b - a).slice(1);
   const modifiers = card.invokes ? [...card.modifiers, `${say("Card.Invoke")} ${signed(result.total - complication - result.other - card.modifier)}`] : card.modifiers;
-  const power = { ...result.power, bought: result.bought };
+  const { burned = 0 } = card.power;
+  const power = { ...result.power, bought: result.bought - burned, burned };
   const content = await renderTemplate(`${TEMPLATES}/roll-card.hbs`, {
     ...result, complication, dropped, modifiers,
     heading: card.heading,
+    tagNames: card.tagNames,
     outcomeLabel: say(`Outcome.${result.outcome}`),
     outcomeHint: say(`OutcomeHint.${result.outcome}`),
     powerParts: Object.entries(power).filter(([, value]) => value).map(([id, value]) => say(`Power.${id}`, { value })),
@@ -79,6 +80,8 @@ export function dryNote(name, pool) {
 }
 
 const getCard = message => message?.flags?.[SYSTEM]?.card;
+/** Tags this character could burn on this roll. */
+const burnable = (card, actor) => TAGS.map(id => ({ id, ...actor.system.tags[id] })).filter(tag => tag.name && !tag.burned && !card.tagsUsed?.includes(tag.id));
 const owns = (user, actor) => !!actor && actor.testUserPermission(user, "OWNER");
 
 /** Characters this person could Help with. */
@@ -138,9 +141,14 @@ function addButtons(message, html) {
         button(say("Action.powerEffort", { cost: effortCost(pools[card.pool].edge), pool: say(`Pool.${card.pool}`) }), () => ({ step: "powerEffort" }));
       }
       button(say("Action.powerWeal"), () => ({ step: "powerWeal" }));
+      if (burnable(card, actor).length) button(say("Action.burn"), () => askBurn(card, actor));
     }
     if (steps.bank) button(say("Action.bank"), () => askBank(card));
   }
+  (card.dryOwed ?? []).forEach((owed, index) => {
+    const spender = fromUuidSync(owed.actor);
+    if (owns(game.user, spender)) button(say("Action.dryFor", { name: spender.name }), () => askDry(spender, owed.pool, index));
+  });
   if (game.user.isGM) {
     if (steps.state) button(say("Action.state"), () => askState(card));
     if (steps.add) button(say("Action.add"), askAdd);
@@ -208,6 +216,22 @@ async function askBank(card) {
   return answers && { step: "bank", amount: Number(answers.amount) || 0 };
 }
 
+async function askBurn(card, actor) {
+  const answers = await ask("burn", [{ name: "tag", label: say("Ask.Tag"), options: burnable(card, actor).map(({ id, name }) => ({ value: id, label: name })) }]);
+  return answers && { step: "burn", tag: answers.tag };
+}
+
+/** Ask for a running-dry status's name and scope. If the pool already has one, only its track needs a mark. */
+async function askDry(actor, pool, index) {
+  const old = findRunningDry(actor.system.statuses, pool);
+  const answers = await ask("dry", old ? [{ name: "old", label: say("Ask.Worsens", { status: statusName(old) }) }] : [
+    { name: "name", label: say("Ask.Status"), text: true, value: say(`DryStatus.${pool}`) },
+    { name: "scope", label: say("List.Scope"), text: true },
+    { name: "ending", label: say("List.Ending"), text: true, value: say("Ask.DryEnding") }
+  ]);
+  return answers && { step: "dry", index, name: answers.name, scope: answers.scope, ending: answers.ending };
+}
+
 /* ---- Everything below runs on the GM's computer. ---- */
 
 // Purchases wait in line, so a double click or two players spending at once can't pay for the same thing twice.
@@ -226,6 +250,7 @@ async function spend(request, user) {
   const roller = card && fromUuidSync(card.actor);
   if (!roller || !user) return say("Stop.closed");
 
+  if (request.step === "dry") return recordDry(message, card, request, user);
   const isHelp = request.step === "help";
   const payer = isHelp ? game.actors.get(request.helper) : roller;
   const pool = isHelp ? request.pool : card.pool;
@@ -233,9 +258,9 @@ async function spend(request, user) {
   if (forGM ? !user.isGM : !owns(user, payer)) return say("Stop.notYours");
   if (isHelp && (payer.uuid === roller.uuid || payer.type !== "character" || !POOLS.includes(pool))) return say("Stop.notYours");
 
-  const { effortLevel, pools, tyche } = payer.system;
+  const { effortLevel, pools, tags, tyche } = payer.system;
   const { value: points, edge } = pools[pool];
-  const { problem, ...plan } = planPurchase(card, request, { effortLevel, edge, points, tyche: tyche.value, ...getTotals() });
+  const { problem, ...plan } = planPurchase(card, request, { effortLevel, edge, points, tyche: tyche.value, tags, ...getTotals() });
   const poolName = say(`Pool.${pool}`);
   if (problem) return say(`Stop.${problem}`, { ...plan, pool: poolName });
 
@@ -246,10 +271,15 @@ async function spend(request, user) {
   if (plan.points) await payer.update({ [`system.pools.${pool}.value`]: points + plan.points });
   if (plan.tyche) await payer.update({ "system.tyche.value": tyche.value + plan.tyche });
 
+  if (plan.burn) await payer.update({ [`system.tags.${plan.burn}.burned`]: true });
+
   const next = plan.card;
   const changes = {};
   next.costs.push(...costNotes(request, plan, card, payer, poolName));
-  if (plan.points && points + plan.points === 0) next.dry.push(dryNote(payer.name, pool));
+  if (plan.points && points + plan.points === 0) {
+    next.dry.push(dryNote(payer.name, pool));
+    (next.dryOwed ??= []).push({ actor: payer.uuid, pool });
+  }
   if (plan.reroll) {
     const bonusDice = card.dice.others.length - 1;
     const { rolls, dice } = await rollDice({ bonusDice, modifier: card.modifier, risky: card.risky }, { allowInteractive: false });
@@ -257,6 +287,23 @@ async function spend(request, user) {
     changes.rolls = rolls.map(roll => JSON.stringify(roll));
   }
   await message.update({ ...changes, ...await cardData(next) });
+  return null;
+}
+
+/** Put a running-dry status on the character's sheet, once for each time a pool ran dry. */
+async function recordDry(message, card, request, user) {
+  const owed = card.dryOwed?.[request.index];
+  const actor = owed && fromUuidSync(owed.actor);
+  if (!actor) return say("Stop.closed");
+  if (!owns(user, actor)) return say("Stop.notYours");
+  const { status, statuses } = addRunningDry(actor._source.system.statuses, owed.pool, request);
+  await actor.update({ "system.statuses": statuses });
+  const next = structuredClone(card);
+  // The reminder goes too. Cards from version 0.4.0 can have older reminders in front of it.
+  next.dry.splice(next.dry.length - next.dryOwed.length + request.index, 1);
+  next.dryOwed.splice(request.index, 1);
+  next.costs.push(say("Paid.dry", { name: actor.name, status: statusName(status) }));
+  await message.update(await cardData(next));
   return null;
 }
 
@@ -268,6 +315,7 @@ function costNotes(request, plan, card, payer, pool) {
   const key = request.step === "invoke" ? (plan.reroll ? "reroll" : "invoke") : request.step;
   const note = say(`Paid.${key}`, {
     name: payer.name, pool, total, points: -plan.points, woe: Math.abs(plan.woe), weal: Math.abs(plan.weal), amount: request.amount,
+    tag: plan.burn ? payer.system.tags[plan.burn].name : "",
     severity: request.step === "reduce" ? complicationName(card, request.index) : ""
   });
   return [reason ? `${note} (${reason})` : note];
