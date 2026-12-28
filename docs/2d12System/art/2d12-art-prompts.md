@@ -1,6 +1,6 @@
 # Syntyche art prompts
 
-AI art prompts for the 67 art pieces. To build a full prompt, copy the subject from the table, then add the shared style block after it. Use the negative prompt with every piece.
+AI art prompts for the 69 art pieces. To build a full prompt, copy the subject from the table, then add the shared style block after it. Use the negative prompt with every piece.
 
 ## Shared style block
 
@@ -81,3 +81,5 @@ colour, watercolour, grey tones, soft shading, airbrush, photorealistic, 3D rend
 | 65 | Adversaries: Encounter Budget | A set of balance scales, a lone sword outweighing a heap of small daggers. | `chapter-adversaries.typ` |
 | 66 | Focuses: Made a Bargain With Something Old | A deal-maker clasping hands with something old and unseen. | `chapter-6.8-weird-focuses.typ` |
 | 67 | Focuses: Is More Than Human | A figure caught mid-change into a wolf-like beast under a full moon. | `chapter-6.8-weird-focuses.typ` |
+| 68 | Module G: Spellcraft | A caster's circle: a steaming cauldron ringed with chalk and a long knotted cord. | `chapter-3-module-g-spellcraft.typ` |
+| 69 | Module H: True Names | A chained, horned spirit recoiling as a hooded caster speaks its name. | `chapter-3-module-h-true-names.typ` |
