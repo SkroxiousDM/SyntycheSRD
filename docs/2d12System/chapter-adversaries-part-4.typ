@@ -112,6 +112,8 @@ Command applies only while its Leader remains able to participate; phases neithe
 === 9.8 Recovery and Outcome References <adv-recovery-outcome-references>
 Starting Disposition remains the normal recovery cap and compromise reference; reinforcements increase current Disposition only (@adv-reinforcements; Core Rules @core-shared-disposition-participation, @core-compromise). No phase refreshes either value or creates a new conflict. Apply @adv-last-stand[§§]--@adv-deferred-special-injuries[] for defeat-triggered Specials and deferred injuries; phase availability grants no further exception.
 
+// ART: A knife flashing in a feint while the real blow comes from the shadows.
+#place(auto, float: true, art-fill(min: 4cm, file: "22-adversaries-part_4.jpg", height: 8.4cm)[A knife flashing in a feint while the real blow comes from the shadows.])
 === 9.9 Example Exchange <adv-example-exchange>
 Party of three. Opposition: the Bounty Veteran (Phased Boss), a Knife in the Dark and a Hound Pack. In a Fight their side starts at 14: the Veteran's 10, +1 for each escort and +2 for his relevant tags. Three PCs expect 8, so this is Deadly. The GM has 10 Woe: 6, plus 4 for Deadly. The PCs have noticed the Knife, so Ambush doesn't apply, and there's no Superiority.
 
@@ -120,16 +122,15 @@ Party of three. Opposition: the Bounty Veteran (Phased Boss), a Knife in the Dar
 Before any reveal, the party commits Attack, Defend, Defend, assigned to three eligible PCs in rotation. The opposition commits Pack Maneuver, Knife Feint, Veteran Attack.
 
 - Volley 1: Attack versus Maneuver is versus. The Pack spends 1 Woe on a bonus die (9 left) and wins by 2, generating 2 Power. Only #emph[run as a pack] fits this Maneuver, so the Pack counts one tag. It buys Impede (1) and Gain Position (1). Hit and Run also removes 1 shared PC Disposition. Telegraph the Knife's next action with the guttering lamp.
+// Splits the example evenly, so the art below fills the rest of the page.
+#colbreak(weak: true)
 - Volley 2: the Knife's Feint resolves independently; the party's Defend is trumped and makes no roll. The pending Impede expires unused. Gain Position gives the Knife one bonus die. Its successful Feint removes committed Power + 1. Telegraph the Veteran thumbing back both hammers.
 - Volley 3: the Veteran's Attack opposes the last PC's Defend. On his first successful Attack this exchange, Heavy Hitter grants +1 Power.
-#colbreak(weak: true)
 - Next exchange: a PC's Attack commits 3 Power and removes 4: the Knife's 2 and the Pack's 2. Both escorts are cleared, so at the end of the volley the Veteran is Cornered, though his side still has 10. Last Stand is usable from the next volley.
 - Calling help: between volleys, the Veteran pays 1 Woe to call a Hired Gun. It arrives at the end of the exchange, adds 1 Disposition and holds that point as an escort.
-// ART: A knife flashing in a feint while the real blow comes from the shadows.
-#art-fill(min: 4cm, file: "22-adversaries-part_4.jpg")[A knife flashing in a feint while the real blow comes from the shadows.]
+]
 // ART: A pack of lean hunters circling a lone traveller in the snow.
 #art-fill(min: 4cm, file: "23-adversaries-part_4.jpg")[A pack of lean hunters circling a lone traveller in the snow.]
-]
 #pagebreak()
 == 10. Quick Checklist <adv-quick-checklist>
   #columns(2, gutter: 2mm)[

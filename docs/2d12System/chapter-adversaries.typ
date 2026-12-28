@@ -139,8 +139,10 @@ Pick Specials from the Kind menu up to the Rank limit. Price a new one:
 This is pricing guidance, not an unrestricted spend menu. Write a Special's trigger, action requirement, targets and component explicitly. Free waives only its listed cost; it grants no extra turn or rotation bypass. Additional Power, Disposition loss and status tiers are distinct, and a bonus doesn't apply to both loss and harm unless stated. Cancelling a trick doesn't cancel a protected payment (Core Rules @core-scripting-volleys[§]--@core-costs-failures-complications[]).
 
 #strong[Area Rule] #emph[(Playtest Value)]#strong[.] Use Core Rules @core-area-effects. Establish the area and everyone it can reach; there is no automatic ally/enemy selection. An area Attack or Feint removes its committed Power + 1 from shared Disposition once, plus 1 per additional opposing participant affected. No individual shares or spill-over, except on a boss side: take the loss from the escorts the area reached, then other escorts, then the boss (@adv-bosses-escorts). A group represented by one rules entry counts as one participant, not one per Body. Explicit statuses apply at full purchased or listed tier to every affected character, with separate Resistance or NPC reduction. An ordinary conflict Attack gains no status merely for being an area effect. Apply both layers only when an explicit rule grants both. At most one participant may accept an injury trade against the combined loss of a single area Attack or Feint.
+// Puts the art beside the text above, so §4 can follow on the same page.
+#colbreak(weak: true)
 // ART: A field naturalist's sketchbook of strange creatures, each with notes on its weak points.
-#art-fill(min: 6cm, file: "19-adversaries-area_rule.jpg")[A field naturalist's sketchbook of strange creatures, each with notes on its weak points.]
+#art-fill(min: 6cm, file: "19-adversaries-area_rule.jpg", height: 13cm)[A field naturalist's sketchbook of strange creatures, each with notes on its weak points.]
 ]
 
 // PLAYTEST: Revised Specials and named reserve packages; use their full procedures.
@@ -226,9 +228,8 @@ These bands are a starting point, not a promise. They don't count action ratings
 - #strong[Superiority] (Know Thy Foe, Know Thy Battlefield, Know Thy Players) lowers opposing Disposition by 1 per eligible distinct category, up to 3, after other setup modifiers and the minimum of 1. Only Superiority can reduce an adjusted start to 0. Determine both sides' adjusted totals first: if only one is 0, its opponent wins at no cost within the stakes; if both are 0, resolve simultaneous setup defeat as mutual defeat without scripting or a winner's compromise (Core Rules @core-superiority, @core-defeat-mutual-defeat-concession). Symmetry and eligibility remain (Playtest Value) (Core Rules @core-superiority).
 - #strong[Variance warning.] The PCs' Disposition roll can change the matchup, but the adversaries' start is fixed. If the result makes the struggle unusually dangerous, signpost it and offer exits.
 
-// Starts the right column, which the text above leaves empty. Remove the break if the text grows.
-#colbreak(weak: true)
+// Fills the right column under the text above.
 // ART: A set of balance scales, a lone sword outweighing a heap of small daggers.
-#art-fill(min: 6cm, file: "65-adversaries-encounter_budget.jpg", height: 12.2cm)[A set of balance scales, a lone sword outweighing a heap of small daggers.]
+#art-fill(min: 6cm, file: "65-adversaries-encounter_budget.jpg", height: 11.2cm)[A set of balance scales, a lone sword outweighing a heap of small daggers.]
 ]
 #include "chapter-adversaries-part-2.typ"

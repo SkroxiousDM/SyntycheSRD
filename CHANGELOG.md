@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Fixed — Empty columns in Running Syntyche (2026-12-28)
+
+- **§§3–5:** picture 19 now sits beside the end of §3, so §4 starts on the same page. Picture 65 sits under the end of §5, and §6 starts a new page.
+- **§7.15:** the text is split across both columns with picture 20 below it. Picture 21 has a page to itself.
+- **§9:** picture 22 floats beside §9.8. The §9.9 example is split across both columns with picture 23 below it.
+- Layout only: no rules or wording change. The book stays at 196 pages.
+
 ### Changed — One column block for Running Syntyche §7 (2026-12-28)
 
 - **Running Syntyche §§6–7:** all of §7 now shares the two-column block that §6 opens in `chapter-adversaries-part-2.typ`, so columns fill across file boundaries. §§7.6–7.15 moved, unchanged, from `chapter-adversaries-part-3.typ` to the new `chapter-adversaries-part-2-special-rulings-continued.typ`. Part 3 keeps pictures 20 and 21 and §8.
