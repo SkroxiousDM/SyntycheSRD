@@ -14,6 +14,9 @@ Focuses: 24
   capstone (◆): 0
   tags: 48
   GM notes: 22
+Adversaries: 8
+  Specials: 13
+  GM notes: 1
 
 Focuses left out of the core pack:
 - 19 Lives Off the Land: ships with Module B
@@ -69,10 +72,18 @@ Not extracted: 13
 - Adept: Starting Equipment
 - Adept: BIG Examples
 
-References: 19
+References: 27
+- adv-caller-specific-reserve-packages = §7.15: Adversary Bounty Veteran; Adversary The Iron Marshal
+- adv-covering-move = §7.9: Adversary Hedge Adept; Adversary The Iron Marshal
+- adv-dirty-trick = §7.8: Adversary Knife in the Dark; Adversary Hedge Adept
+- adv-guardian-self-repair = §7.5: Adversary Gate Warden
+- adv-interpose = §7.4: Role Bulwark
+- adv-last-stand = §7.1: Adversary Bounty Veteran; Adversary The Iron Marshal
+- adv-lockdown = §7.11: Adversary Gate Warden
+- adv-reinforcements = §6.5: Adversary Bounty Veteran; Adversary The Iron Marshal
 - core-actions-effects = §10.7: Furcifer, Shared Opening: Unaware or Impeded; Adept, Core Feature --- Domain (free)
 - core-advancement = §12: Focus 21 Hunts the Things in the Dark, Nemesis
-- core-area-effects = §10.17: Furcifer, Shared Limits; Adept, Unleash
+- core-area-effects = §10.17: Furcifer, Shared Limits; Adept, Unleash; Role Brute
 - core-dice-manipulation = §2.8: Savant, I Planned for This; Focus 3 Masters a Weapon, Perfect Strike
 - core-doubles = §2.6: Interlocutor, Smooth Recovery
 - core-dying-stabilisation = §6.7: Focus 10 Heals the Broken, Miracle Worker

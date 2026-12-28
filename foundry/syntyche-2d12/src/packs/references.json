@@ -1,4 +1,36 @@
 {
+  "adv-caller-specific-reserve-packages": {
+    "section": "7.15",
+    "url": "https://syntyche.skroxiousdm.com/running-syntyche/#adv-caller-specific-reserve-packages"
+  },
+  "adv-covering-move": {
+    "section": "7.9",
+    "url": "https://syntyche.skroxiousdm.com/running-syntyche/#adv-covering-move"
+  },
+  "adv-dirty-trick": {
+    "section": "7.8",
+    "url": "https://syntyche.skroxiousdm.com/running-syntyche/#adv-dirty-trick"
+  },
+  "adv-guardian-self-repair": {
+    "section": "7.5",
+    "url": "https://syntyche.skroxiousdm.com/running-syntyche/#adv-guardian-self-repair"
+  },
+  "adv-interpose": {
+    "section": "7.4",
+    "url": "https://syntyche.skroxiousdm.com/running-syntyche/#adv-interpose"
+  },
+  "adv-last-stand": {
+    "section": "7.1",
+    "url": "https://syntyche.skroxiousdm.com/running-syntyche/#adv-last-stand"
+  },
+  "adv-lockdown": {
+    "section": "7.11",
+    "url": "https://syntyche.skroxiousdm.com/running-syntyche/#adv-lockdown"
+  },
+  "adv-reinforcements": {
+    "section": "6.5",
+    "url": "https://syntyche.skroxiousdm.com/running-syntyche/#adv-reinforcements"
+  },
   "core-actions-effects": {
     "section": "10.7",
     "url": "https://syntyche.skroxiousdm.com/core-rules/#core-actions-effects"

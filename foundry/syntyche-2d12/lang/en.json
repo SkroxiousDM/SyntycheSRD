@@ -1,7 +1,8 @@
 {
   "TYPES": {
     "Actor": {
-      "character": "Character"
+      "character": "Character",
+      "adversary": "Adversary"
     },
     "Item": {
       "descriptor": "Descriptor",
@@ -12,6 +13,7 @@
   "SYNTYCHE": {
     "Sheet": {
       "Character": "Syntyche Character Sheet",
+      "Adversary": "Syntyche Adversary Sheet",
       "Name": "Name",
       "PoolsAndEdge": "Pools & Edge",
       "Skills": "Skills (click a name to roll)",
@@ -405,6 +407,124 @@
       "PCLink": "PC link",
       "Power": "Power:",
       "Compel": "Compel:"
+    },
+    "Rank": {
+      "minionGroup": "Minion group",
+      "minor": "Minor",
+      "established": "Established",
+      "great": "Great",
+      "paramount": "Paramount"
+    },
+    "Role": {
+      "brute": "Brute",
+      "shooter": "Shooter",
+      "bulwark": "Bulwark",
+      "skirmisher": "Skirmisher",
+      "controller": "Controller",
+      "trickster": "Trickster",
+      "leader": "Leader"
+    },
+    "RoleTrait": {
+      "brute": "First successful Attack each exchange gets +1 Power, outside the +2 cap. It doesn't stack with Savage Bite. Resolve area effects under Core Rules <a href=\"https://syntyche.skroxiousdm.com/core-rules/#core-area-effects\" target=\"_blank\" rel=\"noopener\">§10.17</a>; don't multiply this bonus across shared Disposition. Outside conflicts, its Harm is +1 tier.",
+      "shooter": "Free bonus die on its first Attack each scene.",
+      "bulwark": "Once per exchange, it may intercept an ally's imposed status before Resistance or harm reduction, using its own normal reduction instead. Alternatively, use Hold the Line to reduce one successful opposing Attack's ordinary loss by 1. Both options share one use per exchange (<a href=\"https://syntyche.skroxiousdm.com/running-syntyche/#adv-interpose\" target=\"_blank\" rel=\"noopener\">§7.4</a>). Outside conflicts, it may likewise intercept fitting harm without a separate frequency limit. Follow the full timing, exclusions and area restrictions in <a href=\"https://syntyche.skroxiousdm.com/running-syntyche/#adv-interpose\" target=\"_blank\" rel=\"noopener\">§7.4</a>.",
+      "skirmisher": "A successful Maneuver also removes 1 Disposition from the opponent.",
+      "controller": "Once per scene, Create a Truth, or instead a harmful rating-1 Situational Condition (<em>choking smoke 1</em>), for 1 Woe or for 1 Power from a Maneuver.",
+      "trickster": "If the PCs have not noticed it when the conflict begins, its side starts with +2 Disposition.",
+      "leader": "While the Leader remains able to participate, minion groups on its side get +1 to all ratings, and changing its side's script costs 2 Woe (not 3)."
+    },
+    "Rating": {
+      "attack": "Attack",
+      "defend": "Defend",
+      "feint": "Feint",
+      "maneuver": "Maneuver",
+      "other": "Other"
+    },
+    "Adversary": {
+      "Kind": "Kind",
+      "Rank": "Rank",
+      "Role": "Role",
+      "Choose": "Choose one",
+      "Boss": "Boss",
+      "Threat": "Threat",
+      "Shrugs": "Shrugs",
+      "ShrugsLeft": "Shrugs left",
+      "ShrugsMax": "Shrugs at the start",
+      "Bodies": "Bodies",
+      "BodiesLeft": "Bodies left",
+      "BodiesMax": "Bodies at the start",
+      "Of": "of",
+      "Armour": "Armour",
+      "ArmourNote": "Armour note",
+      "Strong": "Strong in",
+      "Strong2": "Also strong in",
+      "Poor": "Poor in",
+      "Ratings": "Action ratings (click a name to roll)",
+      "NoRating": "This adversary has no {rating} rating.",
+      "OtherNote": "Note for Other",
+      "Harm": "Harm",
+      "PowerTags": "Power tags",
+      "PowerTag": "Power tag",
+      "Suppressed": "Suppressed",
+      "WeaknessTags": "Weakness tags",
+      "WeaknessTag": "Weakness tag",
+      "Known": "Known",
+      "KnownHint": "Players you share this sheet with see its name, its Tell and the weaknesses you tick Known.",
+      "Traits": "Traits",
+      "KindTraits": "Kind traits",
+      "RoleTrait": "Role trait",
+      "WhatItDoes": "What it does:",
+      "Specials": "Specials",
+      "GroupTrait": "Group trait",
+      "InPlay": "In play",
+      "Tell": "Tell",
+      "Wants": "Wants",
+      "NoTell": "Nothing noted.",
+      "KnownWeaknesses": "Known weaknesses",
+      "NoneKnown": "None found yet.",
+      "Against": "Roll against",
+      "Versus": "Versus the other side's roll",
+      "NoteHint": "From the sheet:",
+      "BoughtDice": "Bought with Woe, 1 each",
+      "WoeLeft": "({woe} Woe left)",
+      "FreeDiceLabel": "Free, from a trait or rule",
+      "RelevantTags": "Relevant power tags (up to 2, +1 Power each on a success)",
+      "TagSuppressed": "suppressed",
+      "NoTags": "No power tags on the sheet.",
+      "TooManyDice": "A roll can have 2 bonus dice at most, counting free dice.",
+      "WoeShort": "These dice cost {cost} Woe. You are {missing} short.",
+      "PaidDice": "Bonus dice, {dice}d12: the GM paid {woe} Woe",
+      "FreeDice": "Free bonus dice, {dice}d12",
+      "VersusHeading": "{skill} vs. the other side's roll",
+      "Compare": "Compare totals. The higher total wins.",
+      "Win": "If this wins: {outcome}, {power} Power, plus 1 for every full 3 points of margin.",
+      "Loss": "If this loses: {outcome}, no Power.",
+      "Tie": "On a tie, neither side gains Power."
+    },
+    "Fill": {
+      "Open": "Fill in from Rank and Role",
+      "Title": "Fill in: {rank} {role}",
+      "Button": "Fill in",
+      "Best": "Best action",
+      "Weak": "Weak action",
+      "NoFeint": "None: it can't Feint",
+      "None": "none",
+      "Left": "{value} of {max}",
+      "Changes": "What will change",
+      "Change": "{field}: {before} becomes {after}",
+      "Same": "Nothing. The sheet already matches.",
+      "Reminder": "Every number stays editable. By the book, this Rank ({rank}) has this many weakness tags: {weaknesses}. Specials or group traits: {specials}. You add those yourself."
+    },
+    "Special": {
+      "Cost": "{cost} Woe",
+      "Use": "Use",
+      "Add": "Add a Special",
+      "None": "None yet.",
+      "Paid": "The GM paid {cost} Woe",
+      "Free": "No Woe cost",
+      "WoeCost": "Woe cost",
+      "CostNote": "Cost note",
+      "Text": "What it does"
     }
   }
 }

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Read the generic Descriptors, Playbooks and Focuses from the Typst source and write JSON.
+"""Read the generic Descriptors, Playbooks, Focuses and adversaries from the Typst source and write JSON.
 
-Writes descriptors.json, playbooks.json, focuses.json, references.json (where each
+Writes descriptors.json, playbooks.json, focuses.json, adversaries.json,
+adversary-rules.json (the Rank and Role tables), references.json (where each
 @label points in the book and its web edition) and report.txt for review. A Focus that
 requires an Optional Module goes in focuses-module-<letter>.json instead, to
 ship with that module's add-on. The JSON is generated: fix the Typst source and run this again, don't edit it by hand.
@@ -32,7 +33,9 @@ HEADER = {'Base pools (Sōm / Mēt / Psy / Pne)': 'pools', 'Edge': 'edge', 'Anch
 POOLS = {'Sōma': 'soma', 'Mētis': 'metis', 'Psychē': 'psyche', 'Pneuma': 'pneuma'}
 DESCRIPTOR = {'Identity': 'identity', 'Pool': 'pool', 'Suggested Instinct': 'instinct', 'Hook': 'hook'}
 WEB = 'https://syntyche.skroxiousdm.com/'
-WEB_CHAPTERS = {'core': 'core-rules', 'pb': 'generic-playbooks', 'foc': 'generic-focuses'}  # By the start of the label.
+WEB_CHAPTERS = {'core': 'core-rules', 'pb': 'generic-playbooks', 'foc': 'generic-focuses', 'adv': 'running-syntyche'}  # By the start of the label.
+RANKS = {'Minion group': 'minionGroup', 'Minor': 'minor', 'Established': 'established', 'Great': 'great', 'Paramount': 'paramount'}
+RATINGS = ['attack', 'defend', 'feint', 'maneuver', 'other']
 SOFT_HYPHEN = '\u00ad'
 
 
@@ -434,6 +437,133 @@ def read_descriptors(path, report):
     return descriptors
 
 
+def words(text, where, report):
+    """Convert content that must hold no emphasis to plain text, keeping {{ref:label}} tokens."""
+    refs = []
+    value = html.unescape(to_html(text, refs))
+    if re.search(r'</?(strong|em|p|br)>', value):
+        raise ParseError(f'{where}: expected plain text: {text[:60]}')
+    report.refs += [(where, ref) for ref in refs]
+    return value
+
+
+def table_rows(text, heading):
+    """Return the rows of the first table whose header starts with heading."""
+    start = text.index('[' + heading + ']')
+    opening = text.rindex('#figure(table(', 0, start) + len('#figure(table')
+    cells = [v for n, v in arguments(text[opening + 1:closing(text, opening)]) if not n]
+    columns = len([a for a in arguments(cells[0][len('table.header('):-1])])
+    if (len(cells) - 1) % columns:
+        raise ParseError(f'{heading} table: a row is missing a cell')
+    return [cells[i:i + columns] for i in range(1, len(cells), columns)]
+
+
+def signed(text):
+    """Read a rating such as "+4" or "−1". A dash means there isn't one."""
+    if text == '—':
+        return None
+    if not re.fullmatch(r'[+−]\d+', text):
+        raise ParseError(f'"{text}" isn\'t a rating')
+    return int(text.replace('−', '-'))
+
+
+def read_adversary_rules(path, report):
+    """Read the Rank and Role tables, and every Special's Effect from the Kind menus."""
+    text = path.read_text(encoding='utf-8')
+    ranks, roles, menus = {}, {}, {}
+    for name, threat, values, ratings, shrugs, weaknesses, specials in table_rows(text, 'Rank'):
+        key = RANKS.get(name.split(' (')[0])
+        if not key:
+            raise ParseError(f'unknown Rank {name}')
+        best, fair, weak = map(signed, ratings.split(' / '))
+        ranks[key] = {'threat': int(threat), 'values': [int(v) for v in values.split(' / ')], 'best': best, 'fair': fair, 'weak': weak,
+                      'shrugs': 0 if shrugs == 'Bodies' else int(shrugs), 'weaknesses': int(weaknesses), 'specials': int(specials.split()[0])}
+    for name, best, trait in table_rows(text, 'Role'):
+        bold = re.match(r'#strong\[(.+?)\.\]\s*', trait)
+        refs = []
+        roles[slug(name)] = {'name': name, 'best': [b.lower() for b in best.split(' or ')], 'trait': bold[1], 'text': to_html(trait[bold.end():], refs)}
+        report.refs += [(f'Role {name}', ref) for ref in refs]
+    for kind, body in re.findall(r'^=== (Human|Beast|Guardian)$(.*?)(?=^===? )', text, re.S | re.M):
+        menus[kind] = {name: effect for name, _, effect in table_rows(body, 'Special')}
+    return {'ranks': ranks, 'roles': roles}, menus
+
+
+def read_specials(text, menu, where, report):
+    """Read "Name (2), Name (1 per copy; a note): text." into a list. A Special without text gets its Kind menu's Effect."""
+    specials, i = [], 0
+    while i < len(text):
+        found = re.match(r"([A-Z][\w' -]+?) \((\d+)", text[i:])
+        if not found:
+            raise ParseError(f'{where}: Special not recognised: {text[i:i + 60]}')
+        end = closing(text, i + found.end() - len(found[2]) - 1)
+        note, i = text[i + found.end():end].strip(), end + 1
+        body = ''
+        if text.startswith(': ', i):
+            body, i = text[i + 2:], len(text)
+        elif text[i:] not in ('', '.') and not text.startswith(', ', i):
+            raise ParseError(f'{where}: Special not recognised: {text[i:i + 60]}')
+        else:
+            i += 2
+            effect = menu.get(found[1])
+            if not effect:
+                raise ParseError(f'{where}: {found[1]} isn\'t in the Kind menu')
+            body = re.sub(r'#emph\[([^\]]*)\];?', r'\1', effect)
+        specials.append({'name': found[1], 'cost': int(found[2]), 'costNote': words(note, where, report), 'text': words(body, where, report)})
+    return specials
+
+
+def read_adversaries(path, menus, report):
+    """Read each card in the Templates section."""
+    text = path.read_text(encoding='utf-8')
+    text = text[re.search(r'^== \d+\. Templates', text, re.M).start():]
+    cards = []
+    for call in re.finditer(r'#statblock\("([^"]+)", "([^"]+)", "(\d+)"\)\[', text):
+        end = closing(text, call.end() - 1)
+        name = re.sub(r'(?<!^)\b(In|The|Of|And)\b', lambda m: m[1].lower(), call[1].title())
+        where = f'Adversary {name}'
+        kind, rank, role, *boss = call[2].split(' · ')
+        bodies = re.search(r' \((\d+) Bodies\)$', rank)
+        rank = rank[:bodies.start()] if bodies else rank
+        if rank not in RANKS or kind not in menus or boss not in ([], ['Boss']):
+            raise ParseError(f'{where}: "{call[2]}" not recognised')
+        lines = [line.strip() for line in re.split(r'\\\s*\n', text[call.end():end])]
+        fields = {}
+        for line in lines[:2]:
+            for part in line.split(' · '):
+                found = re.fullmatch(r'(Strong in:|Poor in:|Bodies|Shrugs|Armour|Attack|Defend|Feint|Maneuver|Other) (.+)', part)
+                if not found:
+                    raise ParseError(f'{where}: not recognised: {part}')
+                fields[found[1].strip(':')] = plain(found[2])
+        for line in lines[2:]:
+            for part in re.split(r'(?<=\S) · (?=Weakness:)|(?<=\.) (?=Role:)', line):
+                label, value = part.split(': ', 1)
+                fields[label] = value.strip()
+        expected = {'Strong in', 'Poor in', 'Bodies' if bodies else 'Shrugs', 'Armour', 'Attack', 'Defend', 'Feint', 'Maneuver', 'Other', 'Harm',
+                    'Power', 'Weakness', 'Kind', 'Role', 'Group trait' if rank == 'Minion group' else 'Specials', 'Tell', 'Wants'}
+        if set(fields) != expected:
+            raise ParseError(f'{where}: missing or extra lines: {sorted(set(fields) ^ expected)}')
+        conflicts = {key: [re.fullmatch(r'(.+) (\d+)', c).groups() for c in fields[f'{key} in'].split(', ')] for key in ('Strong', 'Poor')}
+        armour, other = (re.fullmatch(r'(\S+)(?: \((.+)\))?', fields[key]) for key in ('Armour', 'Other'))
+        sentence = lambda key: words(fields[key], where, report).removesuffix('.')
+        cards.append({
+            'id': 'adv-' + slug(name), 'name': name, 'source': path.name, 'kind': kind, 'rank': RANKS[rank], 'role': slug(role), 'boss': bool(boss),
+            'threat': int(call[3]), 'strong': [[c, int(v)] for c, v in conflicts['Strong']], 'poor': [[c, int(v)] for c, v in conflicts['Poor']],
+            'shrugs': int(fields.get('Shrugs', 0)), 'bodies': int(fields.get('Bodies', 0)), 'armour': int(armour[1]), 'armourNote': armour[2] or '',
+            'ratings': {key: signed(other[1] if key == 'other' else fields[key.capitalize()]) for key in RATINGS}, 'otherNote': other[2] or '',
+            'harm': words(fields['Harm'], where, report), 'powerTags': words(fields['Power'], where, report).split(', '),
+            'weaknessTags': words(fields['Weakness'], where, report).split(', '), 'kindTraits': sentence('Kind'), 'roleTrait': sentence('Role'),
+            'specials': read_specials(fields.get('Specials') or fields['Group trait'], menus[kind], where, report),
+            'tell': words(fields['Tell'], where, report), 'wants': words(fields['Wants'], where, report), 'gmNotes': []})
+        after = re.match(r'\s*((?://[^\n]*\n)+)', text[end + 1:])
+        if after and 'PLAYTEST:' in after[1]:
+            cards[-1]['gmNotes'] = [' '.join(line.strip('/ ') for line in after[1].splitlines())]
+        if bodies and int(bodies[1]) != cards[-1]['bodies']:
+            report.problems.append(f'{where}: Bodies don\'t match')
+    if len(cards) != text.count('#statblock('):
+        report.problems.append('an adversary card wasn\'t read')
+    return cards
+
+
 def heading_numbers(source):
     """Map each heading label in the book to its section number."""
     labels = {}
@@ -456,7 +586,7 @@ def references(labels, report):
     return found
 
 
-def write_report(descriptors, playbooks, focuses, labels, report):
+def write_report(descriptors, playbooks, focuses, adversaries, labels, report):
     lines = ['Extraction report', '', f'Descriptors: {len(descriptors)}', f'  tags: {sum(len(d["tags"]) for d in descriptors)}']
     for kind, items in (('Playbooks', playbooks), ('Focuses', focuses)):
         abilities = [a for item in items for a in item['abilities']]
@@ -465,6 +595,8 @@ def write_report(descriptors, playbooks, focuses, labels, report):
                   f'  capstone (◆): {sum(a["capstone"] for a in abilities)}',
                   f'  tags: {sum(len(item["tags"]) for item in items)}',
                   f'  GM notes: {sum(len(a["gmNotes"]) for a in abilities)}']
+    lines += [f'Adversaries: {len(adversaries)}', f'  Specials: {sum(len(a["specials"]) for a in adversaries)}',
+              f'  GM notes: {sum(len(a["gmNotes"]) for a in adversaries)}']
     lines += ['', 'Focuses left out of the core pack:'] + [
         f'- {f["number"]} {f["name"]}: ships with Module {f["requiresModule"]}' for f in focuses if f['requiresModule']]
     used = sorted({ref for _, ref in report.refs})
@@ -489,18 +621,25 @@ def extract(source):
                 found += read(source / f'chapter-{name}.typ')
             except ParseError as error:
                 report.problems.append(f'chapter-{name}.typ: {error}')
+    adversaries, rules = [], {}
+    try:
+        rules, menus = read_adversary_rules(source / 'chapter-adversaries.typ', report)
+        adversaries = read_adversaries(source / 'chapter-adversaries-part-3.typ', menus, report)
+    except (ParseError, ValueError, AttributeError) as error:
+        report.problems.append(f'adversaries: {error}')
     for kind, items in (('Descriptors', descriptors), ('Focuses', focuses)):
         if [item['number'] for item in items] != list(range(1, 25)):
             report.problems.append(f'{kind} aren\'t numbered 1 to 24 in order')
-    ids = [x['id'] for item in descriptors + playbooks + focuses for x in [item, *item.get('abilities', [])]]
+    ids = [x['id'] for item in descriptors + playbooks + focuses + adversaries for x in [item, *item.get('abilities', [])]]
     report.problems += [f'duplicate id: {i}' for i in sorted({i for i in ids if ids.count(i) > 1})]
     labels = heading_numbers(source)
     report.problems += [f'{where}: broken reference @{ref}' for where, ref in report.refs if ref not in labels]
-    files = {'descriptors': descriptors, 'playbooks': playbooks, 'focuses': [], 'references': references(labels, report)}
+    files = {'descriptors': descriptors, 'playbooks': playbooks, 'focuses': [], 'adversaries': adversaries, 'adversary-rules': rules,
+             'references': references(labels, report)}
     for focus in focuses:
         module = focus['requiresModule']
         files.setdefault(f'focuses-module-{module.lower()}' if module else 'focuses', []).append(focus)
-    return files, write_report(descriptors, playbooks, focuses, labels, report), bool(report.problems)
+    return files, write_report(descriptors, playbooks, focuses, adversaries, labels, report), bool(report.problems)
 
 
 def main():

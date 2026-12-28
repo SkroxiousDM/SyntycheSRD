@@ -10,11 +10,11 @@ import { say, signed } from "./words.mjs";
 
 const TEMPLATES = "systems/syntyche-2d12/templates";
 /** The most tags that can add Power to one roll (Core Rules §3.4). */
-const MAX_TAGS = 2;
+export const MAX_TAGS = 2;
 const { renderTemplate } = foundry.applications.handlebars;
 
 /** Read a whole number from the roll window, kept between two limits. An empty box counts as 0. */
-const whole = (value, min, max) => Math.min(max, Math.max(min, Math.trunc(Number(value) || 0)));
+export const whole = (value, min, max) => Math.min(max, Math.max(min, Math.trunc(Number(value) || 0)));
 
 /** Ask for the roll's details, pay for its bonus dice, then roll. Nothing happens if the player closes the window. */
 export async function rollSkill(actor, skill) {
@@ -62,8 +62,7 @@ async function askForRoll(actor, skill) {
       label: say(`Bonus.${id}`), hint: say(`BonusHint.${id}`),
       boxes: Array.from({ length: most }, (_, index) => `${id}${index + 1}`)
     })),
-    statuses: actor.system.statuses.map(status => ({ id: status.id, label: statusName(status), scope: status.scope })),
-    conditions: getScene().conditions.map(({ id, name, marks, scope }) => ({ id, label: `${name} ${levelOf(marks)}`, scope })),
+    ...modifierChoices(actor),
     tags: TAGS.map(id => ({ id, ...actor.system.tags[id] })).filter(tag => tag.name)
   });
 
@@ -111,7 +110,7 @@ function watchBonusDice(element, actor) {
 }
 
 /** Show which statuses and Conditions count. Returns the function that works them out again. */
-function watchModifiers(element, actor) {
+export function watchModifiers(element, actor) {
   const inputs = [...element.querySelectorAll("[name^=status-], [name^=condition-]")];
   const line = element.querySelector(".counted");
   const update = () => {
@@ -123,24 +122,39 @@ function watchModifiers(element, actor) {
   return update;
 }
 
-/** Once two tags count, lock the boxes that are left. Burned tags are always locked. */
-function watchTags(element) {
+/** Once two tags count, lock the boxes that are left. Burned tags are always locked. An adversary has no box for other tags. */
+export function watchTags(element) {
   const boxes = [...element.querySelectorAll(".tag-choices [type=checkbox]:not([disabled])")];
   const other = element.querySelector("[name=otherTags]");
   const update = () => {
-    const full = boxes.filter(box => box.checked).length + whole(other.value, 0, MAX_TAGS) >= MAX_TAGS;
+    const full = boxes.filter(box => box.checked).length + whole(other?.value, 0, MAX_TAGS) >= MAX_TAGS;
     for (const box of boxes) box.disabled = full && !box.checked;
   };
-  for (const input of [...boxes, other]) input.addEventListener("change", update);
+  for (const input of [...boxes, other].filter(Boolean)) input.addEventListener("change", update);
   return update;
 }
 
 /** The highest helpful and harmful status, then the highest helpful and harmful Condition, from those the player chose. */
-function countModifiers(actor, answers) {
+export function countModifiers(actor, answers) {
   const statuses = actor.system.statuses.filter(({ id }) => answers[`status-${id}`]).map(status => ({ name: status.name, value: statusValue(status) }));
   const signs = { helps: 1, hinders: -1 };
   const conditions = getScene().conditions.map(({ id, name, marks }) => ({ name, value: levelOf(marks) * (signs[answers[`condition-${id}`]] ?? 0) }));
   return [...pickModifiers(statuses), ...pickModifiers(conditions)];
+}
+
+/** The statuses and Conditions a roll window lists. */
+export function modifierChoices(actor) {
+  return {
+    statuses: actor.system.statuses.map(status => ({ id: status.id, label: statusName(status), scope: status.scope })),
+    conditions: getScene().conditions.map(({ id, name, marks, scope }) => ({ id, label: `${name} ${levelOf(marks)}`, scope }))
+  };
+}
+
+/** Post a card to chat, following the player's chat setting. "ic" is for speech, so a card made in that mode is public. */
+export async function postCard(actor, data) {
+  const ChatMessage = getDocumentClass("ChatMessage");
+  const mode = game.settings.get("core", "messageMode");
+  await ChatMessage.create({ speaker: ChatMessage.getSpeaker({ actor }), ...data }, { messageMode: mode === "ic" ? "public" : mode });
 }
 
 async function makeRoll(actor, skill, answers, bonus) {
@@ -176,14 +190,7 @@ async function makeRoll(actor, skill, answers, bonus) {
     banked: null // Power turned into Weal. Any number here means the card is finished.
   };
 
-  const ChatMessage = getDocumentClass("ChatMessage");
-  const mode = game.settings.get("core", "messageMode");
-  await ChatMessage.create({
-    speaker: ChatMessage.getSpeaker({ actor }),
-    ...await cardData(card),
-    rolls,
-    sound: CONFIG.sounds.dice
-  }, { messageMode: mode === "ic" ? "public" : mode }); // "ic" is for speech, so a roll made in that mode is public.
+  await postCard(actor, { ...await cardData(card), rolls, sound: CONFIG.sounds.dice });
 }
 
 /** Count the ticked boxes for each source, never going past two dice. */

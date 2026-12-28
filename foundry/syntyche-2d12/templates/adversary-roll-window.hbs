@@ -1,0 +1,49 @@
+<div class="syntyche-roll">
+  <label class="row"><span>{{localize "SYNTYCHE.Adversary.Against"}}</span>
+    <select name="difficulty" autofocus>
+      <option value="{{versus}}">{{localize "SYNTYCHE.Adversary.Versus"}}</option>
+      {{#each difficulties}}<option value="{{target}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+    </select>
+  </label>
+  {{#if note}}<p class="hint">{{localize "SYNTYCHE.Adversary.NoteHint"}} {{note}}</p>{{/if}}
+
+  <fieldset>
+    <legend>{{localize "SYNTYCHE.Roll.BonusDice"}}</legend>
+    <label class="row"><span>{{localize "SYNTYCHE.Adversary.BoughtDice"}} <small class="woe-left"></small></span><input type="number" name="bought" value="0" min="0" max="2" step="1"></label>
+    <label class="row"><span>{{localize "SYNTYCHE.Adversary.FreeDiceLabel"}}</span><input type="number" name="free" value="0" min="0" max="2" step="1"></label>
+    <p class="problem" role="alert" hidden></p>
+  </fieldset>
+
+  <fieldset>
+    <legend>{{localize "SYNTYCHE.Roll.Modifiers"}}</legend>
+    <strong>{{localize "SYNTYCHE.Roll.Statuses"}}</strong>
+    {{#each statuses}}
+    <label class="row"><span>{{label}} <small>{{scope}}</small></span><input type="checkbox" name="status-{{id}}"></label>
+    {{else}}
+    <small>{{localize "SYNTYCHE.Roll.NoStatuses"}}</small>
+    {{/each}}
+    <strong>{{localize "SYNTYCHE.Roll.Conditions"}}</strong>
+    {{#each conditions}}
+    <label class="row"><span>{{label}} <small>{{scope}}</small></span>
+      <select class="short" name="condition-{{id}}">
+        <option value="">{{localize "SYNTYCHE.Roll.NoEffect"}}</option>
+        <option value="helps">{{localize "SYNTYCHE.Roll.Helps"}}</option>
+        <option value="hinders">{{localize "SYNTYCHE.Roll.Hinders"}}</option>
+      </select>
+    </label>
+    {{else}}
+    <small>{{localize "SYNTYCHE.Roll.NoConditions"}}</small>
+    {{/each}}
+    <p class="counted" role="status"></p>
+    <label class="row"><span>{{localize "SYNTYCHE.Roll.OtherModifier"}}</span><input type="number" name="otherModifier" value="0" step="1"></label>
+  </fieldset>
+
+  <fieldset class="tag-choices">
+    <legend>{{localize "SYNTYCHE.Adversary.RelevantTags"}}</legend>
+    {{#each tags}}
+    <label class="row"><span>{{name}}{{#if suppressed}} <small>{{localize "SYNTYCHE.Adversary.TagSuppressed"}}</small>{{/if}}</span><input type="checkbox" name="{{id}}" {{#if suppressed}}disabled{{/if}}></label>
+    {{else}}
+    <small>{{localize "SYNTYCHE.Adversary.NoTags"}}</small>
+    {{/each}}
+  </fieldset>
+</div>

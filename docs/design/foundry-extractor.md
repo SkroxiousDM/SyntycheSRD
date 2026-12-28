@@ -1,6 +1,6 @@
 # Foundry extractor review notes
 
-`foundry/syntyche-2d12/tools/extract.py` reads the generic Descriptors, Playbooks and Focuses from `docs/2d12System/` and writes JSON for the Syntyche system for Foundry VTT v14. The Typst source stays authoritative. To change the JSON, change the Typst and run the script again.
+`foundry/syntyche-2d12/tools/extract.py` reads the generic Descriptors, Playbooks and Focuses, and the eight ready-made adversaries, from `docs/2d12System/` and writes JSON for the Syntyche system for Foundry VTT v14. The Typst source stays authoritative. To change the JSON, change the Typst and run the script again.
 
 ## Settled
 
@@ -11,6 +11,7 @@
 - An ability that names an Optional Module stays in the core pack, worded as in the book, with a label such as "Mentions Module B". All 22 still work without the module.
 - References are section numbers that link to the web edition. `references.json` holds the numbers and links.
 - Starting Edge is written out as a list of every allowed combination, and the player picks one.
+- An adversary's Special that has no text on its card gets the Effect from its Kind's menu, word for word. `adversary-rules.json` holds the Rank and Role tables, so the tests can check the sheet's numbers and Role text against the book.
 - `tools/build-packs.js` turns the JSON into Foundry compendiums. They go into the zip, not onto GitHub.
 
 ## How the script treats the source
@@ -20,7 +21,8 @@
 - `@label` references become `{{ref:label}}` tokens. The report lists the section each one points to.
 - Text the script doesn't recognise is reported as a problem, and the script exits with status 1.
 - Furcifer's shared rules, the Adept's Domain feature and the notes on Focuses 19, 23 and 24 have their own fields.
+- An adversary card's lines are read by their labels. A missing, extra or misspelled label is a problem. Names in capitals become title case.
 
 ## Not extracted
 
-Starting equipment, BIG examples and relationships. One PLAYTEST comment sits in Furcifer's equipment table and is listed in the report. Adversaries aren't read by this script.
+Starting equipment, BIG examples and relationships. One PLAYTEST comment sits in Furcifer's equipment table and is listed in the report.

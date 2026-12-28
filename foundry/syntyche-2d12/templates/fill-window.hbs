@@ -1,0 +1,12 @@
+<div class="syntyche-roll">
+  <label class="row"><span>{{localize "SYNTYCHE.Fill.Best"}}</span>
+    <select name="best">{{#each bests}}<option value="{{id}}">{{label}}</option>{{/each}}</select>
+  </label>
+  <label class="row"><span>{{localize "SYNTYCHE.Fill.Weak"}}</span><select name="weak"></select></label>
+  {{#if isGroup}}<label class="row"><span>{{localize "SYNTYCHE.Adversary.Bodies"}} <small>3–6</small></span><input type="number" name="bodies" value="{{bodies}}" min="1" step="1"></label>{{/if}}
+  <fieldset>
+    <legend>{{localize "SYNTYCHE.Fill.Changes"}}</legend>
+    <ul class="changes"></ul>
+  </fieldset>
+  <p class="hint">{{reminder}}</p>
+</div>
