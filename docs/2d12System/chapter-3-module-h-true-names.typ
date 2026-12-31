@@ -35,7 +35,7 @@ Both are Name spells (@mod-spell-casting): declare the Element, Art and Conduit,
 
 On a success, buy Discover at its normal cost to confirm the guess. A confirmed name is known.
 
-#strong[Command or summon] (Name-Dominating). Use only with a fully known name. The name serves as a Taglock for its owner at any distance, and it isn't used up (@mod-spell-three-parts). The GM sets the Difficulty by scope (@mod-spell-casting). A command related to the sentence is one step easier (−3 to the Difficulty). Power buys only the Effects Dominating allows.
+#strong[Command or summon] (Name-Dominating). Use only with a fully known name. The name serves as a Keepsake, a form of Link, for its owner at any distance, and it isn't used up (@mod-spell-three-parts). The GM sets the Difficulty by scope (@mod-spell-casting). A command related to the sentence is one step easier (−3 to the Difficulty). Power buys only the Effects Dominating allows.
 
 Characters without Name and the needed Art can't guess or command.
 

@@ -6,6 +6,16 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Module G.2 Conduits (2026-12-31)
+
+- **Module G.2:** there are now eight Conduits: Binding, Brew, Circle, Link, Offering, Rite, Tool and Word. Binding, Offering and Word are new.
+- **Link** replaces Poppet and Taglock, and has two forms. An Effigy takes an evening and can be reused. A Keepsake can be used as soon as you hold it, reaches its target at any distance and is used up. Characters and rotes that used Poppet or Taglock now use Link. A character who knew both learns 1 new component of any kind, at no cost.
+- **Scripted conflicts:** Tool and Word are the only Conduits that work without preparation. A Brew, Circle, Link or Binding that was ready beforehand is used as a permitted scripted action. If a Binding's trigger happens during the conflict and its owner doesn't fire it, the Binding stays set.
+- **Module G.6:** a new table lists each Conduit's usual dangers.
+- **Module H.3:** a known True Name now serves as a Keepsake, not a Taglock. How it works doesn't change.
+- **Layout:** a column break in G.10 moved so picture 68 still fills the last page of Module G. The book stays at 200 pages.
+- Marked PLAYTEST: the Keepsake's reach, and how a Binding is paid for and triggered. See Issue #83 and the [review notes](docs/design/Rules%20Audit/simplicity-flow/module-g-conduits-notes.md).
+
 ### Changed — The website uses the print edition's greys (2026-12-28)
 
 - In the web edition, the blues and blue-greys are now the greys of the print edition. The banner at the top stays dark, in near-black. Sidebars are white with dark text, and table headings are light grey with dark text. The area around the page is light grey. No rules or wording change, and the print edition isn't affected.
