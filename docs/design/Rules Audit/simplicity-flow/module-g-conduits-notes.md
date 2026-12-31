@@ -12,6 +12,7 @@ The six earlier Conduits left out spoken or sung magic, written or knotted magic
 - Poppet and Taglock merge into Link. Each form has its own benefit. The quick form is called a Keepsake.
 - Only Tool and Word work in a scripted conflict without preparation. A prepared Conduit uses a permitted scripted action.
 - When a Binding fires, the caster pays the price and rolls, even when absent.
+- If a Binding's trigger happens during a scripted conflict and its owner doesn't fire it, the Binding stays set for the next time the trigger happens.
 - An Offering takes an hour, like a Brew.
 - Debt and Blood Price stay optional costs in G.8, separate from Offering.
 
@@ -40,7 +41,6 @@ A character who knows Poppet or Taglock now knows Link. Rotes that used either o
 - Whether players expect a Binding's trigger to work during a scripted conflict.
 - Whether Word crowds out Tool.
 
-## Open rulings
+## Open ruling
 
 - What a character who knows both Poppet and Taglock gets for the component they lose.
-- What happens to a Binding whose trigger occurs during a scripted conflict and isn't fired by its owner: whether it stays set or can fire when the conflict ends.
