@@ -34,13 +34,11 @@ Neither form grants Power, so the limits in G.7 still hold.
 
 A character who knows Poppet or Taglock now knows Link. Rotes that used either one now use Link, with the matching form.
 
+A character who knew both Poppet and Taglock knows Link and learns 1 new component of any kind (Element, Art or Conduit). It costs no Advance.
+
 ## What to watch for in playtest
 
 - How often Keepsakes replace Effigies, now that a Keepsake reaches any distance.
 - Whether paying for a Binding while absent is easy to track, and how often it fires when the caster can't pay.
 - Whether players expect a Binding's trigger to work during a scripted conflict.
 - Whether Word crowds out Tool.
-
-## Open ruling
-
-- What a character who knows both Poppet and Taglock gets for the component they lose.
