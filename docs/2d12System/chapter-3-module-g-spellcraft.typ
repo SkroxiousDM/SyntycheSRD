@@ -27,7 +27,7 @@ A caster knows #strong[components]: Elements, Arts and Conduits. A character can
 )
 
 === G.2 The Three Parts <mod-spell-three-parts>
-Name a spell #strong[Element-Art Conduit]: a #emph[Fire-Warding Circle], a #emph[Beast-Dominating Taglock], a #emph[Dream-Divining Tool]. The parts don't fix the result. A Fire-Conjuring Brew might be a bottle that glows all night or a lump that bursts into flame when thrown. Agree the result before rolling.
+Name a spell #strong[Element-Art Conduit]: a #emph[Fire-Warding Circle], a #emph[Beast-Dominating Link], a #emph[Dream-Divining Tool]. The parts don't fix the result. A Fire-Conjuring Brew might be a bottle that glows all night or a lump that bursts into flame when thrown. Agree the result before rolling.
 
 #strong[Elements] set reach. The Element is what the spell acts on, even when it passes through a person to get there: a draught that keeps the drinker from burning is Fire-Warding, not Blood-Warding. The Element sets what the GM treats as possible (@core-possibility-before-difficulty).
 
@@ -63,15 +63,27 @@ Name a spell #strong[Element-Art Conduit]: a #emph[Fire-Warding Circle], a #emph
 
 #figure(table(columns: (21%, 41%, 38%),
   table.header([Conduit], [Requires], [Reaches]),
+  [*Binding*], [A rune, written charm or knotted cord, made over an evening. Name its trigger when you make it.], [The place or object it is set on, when the trigger happens],
   [*Brew*], [Fire, a vessel and an hour, during a rest or downtime. One dose.], [Whoever drinks, eats or is splashed with it],
   [*Circle*], [A few minutes to draw or lay it. It can't be drawn during a scripted conflict.], [Everyone and everything inside the circle],
-  [*Poppet*], [An effigy made over an evening, marked to stand for one target.], [That target, wherever the GM agrees the link holds],
+  [*Link*], [An Effigy or a Keepsake of one target (see below).], [That target, as set by the form],
+  [*Offering*], [Something given up in the spirit's name: a libation, blood or a cherished object. It takes an hour, during a rest or downtime.], [Whatever the spirit can reach, as the GM agrees],
   [*Rite*], [10 minutes per participant: words, song or movement.], [The participants and those who witness it],
-  [*Taglock*], [A piece of the target: hair, blood, a written name. It's used up.], [That target, at any distance the GM agrees],
   [*Tool*], [A marked object you made: a knife, wand, charm or bell.], [What the tool touches or points at],
+  [*Word*], [Your voice: a spoken charm, command or song. You must be able to speak.], [Whoever can hear you],
 ))
 
-A Tool is the only Conduit that works at the speed of a scripted conflict without preparation. A prepared Brew, Circle, Poppet or Taglock can be used in a conflict if it was made before the conflict began.
+#strong[Link.] Choose a form when you make it.
+- #strong[Effigy.] Made over an evening and marked to stand for one target. It isn't used up, so you can cast through it again. It reaches that target only where the GM agrees the link holds.
+- #strong[Keepsake.] A piece of the target: hair, blood or a written name. You can use it as soon as you hold it. It reaches that target at any distance, and it's used up when the spell takes effect.
+
+// PLAYTEST: the Keepsake's any-distance reach. Track how often Keepsakes replace Effigies.
+
+#strong[Binding.] Name one observable trigger, such as #emph[someone crosses the threshold] or #emph[the cord is cut]. The GM can refuse a trigger that is vague. When the trigger happens, the caster pays the spell's price and rolls, whether or not they are present. If the caster can't pay, the spell doesn't fire and the Binding stays set. Otherwise it stays set until it fires, is undone or the GM rules it has failed.
+
+// PLAYTEST: Binding payment when the caster is absent, and a trigger that happens during a scripted conflict.
+
+#strong[In a scripted conflict,] Tool and Word are the only Conduits that work without preparation. A Brew, Circle, Link or Binding can be used if it was ready before the conflict began, as a permitted scripted action. A Binding's owner fires it by taking that action; its trigger doesn't fire it. An Offering can't be made during a scripted conflict.
 
 === G.3 The Magic Truth <mod-spell-magic-truth>
 At session zero, choose one Campaign Truth about magic (@core-scale). It tells the GM which Risky rating to call for every spell (@core-risky-rolls).
@@ -122,6 +134,20 @@ Before the roll, the GM names the danger: what could go wrong with this spell (@
   [*Peril*], [Something notices], [A new hazard starts], [A new threat arrives],
   [*Strangeness*], [Candles gutter, milk sours], [Onlookers are frightened], [It's seen and remembered],
   [*Weariness*], [#emph[winded −1]], [#emph[drained −2]], [#emph[spent −3]],
+))
+
+The Conduit's usual dangers are a starting point. Choose the ones that fit the spell.
+
+#figure(table(columns: (26%, 74%),
+  table.header([Conduit], [Usual dangers]),
+  [*Binding*], [Delay, Displacement, Peril],
+  [*Brew*], [Affliction, Expense, Injury],
+  [*Circle*], [Peril, Strangeness, Weariness],
+  [*Link*], [Affliction, Displacement, Helplessness],
+  [*Offering*], [Expense, Peril, Strangeness],
+  [*Rite*], [Peril, Strangeness, Weariness],
+  [*Tool*], [Displacement, Expense, Injury],
+  [*Word*], [Helplessness, Strangeness, Weariness],
 ))
 
 You can buy off a backlash with Woe, mitigate it with surplus Power or Resist it, as for any complication (@core-doubles). Spellcraft backlash is the complication itself; unlike Domain Backlash, it adds no second consequence.
@@ -184,6 +210,8 @@ Tenets are not Beliefs. Breaking one costs Favour, and never earns or costs a Ty
 
 A spell above Hard 18 can't be a Blessing, but holding Favour still removes its Risk die.
 
+// Splits the last page evenly, so the art below fills the rest of it.
+#colbreak()
 #strong[Faltering.] When you would knowingly act against a tenet at a moment that matters, the GM says so before you commit, and you may choose. If you do, you lose Favour at once. You can't regain it until you accomplish a Goal that makes amends, one that the GM and player agree.
 
 #strong[Limits.]
@@ -195,7 +223,7 @@ A spell above Hard 18 can't be a Blessing, but holding Favour still removes its 
 - Whether a downtime endeavour, such as tending a shrine, can also earn Favour.
 - Whether a table should cap how many Blessings a caster can have per session.
 - Whether a patron's tag counts toward the tag cap. This draft treats it as additional, like the corruption tag.
-#colbreak()
+
 #strong[Sources.] Module G adapts the Element, Art and Conduit structure and the list of dangers from #link("https://levikornelsen.itch.io/witchery")[Witchery: A System of Magic for Tabletop Roleplaying]."Some text is from Witchery by Levi Kornelsen; used with permission." G.8's Vow and G.10 adapt the ideas of the Cultist's Favour in #emph[Tales of Argosa] (Pickpocket Press) and of temple vows in #emph[Witches of the Wenderweald] (Odinson Games).
 ]
 // ART: A caster's circle: a steaming cauldron ringed with chalk and a long knotted cord.
