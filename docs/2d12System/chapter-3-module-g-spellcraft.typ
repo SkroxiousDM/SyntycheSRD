@@ -83,7 +83,7 @@ Name a spell #strong[Element-Art Conduit]: a #emph[Fire-Warding Circle], a #emph
 
 // PLAYTEST: Binding payment when the caster is absent, and a trigger that happens during a scripted conflict.
 
-#strong[In a scripted conflict,] Tool and Word are the only Conduits that work without preparation. A Brew, Circle, Link or Binding can be used if it was ready before the conflict began, as a permitted scripted action. A Binding's owner fires it by taking that action; if its trigger happens and the owner doesn't fire it, the Binding stays set. An Offering can't be made during a scripted conflict.
+#strong[In a scripted conflict,] only Tool and Word work without preparation. A Brew, Circle, Link or Binding can be used as a permitted scripted action if it was ready before the conflict began. A Binding's owner fires it with that action; if its trigger happens and they don't, it stays set. If the GM agrees that an action gains you a Keepsake, you can use it from your next action. You can't make an Offering.
 
 === G.3 The Magic Truth <mod-spell-magic-truth>
 At session zero, choose one Campaign Truth about magic (@core-scale). It tells the GM which Risky rating to call for every spell (@core-risky-rolls).
