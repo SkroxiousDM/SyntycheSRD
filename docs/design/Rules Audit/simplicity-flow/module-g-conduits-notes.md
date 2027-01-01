@@ -11,6 +11,7 @@ The six earlier Conduits left out spoken or sung magic, written or knotted magic
 - Eight Conduits: Binding, Brew, Circle, Link, Offering, Rite, Tool and Word. Eight isn't a fixed number.
 - Poppet and Taglock merge into Link. Each form has its own benefit. The quick form is called a Keepsake.
 - Only Tool and Word work in a scripted conflict without preparation. A prepared Conduit uses a permitted scripted action.
+- A Keepsake is the exception. One gained during a scripted conflict, through an action and with the GM's agreement, can be used from the caster's next action. An Effigy still needs to be ready first.
 - When a Binding fires, the caster pays the price and rolls, even when absent.
 - If a Binding's trigger happens during a scripted conflict and its owner doesn't fire it, the Binding stays set for the next time the trigger happens.
 - An Offering takes an hour, like a Brew.
@@ -39,6 +40,7 @@ A character who knew both Poppet and Taglock knows Link and learns 1 new compone
 ## What to watch for in playtest
 
 - How often Keepsakes replace Effigies, now that a Keepsake reaches any distance.
+- How often a Keepsake is gained and used in the same conflict, and whether that crowds out Tool and Word.
 - Whether paying for a Binding while absent is easy to track, and how often it fires when the caster can't pay.
 - Whether players expect a Binding's trigger to work during a scripted conflict.
 - Whether Word crowds out Tool.

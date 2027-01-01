@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Module G.2 Keepsakes in scripted conflicts (2026-12-31)
+
+- **Module G.2:** a Keepsake gained during a scripted conflict can now be used from your next action. Gaining one takes an action and the GM's agreement. Before, the scripted conflict rule asked for every Link to be ready before the conflict began, but the Keepsake rule let you use one as soon as you hold it. An Effigy still needs to be ready first. The rest of the paragraph is shorter, so the page layout doesn't change; its other rules stay the same.
+- Marked PLAYTEST with the rest of Module G. See the [review notes](docs/design/Rules%20Audit/simplicity-flow/module-g-conduits-notes.md).
+
 ### Changed — Module G.2 Conduits (2026-12-31)
 
 - **Module G.2:** there are now eight Conduits: Binding, Brew, Circle, Link, Offering, Rite, Tool and Word. Binding, Offering and Word are new.
